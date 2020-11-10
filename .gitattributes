@@ -1,2 +1,4 @@
+# Specify filepatterns you want to assign special attributes.
+
 *.eps filter=lfs diff=lfs merge=lfs -text
 *.pstex filter=lfs diff=lfs merge=lfs -text

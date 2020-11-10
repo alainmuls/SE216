@@ -1,0 +1,66 @@
+.PHONY: clean run
+
+PRESENTATION := $(PAPER)
+# PRESENTATION = SC021-06-Tides
+
+# $(PRESENTATION).mdfiles contains the ordered list of markdown files to combine to get the output
+ifneq ("$(wildcard $(PRESENTATION).mdfiles)","")
+	MD_FILES=$(shell cat $(PRESENTATION).mdfiles)
+else
+	MD_FILES=$(PRESENTATION).md
+endif
+
+# check on what system we are compiling and set vars accordingly
+PANDOC=/usr/bin/pandoc
+PDFLATEX=/usr/bin/pdflatex
+PDFNUP=/usr/local/texlive/2018/bin/x86_64-linux/pdfnup
+PDF-PRESENTER-CONSOLE=/usr/bin/pdf-presenter-console
+TABLENOS=/home/amuls/.local/bin/pandoc-tablenos
+FIGNOS=/home/amuls/.local/bin/pandoc-fignos
+COLFILTER=/home/amuls/.local/bin/columnfilter.py
+
+PDFSLIDE=$(PRESENTATION).pdf
+PDFHANDOUT=./handouts/$(PRESENTATION)-2x1.pdf
+DEP=$(shell find . -name "*.sty" -o -name "*.jpg" -o -name "*.png" -o -name "*.eps")
+
+THEME=CISS
+AUTHOR="Alain Muls"
+TITLE="SC012 - Military Geodesy"
+
+all: $(PDFSLIDE)
+
+$(PDFSLIDE): $(MD_FILES) $(DEP) $(PRESENTATION).mdfiles
+	$(PANDOC) -st beamer -V theme:$(THEME) -V lang:en-EN --filter $(COLFILTER) $(MD_FILES) -o $(PDFSLIDE)
+	mkdir -p handouts
+	cp -f $(PDFSLIDE) handouts/$(PDFSLIDE)
+
+run: $(PDFSLIDE)
+	$(PDF-PRESENTER-CONSOLE) $(PDFSLIDE)
+
+# rule for creating handout
+$(PDFHANDOUT): $(PRESENTATION).pdf
+	echo $(PDFHANDOUT)
+	mkdir -p handouts
+	$(PDFNUP) --nup 1x2 --no-landscape --pdfauthor $(AUTHOR) --pdftitle $(TITLE) --pdfsubject $(PRESENTATION) --outfile handouts --suffix 2x1 $(PRESENTATION).pdf
+
+handout: $(PDFHANDOUT)
+
+
+clean:
+	rm -f $(PDFSLIDE)
+
+files:
+	@echo "----------------"
+	@echo $(DEP)
+	@echo "----------------"
+	@echo $(THEME)
+	@echo "----------------"
+	@echo ${MD_FILES}
+	@echo "----------------"
+	@echo ${PRESENTATION}
+	@echo "----------------"
+	@echo ${PDFSLIDE}
+	@echo "----------------"
+	@echo ${PDFHANDOUT}
+	@echo "----------------"
+
