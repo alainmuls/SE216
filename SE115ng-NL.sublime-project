@@ -1,0 +1,47 @@
+{
+	"folders":
+	[
+		{
+			"file_exclude_patterns":
+			[
+				"*.aux",
+				"*.out",
+				"*.log",
+				"*.pdf_t",
+				"*.fdb*",
+				"*.nav",
+				"*.snm",
+				"core",
+				"*.out",
+				"*.vrb",
+				"*.rel",
+				"*.toc",
+				"*.lof",
+				"*.lot",
+				"*.cb*",
+				"*.mtc*",
+				"*~",
+				"*.dvi",
+				"*.fr.tex",
+				"_region_.tex",
+				"*.ORIG",
+				"*.gz",
+				"*.fr.*",
+				"*.fls",
+				"*.bbl",
+				"*.blg",
+				"*.md",
+				"*.mdfiles",
+				"*.markdown",
+				"NULL.tex"
+			],
+			"folder_exclude_patterns":
+			[
+				"auto",
+				".svn"
+			],
+			"path": "/home/amuls/Documents/CURSUSSEN/SE115ng"
+		}
+	],
+
+}

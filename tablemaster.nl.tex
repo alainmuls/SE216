@@ -1,0 +1,50 @@
+ % -*- root: SE115master.nl.tex -*-
+
+
+\pagenumbering{roman} %
+%\input{./voorblad}
+\begin{titlepage} %
+
+    \title{\Huge{\textbf{Militaire Geodesie}}} %
+
+    \author{\textbf{\cursusauteur{}} \\ Professor} %
+
+    \date{} %
+
+    \maketitle %
+\end{titlepage} %
+
+\addtolength{\parskip}{-0.5\baselineskip} %
+\dominitoc %
+% \setcounter{minitocdepth}{2} %
+\setcounter{tocdepth}{1}
+
+\tableofcontents
+\adjustmtc
+\listoffigures
+\listoftables
+
+\addcontentsline{toc}{chapter}{Afkortingen}
+\chapter*{Afkortingen}
+\label{cha:acronyms}
+
+\input{./acronyms}
+
+\addtolength{\parskip}{0.5\baselineskip}
+
+\parindent=0mm %
+% \lhead[\fancyplain{}{}] {\fancyplain{}{}} %
+% \chead[\fancyplain{}{}] {\fancyplain{}{}} %
+% \rhead[\fancyplain{}{}] {\fancyplain{}{}} %
+%\input{voorblad}
+~
+\newpage{}
+
+\pagenumbering{arabic} %
+%\setcounter{thepage}{1} %
+\lhead[\fancyplain{}{\footnotesize{\rightmark}}] {\fancyplain{}{}} %
+\chead[\fancyplain{}{}] {\fancyplain{}{}} %
+\rhead[\fancyplain{}{}] {\fancyplain{}{\footnotesize{\rightmark}}} %
+\lfoot[\fancyplain{}{\footnotesize{\thepage}}] {\fancyplain{}{\footnotesize{\cursusauteur{}}}} %
+\cfoot[\fancyplain{}{\footnotesize{\cursusnummer}}] {\fancyplain{}{\footnotesize{\cursusnummer}}} %
+\rfoot[\fancyplain{}{\footnotesize{\cursusauteur{}}}] {\fancyplain{}{\footnotesize{\thepage}}} %

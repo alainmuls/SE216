@@ -1,0 +1,88 @@
+ % -*- root: SE115master.nl.tex -*-
+\documentclass[12pt,a4paper,twoside,hidelinks]{book} %
+% \usepackage[breaklinks]{hyperref} %
+\usepackage[printonlyused,smaller]{acronym} %
+\usepackage{hyperref}
+
+\usepackage[dutch]{taal} %
+% \usepackage[dutch]{varioref} %
+\usepackage{kmspackage} %
+\usepackage{hyphenationnl} %
+\usepackage[aspol]{course} %
+\usepackage[OT1]{fontenc} %
+\usepackage[utf8]{inputenc} %
+\usepackage{parskip} %
+\usepackage[dutch]{babel} %
+\usepackage[T1]{fontenc}
+
+\usepackage{bookmark} %
+\usepackage{verbatimbox} %
+\usepackage{fancyvrb} %
+\usepackage{varioref} %
+% \usepackage{hyperref} %
+\usepackage{cleveref} %
+\usepackage{marginnote} %
+% \usepackage[nottoc]{tocbibind} %
+\usepackage{subfigure} %
+% load as late as possible ???
+\usepackage[dutch,tight]{minitoc} %
+% \usepackage{mtcoff} %
+
+% have vref not generate a fatal warning
+% \refwarning
+\graphicspath{ %
+  {./BOLDRIEHOEK/FIGS/} %
+  {./INTRODUCTION/FIGS/} %
+  {./REFSYSTEMS/FIGS/} %
+  {./CARTOGRAPHY/FIGS/} %
+  {./APPENDIX/FIGS/} %
+  {./RUIMTEGEODESIE/FIGS/} %
+  {./PHYSGEODESY/FIGS/} %
+}
+
+\includeonly{
+  ./tablemaster.nl, %
+  ./INTRODUCTION/intromaster.nl, %
+  ./BOLDRIEHOEK/boldriehoekmaster.nl, %
+  ./REFSYSTEMS/refsystmaster.nl, %
+  ./CARTOGRAPHY/cartomaster.nl, %
+  ./PHYSGEODESY/physgeodmaster.nl, %
+  ./RUIMTEGEODESIE/ruimtemaster.nl, %
+  ./APPENDIX/appendixmaster.en, %
+  ./NULL }
+
+\DeclareGraphicsExtensions{.pdf,.png,.eps,.jpg} %
+
+\DeclareMathOperator{\sinc}{sinc} %
+
+\setcounter{secnumdepth}{4}
+\setlength{\parskip}{6mm} %
+
+\newcommand{\cursusnummer}{CISS--SE115 (versie \today)} %
+\newcommand{\cursusauteur}{Alain Muls} %
+
+\input{hyphenation-nl}
+
+\begin{document} %% Aanmaken van de inhoudsopgaven
+
+\input{./tablemaster.nl} %% Te verwerken hoofdstukken
+
+\input{./INTRODUCTION/intromaster.nl}
+\input{./BOLDRIEHOEK/boldriehoekmaster.nl}
+\input{./REFSYSTEMS/refsystmaster.nl}
+\input{./CARTOGRAPHY/cartomaster.nl}
+\input{./RUIMTEGEODESIE/ruimtemaster.nl}
+\input{./PHYSGEODESY/physgeodmaster.nl}
+
+
+\appendix{}
+\input{./RUIMTEGEODESIE/conicsections.nl}
+\input{./PHYSGEODESY/legendre.nl}
+
+
+ %% Bibliography for AS courses
+\addcontentsline{toc}{chapter}{Bibliography}
+\bibliographystyle{ieeetr} %% apalike}
+\bibliography{ASbib}
+
+\end{document}
