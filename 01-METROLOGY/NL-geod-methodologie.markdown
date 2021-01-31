@@ -1,0 +1,85 @@
+## Het onderwerp van de Geodesie
+
+- __De Geodetische Methodologie__
+    + Combinatie van elementen
+        * specificeert hoe \alert{technieken} en \alert{methoden} die toebehoren aan andere disciplines  (statistiek) toe te passen op een geodetisch probleem
+        * steunt op het gebruik van \alert{modellen} en op de aandacht besteed aan de \alert{kwaliteit} van de resultaten
+        * geodeet baseert al zijn activiteiten op \alert{metingen}
+
+            . . .
+
+    + De \alert{geodetische methodologie} wordt gekenmerkt door de interacties tussen 3 begrippen in een geïntegreerd geheel:
+        1. de \alert{meting}
+        2. de \alert{modellering}
+        3. de \alert{kwaliteit}  
+    + en stelt zich tot doel de \alert{Geo-Informatie} te bepalen:
+        1. de \alert{thematische informatie}: over welke installatie gaat het ?
+        2. de \alert{geometrische informatie}: waar bevindt deze installatie zich ?
+
+
+## Het onderwerp van de Geodesie
+
+- __De (Geodetische) Metrologie__
+    + Een \alert{meting} is:
+        * middel om  bepaalde \alert{informatie over de realiteit} te bekomen
+        * projectie van de werkelijkheid  in een \alert{serie van codes}
+        * projectie van de realiteit volgens een \alert{meetschaal}
+        * De \alert{meetschalen} \newline
+        &rarr; de \alert{nominale} schaal \newline
+        &rarr; de \alert{ordinale} schaal \newline
+        &rarr; de \alert{interval} schaal \newline
+        &rarr; de \alert{ratio(nele)} schaal
+
+
+## Het onderwerp van de Geodesie
+
+- __De (Geodetische) Metrologie__
+    + __\alert{Meten} is het uitdrukken van een waargenomen grootheid in een \alert{getal op een meetschaal}__ \newline
+        De gemeten waarde is nooit gelijk aan de \alert{exacte waarde} van de grootheid, iedere meting heeft een \alert{meetfout}
+    + De \alert{fouten} in de metrologie:
+        * de \alert{grove} fouten \dotfill{te elimineren} \newline
+            &rarr; noteren $\alpha = \gmsprint{212}{75}{69.0}$ \newline
+            &rarr; maar gemeten waarde $\alpha = \gmsprint{212}{07}{56.9}$ 
+        * de \alert{systematische} fouten \dotfill{functie van de kwaliteit} \newline
+            &rarr; te karakteriseren door \alert{mathematisch model}, door \alert{andere meettechniek}, ... \newline
+            &rarr; "opbrengst" te vergelijken met de te behalen nauwkeurigheid
+        * de \alert{accidentele} of \alert{residuele} fouten \dotfill{mathematisch model} \newline
+            &rarr; stemmen overeen met de \alert{variabiliteit} die men vaststelt in een reeks metingen
+            
+
+## Het onderwerp van de Geodesie
+
+- __De (Geodetische) Metrologie__
+    + De begrippen \alert{precisie} en \alert{nauwkeurigheid}
+        * \alert{precisie} (van een meettechniek) is de mate van overeenstemming van een reeks meetresultaten  \newline
+            &rarr; interpretatie door histogram  \newline
+            &rarr; heeft betrekking op de spreiding van de gemeten waarden uit een serie metingen
+        * \alert{Nauwkeurigheid} is de  graad van overeenstemming van een gemeten of berekende hoeveelheid met haar ware of exacte waarde \newline
+            &rarr; reproduceerbaarheid, of hoe goed eenzelfde uitkomst wordt gehaald \newline
+            &rarr; hoe groot is de afwijking tussen de gemeten en ware of exacte waarde
+
+
+## Het onderwerp van de Geodesie
+
+- __De (Geodetische) Metrologie__
+    + De begrippen \alert{precisie} en \alert{nauwkeurigheid}
+        ![](./01-METROLOGY/FIGS/accuracy-and-precision.png ""){width=60%}
+
+## Het onderwerp van de Geodesie
+
+- __De (Geodetische) Metrologie__
+    + De begrippen \alert{precisie} en \alert{nauwkeurigheid}
+        ![](./01-METROLOGY/FIGS/schietschijf-kort.png "")
+
+## Het onderwerp van de Geodesie
+
+- __De (Geodetische) Metrologie__
+    + De begrippen \alert{precisie} en \alert{nauwkeurigheid}
+        * als histogram  $n \rightarrow \infty$ een \alert{normale verdeling} is dan  \newline
+            &rarr; stemt de \alert{precisie} overeen met de parameter \alert{$\sigma$}  \newline
+            &rarr; de wiskundige verwachting \alert{$\mu$} stemt overeen met het \alert{meest waarschijnlijke meetresultaat}
+        * praktisch beperkt aantal metingen $(x)_i \quad i = 1 \ldots n$  \newline
+            &rarr; \alert{rekenkundige gemiddelde $\bar x$} is de beste schatter van de wiskundige verwachting $\mu$ 
+                $$\bar x \doteq \frac{1}{n} \sum_{i=1}^n (x)_i$$ \newline
+            &rarr; \alert{de grootheid $s^2$} s de \alert{beste schatter van de variantie} $\sigma^2$ 
+                $$s^2 \doteq \frac{\sum_{i=1}^n \left[ (x)_i - \bar x \right] ^2 }{n-1}$$

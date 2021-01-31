@@ -1,0 +1,298 @@
+% -*- root: ../SE115master.fr.tex -*-
+
+\section{La métrologie}
+\label{sec:metrologie}
+
+\subsection{Les échelles de mesure}
+\label{sec:echelles-mesure}
+
+La \textbf{mesure} est une manière d'obtenir une quelconque information concernant la réalité. Par la mesure, \emph{la réalité est projetée dans une série de codes}. En général, ces codes sont des nombres, mais les codes peuvent également être représentés par des couleurs ou des symboles (p.ex.~: la carte). On ne parle d'une mesure que lorsque la projection de la réalité se fait à l'aide d'une \textbf{échelle de mesure}. On distingue 4 classes d'échelles de mesure~:
+\begin{compactdesc}
+	\item[L'échelle nominale]~: \\
+	Lors de la projection de la réalité dans une échelle nominale, un code différent est attribué à chaque objet, tandis que les objets qui sont identiques au niveau de la propriété étudiée reçoivent le même code. Les objets sont répartis dans des \emph{classes} ou \emph{groupes}. Ce type de mesure est également appelé \textbf{la classification}. \\
+	Des exemples généraux sont~: \emph{les couleurs}, \emph{les noms d'espèces}, $\ldots$ \\
+	Une forme spéciale de l'utilisation d'une échelle nominale est l'attribution d'un nom ou code unique à tous les objets de la classification~: chaque objet obtient ainsi sa propre identité. Des exemples sont~: le \emph{numéro fiscal} que chaque contribuable reçoit, le \emph{numéro d'immatriculation} des voiture ou les \emph{adresses} des maisons.\\
+	Un code d'une échelle nominale ne peut refléter que l'\textbf{égalité} ou l'\textbf{inégalité}. L'échelle nominale est utilisée pour exprimer une différence entre les objets classifiés. Si $A$ et $B$ représentent des codes d'une échelle nominale, on peut conclure que $A \neq B$. On peut recoder une échelle nominale à condition que les codes de la nouvelle échelle soit également différents et qu'une relation bijective existe entre les deux échelles nominales.\\
+	Des échelles nominales dans la géodésie sont par exemple~:
+	\begin{compactenum}
+		\item l'utilisation du sol d'une parcelle~: en agriculture, pour l'aspect thématique de la Géo-information, on distingue les parcelles suivant la végétation~;
+		\item la classification des parcelles en prairies, forêts de conifères ou feuillus, zones d'habitations $\ldots$~ sur les cartes topographiques
+	\end{compactenum}
+	Souvent, on associe à chaque caractéristique un code alphanumérique qu'un ordinateur peut traiter facilement. Sur une carte, les différentes classes seraient représentées par des couleurs différentes.
+	\item[L'échelle ordinale]~: \\
+	L'échelle ordinale introduit \textbf{un ordre} entre les codes. Si le code $A$ se trouve avant le code $B$ sur une échelle ordinale montante, on peut conclure que $B$ est plus grand que $A$. Des exemples généraux sont~:
+	\begin{compactenum}
+		\item le hit-parade des meilleures chansons~;
+		\item la classification de la classe suivant la taille des élèves.
+	\end{compactenum}
+	La grandeur des intervalles entre les différentes classes est inconnue et peut varier fortement. Une transformation de cette échelle vers une autre échelle ordinale est réalisable, dès que l'ordre de la classification est maintenu. \\
+	On rencontre un exemple d'une classification ordinale dans le remembrement. Les propriétaires fonciers avaient la possibilité d'exprimer leurs préférences pour leurs différentes parcelles. La différence de préférence pour la parcelle du premier choix et celle du deuxième ou troisième choix ne peut pas être mesurée ou quantifiée. Un autre exemple se retrouve sur une carte. On y retrouve des routes rouges, jaunes, blanches et noires. Ces couleurs expriment l'importance relative de chaque route, mais n'évaluent pas la différence entre ces routes.
+	\item[L'échelle intervalle]~: \\
+	L'échelle intervalle introduit la grandeur des intervalles qui séparent les codes ou l'ordre des classes de l'échelle, de sorte que des additions et soustractions prennent un sens. Un exemple typique d'une échelle intervalle est le thermomètre. Des intervalles égaux sur un thermomètre expriment des différences de température égales. Ceci veut dire que la quantité de chaleur nécessaire pour réaliser une augmentation de la température de $5^\circ \mbox{C}$ à $10^\circ \mbox{C}$ est égale à la chaleur dont on a besoin pour augmenter la température de $60^\circ \mbox{C}$ à $65^\circ \mbox{C}$. On ne peut pas arriver à la conclusion qu'une température de $10^\circ \mbox{C}$ est deux fois plus chaude que la température de $5^\circ \mbox{C}$. Ceci est d\^u au choix arbitraire de l'origine de l'échelle. \textsc{Celsius} a subdivisé l'intervalle des températures pour lequel l'eau est liquide en 100 intervalles. L'origine correspond au point de congélation de l'eau. \textsc{Fahrenheit} a choisi une autre échelle intervalle. La transformation entre l'échelle de \textsc{Celsius} et celle de \textsc{Fahrenheit} se fait par une transformation linéaire $y=ax+b$. \\
+	Le système des coordonnées planimétriques de la Belgique est un exemple géodésique d'une échelle intervalle. Le choix de l'origine est arbitraire et se trouve à l'Observatoire Royal de Belgique. En plus on peut utiliser le mètre, le kilomètre ou le mille comme unité de mesure.
+	\item[L'échelle rationnelle]~: \\
+	L'échelle rationnelle (ou échelle de rapport) est une échelle intervalle dont l'origine revêt une signification absolue. Si le code $A$ d'une échelle intervalle est $n$ fois plus grand que le code $B$, il représente en réalité un élément qui est $n$ fois plus grand que l'autre élément. Des exemples généraux sont~:
+	\begin{compactenum}
+		\item les systèmes monétaires nationaux~;
+		\item l'échelle des températures absolues ($^\circ \mbox{K}$)~;
+		\item les vitesses.
+	\end{compactenum}
+	Ces échelles ont une origine qui est très clairement définie. Des exemples dans le domaine de la géodésie sont~:
+	\begin{compactenum}
+		\item la longueur~;
+		\item le champ de la pesanteur terrestre exprimé en [gal], après \textsc{Galileo Galilei}~;
+		\item les surfaces.
+	\end{compactenum}
+	Si on dispose de 0~FB on ne peut pas, par une simple transformation, disposer de 50~lires dans la main. Si on court 0~km, on ne peut pas dire qu'on a couru 0,5~miles. Ceci illustre que la transformation qu'on peut appliquer se limite à la multiplication $y=ax$.
+\end{compactdesc}
+
+Lorsque l'information est exprimée dans une échelle rationnelle, on peut y appliquer les opérations mathématiques. L'échelle rationnelle est, du point de vue d'un mathématicien, l'échelle la plus forte. C'est la raison pour laquelle on essaie au maximum d'exprimer les différents aspects de la vie sur une échelle rationnelle. Le danger existe qu'une échelle soit surestimée et qu'on applique des relations ou des opérations mathématiques qui n'ont aucun sens avec cette échelle.
+
+Le système monétaire est une échelle de rapport. Il ne faut pas s'étonner que dans la vie de tous les jours on essaie d'évaluer le prix de tous les aspects quotidiens. Ainsi on espère pouvoir appliquer toutes les opérations mathématiques et prétendre que les résultats sont effectivement applicables dans la réalité.
+
+\subsection{La métrologie géodésique}
+\label{sec:metrologie-geod}
+
+Le produit final de la géodésie, la Géo-information, est lié à un lieu spécifique de la Terre. Une utilisation sensée de cette Géo-information suppose que ce lieu est nommé de façon univoque. Bien que l'adresse d'une maison est une dénomination unique de lieu, ce système de référence n'est pas pratique. Une référence métrique est l'outil adéquat pour indiquer de façon unique un lieu.
+
+Les géomètres utilisent une multitude de systèmes de référence, comme un \textbf{référentiel cartésien}, formé par 3 axes perpendiculaires, ou un \textbf{référentiel ellipsoïdal}. Le développement de modèles de transformation géométrique d'un référentiel vers un autre est très important et fait partie de la géodésie géométrique.
+
+Les mesures géodésiques s'orientent surtout vers l'information géométrique de la Géo-information. Les instruments dont on dispose peuvent être groupés en 3 catégories~:
+\begin{compactenum}
+	\item les instruments topographiques~;
+	\item les instruments de la photogrammétrie~;
+	\item la digitalisation de points sur carte.
+\end{compactenum}
+Avant que le géomètre n'entame la phase de collection de l'information (géométrique), un travail préparatoire important doit être effectué~: la \textbf{détermination de la base géodésique}, c'est-à-dire le choix de la référence géométrique.
+
+\subsection{Le modèle et la qualité dans la métrologie géodésique}
+\label{sec:modele-en-geodesie}
+
+\subsubsection{Le modèle dans la métrologie géodésique}
+\label{sec:modele-geod}
+
+Dans une conception scientifique, un modèle est ``\emph{une interprétation empirique d'un système mathématique logique. Le modèle est la base pour l'établissement d'une théorie et schématise le caractère opérationnel de la réalité}''. \\
+On a besoin d'un modèle pour simplifier la complexité de la réalité. Cette simplification ou abstraction de la réalité porte en soi un danger potentiel~: une simplification trop poussée du caractère opérationnel de la réalité peut rendre ce modèle inefficace. On n'est plus capable de détecter la (géo-)information recherchée à cause de la trop grande simplification.
+
+Un exemple d'un modèle dans le domaine de la géodésie est la mesure d'une maison. Pour dimensionner la maison, un géomètre peut mesurer et déterminer les coordonnées des 4 coins de la maison, tandis qu'un autre géomètre mesure les coordonnées d'un coin, les longueurs de deux faces et l'orientation d'une de celles-ci. Ce deuxième géomètre détermine les coordonnées des autres coins de la maison par l'adaptation d'un modèle rectangulaire de la maison (Figure~\ref{fig:modelgeodesie}).
+\begin{figure}
+	[!ht]
+	\begin{center}
+		\scalebox{0.8}{
+		\input{01-METROLOGY/FIGS/geodesiemodel.pdf_t}}
+		\caption{Le modèle dans la métrologie géodésique}
+		\label{fig:modelgeodesie}
+	\end{center}
+\end{figure}
+Le choix du modèle doit permettre au géodésien d'apporter une réponse aux informations demandées dès le départ. Le modèle doit être capable de faire apparaître les erreurs de mesure et de vérifier les hypothèses qui sont à la base du modèle.
+
+\subsubsection{La qualité dans la métrologie géodésique}
+\label{sec:qualite-geodesie}
+
+Il est difficile de séparer la qualité de la mesure et la qualité de la Géo-information. Le géodésien essaie toujours de vérifier cette Géo-information par une mise en évidence des aspects suivants~:
+\begin{compactenum}
+	\item la \textbf{précision} est en relation avec la variabilité des mesures et la propagation de cette variabilité dans la Géo-information à travers le modèle adapté~;
+	\item l'\textbf{exactitude} tient compte de l'influence d'erreurs systématiques ou grossières non détectées sur la Géo-information~;
+	\item l'\textbf{intégrité} détermine si l'acquisition de la Géo-information est complète, c'est-à-dire la mesure dans laquelle on a recueilli l'information sur tous les objets~;
+	\item l'\textbf{actualité} est une mesure du degré de correspondance de la Géo-information avec l'état actuel de la réalité.
+\end{compactenum}
+
+La récolte de la Géo-information suppose que les moyens mis en oeuvre et les techniques de mesure utilisées satisfassent à quelques critères~:
+\begin{compactenum}
+	\item \textbf{la Géo-information doit être bien définie}. Ce problème de la classification de l'information thématique peut être illustré par l'exemple d'une route non-empierrée. Si on utilise comme définition que la route non-empierrée est une route non durcie (sans pierres), il en résulte que chaque chemin forestier doit être mesuré. Pour contrer ce problème, on peut ajouter comme critère supplémentaire que la largeur doit être supérieure à \numprint[m]{2}~;
+	\item \textbf{la Géo-information qu'on veut mesurer doit être accessible par les moyens mis en oeuvre}. Il n'est pas sensé de vouloir mesurer la hauteur de bâtiments lorsqu'on ne dispose que de mono-photographies aériennes~;
+	\item \textbf{les instruments utilisés sont équivalents et sont syntonisés avec la Géo-information recherchée}~. Cela n'a par exemple pas de sens de combiner un angle ayant une grande précision avec une distance ayant une mauvaise précision.
+	\item \textbf{la modélisation du terrain est en accord avec la Géo-information}. Il ne faut pas déterminer le milieu de l'arbre si on cherche à représenter les contours du bois.
+\end{compactenum}
+Préalablement aux mesures, les géodésiens doivent donc définir en détail les échelles nominales (``\emph{l'aspect thématique}'') et les échelles rationnelles (``\emph{l'aspect métrique}'') avec lesquelles ils réaliseront ces mesures.
+
+\subsubsection{Les erreurs dans la métrologie}
+\label{sec:erreurs-metrologie}
+
+Un des fondements d'une science d'observation est le postulat que ``\textbf{chaque mesure est entachée d'erreurs}''. Les erreurs font que le résultat de la mesure ne correspond pas à la réalité. Ces erreurs peuvent être subdivisées en~:
+\begin{compactdesc}
+	\item[les erreurs grossières] qui, en général, sont très simples et résultent de l'inattention de l'observateur. Quelques exemples~:\emph{
+	\begin{compactenum}
+		\item faire une lecture de \numprint[m]{20.17}, tan\-dis que la lecture est de \numprint[m]{20.71};
+		\item noter l'angle mesuré comme \gmsprint{212}{75}{69.0} quand la valeur correcte est \gmsprint{212}{07}{56.9}~;
+		\item viser avec un théodolite le clocher de l'église de \textsc{Borlo} et être convaincu qu'on vise le clocher de l'église de \textsc{Buvingen}~;
+		\item utiliser dans le cadre d'un projet des informations non actuelles.
+	\end{compactenum}
+	}\normalfont
+	\item[les erreurs systématiques] représentent une perturbation de la mesure causée par le comportement de l'observateur, l'état de l'instrument de mesure ou une circonstance extérieure dont le modèle retenu ne tient pas compte. Ainsi on parle souvent de ``\emph{déviations systématiques du modèle}''. Quelques exemples~:\emph{
+	\begin{compactenum}
+		\item l'utilisation d'un ruban de mesure non étalonné~;
+		\item la réfraction latérale qui fait que la somme des angles d'un triangle n'est pas égale à $180^\circ$. Lorsque la température de l'eau est plus froide que celle de la terre et en absence du vent, la réfraction latérale provoque une courbure du côté du triangle qui longe l'eau. Lorsqu'on mesure plusieurs fois les angles $\widehat{CAB}$ et $\widehat{CBA}$, les résultats seront systématiquement trop petits (figure~\ref{fig:lateralerefractie})~;
+		\begin{figure}
+			[!ht]
+			\begin{center}
+				\scalebox{0.8}{
+				\input{./01-METROLOGY/FIGS/driehoek.pdf_t}}
+				\caption{Influence de la réfraction latérale}
+				\label{fig:lateralerefractie}
+			\end{center}
+		\end{figure}
+	\end{compactenum}
+	} \normalfont
+	\noindent Un cas spécifique des erreurs systématiques sont les \emph{erreurs constantes} qui se présentent toujours avec le même signe et la même grandeur.\\
+	On peut éviter ou réduire en grandeur les erreurs systématiques par application d'une technique de mesure adaptée, l'apport d'une correction appropriée ou une répétition de la mesure dans des conditions différentes. L'application d'une de ces techniques signifie en fait un raffinement du modèle géodésique.
+	\item[les erreurs résiduelles ou accidentelles] ~\\
+	correspondent avec la variabilité qu'on observe dans une série de mesures non entachées d'erreurs systématiques ou grossières. Cette variabilité se présente dans l'histogramme des résultats de mesure.
+\end{compactdesc}
+
+\subsubsection{La probabilité et la géodésie}
+\label{sec:proba-geod}
+
+La ``\emph{Probabilité}'' met à la disposition de la géodésie un grand nombre de lois, de thèses et de modèles mathématiques qui décrivent cette variabilité. La statistique étudie l'applicabilité de ces lois, thèses et modèles dans d'autres branches. La variabilité des résultats de mesure est décrite par la notion de ``\emph{variable stochastique}'' qui peut prendre différentes valeurs avec une certaine probabilité\footnote{Lorsque la mesure est la valeur obtenue par un jet de dé, la probabilité d'obtenir comme résultat la valeur $1,2,\ldots,6$ est égale à $1/6$}. On peut en général décrire le comportement d'un résultat de mesure par la ``\emph{loi normale}''. Le résultat d'une mesure peut prendre (en théorie) n'importe quelle valeur et est une variable stochastique continue. La ``\emph{fonction de distribution de la probabilité}'' donne la probabilité que le résultat de la mesure d'une variable stochastique corresponde à la valeur $x$. Pour une distribution normale, on a~:
+\begin{displaymath}
+	f(x) = \frac{1}{\sigma \sqrt{2 \pi}} e^{- \frac{1}{2} \left( \frac{x-\mu}{\sigma} \right)^2}
+\end{displaymath}
+où $\mu$ et $\sigma$ sont respectivement le centre (la ``\emph{valeur la plus probable}'') et l'échelonnement (l'``\emph{écart-type}'') de la loi de distribution normale. La représentation graphique d'une loi de distribution correspond à l'idéalisation de l'histogramme obtenu, par exemple, par des mesures répétées.
+
+Par \textbf{précision} d'une technique de mesure on entend ``\emph{la mesure dans laquelle une série de résultats obtenus par cette technique de mesure s'accordent}''. Pour déterminer la précision d'une technique de mesure on peut mesurer une même grandeur un grand nombre de fois ($n$) et créer l'histogramme des résultats de mesure obtenus~: un histogramme haut et étroit indique une grande précision et donc une forte concentration des résultats de mesure, tandis qu'un histogramme large et aplati correspond à une faible précision et un plus grand échelonnement des résultats de mesure.
+\begin{figure}
+	[!ht]
+	\begin{center}
+		\scalebox{0.8}{
+		\input{./01-METROLOGY/FIGS/histogram.pdf_t}}
+		\caption{La précision d'une technique de mesure}
+		\label{fig:histogram}
+	\end{center}
+\end{figure}
+
+Si on admet que la forme des histogrammes peut être approchée dans la limite ($n \rightarrow \infty$) par une distribution normale, la mesure de la précision correspond avec la valeur du paramètre $\sigma$. $\sigma$ est appelé l'\textbf{écart-type} et est la mesure de la déviation par rapport au centre. Le paramètre $\mu$ est indiqué par l'\textbf{espérance mathématique} et correspond à la valeur la plus probable du résultat de la mesure.
+
+Dans la pratique, on ne dispose que d'un nombre $n$ limité de mesures $\left\{ (x)_1,\ldots,(x)_n \right\}$ avec, par exemple, $n=4$. La statistique mathématique définit~:
+
+{
+\deffr{~
+\begin{compactdesc}
+	\item[Définition de la moyenne arithmétique~:]la moyenne arithmétique $\bar{x}$ est la meilleure estimation de l'espérance mathématique $\mu$ de la distribution qu'on croit correspondre aux mesures réalisées~:
+	\begin{equation}
+		\label{eq-intro:1} \bar{x} \doteq \frac{1}{n} \sum_{i=1}^n (x)_i
+	\end{equation}
+
+	\item [Définition du meilleur estimateur de la variance~:] la grandeur $s^2$ définit par~:
+	\begin{equation}
+		\label{eq-intro:2} s^2 \doteq \frac{\sum_{i=1}^n \left\{ (x)_i - \bar{x} \right\} ^2 }{n-1}
+	\end{equation}
+	est une estimation de la variance $\sigma^2$ de la distribution qui correspond aux mesures. Elle permet l'estimation de l'écart-type $\sigma$ de cette distribution.
+\end{compactdesc}
+}}
+
+\subsection{La loi de la propagation des erreurs}
+\label{sec:foutenwet}
+
+La loi de la propagation des erreurs décrit l'effet de l'influence d'incertitudes de la valeur de variables $x_i$ sur la valeur résultante d'une fonction $f$ basée sur ces variables. Les variables $x_i$ sont en général des valeurs mesurées dans le cadre d'une expérience, donnant de incertitudes respectives de $\sigma_{{x_i}}$, dû aux limitations de la méthode de mesure (par exemple la précision instrumentale de l'appareil de mesure). Ces incertitudes se propagent vers le résultat déterminé par $f$.
+
+Posons que $f \left( x_1, x_2, \ldots, x_n \right)$ est une fonction qui est dépendante de $n$ variables $x_1, x_2, \ldots, x_n$. L'incertitude de chaque variable étant donnée par sa déviation standard $\sigma_i$~:
+\begin{displaymath}
+	f \left( x_1, x_2, \ldots, x_n \right) \qquad \forall x_i~: x_i \pm \sigma_i
+\end{displaymath}
+Quand les variables $x_i$ sont non-corrélées, l'incertitude de la fonction $f$ peut être calculée par~:
+\begin{equation}
+	\label{eq:111} \sigma_f = \sqrt{\displaystyle\sum_{i=1}^n \; \left( \frac{
+	\partial f}{
+	\partial x_i} \sigma_i \right)^2}
+\end{equation}
+\begin{tabular}
+	[h]{lll} avec~: & $\displaystyle\frac{
+	\partial f}{
+	\partial x_i}$ & \ldots{} la dérivée partielle de $f$ vers la $i$-ième variable $x_i$.
+\end{tabular}
+
+Quand les variables $x_i$ sont corrélées, on doit tenir compte des covariances $\sigma_{i,j}^2$ et la déviation standard pour la fonction $f$ est donnée par~:
+\begin{equation}
+	\label{eq:112} \sigma_f = \sqrt{\displaystyle\sum_{i=1}^n \; \sum_{j=1}^n \; \left( \frac{
+	\partial f}{
+	\partial x_i} \frac{
+	\partial f}{
+	\partial x_j} \sigma_{i,j}^2 \right)}
+\end{equation}
+\begin{tabular}
+	[h]{lll} avec~: & $\sigma_{i,i}^2$ & \ldots{} la variance de la variable $x_i$.
+\end{tabular}
+
+La valeur de la fonction $f$ est connue à l'incertitude de $\sigma_f$ près~: $f \pm \sigma_f$.
+
+Lorsqu'on considère la variable $z$ qui est la somme de deux mesures indépendantes $x$ et $y$, réalisées par deux techniques de mesures caractérisées par $\sigma_x$ et $\sigma_y$, on peut démontrer que la variable $z$ peut être considérée comme le résultat d'une mesure obtenue par une technique de mesure dont l'écart-type est $\sigma_z = \sqrt{\sigma_x^2 +\sigma_y^2}$. \\
+
+%%%% WEGGECOMMENTARIEERD, sinds toevoeging van extra paragraaf over
+%%%% propagatie van de fouten (Peter Fardeau, Aug 2010)
+% Par application de la technique des dérivées partielles d'une
+% fonction, on peut déterminer l'écart-type de cette fonction. Cette
+% technique est connue sous le nom ``\emph{loi de propagation des
+%   variances}''.
+\section{La base géodésique}
+\label{sec:base-geodesique}
+
+La \textbf{base géodésique} définit ``\emph{un système de référence dans lequel un certain nombre de points fixes sont mesurés et déterminés en coordonnées}''. Ces points fixes forment le portemanteau auquel les mesures successives et les informations récoltées sont accrochées. Une détermination correcte de cette base géodésique est d'une importance absolue pour toutes sortes de Géo-informations. Vu cette importance capitale, l'établissement d'une base géodésique nationale est la responsabilité de l’État.
+
+Au 19\ieme\ siècle, les pays européens ont pour la première fois entamé le développement d'une base géodésique nationale pour satisfaire aux besoins des cartographes. La base géodésique primaire consiste en un réseau maillé en forme de triangle dont les côtés peuvent atteindre \numprint[\kilo\meter]{50} de longueur. Cette base primaire a été raffinée par un réseau de deuxième ordre (\numprint[\kilo\meter]{20} à \numprint[\kilo\meter]{30}) et un réseau de troisième ordre (\numprint[\kilo\meter]{5} à \numprint[\kilo\meter]{15}). A l'époque, les cartes topographiques servaient surtout un but militaire et les services de cartographie et de géodésie étaient souvent des institutions militaires (en Belgique, l'Institut Géographique Militaire IGM). A cause de la réfraction atmosphérique, la base géodésique est subdivisée dans une base géodésique planimétrique et une base géodésique altimétrique.
+
+Chaque prélèvement topographique est référencé vers un système de référence. Ce système de référence peut être défini de façon locale, régionale ou globale. Un \textbf{référentiel local} intégrera généralement un chantier et ne sera que matérialisé durant la période des travaux. Un \textbf{référentiel régional} ou \textbf{national} détermine une référence de coordonnées pour un zone plus vaste (à un niveau national ou régional, par exemple au niveau européen) tandis qu'un \textbf{référentiel global} a une empreinte à échelle mondiale.
+
+D'une perspective historique, la topographie est caractérisée
+\begin{inparaenum}
+	[(a)]
+	\item par le fait de faire référence à une référence locale ou nationale et
+	\item par une séparation stricte entre les références planimétriques et altimétriques.
+\end{inparaenum}
+La planimétrie avait pour but de déterminer les coordonnées d'un point ou d'un nuage de points par rapport à une référence locale horizontale ou par rapport au système national de projection de vigueur. La détermination de la valeur de la hauteur d'un point était le sujet de l'altimétrie. \\
+La stricte séparation, tant en technique de mesure, qu'en ce qui concerne les appareils de mesure, que le traitement entre la planimétrie et l'altimétrie, a persisté jusqu'à l'arrivée de la station totale. Cependant, quand on a besoin de mesures altimétriques très précises, le prélèvement séparé de la hauteur reste toujours encore d'application.\\
+L'application avec succès de prélèvements GPS géodésiques et la prolifération de systèmes d'information géographique dans les administrations locales ont menés à une évolution du système de référence dans lequel le géomètre travaille. Actuellement, les occasions seront rares où le géomètre utilisera un système de référence local, là où il s'inscrira plutôt à l'utilisation d'une référence nationale. En plus, l'intégration d'un récepteur GPS avec une station totale implique l'utilisation d'une référence globale par le géomètre.
+
+L'intégration de références nationales et globales forme actuellement donc une partie importante de la connaissance dont doit disposer le géomètre. Cette intégration est favorisée et simplifiée par l'élaboration des réseaux GPS permanents en Belgique, groupés dans le \emph{Active Geodetic Network} (AGN\footnote{\textsc{FlePos} en Flandres, \textsc{WalCORS} en Wallonie en \textsc{GPSBru} dans la région de Bruxelles-Capitale.}, Figure~\ref{fig:agnnetwerken})
+\begin{figure}
+	[!ht]
+	\centering
+	\includegraphics[width=0.6
+	\textwidth]{./01-METROLOGY/FIGS/activegeodeticnetwork}
+	\caption{Les réseaux AGN en Belgique}
+	\label{fig:agnnetwerken}
+\end{figure}
+et par le définition d'un nouveau système de projection pour la Belgique par l'Institut Géographique National.
+\begin{compactenum}
+	\item En 1987, l'EUREF, sous-commission pour l'Europe de l'association internationale de géodésie, et CERCO (\emph{Comité Européen des Responsables de la Cartographie Officielle}) ont décidé d'élaborer un nouveau système de référence géodésique européen, basé sur le GPS. Cette nouvelle référence, nommé ETRS89 \emph{(European Terrestrial Reference System}) fût réalisée en 1989 et est disponible pour toutes les applications géodésiques, géophysiques et cartographique partout en Europe. Se basant sur ce nouveau cadre de référence européen, l'IGN a revu et densifié le réseau géodésique par des observations GPS, et ceci entre 1989 et 2002. Cette composante belge du système ETRS89 s'est vu attribuer le nom \textbf{BeRef} (\emph{Belgian Reference Frame}) et fût mesurée par rapport au réseau européen EPN (\emph{European Permanent Network}), dans lequel tant des stations belges que des références dans les pays voisins furent impliquées.
+	\begin{figure}
+		[!ht]
+		\centering
+
+		{\subfigure[Le réseau BeRef, lié aux stations de référence du réseau EPN]{
+		\includegraphics[width=0.45
+		\textwidth]{./01-METROLOGY/FIGS/berefepn.pdf}}}
+
+		%
+		\hfill{}
+
+		%
+		{\subfigure[La densification du réseau BeRef]{
+		\includegraphics[width=0.45
+		\textwidth]{./01-METROLOGY/FIGS/berefverdichting.pdf}}}
+
+		%
+
+		\caption{Le réseau BeRef et sa densification}
+		\label{fig:berefepn}
+	\end{figure}
+	Les stations de référence des réseaux AGN furent prélevées avec une haute précision par rapport à BeRef. Par une précision accrue de tant les lignes de base GPS que des point de raccords à l'EPN, ce nivellement a mené en 2002 à un réseau très homogène avec des coordonnées ETRS89 très précises ($\sigma = \numprint[\milli\meter]{5}$ pour les trois dimensions). Ce réseau BEREF renouvelé forme la base pour la détermination des stations GPS permanentes belges des réseaux RTK AGN et a conduit au calcul des coordonnées ETRS89 de 4200 points géodésiques de surface en Belgique.
+	\item Pour toutes les applications pratiques le \textbf{Belgian Datum 1972} (BD72) est et reste jusqu'à présent tant au niveau national qu'au niveau international le seul système de référence officiel. Il est composé d'environ 12.000 points matérialisés (des bornes et des point élevés) déterminés par des dizaines de milliers d'observations. L'IGN a défini par rapport à ce système de référence la projection belge \textbf{Lambert 1972} qui détermine une projection cartographique conique, directe et conforme dont les paramètres sont repris dans le tableau~\ref{tab:beprojectie}.
+	\begin{table}
+		[!ht] \hfill{}
+		\begin{tabular}
+			{llll}\hline \rowcolor{black} & & \cwh{\textbf{Lambert 1972}} & \cwh{\textbf{Lambert 2008}} \\\hline Ellipsoïde & Nom & Hayford 1924 & GRS80 \\
+			& demi grand axe $a$ & \mrprint{6378388.0} & \mrprint{6378137.0} \\
+			& aplatissement inverse $1/f$ & \numprint{297.0} & \numprint{298.257222101} \\
+			\rowcolor{grijs} parallèle standard & $\varphi_1$ & \hdmsprint{N}{49}{50}{00.00204} & \hdmsprint{N}{49}{50}{00} \\
+			\rowcolor{grijs} & $\varphi_2$ & \hdmsprint{N}{51}{10}{00.00204} & \hdmsprint{N}{51}{10}{00} \\
+			origine & latitude $\varphi_0$ & \degprint{90} & \hdmsprint{N}{50}{47}{52.134} \\
+			& méridien central $\lambda_0$ & \hdmsprint{E}{4}{22}{02.952} & \hdmsprint{E}{4}{21}{33.177} \\
+			\rowcolor{grijs} translation & \emph{false northing} & \mrprint{150000.013} & \mrprint{649328.000} \\
+			\rowcolor{grijs} & \emph{false easting} & \mrprint{5400088.438} & \mrprint{665262.000} \\\hline
+		\end{tabular}
+		\caption{Les paramètres des systèmes de projection cartographique en Belgique}
+		\label{tab:beprojectie}
+	\end{table}
+	La projection liée au système de référence BeRef est la nouvelle projection Lambert 2008, dont les paramètres sont repris dans le tableau~\ref{tab:beprojectie}. Les paramètres de la projection sont choisis d'un telle façon qu'aucune confusion peut exister avec les coordonnées Lambert-1972. \\[.5\baselineskip]
+	La qualité des coordonnées Lambert-2008 est identique à celle des prélèvements GPS à haute précision avec lesquels le réseau BeRef a été constitué, vu que ces coordonnées cartographiques sont obtenues par une projection mathématique pure appliquée sur l'ellipsoïde de référence GRS80. Le calcul de coordonnées Lambert-1972 à partir de prélèvements GPS repose sur une transformation entre les deux ellipsoïdes de référence et déforme les prélèvements GPS précis vers des prélèvements classiques moins précis comme ils furent utilisés pour élaborer le BD72.
+\end{compactenum}

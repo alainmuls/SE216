@@ -1,0 +1,96 @@
+
+
+% -*- root: ../SE115master.nl.tex -*-
+
+\hfill{\color{blue}{\textbf{Ter informatie -- begin}}}
+
+\section{Het onderwerp van de Geodesie}
+\label{sec:Sujet-geodesie}
+
+Volgens de klassieke definitie, voor het eerst geformuleerd door \textsc{F.R. Helmert} in 1880, is de \textbf{Geodesie} ``\emph{de wetenschap van het meten en het voorstellen van het oppervlak van de Aarde}''. Deze definitie bevat de bepaling van de potentiaal van het uitwendige zwaartekrachtveld van de Aarde. \\
+Deze definitie is nog steeds actueel maar dankzij de toegenomen meetprecisie stelt men tijdsgebonden variaties vast in het potentiaalveld van de Aarde die opgenomen worden in de bepaling van het domein van de geodesie.
+
+De opdrachten van de Geodesie zijn~:
+\begin{compactenum}
+	\item het bepalen van een \textbf{drie-dimensionaal netwerk} van punten op globaal, regionaal of lokaal niveau~;
+	\item het bepalen van het \textbf{potentiaalveld van de graviteit} van de Aarde en lineaire functies van deze potentiaal (bvb. de geoïde)~;
+	\item het uitvoeren van de metingen en de modellering van \textbf{geodynamische fenomenen} (bvb. de beweging van de polen, platentektoniek, $\ldots$)
+\end{compactenum}
+
+Teneinde deze doelen te bereiken steunt de geodesie op verschillende wiskundige, astronomische en fysische begrippen en past deze concepten toe binnen de mogelijkheden geboden door de moderne technologieën. Een grondige studie van de Geodesie is niet een eenvoudige onderneming. Deze cursus beoogt een inzicht te ontwikkelen in de historische geodetische ontwikkelingen, een algemeen geodetisch kader te schetsen en de geodetische methoden en technieken die toelaten een aantal problemen op te lossen en te detailleren.
+
+De geodesie evolueerde zeer sterk na de lancering van de eerste Russische satelliet \textsc{Sputnik I} op 4 oktober 1957. Het gebruik van kunstmatige satellieten als beweeglijk baken of referentie zorgde voor een ongekende uitbreiding van de toepassingsdomeinen van de geodesie. De studie van de beweging van een satelliet onder invloed van alle krachten, het bepalen van de verbanden tussen de verschillende referentiesystemen en de ontwikkeling van nieuwe waarnemingstechnieken gaven aan de ruimtegeodesie\footnote{De Engelse term, \emph{Satellite Geodesy}, lijnt duidelijker het toepassingsgebied af van het gebruik van kunstmatige satellieten in de geodesie. De Nederlandse term \emph{ruimtegeodesie} is breder aangezien hierin de astronomische positiebepalingen door gebruik te maken van natuurlijke hemellichamen in begrepen is.} het karakter van een fundamentele wetenschap tijdens haar eerste decennia. Het huidige gebruik van de meetresultaten voor het oplossen van een divers aantal problemen maakt van de \emph{ruimtegeodesie} een toegepaste wetenschap. Door de natuur van de behandelde problemen behoort de geodesie tot de \textbf{geo-wetenschappen} en draagt ze bij tot de kennis van de ingenieur.
+
+Figuur~\ref{fig:displineGeod} legt de verbanden tussen de verschillende disciplines van de Geodesie. \\
+\begin{figure}
+	[!ht]
+	\begin{center}
+		\scalebox{0.8}{
+		\input{./01-METROLOGY/FIGS/geodesieparts.pdf_t}}
+		\caption{De disciplines in de Geodesie}
+		\label{fig:displineGeod}
+	\end{center}
+\end{figure}
+\begin{compactitem}
+	\item De \textbf{astronomische geodesie} bepaalt de geografische astronomische coördinaten $(\lambda',\varphi')$, de richting van de verticaal $v'$ van een waarnemingsstation en het azimut $A'$ van een terrestrische richting. Zij steunt op de sferische triangulatie en voert metingen uit naar hemellichamen (hoofdzakelijk de vaste sterren).
+
+	\item De \textbf{gravimetrie} bepaalt door gravimetrische metingen de waarde $g$ van de versnelling van het zwaartekrachtveld $\vec{g}$.
+
+	\item De gelijktijdige numerieke vereffening van horizontale hoeken, afstanden, oriëntaties en hoogteverschillen leiden tot het uitbouwen van geodetische netten en behoren tot het deeldomein van de \textbf{topografie} of de \textbf{terrestrische geodesie}.
+
+	\item De \textbf{ruimtegeodesie} bepaalt de richting, de afstand en de variatie van de afstand tussen een (terrestrisch) waarnemingsstation en een kunstmatige satelliet. Meestal bevinden deze satellieten zich in lage orbieten en worden aangeduid door de Engelse term \emph{Low Earth Orbiting satellite} (LEO).
+
+	\item De gecombineerde resultaten van de astronomische geodesie en van de gravimetrie bepalen de vorm van de Aarde en haar graviteitspotentiaal en behoren tot de \textbf{astronomische en fysische geodesie}. Dit deel van de geodesie stelt zich tot doel de dimensies van een \emph{omwentelingsellipsoïde} en de \emph{geoïde} te bepalen.
+
+	\item De \textbf{mathematische geodesie} gebruikt de geometrische eigenschappen van de waarnemingen van de terrestrische geodesie om de coördinaten te berekenen van grondstations in een ellipsoïdale of cartesische referentie. Deze tak wordt vaak ook aangeduid door haar benamingen \textbf{geometrische geodesie} en \textbf{topografie}.
+\end{compactitem}
+Door het toenemende belang van de ruimtegeodesie en haar interacties met de andere geodetische disciplines vervaagt steeds meer de scheidingslijn tussen deze diverse disciplines. De \textbf{geïntegreerde geodesie} tracht in een globaal concept alle geodetische metingen te groeperen.
+
+\section{Beknopt historisch overzicht van de geodesie}
+\label{sec:Historisch-overzicht}
+
+De mensheid heeft zich steeds vragen gesteld over de Aarde waarop hij leefde. Vele eeuwen geleden beperkte zijn interesse zich tot de onmiddellijke omgeving van zijn huis, later verruimde zijn aandacht zich tot de marktpleinen en de plaatsen waar uitwisselingen van goederen en personen plaatsvonden, zoals de havens en de grotere steden. Met een toename van de transportmiddelen breidde het studieobject zich uit tot de ganse Aarde.
+
+De vroege Grieken speculeerden en bouwden theoretische modellen over de vorm van de Aarde~: de mogelijke voorstellingen varieerden van een platte schijf (\textsc{Homer}) over een vierkante vorm (\textsc{Anaximes}) tot de perfecte bolvorm (\textsc{Pythagoras}). Als wiskundige redeneerde \textsc{Pythagoras} dat de bol de meest ideale figuur was en dat de Goden een ideale wereld zouden gecreëerd hebben. Deze voorstelling was de meest verbreide en aanvaarde vorm voor de Aarde en veel inspanningen werden geleverd om de grootte ervan te bepalen. \textsc{Plato} gokte op een omtrek van \numprint[\kilo\meter{}]{64500} en \textsc{Archimedes} stelde een meer conservatieve schatting van \numprint[\kilo\meter{}]{48000} voorop. Het was \textsc{Erastothenes} die een experiment opzette om de grootte van de aardstraal te bepalen. Hij had bemerkt dat op de dag van het zomersolsticium de middagzon scheen op de bodem van een put in de stad \textsc{Syene} (het huidige \textsc{Assouan}) (Figuur~\ref{fig:erastothenes}).
+\begin{figure}
+	[!ht]
+	\begin{center}
+		\includegraphics[width=0.6\linewidth]{./01-METROLOGY/FIGS/syene}
+
+		% \scalebox{0.35}{\input{./01-METROLOGY/FIGS/erastothenes.pdf_t}}
+
+		\caption{Bepaling van de aardstraal door \textsc{Erastothenes}}
+		\label{fig:erastothenes}
+	\end{center}
+\end{figure}
+Op hetzelfde ogenblik stelde hij vast dat de Zon niet loodrecht boven \textsc{Alexandria} stond maar een schaduw wierp ten opzichte van de verticaal gelijk aan $1/50^{\mbox{ste}}$ deel van een cirkel (\dmprint{7}{12}). Aan deze waarnemingen koppelde \textsc{Erastothenes} een aantal gekende feiten~:
+\begin{inparaenum}
+	[(1)]
+	\item op de dag van het zomersolsticium bevindt de Zon zich boven de Kreeftskeerkring, zodat \textsc{Syene} op deze lijn ligt,
+	\item de lineaire afstand tussen \textsc{Alexandria} en \textsc{Syene} bedraagt 500 mijl ($\pm$\numprint[\kilo\meter{}]{804.5}) en
+	\item beide steden liggen op een directe noord-zuid lijn (of meridiaan).
+\end{inparaenum}
+Uit deze gegevens concludeerde \textsc{Erastothenes} dat de hoek die de boog tussen \textsc{Alexandria} en \textsc{Syene} ondersteunt het vijftigste deel vormt van de omtrek van de sferisch veronderstelde Aarde, waardoor de omtrek van de Aarde gelijk wordt aan \numprint[mijl]{25000} ($\pm$\numprint[\kilo\meter{}]{40234}). Een vandaag aanvaardde waarde voor de omtrek ter hoogte van de evenaar is \numprint[\kilo\meter{}]{40074.275}. De nauwkeurigheid die \textsc{Erastothenes} bereikte was merkwaardig, temeer aangezien de \emph{gekende feiten} fout waren~:
+\begin{inparaenum}
+	[(1)]
+	\item het is correct dat de zon boven de keerkring staat tijdens haar zomersolsticium, maar dit betekent niet dat ze recht boven \textsc{Syene} staat. In werkelijkheid ligt \textsc{Syene} ongeveer \numprint[\kilo\meter{}]{60} boven de keerkring en
+	\item bedraagt de afstand \textsc{Alexandria}-\textsc{Syene} 453 mijlen ($\pm$\numprint[\kilo\meter{}]{730})~;
+	\item \textsc{Syene} ligt \dmprint{3}{30} ten oosten van de meridiaan van \textsc{Alexandria} en
+	\item het breedteverschil tussen beide steden bedraagt \dmprint{7}{05} en niet \dmprint{7}{12} zoals \textsc{Erastothenes} concludeerde.
+\end{inparaenum}
+
+De telescoop, de logaritmische tafels en de techniek van triangulatie droegen bij tot de vernieuwde evolutie van de geodesie in de 17$^{\mbox{de}}$ eeuw. Tijdens deze eeuw voerde de Fransman \textsc{Picard} een boogmeting uit die modern genoemd kon worden. Hij mat de lengte van een basislijn met behulp van een houten staaf, gebruikte een telescoop om een hoek te meten en voerde zijn berekeningen uit door te steunen op de logaritmische tabellen. Later verlengde \textsc{Cassini} deze boog naar het noorden tot \textsc{Duinkerke} en zuidwaarts tot de Spaanse grens. Hij verdeelde deze boog in twee segmenten, met \textsc{Parijs} als deelpunt. Toen \textsc{Cassini} de lengte van 1 graad ten noorden van \textsc{Parijs} vergeleek met de lengte van 1 graad ten zuiden, stelde hij vast dat deze lengte korter was volgens het zuidelijke segment.
+\begin{figure}
+	[!ht]
+	\begin{center}
+		\includegraphics[width=0.5\linewidth]{./01-METROLOGY/FIGS/gravity-ellipsoids.jpg}
+
+		% \scalebox{0.25}{\input{./01-METROLOGY/FIGS/cassine_huyghens}}
+
+		\caption{Het Cassini-Huyghens dilemma}
+		\label{fig:cassinihuyghens}
+	\end{center}
+\end{figure}
+Dit onverwachte resultaat kon enkel verklaard worden door waarnemingsfouten in het toegepaste model of door aan te nemen dat de vorm van de Aarde eivormig is. Een intense discussie ontstond tussen Franse en Engelse wetenschappers. De Engelsen beweerden dat de Aarde afgeplat was aan de polen, zoals \textsc{Newton} en \textsc{Huyghens} theoretisch hadden aangetoond, terwijl de Fransen de kaart trokken van een eivormige Aarde.
+
+Teneinde een einde te stellen aan deze controverse organiseerde de Franse academie een geodetische expeditie naar \textsc{Peru} in 1735 om de lengte van 1 graad te bepalen nabij de evenaar, een tweede expeditie naar \textsc{Lapland} voerde een analoge meting uit in de poolstreken. Deze metingen toonden onomstotelijk aan dat de Aarde afgeplat is langsheen de polen, zoals de Engelsen beweerden. Deze bevindingen waren en zijn zeer belangrijk aangezien zij de vorm bepaalden van het mathematische model van de Aarde die we vandaag nog steeds aanhouden.

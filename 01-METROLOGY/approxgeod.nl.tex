@@ -1,0 +1,106 @@
+
+
+% -*- root: ../SE115master.nl.tex -*-
+\section{De geodetische benadering}
+\label{sec:approximation-geodesique}
+
+De \textbf{Geodesie} richt zich naar~:
+\begin{compactenum}
+	\item de \textbf{geometrische beschrijving} van een topografisch oppervlak van de Aarde op globaal, regionaal of lokaal niveau~;
+	\item de \textbf{mathematische formulering} van het uitwendige zwaartekrachtveld van de Aarde~;
+	\item het \textbf{verkrijgen}, de \textbf{verwerking} en de \textbf{formulering} van diverse informatiebronnen die het verband uitdrukken tussen de mensen en de Aarde.
+\end{compactenum}
+
+Iedere wetenschap wordt gekenmerkt door het onderwerp van de discipline enerzijds en door de methoden en technieken specifiek ontwikkeld voor deze discipline anderzijds. De studie, de analyse en de ontwikkeling van deze methoden en technieken behoren toe aan de \textbf{methodologie}. De methodologie is een abstract onderwerp en zij analyseert \emph{de werkwijze toegepast door een persoon die een probleem analyseert en de technieken die hij ontwikkelt om tot een oplossing voor dit probleem te komen}.
+
+De \textbf{geodetische benadering} of de \textbf{geodetische methodologie} groepeert de technieken en methoden die in de geodesie gebruikt worden. Zij specificeert de werkwijze volgens dewelke technieken en methoden die toebehoren aan andere disciplines, zoals de statistiek, kunnen toegepast worden op een geodetisch probleem. De geodetische benadering\footnote{De voorgestelde geodetische benadering is deze ontwikkeld aan de \textsc{Technische Universiteit Delft} en staat gekend onder de naam \emph{De Delftse School}} steunt op het gebruik van modellen en op de aandacht besteed aan de kwaliteit van de resultaten. Wanneer we hier aan toevoegen dat een geodeet al zijn activiteiten baseert op metingen, kunnen we de geodetische benadering samenvatten door de 3 begrippen~:
+\begin{compactenum}
+	\item de \textbf{meting}
+	\item de \textbf{modellering}
+	\item de \textbf{kwaliteit}
+\end{compactenum}
+Deze 3 noties vormen een geïntegreerd geheel. De metingen worden uitgevoerd om de door het model gedefinieerde grootheden te kwantificeren en laten toe de kwaliteit van dit model te evalueren. Om de toepasbaarheid van het model te bewijzen dient men de kwaliteit ervan te toetsen aan de hand van een reeks hypothesen. De kwaliteitsnorm wordt opgesteld binnen het kader van het model en gebruikt de metingen als referentiepunten.
+
+Metingen zijn niets anders dan het \emph{waarnemen van de realiteit}, iedere waarneming van de realiteit wordt gekenmerkt door een reeks storingen of (meet)fouten. Minstens even belangrijk als de toepassing van een correcte \emph{meettechniek} is de transformatie van deze meetwaarde door het gekozen \emph{model} in een nuttige \emph{informatie}.
+
+De Geodesie bepaalt finaal informaties met betrekking tot de Aarde, de installaties op haar oppervlak (gebouwen, wegen, $\ldots$) en hun posities op de vaste aarde of op zee. Deze informaties worden aangeduid door de \textbf{Geo-Informatie}. Een geo-informatie bestaat uit twee delen~:
+\begin{compactenum}
+	\item de \textbf{thematische} informatie~: \emph{over welke installatie gaat het~?}
+	\item de \textbf{geometrische} informatie~: \emph{waar bevindt deze installatie zich~?}
+\end{compactenum}
+Tot recentelijk associeerde men de Geodesie hoofdzakelijk met het geometrische aspect~: waar bevindt zich de installatie? Deze metrische benadering herleidt de wereld tot een geheel van (discrete) punten en hun onderlinge geometrische verbanden. Deze benadering bood het voordeel dat de strikte regels van de metrologie en de statistiek toepasbaar zijn maar verloor uit het oog de thematische samenhang van het geheel of van de individuele punten. De introductie van informaticasystemen en de toenemende automatisatie doen het belang van het thematisch aspect toenemen. Vandaag stelt men vast dat de geo-informatie uitgroeit tot één van de belangrijkste beleidsinstrumenten.
+
+De geo-informatie wordt bekomen door het uitvoeren van (soms langdurige) metingen op het terrein~: de \textbf{topografie}. Het gebruik van detectoren aan boord van vliegtuigen of in satellieten laten een snellere acquisitie toe door de \emph{waarneming op afstand}~: de \textbf{fotogrammetrie} richt zich naar de geometrische informatie terwijl de \textbf{teledetectie} zich oriënteert naar de thematische aspecten en satellietnavigatiesystemen de \textbf{locatie} of \textbf{positie} bepalen.
+
+\subsection{De relatie tussen model, meting en kwaliteit}
+\label{sec:real-naar-geoinfo}
+
+Iedere waarnemer heeft een ander beeld van de realiteit. Een architect, een aannemer, een bouwheer of een potentiële koper bekijken ieder een woning uit een ander oogpunt, dat bepaald wordt door de toepassingsmogelijkheden die zij beogen. Het is dan ook niet mogelijk om een genormaliseerde numerieke beschrijving van de geo-informatie te bepalen dat beantwoordt aan alle mogelijke toepassingen. Het \textbf{model} dat de realiteit vertaalt is dus functie van de toepassing.
+
+Dit model wordt geconcretiseerd door het uitvoeren van de metingen die het model ondersteunen. Dit houdt in dat de metingen (meettechnieken en -instrumentarium) afgestemd worden op het gekozen model en zo economisch mogelijk moeten leiden tot het verwerven van de door het model bepaalde meetgegevens. De kwaliteitscontrole wordt bekomen door de \textbf{meetgegevens} via het \textbf{model} te propageren naar specifieke \textbf{statistische (numerieke) waarden}.
+
+Dit kwaliteitsproces wordt gekenmerkt door
+\begin{compactenum}
+	[(a)]
+	\item de \textbf{precisie} houdt verband met de variabiliteit van de metingen en de invloed van deze fouten uitgeoefend doorheen het model op de geo-informatie~;
+
+	Onder precisie van een meetmethode bedoelt men de mate waarin een reeks volgens de meetmethode verkregen meetwaarden onderling overeenstemmen. De meetprecisie omvat de centreringsprecisie, de precisie van het meetinstrumentarium, van de meetpunten en van de waarnemer.
+
+	\item de \textbf{nauwkeurigheid} houdt rekening met de invloed op de geo-informatie van systematische of grove fouten die niet gedetecteerd werden~;
+
+	Onder nauwkeurigheid van een meetmethode en het model verstaat men de mate waarin de (berekende) resultaten voor een onbekende van het model overeenstemmen met het gekozen model.
+
+	\item de \textbf{integriteit} controleert of het meetproces een volledige en correcte identificatie van de geo-informatie toelaat~;
+
+	Integriteit veronderstelt dat men geen onnodige informatie opmeet, maar juist voldoende metingen verricht om de beoogde geo-informatie te bepalen.
+
+	\item de \textbf{actualiteit} is een maat van overeenstemming tussen de geo-informatie en de huidige toestand van de realiteit.
+
+	De actualiteit houdt in dat regelmatig de geo-informatie door metingen wordt ge-updated.
+\end{compactenum}
+
+
+\hfill{\color{blue}{\textbf{Ter informatie -- einde}}}
+
+
+% Het opmeten en verwerken van de geo-informatie veronderstelt dat de gebruikte meettechnieken en meetinstrumenten aan een aantal voorwaarden voldoen~:
+% \begin{compactenum}
+% 	\item de geo-informatie moet correct geïdentificeerd zijn~;
+% 	\item de op te meten geo-informatie is toegankelijk voor de ingezette middelen~;
+% 	\item de gebruikte meetinstrumenten zijn equivalent en afgestemd op de te bepalen geo-informatie~;
+% 	\item de modellering van het terrein is afgestemd op de geo-informatie.
+% \end{compactenum}
+
+% \subsection{De begrippen kalibratie en ijking in de metrologie}
+% \label{sec:kalibratie-ijking}
+
+% \textbf{Metrologie} wordt gedefinieerd door het International Bureau of Weights and Measures (BIPM) als "\emph{\ldots{} de wetenschap van het meten waarbij zowel de experimentele als theoretische bepaling van een grootheid gekenmerkt door een bepaald niveau van onzekerheid en dit in elk domein van de Wetenschappen en Technologie}". Metrologie is erg breed en kan onderverdeeld worden in de volgende domeinen~:
+% \begin{compactdesc}
+% 	\item [Wetenschappelijke of fundamentele metrologie] richt zich op het vastleggen van meeteenheden, maatstaven of referenties, de ontwikkeling van nieuwe meettechnieken, de realisatie van meetstandaarden en de traceerbaarheid of herleidbaarheid van deze standaarden naar hun gebruik in de praktijk.
+% 	\item [Toegepaste of industriële metrologie] houdt zich bezig met de toepassing van de metrologie tijdens de fabricatie van meettoestellen of de toepassing ervan. Ze zorgt voor de traceerbaarheid van de standaarden naar hun gebruik in de meettoestellen.
+% 	\item [Wettelijke metrologie] bepaalt de wettelijke vereisten en bepalingen voor meetinstrumenten en standaarden met het oog op de bescherming van de gezondheid, de consument en de eerlijke handel.
+% \end{compactdesc}
+% Een fundamenteel concept in de metrologie is de \textbf{traceerbaarheid} of \textbf{herleidbaarheid} wat inhoudt dat een meetwaarde kan teruggebracht worden tot de waarde van een standaard binnen zekere onzekerheidsgrenzen. De traceerbaarheid wordt meestal bekomen door de kalibratie die het verband vastlegt tussen de aangeduide meetwaarde van een meettoestel en de waarde van een meetstandaard.
+
+% In de metrologie worden meetinstrumenten onderworpen aan verschillende controles~:
+% \begin{compactitem}
+% 	\item De \textbf{ijking} is het bepalen van de nauwkeurigheid van een meetmethode ten opzichte van een goed bekende standaard. Alle meetapparatuur die professioneel gebruikt wordt moet regelmatig geijkt worden om er zeker van te zijn dat de metingen nog aan de gestelde eisen (specificaties) voldoen. Vooral als de meetapparatuur gebruikt wordt voor de overdracht van eigendom moet de ijking gebeuren door een officiële instantie.
+% 	\item Bij het \textbf{kalibreren} van meettoestellen wordt de afwijking (bias) van het meettoestel vastgesteld. Dit kan door te vergelijken met een referentie of met een berekend model. De afwijkingen worden vastgelegd in een zogenaamde correctietabel. Bij digitale verwerking van meetwaarden kunnen de correctiewaarden met de gemeten waarden verrekend worden zodat een nauwkeurig resultaat wordt verkregen. Op basis van de kalibratie kan worden bepaald of het meettoestel nog aan zijn specificaties voldoet. Bij het gebruik van referenties moeten deze van een bepaalde kwaliteit zijn zodat de regelingen juist verlopen. De kalibratie laat toe om de door middel van de controle en bepaling van instrumentele parameters tijdens de meting of de verwerking deze meetwaarden te corrigeren.
+% 	\item Het \textbf{justeren} steunt op de kalibratie gegevens en brengt correcties of veranderingen aan het instrument aan zodat de kalibratiefout ofwel wordt verkleind ofwel wordt weggewerkt.
+% \end{compactitem}
+% Uit de kalibratie-inventaris van de omgevingsgebonden fouten (systematische fouten) en de instrumentele fouten (constante of systematische fouten) zal duidelijk blijken dat sommige controles en bijhorende correcties door de gebruiker zelf kunnen gebeuren terwijl de correctie van andere fouten enkel in gespecialiseerde werkplaatsen kunnen uitgevoerd worden.
+
+% Wanneer de gebruiker zelf controles uitvoert spreekt men van de \textbf{veldvalidatie} van het toestel. In het andere geval zal een gespecialiseerd laboratorium een \textbf{ijking} van het meettoestel uitvoeren, waarbij de herleidbaarheid van de meting naar een standaard voorop staat.
+
+% \subsection{Invloeden in de landmeetkundige opmetingen}
+% \label{sec:invloeden-metingen}
+
+% Het geheel metingen -- model -- kwaliteit wordt beïnvloed door een groot aantal parameters. Het Ishikawa diagram, eveneens gekend onder de benamingen \emph{visgraatdiagram} of \emph{oorzaak--gevolgen diagram}, is een voorstelling die de oorzaken van bepaalde gebeurtenissen toont. Dit diagram wordt gebruikt voor de analyse van de kwaliteit van toestellen en meetmodellen. Het diagram laat toe om de verschillende oorzaken te identificeren die effect hebben op de kwaliteit van een meting of parameter. De toepassing van dit diagram op landmeetkundige opmetingen werd uitgevoerd door \textsc{A. Martin-Roland} (Figuur~\ref{fig:ishikawa}).
+% \begin{figure}
+% 	[!ht]
+% 	\centering \scalebox{.8}{
+% 	\input{./01-METROLOGY/FIGS/diagram.pdf_t}}
+% 	\caption{Het diagram van Ishikawa toegepast op de landmeetkunde}
+% 	\label{fig:ishikawa}
+% \end{figure}
+% Alvorens aan een opdracht te beginnen zal de landmeter dit diagram doorlopen en aandacht besteden aan de oorzaken die de nauwkeurigheid van de resultaten volgens zijn model kan beïnvloeden.

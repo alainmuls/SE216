@@ -1,0 +1,103 @@
+% -*- root: ../SE115master.fr.tex -*-
+
+\section{L'approximation géodésique}
+\label{sec:approximation-geodesique}
+
+La \textbf{Géodésie} s'occupe de
+\begin{compactenum}
+	\item la \textbf{description géométrique} de la surface terrestre au niveau mondial (global), régional ou au niveau local~;
+	\item la \textbf{formulation mathématique} du champs de pesanteur externe à la Terre~;
+	\item l'\textbf{acquisition}, le \textbf{traitement} et la \textbf{formulation} de différents types d'informations gouvernant les relations entre les personnes et la Terre.
+\end{compactenum}
+
+Chaque discipline est caractérisée par les sujets de la discipline d'une part, et par les méthodes et techniques spécifiques à cette discipline d'autre part. \\
+L'étude, l'analyse et le développement de méthodes et de techniques appartient à la \textbf{méthodologie}. En général, la méthodologie est un sujet abstrait. Elle analyse \emph{la manière par laquelle une personne aborde un problème et développe des méthodes permettant l'apport d'une solution au problème}.
+
+L'\textbf{approximation géodésique} ou la \textbf{méthodologie géodésique} groupe les techniques et les méthodes utilisées dans la géodésie. Cette approximation géodésique est une façon d'appliquer des méthodes et techniques appartenant, par exemple, à la mathématique ou à la statistique. L'approximation géodésique\footnote{L'approximation géodésique présentée est celle développée à l'Université Technique de \textsc{Delft} (T.U.\textsc{Delft}) et est connue sous le nom ``\emph{Delftse School}''} se base sur l'utilisation de modèles et sur l'attention portée à la qualité (ou l'exactitude) des résultats. Si on ajoute qu'un géodésien base toutes ses activités sur les \textbf{mesures}, l'approximation géodésique peut être résumée par les 3 notions~:
+\begin{compactenum}
+	\item la \textbf{mesure}
+	\item la \textbf{modélisation}
+	\item la \textbf{qualité}
+\end{compactenum}
+Ces 3 notions forment un ensemble intégré. Les mesures sont réalisées pour quantifier les grandeurs définies dans le modèle et pour évaluer la qualité de ce modèle. Pour démontrer que le modèle choisi est correct, il faut mettre à l'épreuve sa qualité à l'aide d'une série d'hypothèses. L'examen de la qualité se fait dans le cadre du modèle défini et utilise les mesures comme points de référence. \\
+La \textbf{mesure} est une forme spécifique de ``\emph{l'observation de la réalité}''. Toute observation de la réalité est soumise à des perturbations ou des erreurs.
+
+La transformation de ces mesures en une information utile est au moins aussi importante que la mesure elle-même. Finalement, la géodésie doit fournir des informations concernant la Terre, les installations au sol (bâtiments, routes, $\ldots$) ainsi que la position sur Terre ou sur mer. Ces informations sont résumées sous le nom ``\emph{Géo-Information}''. Une Géo-information consiste en 2 éléments~:
+\begin{compactenum}
+	\item la \textbf{thématique}~: de quelle installation parle-t-on~?
+	\item la \textbf{géométrie}~: où l'installation se trouve-t-elle~?
+\end{compactenum}
+Depuis longtemps, on associe la géodésie à l'aspect métrique~: où l'objet se trouve-t-il~? Cette approche géométrique ramène le monde à un ensemble de points et aux relations géométriques entre ces points. Cette réduction permettait d'appliquer les règles strictes de la métrologie et de la statistique, mais elle rendait vague, voir même inexistante, l'information thématique de l'ensemble ou des points individuels.\\
+L'01-METROLOGY de moyens informatiques et l'automatisation faisaient renaître l'importance de l'aspect thématique. De nos jours, la Géo-information devient un des instruments le plus important sur lequel des décisions sont prises.
+
+La Géo-information peut être obtenue par des mesures (parfois élaborées) sur terre~: la \textbf{topographie}. L'utilisation d'avions et de satellites permet une acquisition plus aisée par l'observation à distance~: la \textbf{photogrammétrie} et la \textbf{télédétection} (ou \textbf{remote sensing}\footnote{Une traduction libre de ``\emph{Remote Sensing}'' est l'observation à distance}). La photogrammétrie s'occupe plutôt de l'aspect métrique (``\emph{où}'') tandis que le remote sensing s'oriente vers l'aspect thématique (``\emph{quoi}'').
+
+\subsection{La relation entre le modèle, la mesure et la qualité}
+\label{sec:real-naar-geoinfo}
+
+Chaque observateur a une autre vue de la réalité. Un architecte, un entrepreneur, un maître-d'oeuvre ou un acheteur potentiel ont chacun une autre vue sur un même bâtiment, dû aux différentes possibilités d'application qu'ils envisagent. Il n'est donc pas possible de donner une description numérique normalisée de la géo-information qui réponde à toutes les applications possibles. Le \textbf{modèle} qui traduit la réalité est donc fonction de l'application. Les modèles principaux sont~:
+\begin{compactitem}
+	\item le modèle géométrique,
+	\item le modèle structurel,
+	\item le modèle de référence,
+	\item le modèle de qualité,
+	\item le modèle sémantique.
+\end{compactitem}
+
+Après que l'utilisateur ait choisi le modèle, celui-ci est concrétisé en effectuant les mesures qui supportent le modèle. Ceci implique que les mesures (techniques et instrumentation de mesure) sont en concordance avec le modèle choisi et qu'ils doivent ce faisant conduire d'une façon le plus économique que possible vers l'obtention de données de mesures, comme déterminées par le modèle. Le contrôle de la qualité est obtenu par la propagation des données de mesure par le modèle vers des valeurs statistiques (numériques) spécifiques.
+
+Ce procéssus de qualité est caractérisé par
+\begin{inparaenum}
+	[(a)]
+	\item la \textbf{précision}, qui est liée à la variabilité des mesures et à l'influence de ces erreurs exercées sur la géo-information à travers du modèle~;
+	\item l' \textbf{exactitude} tient compte de l'influence qu'exercent les erreurs systématiques ou grossières non-détectées sur la géo-information~;
+	\item l' \textbf{intégrité} contrôle si le procéssus de mesure permet une identification complète et correcte de la géo-information~;
+	\item l' \textbf{actualité} est une mesure de la correspondance entre la géo-information et de la situation actuelle de la réalité.
+\end{inparaenum}
+
+La \textbf{précision} d'une méthode de mesure désigne la mesure où une série de valeurs de mesures obtenues suivant la méthode de mesure sont concordantes entres-elles. La précision de mesure comprend la précision de centrage, la précision de l'instrumentation de mesure, des points de mesures et de l'observateur.\\
+Sous l'\textbf{exactitude} d'une méthode de mesure, on entend la mesure dans laquelle le résultats (calculés) correspondent au modèle, comme perçu par quelqu'un qui ne connaît pas le modèle.
+
+Le prélèvement et le traîtement de la géo-information sous-entend que certaines conditions soient satisfaites quant aux techniques et l'instrumentation de mesure mis en oeuvre~:
+\begin{compactenum}
+	\item la géo-information doit être identifiée correctement~;
+	\item la géo-information qui doit être mesurée est accessible pour les moyens mis en oeuvre~;
+	\item les instruments de mesure utilisés sont équivalents et adaptés à la géo-information qu'il faut déterminer~;
+	\item la modélisation du terrain est adaptée à la géo-information.
+\end{compactenum}
+
+\subsection{Les notions de calibration et d'étalonnage dans la métrologie}
+\label{sec:kalibratie-ijking}
+
+La \textbf{métrologie} est définie par le International Bureau of Weights and Measures (BIPM) comme étant "\emph{\ldots{} la science de la mesure où tant la déterminaison expérimentale que théorique d'une grandeur est caractérisée par un certain degré d'incertétude et ceci dans chacun des domaines des Sciences et de la Technologie}". Le domaine de la métrologie est très vaste et peut être subdivisé dans les domaines suivants~:
+\begin{compactdesc}
+	\item La \textbf{métrologie scientifique ou fondamentale}, qui vise à fixer des unités de mesures, des normes ou références, le développement de nouvelles techniques de mesure, la réalisation de standards de mesure et la traçabilité et réductibilité de ces standards vers leur utilisation dans la pratique.
+	\item La \textbf{métrologie appliquée ou industrielle}, qui s'occupe de l'application de la métrologie pendant la fabrication d'appareils de mesure ou de leur application. Elle se charge de la traçabilité des standards vers leur utilisation dans les appareils de mesure.
+	\item La \textbf{métrologie légale} qui détermine les contraintes légales et l'ordonnancement pour ce qui traîte des instruments de mesure et des standards, dans un soucis de protéger la santé, le consommateur et un commerce équitable.
+\end{compactdesc}
+Un concept fondamental dans la métrologie est la \textbf{traçabilité} ou la \textbf{réductibilité} ce qui veut dire qu'une valeur de mesure peut être rammener vers la valeur d'un standard endéans certaines limites d'incertitude. La traçabilité est généralement obtenue par la calibration qui fixe le lien entre la valeur de mesure indiquée d'un appareil de mesure et la valeur d'un standard de mesure.
+
+Dans la métrologie, les instruments de mesure sont soumis à différents contrôles~:
+\begin{compactitem}
+	\item L'\textbf{étalonnage} comprend la déterminaison de l'exactitude d'une méthode de mesure par rapport à un standard bien connu. Tout équipement de mesure qui est utilisé à des fins professionnelles doit régulièrement être étalonné, pour être sûr que les mesures satisfont toujours encore aux spécifications demandées. Surtout dans le cas où l'équipement de mesure sert à la transition de propriété, l'étalonnage doit se faire par une instance officielle.
+	\item Lors de la \textbf{calibration} d'appareils de mesure, la déviation (bias) de l'appareil de mesure est fixée. Ceci est possible par comparaison à une référence ou à un modèle calculé. Les déviation sont fixées dans ce que l'on nomme un tableau de correction. Lors d'un traîtement digital de valeurs de mesure ont peut compenser les valeurs mesurées avec les valeurs des corrections, ce qui permet d'obtenir un résultat exact. A base de la calibration, on peut déterminer si l'appareil de mesure satisfait toujours à ces spécifications. Quand on utilise des références, celles-ci doivent être d'une certaine qualité pour que les réglages se déroulent correctement. La calibration permet de corriger les valeurs de mesure pendant la mesure ou lors de leur traîtement, par le biais du contrôle et de la déterminaison de paramètres instrumentaux.
+	\item L'\textbf{ajustement} repose sur les données de calibration et apporte des corrections ou modifications à l'instrument pour l'erreur de calibration soit affaiblie ou bien éliminée.
+\end{compactitem}
+On pourra clairement déduire de l'inventaire de calibration des erreurs environnementales (erreurs systématiques) et des erreurs instrumentales (erreurs constantes ou systématiques) que certaines révisions et les corrections qui y sont relatées peuvent être effectuées par l'utilisateur même, tandis que la correction d'autres erreurs ne peut que être effectuée dans des ateliers spécialisés.
+
+Quand l'utilisateur effectue des contrôles lui-même, on parle de la \textbf{validation de campagne} de l'appareil. Dans l'autre cas, un laboratoire spécialisé ce chargera d'un \textbf{étalonnage} de l'appareil de mesure, pour lequel la réductibilité de la mesure vers un standard est mis en avant.
+
+\subsection{Influences dans les prélèvements topographiques}
+\label{sec:invloeden-metingen}
+
+L'ensemble mesures -- modèle -- qualité est influencé par un vaste nombre de paramètres. La diagramme d'Ishikawa, également connu sous les noms de \emph{diagramme en arête de poisson} ou \emph{diagramme de cause--effets}, est une représentation qui illustre les causes de certains événements. Ce diagramme est utilisé pour l'analyse de la qualité d'appareils et de modèle de mesure. Le diagramme permet d'identifier les différentes causes qui ont un effet sur la qualité d'une mesure ou d'un paramètre. L'application de ce diagramme sur les prélèvements topographique fût effectuée par \textsc{A. Martin-Roland} (Figuur~\ref{fig:ishikawa}).
+\begin{figure}
+	[!ht]
+	\centering \scalebox{.8}{
+	\input{./01-METROLOGY/FIGS/diagram.pdf_t}}
+	\caption{Le diagramme d'Ishikawa appliqué sur la topographie}
+	\label{fig:ishikawa}
+\end{figure}
+Avant le début d'un campagne, le géomètre parcourera ce diagramme et il aura une attention particulière aux causes qui peuvent influencer l'exactitude des résultats selon son modèle.
+
+

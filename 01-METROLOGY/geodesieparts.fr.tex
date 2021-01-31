@@ -1,0 +1,91 @@
+% -*- root: ../SE115master.fr.tex -*-
+
+\section{Le Sujet de la Géodésie}
+\label{sec:Sujet-geodesie}
+
+La définition classique de la \textbf{Géodésie}, donnée par \textsc{F.R. Helmert} en 1880, est ``\emph{la science de la mesure et de la représentation de la surface terrestre}''. Cette définition inclut la détermination du potentiel gravitationnel externe de la Terre.
+
+Cette définition helmertienne de la géodésie reste valable de nos jours mais, grâce à une précision de mesure accrue, des variations temporelles sont inclues dans la définition. La mission centrale de la géodésie est~:
+\begin{compactenum}
+	\item la détermination de réseaux de points tridimensionnels au niveau global, régional ou local~;
+	\item la détermination du champ potentiel gravitationnel terrestre et des fonctions linéaires de ce champ (p.ex.~: le géoïde)~;
+	\item la mesure et la modélisation des phénomènes géodynamiques (p.ex.~: le mouvement des pôles, les mouvements tectoniques, $\ldots$).
+\end{compactenum}
+
+Afin d'accomplir son but, la géodésie s'appuie sur différentes notions mathématiques, astronomiques et physiques, et elle applique ces concepts endéans les possibilités qui lui sont offertes par les technologies modernes. Une étude approfondie de la géodésie n'est pas chose simple. Ce cours à l'ambition de développer une connaissance de dans les évolutions historiques géodésiques, de créer un cadre général de la géodésie et les méthodes et techniques qui permettent de résoudre un nombre de problèmes et de les détailler.
+
+La géodésie a connu un progrès énorme dès le lancement du premier satellite soviétique \textsc{Spoutnik I} le 4 octobre 1957. L'utilisation de satellites artificiels comme élément de mesure dans la géodésie a révolutionné le champ d'application de la géodésie. L'étude du mouvement satellitaire sous l'influence de toutes les forces agissant sur le satellite, la relation entre les différents systèmes de référence et le développement de nouvelles techniques de mesure font de la ``\emph{géodésie spatiale\footnote{Le terme anglais ``\emph{satellite geodesy}'' couvre mieux le contenu de la géodésie sur base de mesures vers des satellites artificiels. En Fran\c{c}ais on parle de la ``\emph{géodésie spatiale}'' au sens large. Ce dernier terme couvre également la géodésie qui réalise des mesures vers des objets célestes naturels, comme la lune, les planètes et les étoiles.}}'' une \textbf{science fondamentale} dans ces premières décennies. L'utilisation des résultats de mesure pour la résolution de différents problèmes fait de la \emph{géodésie spatiale} une \textbf{science appliquée}. Par la nature des problèmes, la géodésie appartient aux \textbf{géo-sciences} et aux \textbf{sciences de l'ingénieur}.
+
+La figure~\ref{fig:displineGeod} montre la relation entre différentes disciplines de la géodésie.
+\begin{figure}
+	[!ht]
+	\begin{center}
+		\scalebox{0.8}{
+		\input{01-METROLOGY/FIGS/geodesieparts.pdf_t}}
+		\caption{Les disciplines de la géodésie}
+		\label{fig:displineGeod}
+	\end{center}
+\end{figure}
+En se basant sur la triangulation sphérique et sur des mesures réalisées sur les corps célestes (en particulier les étoiles fixes), la \textbf{géodésie astronomique} détermine les coordonnées géographiques astronomiques $(\lambda',\varphi')$ et la direction de la verticale $v'$ de la station d'observation ainsi que l'azimut astronomique $A'$ d'une direction terrestre. \\
+La \textbf{gravimétrie} détermine par des mesures gravifiques la valeur $g$ du vecteur d'accélération de la pesanteur $\vec{g}$. \\
+La compensation simultanée d'un réseau de points à la surface topographique réalisée dans la \textbf{géodésie terrestre} (ou \textbf{topographie}) se base sur la mesure à la surface terrestre d'angles horizontaux, de distances horizontales, d'orientations et de différences nivelées de hauteurs. \\
+La \textbf{géodésie spatiale} détermine par l'observation des corps célestes artificiels (en général les satellites à basse altitude\footnote{Souvent on indique ces satellites par le terme anglais ``\emph{Low Earth Orbiting (LEO) satellite}''}) la direction, la distance et la variation de la distance entre la station d'observation (terrestre) et le satellite. \\
+Les résultats des mesures de la géodésie astronomique et de la gravimétrie déterminent la forme de la Terre et son potentiel gravifique et sont traités dans la partie \textbf{géodésie astronomique et physique}. Cette partie de la géodésie a pour but principal la détermination des dimensions d'une ellipsoïde de révolution moyenne et d'un géoïde précis. \\
+La \textbf{géodésie mathématique} utilise les caractéristiques géométriques des observations de la géodésie terrestre pour calculer les coordonnées de points à la surface terrestre dans un référentiel ellipsoïdal ou cartésien. Une autre dénomination de cette branche est la \textbf{géodésie géométrique} ou la \textbf{Topographie}. \\
+L'importance accrue de la géodésie spatiale et ses interactions avec les différentes disciplines de la géodésie rendent plus flou la séparation et les différences entre les disciplines mentionnées. La \textbf{géodésie intégrée} tente d'incorporer toutes mesures géodésiques dans un concept global.
+
+\section{Bref aperçu historique de la géodésie}
+\label{sec:Historisch-overzicht}
+
+L'homme s'est toujours interrogé sur le monde dans lequel il vivait. Il y a plusieurs siècles, son intérêt se limitait aux environs immédiats de sa maison. Plus tard, ses pensées se sont élargies aux places de marchés et aux endroits où se déroulaient des échanges de marchandises et de personnes, comme les ports et les grandes villes. Avec l'augmentation des moyens de transport, l'objet de son étude s'est étendue à la Terre entière.
+
+Les anciens grecs spéculaient et construisaient des modèles théoriques sur la forme de la Terre~: les représentations possibles variaient d'un disque plat (\textsc{Homère}), à une forme carrée (\textsc{Anaximène}) puis à une forme parfaitement sphérique (\textsc{Pythagore}). Comme mathématicien, \textsc{Pythagore} pensait que la sphère était la figure la plus idéale et que les dieux avaient dû créer un monde idéal. Cette représentation de la Terre était la plus répandue et la plus acceptée et beaucoup d'efforts furent fournis pour en déterminer la dimension. \textsc{Platon} optait pour une circonférence de \numprint[\kilo\meter]{64500} et \textsc{Archimède} proposait une estimation plus conservative, \numprint[\kilo\meter]{48000}. Ce fut \textsc{Eratosthène} qui mit sur pied une expérience pour déterminer la grandeur du rayon terrestre. Il avait remarqué que le jour du solstice d'été à l'heure de midi, le soleil apparaissait au fond d'un puits de la ville de \textsc{Syène}, l'actuelle ville d'\textsc{Assouan} (Figure~\ref{fig:erastothenes}).
+\begin{figure}
+	[!ht]
+	\begin{center}
+		c
+		\includegraphics[width=0.6\linewidth]{./01-METROLOGY/FIGS/syene}
+		\caption{Détermination du rayon terrestre par \textsc{Eratosthène}}
+		\label{fig:erastothenes}
+	\end{center}
+\end{figure}
+
+Au même moment, il constata que le soleil ne se trouvait pas perpendiculairement au dessus d'\textsc{Alexandrie} mais projetait une ombre qui formait un angle d'$1/50^{\mbox{ième}}$ de circonférence (\dmprint{7}{12}) par rapport à la verticale. \textsc{Eratosthène} coupla à ses observations un certain nombre de faits connus~:
+\begin{inparaenum}
+	[(1)]
+	\item le jour du solstice d'été, le Soleil se trouve au dessus du tropique du Cancer, de sorte que \textsc{Syène} se trouve également sur cette ligne,
+	\item la distance linéaire entre \textsc{Alexandrie} et \textsc{Syène} est de \numprint[miles]{500} ($\pm$\numprint[\kilo\meter{}]{804.5}) et
+	\item les deux villes se trouvent sur une ligne directe Nord-Sud (ou méridien).
+\end{inparaenum}
+\textsc{Eratosthène} conclu de ces données que l'angle qui sous-tend l'arc entre \textsc{Alexandrie} et \textsc{Syène} forme la cinquantième partie de la circonférence de la Terre supposée sphérique. La circonférence terrestre est donc égale à \numprint[miles]{25000} ($\pm$\numprint[\kilo\meter{}]{40234}). La valeur acceptée actuellement pour la circonférence terrestre au niveau de l'équateur est de \numprint[\kilo\meter{}]{40074.275}. La précision qu'atteignit \textsc{Eratosthène} était remarquable, d'autant plus que les \emph{faits connus} étaient faux~:
+\begin{inparaenum}
+	[(1)]
+	\item il est vrai que le soleil se trouve au dessus du tropique pendant le solstice d'été, mais cela ne signifie pas qu'il se trouve juste au dessus de \textsc{Syène}. En réalité, \textsc{Syène} se trouve à environ \numprint[\kilo\meter{}]{60} au dessus du tropique et
+	\item la distance \textsc{Alexandrie}-\textsc{Syène} est de \numprint[miles]{453} ($\pm$\numprint[\kilo\meter{}]{730})~;
+	\item \textsc{Syène} se situe à \dmprint{3}{30} à l'Est du méridien d' \textsc{Alexandrie} et
+	\item la différence de latitude entre les deux villes est de \dmprint{7}{05} et non pas de \dmprint{7}{12} comme \textsc{Eratosthène} le conclut.
+\end{inparaenum}
+
+Le télescope, les tables de logarithmes et la technique de triangulation contribuèrent au renouvellement de la géodésie au 17$^{\mbox{ième}}$ siècle. Pendant ce siècle, le français \textsc{Picard} effectua une mesure d'arc qui pourrait être considérée comme moderne. Il mesura la longueur d'une ligne de base à l'aide d'une tige en bois, utilisa un télescope pour mesurer un angle et effectua ses calculs en s'aidant de tables logarithmiques. Plus tard, cette ligne de base fut prolongée par l'arc de \textsc{Cassini} vers le nord jusqu'à \textsc{Dunkerque} et vers le sud jusqu'à la frontière espagnole. Il divisa son arc en deux segments, avec \textsc{Paris} comme point de division. Quand \textsc{Cassini} compara la longueur de \degprint{1} au nord de \textsc{Paris} avec la longueur d'un degré vers le sud, il constata que celle-ci était plus courte pour le segment Sud.
+\begin{figure}
+	[!ht]
+	\begin{center}
+		\includegraphics[width=.5
+		\textwidth]{./01-METROLOGY/FIGS/cassine_huyghens}
+
+		%     \scalebox{0.35}{\input{./01-METROLOGY/FIGS/huyghens_cassine.pdf_t}}
+
+		\caption{Le dilemme de Cassini-Huygens}
+		\label{fig:cassinihuyghens}
+	\end{center}
+\end{figure}
+Ce résultat inattendu pouvait uniquement être expliqué par des erreurs d'observation dans le modèle appliqué ou en admettant que la forme de la Terre était ovoïde. Une discussion intense naquit entre les scientifiques français et anglais. Les anglais soutenaient que la Terre était aplatie aux pôles, comme \textsc{Newton} et \textsc{Huygens} l'avaient démontré théoriquement, tandis que les français choisirent la carte d'une Terre ovoïde.
+
+Afin de mettre fin à cette controverse, l'Académie française organisa une expédition géodésique au \textsc{Pérou} en 1735 pour déterminer la longueur de 1 degré suivant un méridien au niveau de l'équateur, tandis qu'une deuxième expédition effectua des mesures analogues en \textsc{Laponie} dans la région polaire. Ces mesures montrèrent de façon incontestable que la Terre est aplatie aux pôles, comme les Anglais le prétendait. Ces découvertes furent très importantes étant donné qu'elles déterminent la forme du modèle mathématique de la Terre que nous utilisons encore toujours.
+
+%%% Local Variables:
+%%% mode: latex
+%%% TeX-master: "../as005master.fr"
+%%% eval: (ispell-change-dictionary "francais")
+%%% eval: (flyspell-mode 1)
+%%% End:

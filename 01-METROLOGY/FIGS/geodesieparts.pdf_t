@@ -1,0 +1,33 @@
+\begin{picture}(0,0)%
+\includegraphics{geodesieparts.pdf}%
+\end{picture}%
+\setlength{\unitlength}{4144sp}%
+%
+\begingroup\makeatletter\ifx\SetFigFont\undefined%
+\gdef\SetFigFont#1#2#3#4#5{%
+  \reset@font\fontsize{#1}{#2pt}%
+  \fontfamily{#3}\fontseries{#4}\fontshape{#5}%
+  \selectfont}%
+\fi\endgroup%
+\begin{picture}(5399,3374)(1239,-2648)
+\put(6436,-2536){\makebox(0,0)[rb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}\taal{G\'eod\'esie int\'egr\'ee}{Ge\"{\i}ntegreerde Geodesie}}%
+}}}}
+\put(4951,254){\makebox(0,0)[b]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}\taal{g\'eod\'esie}{mathematische}}%
+}}}}
+\put(4951, 29){\makebox(0,0)[b]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}\taal{math\'ematique}{geodesie}}%
+}}}}
+\put(3691,-646){\makebox(0,0)[b]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}\taal{g\'eod\'esie spatiale}{satellietengeodesie}}%
+}}}}
+\put(4951,-1996){\makebox(0,0)[b]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}\taal{g\'eod\'esie physique}{fysische geodesie}}%
+}}}}
+\put(2476,-1411){\makebox(0,0)[b]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}\taal{g\'eod\'esie astronomique}{astronomische geodesie}}%
+}}}}
+\put(2431,-2041){\makebox(0,0)[b]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}\taal{gravim\'etrie}{gravimetrie}}%
+}}}}
+\put(2476, 29){\makebox(0,0)[b]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}\taal{terrestres}{metingen}}%
+}}}}
+\put(4951,-1411){\makebox(0,0)[b]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}\taal{g\'eod\'esie terrestre}{terrestrische geodesie}}%
+}}}}
+\put(2476,254){\makebox(0,0)[b]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}\taal{mesures g\'eod\'esique}{terrestrische geodetische}}%
+}}}}
+\end{picture}%

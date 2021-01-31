@@ -1,0 +1,57 @@
+\begin{picture}(0,0)%
+\includegraphics{diagram.pdf}%
+\end{picture}%
+\setlength{\unitlength}{4144sp}%
+%
+\begingroup\makeatletter\ifx\SetFigFont\undefined%
+\gdef\SetFigFont#1#2#3#4#5{%
+  \reset@font\fontsize{#1}{#2pt}%
+  \fontfamily{#3}\fontseries{#4}\fontshape{#5}%
+  \selectfont}%
+\fi\endgroup%
+\begin{picture}(6684,4164)(79,-3943)
+\put(2521,-3751){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}\taal{mat\'eriel}{materiaal}}%
+}}}}
+\put(586,-3751){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}milieu}%
+}}}}
+\put(1396,-61){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}\taal{m\'ethode}{methode}}%
+}}}}
+\put(1801,-931){\makebox(0,0)[rb]{\smash{{\SetFigFont{10}{12.0}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}\taal{mesure}{opmeting}}%
+}}}}
+\put(5806,-2461){\makebox(0,0)[rb]{\smash{{\SetFigFont{10}{12.0}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}\taal{expertise}{vakmanschap}}%
+}}}}
+\put(1936,-2446){\makebox(0,0)[rb]{\smash{{\SetFigFont{10}{12.0}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}\taal{humidit\'e}{vochtigheid}}%
+}}}}
+\put(2116,-2266){\makebox(0,0)[rb]{\smash{{\SetFigFont{10}{12.0}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}\taal{temp\'erature}{temperatuur}}%
+}}}}
+\put(1756,-2626){\makebox(0,0)[rb]{\smash{{\SetFigFont{10}{12.0}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}\taal{r\'efraction}{refractie}}%
+}}}}
+\put(1576,-2806){\makebox(0,0)[rb]{\smash{{\SetFigFont{10}{12.0}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}\taal{pression atmosph\'erique}{luchtdruk}}%
+}}}}
+\put(1396,-2986){\makebox(0,0)[rb]{\smash{{\SetFigFont{10}{12.0}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}\ldots}%
+}}}}
+\put(4321,-2311){\makebox(0,0)[rb]{\smash{{\SetFigFont{10}{12.0}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}\taal{surface}{oppervlak}}%
+}}}}
+\put(3961,-2716){\makebox(0,0)[rb]{\smash{{\SetFigFont{10}{12.0}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}\taal{d\'eformation}{deformatie}}%
+}}}}
+\put(5986,-2266){\makebox(0,0)[rb]{\smash{{\SetFigFont{10}{12.0}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}\taal{conditions de travail}{werkomstandigheden}}%
+}}}}
+\put(5671,-2671){\makebox(0,0)[rb]{\smash{{\SetFigFont{10}{12.0}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}\taal{exp\'erience}{ondervinding}}%
+}}}}
+\put(4276,-1141){\makebox(0,0)[rb]{\smash{{\SetFigFont{10}{12.0}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}\taal{calculateur}{rekeneenheid}}%
+}}}}
+\put(4141,-961){\makebox(0,0)[rb]{\smash{{\SetFigFont{10}{12.0}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}\taal{instrument de mesure}{meetinstrumenten}}%
+}}}}
+\put(4006,-781){\makebox(0,0)[rb]{\smash{{\SetFigFont{10}{12.0}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}\taal{points de r\'ef\'erence}{referentiepunten}}%
+}}}}
+\put(1666,-736){\makebox(0,0)[rb]{\smash{{\SetFigFont{10}{12.0}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}\taal{technique de mesure}{meettechniek}}%
+}}}}
+\put(2026,-1141){\makebox(0,0)[rb]{\smash{{\SetFigFont{10}{12.0}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}\taal{technique de compensation}{vereffeningstechnieken}}%
+}}}}
+\put(4141,-2506){\makebox(0,0)[rb]{\smash{{\SetFigFont{10}{12.0}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}\taal{mouvement}{beweging}}%
+}}}}
+\put(3826,-61){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}\taal{moyen}{middel}}%
+}}}}
+\put(5356,-3751){\makebox(0,0)[b]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}\taal{la main-d'oeuvre}{mankracht}}%
+}}}}
+\end{picture}%
