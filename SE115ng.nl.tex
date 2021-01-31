@@ -1,5 +1,6 @@
  % -*- root: SE115master.nl.tex -*-
 \documentclass[12pt,a4paper,twoside,hidelinks]{book} %
+
 % \usepackage[breaklinks]{hyperref} %
 \usepackage[printonlyused,smaller]{acronym} %
 \usepackage{hyperref}
@@ -7,7 +8,7 @@
 \usepackage[dutch]{taal} %
 % \usepackage[dutch]{varioref} %
 \usepackage{kmspackage} %
-\usepackage{hyphenationnl} %
+% \usepackage{hyphenationnl} %
 \usepackage[aspol]{course} %
 \usepackage[OT1]{fontenc} %
 \usepackage[utf8]{inputenc} %
@@ -19,7 +20,7 @@
 \usepackage{verbatimbox} %
 \usepackage{fancyvrb} %
 \usepackage{varioref} %
-% \usepackage{hyperref} %
+% % \usepackage{hyperref} %
 \usepackage{cleveref} %
 \usepackage{marginnote} %
 % \usepackage[nottoc]{tocbibind} %
@@ -28,27 +29,20 @@
 \usepackage[dutch,tight]{minitoc} %
 % \usepackage{mtcoff} %
 
-% have vref not generate a fatal warning
-% \refwarning
-\graphicspath{ %
-  {./BOLDRIEHOEK/FIGS/} %
-  {./INTRODUCTION/FIGS/} %
-  {./REFSYSTEMS/FIGS/} %
-  {./CARTOGRAPHY/FIGS/} %
-  {./APPENDIX/FIGS/} %
-  {./RUIMTEGEODESIE/FIGS/} %
-  {./PHYSGEODESY/FIGS/} %
-}
+% % have vref not generate a fatal warning
+% % \refwarning
+% \graphicspath{ %
+%   {./BOLDRIEHOEK/FIGS/} %
+%   {./INTRODUCTION/FIGS/} %
+%   {./REFSYSTEMS/FIGS/} %
+%   {./CARTOGRAPHY/FIGS/} %
+%   {./APPENDIX/FIGS/} %
+%   {./RUIMTEGEODESIE/FIGS/} %
+%   {./PHYSGEODESY/FIGS/} %
+% }
 
 \includeonly{
-  ./tablemaster.nl, %
-  ./INTRODUCTION/intromaster.nl, %
-  ./BOLDRIEHOEK/boldriehoekmaster.nl, %
-  ./REFSYSTEMS/refsystmaster.nl, %
-  ./CARTOGRAPHY/cartomaster.nl, %
-  ./PHYSGEODESY/physgeodmaster.nl, %
-  ./RUIMTEGEODESIE/ruimtemaster.nl, %
-  ./APPENDIX/appendixmaster.en, %
+  ./SE115ng-titlepage.nl, %
   ./NULL }
 
 \DeclareGraphicsExtensions{.pdf,.png,.eps,.jpg} %
@@ -61,27 +55,25 @@
 \newcommand{\cursusnummer}{CISS--SE115 (versie \today)} %
 \newcommand{\cursusauteur}{Alain Muls} %
 
-\input{hyphenation-nl}
-
 \begin{document} %% Aanmaken van de inhoudsopgaven
 
-\input{./tablemaster.nl} %% Te verwerken hoofdstukken
+\input{./SE115ng-titlepage.nl} %% Te verwerken hoofdstukken
 
-\input{./INTRODUCTION/intromaster.nl}
-\input{./BOLDRIEHOEK/boldriehoekmaster.nl}
-\input{./REFSYSTEMS/refsystmaster.nl}
-\input{./CARTOGRAPHY/cartomaster.nl}
-\input{./RUIMTEGEODESIE/ruimtemaster.nl}
-\input{./PHYSGEODESY/physgeodmaster.nl}
+% \input{./INTRODUCTION/intromaster.nl}
+% \input{./BOLDRIEHOEK/boldriehoekmaster.nl}
+% \input{./REFSYSTEMS/refsystmaster.nl}
+% \input{./CARTOGRAPHY/cartomaster.nl}
+% \input{./RUIMTEGEODESIE/ruimtemaster.nl}
+% \input{./PHYSGEODESY/physgeodmaster.nl}
 
 
-\appendix{}
-\input{./RUIMTEGEODESIE/conicsections.nl}
-\input{./PHYSGEODESY/legendre.nl}
+% \appendix{}
+% \input{./RUIMTEGEODESIE/conicsections.nl}
+% \input{./PHYSGEODESY/legendre.nl}
 
 
  %% Bibliography for AS courses
-\addcontentsline{toc}{chapter}{Bibliography}
+\addcontentsline{toc}{chapter}{Bibliografie}
 \bibliographystyle{ieeetr} %% apalike}
 \bibliography{ASbib}
 
