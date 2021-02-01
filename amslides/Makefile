@@ -4,6 +4,21 @@
 MDFILES := $(wildcard ./*.mdfiles)
 MDBASENAMES := $(basename $(MDFILES))
 
+all: NLcourse FRcourse
+clean: NLclean FRclean
+
+NLcourse:
+	@echo "\nCompiling NL course\n"
+	$(MAKE) -f Makefile.NLtex2pdf
+
+FRcourse:
+	@echo "\nCompiling FR course\n"
+	$(MAKE) -f Makefile.FRtex2pdf
+
+NLclean:
+	@echo "\nCleaning NL course\n"
+	$(MAKE) -f Makefile.NLtex2pdf cleanall
+
 slides:
 	@echo "Processing markdown files:"
 		for file in $(MDBASENAMES); \
