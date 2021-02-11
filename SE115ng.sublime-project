@@ -40,10 +40,10 @@
 	],
    "build_systems":
     [
-        // {
-        //         "name": "SE115ng: create course PDF",
-        //         "shell_cmd": "cd ~/Documents/CURSUSSEN/SE115ng; make -f Makefile.tex2pdf"
-        // },
+        {
+                "name": "NL: create course PDF",
+                "shell_cmd": "cd ${project_path}; make -f Makefile.NLtex2pdf"
+        },
         // {
         //         "name": "SE115ng: clean course PDF",
         //         "shell_cmd": "cd ~/Documents/CURSUSSEN/SE115ng; make -f Makefile.tex2pdf clean"
