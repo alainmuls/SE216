@@ -1,0 +1,199 @@
+% -*- root: ../SE115master.nl.tex -*-
+
+
+
+\section{De referentiesystemen in de astronomie}
+\label{sub:reference-geodesie-spatiale}
+
+Teneinde een gebeurtenis te situeren is het nodig om vier coördinaten te bepalen~: drie \textbf{ruimtecoördinaten} en één coördinaat voor de \textbf{tijd}. De huidige fysische theorieën dissociëren niet langer de ruimte van de tijd en baseren zich op de relativiteit door Einstein geïntroduceerd. Omwille van historische en praktische redenen echter zal in dit hoofdstuk de scheiding tussen de ruimtelijke en tijdscomponent behouden blijven. Hoewel men slechts 1 ruimtesysteem en 1 tijd dienen te bepalen, zijn er een veelheid aan mogelijkheden om deze systemen te implementeren.
+
+Stel dat een marine officier de positie van zijn schip, onderhevig aan een volledige stroompanne, dient te bepalen door het enige overgebleven middel, namelijk het uitvoeren van astronomische waarnemingen.
+\begin{compactenum}
+\item De eigen positie wordt bepaald ten opzichte van een referentiesysteem dat vast verbonden is met de aarde~: dit bepaalt de \textbf{terrestrische} of \textbf{geografische referentie}.
+\item De waarnemingen uitgevoerd naar de sterren worden betrokken op de lokale verticaal en definieert het \textbf{lokale referentiesysteem} of het referentiesysteem betrokken op de lokale zwaartekracht.
+\item De positie van de sterren wordt betrokken ten opzichte van een \textbf{inertiële referentie} die niet onderhevig is aan de dagelijkse rotatie van de aarde.
+\item De datering van de metingen is nodig omwille van deze dagelijkse rotatiebeweging van de aarde en leidt tot de bepaling van de \textbf{tijdreferentie}.
+\end{compactenum}
+
+
+De principes van de Newtoniaanse dynamica zijn slechts absoluut toepasbaar in een absolute of \textbf{inertiële} referentie waarin de versnellingen gebonden worden aan de krachten die uitgeoefend worden op de bewegende lichamen. Meer in het bijzonder zijn de versnellingen gemeten in twee verschillende absolute of inertiële referenties slechts gelijk wanneer deze systemen onderling slechts een rechtlijnige en uniforme translatiebeweging uitvoeren.
+
+Op een natuurlijke wijze dringen zich meerdere referentiesystemen op de voorgrond wanneer men de vectoriële differentiaalvergelijking van een satelliet van de Aarde bestudeert~:
+\begin{compactitem}
+	\item \textbf{de inertiële referentie} die toelaat de dynamica van het systeem (het \emph{twee lichamen probleem}) te beschrijven~;
+	\item \textbf{de orbitale referentie} gebonden aan het (ogenblikkelijke) bewegingsvlak van de satelliet~;
+	\item \textbf{de terrestrische referentie} die toelaat de positie van een waarnemingsstation te preciseren~;
+	\item \textbf{de lokale referentie} waarin de metingen beschreven worden.
+\end{compactitem}
+Wanneer men een ruimte-tijd referentie definieert dient men rekening te houden met de fundamentele noties die verbonden zijn aan het \emph{concept} van een referentie, aan de \emph{materialisatie} van dit systeem, aan zijn \emph{onderhoud} of \emph{actualiteit}, aan zijn \emph{toegankelijkheid} en aan de \emph{precisie} die functie is van het gestelde probleem. Door het bestaan van een grote verscheidenheid aan referentiesystemen zijn de \emph{transformaties} tussen deze systemen een natuurlijke en onmisbare schakel in dit proces.
+
+De beschrijving van de beweging van een satelliet, de modellering van de waargenomen meetgrootheden en de bepaling en interpretatie van de resultaten dient te gebeuren in een specifiek, wel gedefinieerd en herhaalbaar coördinatensysteem. Door de toenemende precisie van de metingen en het gebruik van (geodetische) satellieten stijgen eveneens de eisen die gesteld worden aan de nauwkeurigheid van deze coördinatensystemen.
+
+Ruimtegeodetische coördinatensystemen hebben van nature uit een globaal en geocentrisch karakter, aangezien de beweging van de satelliet om het massacentrum $G_{\oplus}$ van de Aarde plaats grijpt. Terrestrische metingen daarentegen zijn lokaal en worden in een lokaal beschikbaar coördinatensysteem uitgedrukt. De betrekkingen tussen deze systemen dienen met een voldoende hoge nauwkeurigheid gekend te zijn. Door de bewegingen die een (lokaal) grondstation ondergaat, zijn de positie en de oriëntering van de waarnemingsplaats en het lokale referentiesysteem functie van de tijd. De tijdsmeting speelt hierdoor een belangrijke rol in de ruimtegeodetische technieken.
+
+Men dient er zich bewust van te zijn dat de resultaten van verschillende ruimtegeodetische meettechnieken (\ac{VLBI}, \ac{SLR}, \ac{PRN} metingen, \ldots{}) bepaald worden met betrekking tot het referentiesysteem dat bij de specifiek toegepaste techniek behoort. Deze verschillende referentiesystemen zijn niet identiek, aangezien zij gerealiseerd werden aan de hand van verschillende meetapparaten. Het verband tussen deze systemen is niet steeds gekend met een nauwkeurigheid die overeenstemt met de meetnauwkeurigheid en daardoor problemen kan opleveren. Het leggen van het verband tussen de verschillende coördinatensystemen behoort tot één van de belangrijkste opdrachten van de geodesie.
+
+De literatuur maakt een onderscheid tussen een \textbf{reference system} en een \textbf{reference frame}\footnote{De beide termen kunnen respectievelijk vertaald worden door het \emph{referentiesysteem} en het \emph{referentiekader}, toch wordt in het vervolg van de cursus geopteerd voor de Engelstalige benaming}. Onder de eerste term verstaat men het concept dat aan de grond ligt van het coördinatensysteem, terwijl de tweede term verwijst naar de praktische realisatie van dit systeem door middel van een set van coördinaten van (waarnemings)stations tezamen met hun variaties in functie van de tijd, bekomen door een tijdsserie waarnemingen.
+
+\subsection{Algemeenheden over coördinaatsystemen}
+\label{sub:coordsyst}
+
+Om een punt te lokaliseren in een 3-dimensionale ruimte, steunt men veelal op één van de drie volgende coördinaatsystemen. Het \emph{rechthoekige cartesiaanse coördinaatsysteem} $(x,y,z)$ is het meest gebruikte systeem. De assen $x$, $y$ en $z$ zijn onderling loodrecht en hun snijpunt bepaald de oorsprong van het coördinatensysteem $(0,0,0)$. De positie van een punt $P (x_P,y_P,z_P)$ wordt bekomen door zich volgens de $x$-as te verplaatsen over een afstand $x_P$, vervolgens verplaatst men zich over een afstand $y_P$ evenwijdig aan de $y$-as om uiteindelijk $z_P$ eenheden volgens een evenwijdige aan de $z$-as uit te zetten (Figuur~\ref{fig:coordsyst}).
+\begin{figure}
+	[!ht]
+	\begin{center}
+		\scalebox{1.0}{
+		\input{./02-BOLDRIEHOEK/FIGS/coordsyst.pdf_t}}
+		\caption{Het klassieke rechthoekige coördinatensysteem}
+		\label{fig:coordsyst}
+	\end{center}
+\end{figure}
+
+% De \emph{polaire cilindrische coördinaten} $(\rho,\varphi,z)$ bepalen de positie van het punt $P (\rho_P,\varphi_P,z_P)$ door in het $xy$ vlak de afstand $\rho_P$ uit te zetten volgens de richting die de hoek $\varphi_P$ insluit met de $x$-as. Vervolgens verplaatst men zich over $z_P$ eenheden evenwijdig aan de $z$-as. Het verband met de cartesiaanse rechthoekige coördinaten wordt gegeven door~:
+% \begin{displaymath}
+% 	\left\{
+% 	\begin{array}
+% 		[!ht]{rcl} x &=& \rho \cos \varphi \\
+% 		y &=& \rho \sin \varphi \\
+% 		z &=& z \\
+% 	\end{array}
+% 	\right.
+% \end{displaymath}
+
+Uiteindelijk bepalen de \emph{sferische coördinaten} $(r,\alpha,\beta)$ de positie van het punt $P (r_P,\theta_P,\varphi_P)$ in de 3-dimensionale ruimte door zich over een afstand $r_P$ te verwijderen van de oorsprong $O$ in de richting bepaald door de hoeken $\alpha_P$ en $\beta_P$. $\alpha_P$ bepaalt een halfvlak beperkt door de $z$-as terwijl de hoek $\beta_P$ de richting van de verplaatsing aanduidt in dit halfvlak. Het verband met de rechthoekige cartesiaanse coördinaten wordt gegeven door~:
+\begin{displaymath}
+	\left\{
+	\begin{array}[!ht]{rclcl}
+		x &=& r \cos \beta \cos \alpha &=& r \sin \theta \cos \alpha\\
+		y &=& r \cos \beta \sin \alpha &=& r \sin \theta \sin \alpha \\
+		z &=& r \sin \beta &=& r \cos \theta\\
+	\end{array}
+	\right.
+\end{displaymath}
+
+
+
+Een cartesisch referentiesysteem wordt wiskundig voorgesteld door $(O,\vec{e})$ waarbij $O$ een punt van de ruimte is en $\vec{e}$ een orthonormale of orthogonale\footnote{De basis $\vec{e}$ kan ook een niet orthogonale of schuine basis zijn, in de geodesie streeft men ernaar minimaal een orthogonaal stelsel, en indien mogelijk een orthonormaal stelsel te definiëren. Merk op dat de sferische en ellipsoïdale referenties orthogonale referenties vormen.} basis is. Door zich enkel te baseren op deze wiskundige definitie, lijkt het eenvoudig een referentiesysteem te bepalen, maar in de realiteit zijn de geodetische referentiesystemen onderhevig aan een serie storingen te wijten aan de planeten, de maan en de Zon en de niet sferische Aarde, waardoor de definitie van een referentiesysteem complex en tijdsafhankelijk wordt en de transformaties tussen deze systemen een delicate operatie is. Bovendien zijn de nauwkeurigheidseisen in de geodetische toepassingen erg hoog en worden de metingen uitgevoerd binnen het referentiekader gedateerd op atoom- of kwartstijdsschalen, waartussen het onderlinge verband dient bepaald te worden.
+
+\subsection{Cartesische coördinatensystemen en coördinaattransformaties}
+\label{sub:Cart-coordsystn}
+
+De positie van een punt $M$ in een cartesisch coördinatensysteem $(x,y,z)$ wordt bepaald door haar liggingsvector $\vec{x}_M=(x_M,y_M,z_M)^T$ (Figuur~\ref{fig:cartsyst-transf}).
+\begin{figure}
+	[!ht]
+	\begin{center}
+		\scalebox{1.5}{
+		\input{./02-BOLDRIEHOEK/FIGS/rotmatrix.pdf_t}}
+		\caption{Cartesische coördinaatsystemen}
+		\label{fig:cartsyst-transf}
+	\end{center}
+\end{figure}
+
+Bij de overgang naar een tweede cartesisch referentiestelsel $(x',y',z')$ met dezelfde oorsprong $O$ dat bekomen wordt door het eerste coördinatensysteem te draaien over een hoek $\alpha$ rond de as $z$ in rechtstreekse zin geldt de matrixoperatie~:
+\begin{equation}
+	\label{eq-rmtg:1} \vec{x}'_M = {\mathcal{R}}_3(\alpha) \vec{x}_M
+\end{equation}
+met
+\begin{equation}
+	\label{eq-rmtg:2} {\mathcal{R}}_3(\alpha) = \left[
+	\begin{array}
+		[!ht]{ccc} \cos\alpha & \sin\alpha & 0 \\
+		-\sin\alpha & \cos\alpha & 0 \\
+		0 & 0 & 1 \\
+	\end{array}
+	\right]
+\end{equation}
+
+{
+\defnl{~
+\begin{compactdesc}
+	\item [Elementaire rotatiematrix~:] een elementaire rotatiematrix bepaalt de transformatie tussen 2 referenties met een gemeenschappelijke oorsprong en een gemeenschappelijke as waarrond een draaiing in rechtstreekse zin over de hoek $\theta$ wordt uitgevoerd. De elementaire rotatiematrix wordt voorgesteld door het symbool $\mathcal{R}_i(\theta)$, waarbij de index $i$ het nummer van de as voorstelt rond de welke de rotatie uitgevoerd wordt. Zijn elementen $r_{lm}$ voldoen aan de volgende betrekkingen~:
+	\begin{center}
+		\begin{tabular}{ll}
+			$j = (i \; \mbox{mod} \; 3) +1$ & $k = (j \; \mbox{mod} \; 3) +1$ \\
+			$r_{ii} = 1$ & $r_{ij} = r_{ji} = r_{ik} = r_{ki} = 0$ \\
+			$r_{jj}=r_{kk}= \cos \theta$ & $r_{jk} =-r_{kj} = \sin \theta$ \\
+		\end{tabular}
+	\end{center}
+\end{compactdesc}
+}}
+
+Men bekomt de elementaire rotatiematrix ${\mathcal{R}}_1(\alpha)$ rond de $x$-as en ${\mathcal{R}}_2(\beta)$ rond de $y$-as.
+\begin{displaymath}
+	{\mathcal{R}}_1(\alpha) = \left[
+	\begin{array}
+		[!ht]{ccc} 1 & 0 & 0 \\
+		0 & \cos\alpha & \sin\alpha \\
+		0 & -\sin\alpha & \cos\alpha \\
+	\end{array}
+	\right] \qquad {\mathcal{R}}_2(\beta) = \left[
+	\begin{array}
+		[!ht]{ccc} \cos\beta & 0 & -\sin\beta \\
+		0 & 1 & 0 \\
+		\sin\beta & 0 & \cos\beta \\
+	\end{array}
+	\right]
+\end{displaymath}
+Deze elementaire rotatiematrices zijn geldig voor rechtstreekse cartesische referentiesystemen. Een willekeurige overgang van een eerste rechtstreeks cartesisch assenstelsel $\vec{e} = (O,x,y,z)$ naar een tweede rechtstreekse cartesisch assenstelsel $\vec{e}''' = (O,x''',y''',z''')$ met dezelfde oorsprong kan in een maximaal 3 elementaire rotaties ontbonden worden. De volledige overgang luidt (de volgorde van de elementaire rotaties is functie van het behandelde vraagstuk)~:
+\begin{equation}
+	\label{eq-rmtg:3} \vec{x}'''_P = {\mathcal{R}}_1(\alpha) {\mathcal{R}}_2(\beta) {\mathcal{R}}_3(\gamma) \vec{x}_P = {\mathcal{R}}(\alpha,\beta,\gamma) \vec{x}_P
+\end{equation}
+\noindent De uitwerking van deze transformatie geeft~:
+\begin{equation}
+	\label{eq:refsyst-1} \vec{x}'''_P = \left[
+	\begin{array}
+		[!ht]{ccc} \cos\beta \cos\gamma & \cos\beta \sin\gamma & -\sin\beta \\
+		\sin\alpha \sin\beta \cos\gamma - \cos\alpha \sin\gamma & \sin\alpha \sin\beta \sin\gamma + \cos\alpha \cos\gamma & \sin\alpha \cos\beta \\
+		\cos\alpha \sin\beta \cos\gamma + \sin\alpha \sin\gamma & \cos\alpha \sin\beta \sin\gamma - \sin\alpha \cos\gamma & \cos\alpha \cos\beta
+	\end{array}
+	\right] \vec{x}_P
+\end{equation}
+\noindent In de ruimtegeodesie zijn de rotatiehoeken meestal zeer klein waardoor men de gelineariseerde vorm van de rotatiematrix ${\mathcal{R}(\alpha,\beta,\gamma)}$ kan gebruiken~:
+\begin{displaymath}
+	{\mathcal{R}}(\alpha,\beta,\gamma) = \left[
+	\begin{array}
+		[!ht]{ccc} 1 & \gamma & -\beta \\
+		-\gamma & 1 & \alpha \\
+		\beta & -\alpha & 1 \\
+	\end{array}
+	\right]
+\end{displaymath}
+\noindent De eigenschappen van de elementaire rotatiematrices zijn~:
+\begin{compactenum}
+	\item de \textbf{grootte} van een vector blijft onveranderd na een rotatie~;
+	\item elementaire rotaties rond eenzelfde as zijn \textbf{additief}
+	\begin{displaymath}
+		{\mathcal{R}}_i(\alpha){\mathcal{R}}_i(\beta) = {\mathcal{R}}_i(\alpha+\beta)
+	\end{displaymath}
+	\item de \textbf{inverse} van een elementaire rotatiematrix is gelijk aan zijn getransponeerde
+	\begin{displaymath}
+		{\mathcal{R}}_i^{-1}(\alpha) = {\mathcal{R}}_1^T(\alpha) = {\mathcal{R}}_1(-\alpha)
+	\end{displaymath}
+	\item er geldt eveneens dat
+	\begin{displaymath}
+		({\mathcal{R}}_i{\mathcal{R}}_j)^{-1} = ({\mathcal{R}}_j)^{-1} ({\mathcal{R}}_i)^{-1}
+	\end{displaymath}
+\end{compactenum}
+
+De omwisseling van de zin van een as wordt bekomen door de toepassing van een \textbf{spiegelmatrix} $S_{i}$~:
+\begin{equation}
+	\label{eq-rmtg:4} {\mathcal{S}}_1 = \left[
+	\begin{array}
+		[!ht]{ccc} -1 & 0 & 0 \\
+		0 & 1 & 0 \\
+		0 & 0 & 1 \\
+	\end{array}
+	\right] \qquad {\mathcal{S}}_2 = \left[
+	\begin{array}
+		[!ht]{ccc} 1 & 0 & 0 \\
+		0 & -1 & 0 \\
+		0 & 0 & 1 \\
+	\end{array}
+	\right] \qquad {\mathcal{S}}_3 = \left[
+	\begin{array}
+		[!ht]{ccc} 1 & 0 & 0 \\
+		0 & 1 & 0 \\
+		0 & 0 & -1 \\
+	\end{array}
+	\right]
+\end{equation}

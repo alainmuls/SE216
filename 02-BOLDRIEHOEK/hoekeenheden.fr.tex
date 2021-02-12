@@ -1,0 +1,351 @@
+%!TEX root = ../SE115master.fr.tex
+
+\aspol{
+
+%% ENKEL POL CURSUS
+\section{Les unités utilisées dans l'astronomie}
+\label{sec:EenhedenAstronomie}
+
+Les unités classiques de longueur, temps et masse utilisées sont insuffisantes pour décrire le vaste spectre de distances, temps et de masse dans les sciences astronomiques. Dans l'astronomie, ces grandeurs sont exprimées dans de nouvelles unités ou sont déterminées par le biais d'une technique indirecte. Dans les paragraphes suivants, un aperçu de ces unités vous est donné. }
+
+\asssmw{
+
+%% ENKEL SSMW CURSUS
+\section{Généralités à propos des systèmes de coordonnées}
+\label{sec:Algem-over-coordsyst}
+
+\subsection{De quelles références a-t-on besoin~?}
+\label{sec:Welke-refer-nodig}
+
+Pour situer un événement, il est nécessaire de déterminer quatre coordonnées~: trois \textbf{coordonnées spatiales} et une \textbf{coordonnée temporelle}. Bien que l'on ai théoriquement besoin de ne déterminer qu'une seule référence spatiale et une seule référence de temps, plusieurs références ont été définies pour des raisons pratiques et historiques. Ces références s'imposent naturellement d'elles-même lorsque l'on étudie et que l'on analyse la nature d'une mesure astronomique.
+
+Supposons qu'un officier de la marine doit déterminer la position de son navire (soumis à une panne générale d'électricité) grâce au seul moyen restant, nommément~: effectuer des observations astronomiques. La position est déterminée par rapport à un système de référence qui est lié à la terre~: celui-ci détermine la \textbf{référence géographique} ou \textbf{terrestre}. Les observations effectuées vers les étoiles sont liées à la verticale locale qui défini le \textbf{système local de référence} ou le système de référence lié à la force de pesanteur locale. La position des étoiles est fixée dans une \textbf{référence inertielle} qui n'est pas soumise à la rotation quotidienne de la terre. La datation des mesures est nécessaire à cause de cette rotation quotidienne de la terre et mène à la détermination de la \textbf{référence de temps}.
+
+\subsection{Généralités sur les systèmes de référence}
+\label{sec:Algem-over-refsyst}
+
+Un point est positionné dans un espace à 3 dimensions par son vecteur position. La représentation cartésienne du vecteur position, représentée à la figure~\vref{fig:cartrefsyst}, donne~:
+\begin{displaymath}
+	\vec{x}_P = \left[
+	\begin{array}
+		[h]{c} x_P \\
+		y_P \\
+		z_P
+	\end{array}
+	\right]
+\end{displaymath}
+où $x_P$, $y_P$ et $z_P$ représentent des nombres réels.
+\begin{figure}
+	[htbp]
+	\centering \scalebox{0.8}{
+	\input{./02-BOLDRIEHOEK/FIGS/cartrefsyst.pdf_t}}
+	\caption{Représentation cartésienne 3-dimensionnelle de la position d'un point}
+	\label{fig:cartrefsyst}
+\end{figure}
+
+Dans ce cours, nous portons notre attention sur les systèmes géocentriques\footnote{L'adjectif \emph{géocentrique} indique que l'origine du système de référence correspond au centre de masse de la terre.} de référence et nous tentons de déterminer la position d'une localisation géographique ou d'un corps céleste\footnote{Le terme \emph{corps céleste} regroupe les étoiles, les planètes et les satellites artificiels de la terre.}. En appliquant cela à la station de référence de l'\textsc{Observatoire Royal de Belgique} à \textsc{Uccle}, sa position est donnée par~:
+\begin{displaymath}
+	\vec{x}_{\mbox{uccle}} = \left[
+	\begin{array}
+		[h]{r} \numprint[m]{4027893.86} \\
+		\numprint[m]{307045.71} \\
+		\numprint[m]{4919475.03}
+	\end{array}
+	\right]
+\end{displaymath}
+Cette représentation de la position géographique d'un endroit sur terre n'est pas pratique~: il est difficile de se représenter où se trouve ce point sur la surface terrestre. Une représentation visuelle de cette position est obtenue en traduisant l'aspect arrondi de la terre en une représentation sphérique et mène à la définition des \textbf{systèmes de références sphériques} (Chapitre~\vref{cha:sferindicator}). Les coordonnées sphériques $(\alpha,\delta,r)$ (figure~\vref{fig:cartrefsyst}) sont transformées de et vers les coordonnées cartésiennes par~:
+\begin{equation}
+	\label{eq:1} \left\{
+	\begin{array}
+		[h]{lll} x &=& r \cos\alpha \sin\delta \\
+		y &=& r \sin\alpha \sin\delta \\
+		z &=& r \cos\delta
+	\end{array}
+	\right. \qquad\qquad \left\{
+	\begin{array}
+		[h]{lll} r &=& \sqrt{x^2 + y^2 + z^2} \\
+		\alpha &=& \arctan\frac{y}{x} \\
+		\delta &=& \arctan\frac{\sqrt{x^2 + y^2}}{z}
+	\end{array}
+	\right.
+\end{equation}
+L'angle $\delta$ est souvent remplacé par son complément $\beta = \degprint{90} - \delta$, pour lequel les formules de transformation sont données par~:
+\begin{equation}
+	\label{eq:2} \left\{
+	\begin{array}
+		[h]{lll} x &=& r \cos\alpha \cos\beta \\
+		y &=& r \sin\alpha \cos\beta \\
+		z &=& r \sin\beta
+	\end{array}
+	\right. \qquad\qquad \left\{
+	\begin{array}
+		[h]{lll} r &=& \sqrt{x^2 + y^2 + z^2} \\
+		\alpha &=& \arctan\frac{y}{x} \\
+		\beta &=& \arctan\frac{z}{\sqrt{x^2 + y^2}}
+	\end{array}
+	\right.
+\end{equation}
+
+Dans une référence sphérique, les coordonnées d'\textsc{Uccle} sont données par~:
+\begin{displaymath}
+	\left\{
+	\begin{array}
+		[h]{lll} \alpha_{\mbox{uccle}} &=& \dmsprint{004}{21}{33.1827} \\
+		\beta_{\mbox{uccle}} &=& \dmsprint{050}{36}{33.1124} \\
+		r_{\mbox{uccle}} &=& \numprint[m]{6365488.244}
+	\end{array}
+	\right.
+\end{displaymath}
+Les coordonnées $\alpha_{\mbox{uccle}}$ et $\delta_{\mbox{uccle}}$ peuvent maintenant être interprétées et permettent une représentation visuelle de la position du point \textsc{Uccle}. La distance géocentrique $r_{\mbox{uccle}}$ détermine la distance qui sépare le point \textsc{Uccle} du centre de la sphère. Cette représentation n'est pas encore intuitive et est remplacée par la composante de hauteur $H$, que l'on représente par rapport à un plan de référence conventionnel. Ce plan de référence conventionnel est le plus souvent choisi égal au niveau moyen des mers prolongé sous les continents et mène à~:
+\begin{displaymath}
+	\left\{
+	\begin{array}
+		[h]{lll} \alpha_{\mbox{uccle}} &=& \dmsprint{004}{21}{33.1827} \\
+		\beta_{\mbox{uccle}} &=& \dmsprint{050}{36}{33.1124} \\
+		H_{\mbox{uccle}} &=& \numprint[m]{103.6726}
+	\end{array}
+	\right.
+\end{displaymath}
+
+Diverses unités d'angles peuvent être utilisées pour représenter les coordonnées sphériques de la station. Dans les paragraphes suivants, nous irons plus en profondeur dans la définition de ces unités et dans le rapport entre les indicateurs sphériques de direction. Ce rapport détermine la base du positionnement en 2 dimensions ou de la navigation. }
+
+%% EOF SSMW
+\aspol{
+
+%% ENKEL CURSUS POL
+\section{Les unités d'angles et d'arcs}
+\label{sec:eenheden-hoek-boog} }
+
+\asssmw{
+
+%% ENKEL CURSUS ASSSMW
+\section{Les unités d'angles et d'arcs}
+\label{sec:EenhedenHoek} }
+
+L'arc de cercle sous-tendu par son angle au centre et cet angle sont tous les deux exprimés par le même nombre. Les unités sont:
+\begin{compactdesc}
+	\item[le radian] ([rad] ou [-]) est l'angle au centre qui sous-tend un arc de cercle dont la longueur est égale au rayon de ce même cercle (voir figure~\ref{fig:hoekboog}). La circonférence du cercle compte $2 \pi$ radians. Le radian est l'unité qui sera choisie de préférence pour les calculs. Dans une expression dans laquelle se trouvent des fonctions trigonométriques, les calculs seront obligatoirement exécutés en radians.
+	\begin{exfr}
+		\radprint{2.40425276}
+	\end{exfr}
+	\begin{figure}
+		[ht]
+		\begin{center}
+			\scalebox{0.8}{
+			\input{./02-BOLDRIEHOEK/FIGS/hoekboog.pdf_t}}
+			\caption{Définition du radian}
+			\label{fig:hoekboog}
+		\end{center}
+	\end{figure}
+	\item[le degré sexagésimal ou décimal] ([$^\circ$]) est la 360$^{\mbox{ième}}$ partie de la circonférence. Ses subdivisions peuvent être sexagésimales ($\degprint{1} = \mindegprint{60} \qquad \mindegprint{1} = \secdegprint{60}$) ou décimales ($\degprint{1.56782}$).
+	\begin{exfr}
+		$\dmsprint{137}{45}{12.73} = \degprint{137.7535361}$
+	\end{exfr}
+	\item[le gon] ([$^g$]) est la 400$^{\mbox{ième}}$ partie de la circonférence. Les subdivisions sont décimales ($\gonprint{1} = \mingonprint{100} \qquad \mingonprint{1} = \secgonprint{100}$)
+	\begin{exfr}
+		$\gmsprint{153}{05}{94.846} = \gonprint{153.0594846}$
+	\end{exfr}
+	\item[l'heure] ([$^h$]) est la 24$^{\mbox{ième}}$ partie de la circonférence. Les subdivisions sont sexagésimales ($\hrprint{1} = \minhrprint{60} \qquad \minhrprint{1} = \sechrprint{60}$) ou décimales ($\hrprint{1.7832}$)
+	\begin{exfr}
+		$\hmsprint{9}{11}{00.849} = \hrprint{9.18356907}$
+	\end{exfr}
+\end{compactdesc}
+
+\asssmw{
+
+%%% ENKEL CURSUS SSMW
+La figure~\vref{fig:verhouding} donne une représentation du rapport qui existe entre les différentes unités d'angles\footnote{Le gon n'est pas représenté par souci de clarté de la figure~\vref{fig:verhouding}. Un angle de $\numprint[^g]{1}$ est juste un peu plus petit qu'un angle de $\degprint{1}$.}.
+\begin{figure}
+	[ht!]
+	\centering \scalebox{0.8}{
+	\input{./02-BOLDRIEHOEK/FIGS/hoekvergelijking.pdf_t}}
+	\caption{Rapport entre les différents unités d'angle et d'arc}
+	\label{fig:verhouding}
+\end{figure}
+
+Lors de la représentation de la valeur d'un angle ou d'un segment d'arc, on doit s'assurer de toujours bien prévoir le bon regroupement des chiffres. Il est par exemple dangereux de noter la valeur suivante~:
+\begin{displaymath}
+	\gmsprint{134}{7}{34.62} \qquad \mbox{A ÉVITER}
+\end{displaymath}
+vu que par l'introduction de cette valeur dans une calculatrice, le danger existe qu'on utilise la valeur $\gonprint{134.73462}$ au lieu de $\gonprint{134.073462}$. C'est pourquoi la valeur précédente doit toujours être notée comme~:
+\begin{displaymath}
+	\gmsprint{134}{07}{34.62} \qquad \mbox{CORRECT}
+\end{displaymath}
+
+La conversion d'une unité d'angle vers une autre unité d'angle se base sur l'application de la règle de trois. Puisque le radian est l'unité mathématique pour les angles ou les arcs, il est conseillé de toujours travailler avec cette unité, bien que cela ne soit pas strictement nécessaire.
+
+Les formules suivantes donnent un aperçu de conversion possible.
+\begin{eqnarray*}
+	\dmsprint{137}{45}{12.73} &=& 137 + \frac{ \left( 45 + \frac{12,73}{60} \right)}{60} = \degprint{137.7535361} \\
+	&=& \numprint{137.7535361} \times \frac{\pi}{180} = \radprint{2.40425276} \\
+	&=& \numprint{2.40425276} \times \frac{200}{\pi} = \gonprint{153.0594846} = \gmsprint{153}{05}{94.846} \\
+	&=& \numprint{2.40425276} \times \frac{12}{\pi} = \hrprint{9.18356907} = \hmsprint{9}{11}{00.849}
+\end{eqnarray*}
+
+% \oeffr{
+%   \Opensolutionfile{./OEFENINGEN/oefhoekeenheden_fr}[./OEFENINGEN/oefhoekeenheden_fr]
+%   \begin{ex}{Conversion d'unit\'e d'angle} ~\\
+%     Convertissez l'angle \gmsprint{253}{25}{95} vers toutes les autres
+%     unités d'angle.
+%     \begin{solution2}
+%       ~\\ \rule{\linewidth}{.5pt}
+%     \begin{tabular}[h]{ll}
+%       $\Rightarrow$ degrés décimaux&
+%       $ \frac{\gonprint{253.2595} \times
+%         \degprint{360}}{\gonprint{400}} = \degprint{227.93355} $ \\[10mm]
+%       $\Rightarrow$ degrés sexagésimaux &
+%       $\degprint{227.93355} = \degprint{227} + \degprint{0.93355}$
+%       \\
+%       & $\degprint{227} +
+%       \left(
+%         \degprint{0.93355} \times 60
+%       \right)'$ \\
+%       & $\degprint{227} + \numprint[']{56.013}$ \\
+%       & $\degprint{227} + \numprint[']{56} + \numprint[']{0.013}$ \\
+%       & $\degprint{227} + \numprint[']{56} +
+%       \left(
+%         0.013 \times 60
+%       \right)''$ \\
+%       & $\degprint{227} + \numprint[']{56} + \numprint['']{0.78}$ \\
+%       & $\dmsprint{227}{56}{00.78}$ \\[10mm]
+%       $\Rightarrow$ radians &
+%       $\frac{\gonprint{253.2595} \times
+%         \pi}{\gonprint{200}} = \radprint{3.978190923}$ \\[10mm]
+%       $\Rightarrow$ heures décimales &
+%       $\frac{\gonprint{253.2595} \times
+%         \hrprint{12}}{\gonprint{200}} = \hrprint{15.19557}$ \\[10mm]
+%       $\Rightarrow$ heures sexagésimales &
+%       $\hrprint{15.19557} = \hrprint{15} + \hrprint{0.19557}$ \\
+%       & $\hrprint{15} +
+%       \left(
+%         0.19557 \times 60
+%       \right)\minutes$ \\
+%       & $\hrprint{15} + \numprint[\minutes]{11.7342}$ \\
+%       & $\hrprint{15} + \numprint[\minutes]{11} +
+%       \numprint[\minutes]{0.7342}$ \\
+%       & $\hrprint{15} + \numprint[\minutes]{11} +
+%       \left(
+%         0.7342\times 60
+%       \right)\seconds$ \\
+%       & $\hmsprint{15}{11}{44.052}$
+%     \end{tabular}
+%     \clearpage
+%   \end{solution2}
+% \end{ex}
+% \Closesolutionfile{./OEFENINGEN/oefhoekeenheden_fr} } \normalfont
+}
+
+% \aspol{
+
+% %% ENKEL CURSUS POL
+% \subsection{Unités de distance}
+% \label{sec:EenhedenAfstand}
+
+% Nous distinguons~:
+% \begin{compactdesc}
+% 	\item[le mètre] ([m]) est l'unité de distance pour \emph{utilisation journalière}, à mi-chemin entre le diamètre du proton ($10^{-15}\mbox{m}$) et de la limite de notre système solaire ($10^{+16}\mbox{m}$). {
+% 	\deffr{~
+% 	\begin{compactdesc}
+% 		\item [Le mètre~] le mètre est la distance rectiligne parcourue par la lumière dans le vide durant une période de $\frac{1}{\numprint{299792458}} seconde$
+% 	\end{compactdesc}
+% 	}}
+% 	\item[l'unité astronomique] ([AU] ou \emph{Astronomical Unit}) est utilisée pour la description de distances dans notre système solaire. La mécanique céleste et l'observation du mouvement des planètes permettent de déterminer les distances avec une grande précision en déterminant le \emph{rapport entre des distances} dans notre système solaire. Dans notre système solaire, il est logique d'utiliser le rayon moyen de l'orbite de la terre autour du soleil comme dénominateur pour le rapport. La définition pour l'unité astronomique fût formulé par Bessel~:
+
+% 	{
+% 	\deffr{~
+% 	\begin{compactdesc}
+% 		\item [L'Unité Astronomique~] l'unité astronomique est le demi grand axe de l'orbite d'une planète fictive de masse négligeable, qui, en absence de toute perturbation, possède un temps de révolution héliocentrique de \numprint[jours]{365,2568983263} de \numprint[s]{86400} du Système International
+% 	\end{compactdesc}
+% 	}}
+
+% 	Selon le \emph{International Astronomical Union} (IAU)~:
+% 	\begin{center}
+% 		\numprint[AU]{1} = \numprint[\kilo\meter{}]{149597870.691}
+% 	\end{center}
+% 	\item[le parsec] ([pc]) est l'unité qui est utilisée au niveau stellaire. L'unité astronomique, qui est très adaptée à la désignation de distances à l'intérieur de notre système solaire, ne satisfait plus pour décrire les distances jusqu'aux étoiles. Le parsec est défini par (voir figure\vref{fig:parsec})~: {
+% 	\deffr{~
+% 	\begin{compactdesc}
+% 		\item [Le Parsec~:] le parsec est la distance à partir de laquelle l'unité astronomique, placée de façon normale, est vue sous un angle de 1 arcseconde (\secdegprint{1})
+% 		\begin{figure}
+% 			[!ht]
+% 			\begin{center}
+% 				\scalebox{0.8}{
+% 				\input{./REFSYSTEMS/FIGS/parsec.pdf_t}}
+% 				\caption{Définition du parsec}
+% 				\label{fig:parsec}
+% 			\end{center}
+% 		\end{figure}
+% 	\end{compactdesc}
+% 	}}
+
+% 	De la définiton découle~:
+% 	\begin{displaymath}
+% 		\numprint[pc]{1} = \numprint[AU]{206264.8}
+% 	\end{displaymath}
+% 	\item[l'année lumière] ([ly] ou \emph{lightyear}) est une unité populaire pour l'astronome amateur. Elle est définie par~:
+
+% 	{
+% 	\deffr{~
+% 	\begin{compactdesc}
+% 		\item [L'Année Lumière~:] l'année lumière est la distance parcourue par la lumière durant une année suivant une ligne droite dans le vide et à une vitesse constante de \numprint[\meter\per\second{}]{299792458}
+% 	\end{compactdesc}
+% 	}}
+
+% 	Cette unité manifeste un double usage avec l'unité scientifique pc vu que l'ordre de grandeur des deux unités est égal~:
+% 	\begin{displaymath}
+% 		\numprint[pc]{1} = \numprint[ly]{3.2615}
+% 	\end{displaymath}
+% 	\item[la parallaxe] ([rad], symbôle $p$)~: les distances sont souvent indiquées par leur équivalent \emph{``la parallaxe $p$''} dans l'astronomie. En général, la parallaxe est l'angle sous lequel une certaine distance de référence est vu à partir de la terre quand cette distance de référence est placée à la distance du corps céleste en question.
+
+% 	La définition de la parallaxe est fonction du corps céleste considéré. Pour des planètes et des corps appartenant à notre système solaire, la \emph{``parallaxe équatoriale''} est déterminée, où le rayon équatorial de la terre joue le rôle de distance de référence, tandis que la \emph{``parallaxe stellaire'' \mbox{ou} ``annuelle''} indique la distance jusqu'à des corps à en dehors de notre système solaire, la distance de référence est l'unité astronomique. On reviendra plus tard sur les définitions spécifiques de la parallaxe.
+% \end{compactdesc}
+
+% Le tableau~\vref{tab:conversie} donne la conversion entre les différentes unités de distance.
+% \begin{table}
+% 	[!ht]
+% 	\begin{center}
+% 		\leavevmode
+
+% 		% \begin{tabularx}{12cm}{|>{\columncolor[gray]{.8}}c|cccc|}
+% 		%   \hline
+% 		\begin{tabular}
+% 			[ht]{|>{\columncolor[gray]{.8}}c|cccc|} \hline \rowcolor[gray]{.8}~ & \textbf{AU} & \textbf{ly} & \textbf{pc} & \textbf{m} \\
+% 			\hline \textbf{AU} & --- & \numprint{1.58128e-5} & \numprint{4.84813e-6} & \numprint{1.496e11} \\
+% 			\textbf{ly} & \numprint{6.324e4} & --- & \numprint{0.307} & \numprint{9.46e15} \\
+% 			\textbf{pc} & \numprint{206265} & \numprint{3.26} & --- & \numprint{3.086e16} \\
+% 			\hline
+% 		\end{tabular}
+% 		\caption{Conversion de distances}
+% 		\label{tab:conversie}
+% 	\end{center}
+% \end{table}
+
+% \subsection{Unités de masse}
+% \label{sec:eenhmassa}
+% \begin{table}
+% 	[!ht]
+% 	\centering
+% 	\begin{tabular}
+% 		[!ht]{|>{\columncolor[gray]{.8}}rrl|} \hline Masse du soleil & $M_{\odot}$ & $\approx \numprint[\kilo\gram]{1.989e30}$ \\
+% 		Masse de la terre & $M_{\oplus}$ & $\approx \numprint[\kilo\gram]{5.977e24}$ \\
+% 		Masse de notre système solaire & $M$ & $\approx \numprint{7e11} M_{\odot}$ \\
+% 		\hline
+% 	\end{tabular}
+% 	\caption{Les unités de masse}
+% 	\label{tab:massaeenheid}
+% \end{table}
+
+% \subsection{Unité de temps}
+% \label{sec:eenhtijd}
+
+% L'unité de temps est la seconde, comme déterminée dans le système international SI. Le temps sera étudié ultérieurement dans la partie Géodésie (Section~\ref{sec:Tijd}).
+
+% }
+
+%% EOF POL stuk
+%%% Local Variables:
+%%% mode: latex
+%%% TeX-master: "../as001master.fr"
+%%% eval: (ispell-change-dictionary "francais")
+%%% eval: (flyspell-mode 1)
+%%% End:

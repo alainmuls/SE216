@@ -1,0 +1,166 @@
+
+\section{\taal{Trigonométrie sphérique}{Boldriehoeksmeetkunde}}
+\begin{frame}
+	\frametitle{\taal{Trigonométrie sphérique}{Boldriehoeksmeetkunde}}
+	\begin{block}
+		{ \taal{Définition~: un triangle sphérique}{Definitie~: een boldriehoek}}
+
+		\taal{est la figure qui est formée par trois \cgr{segments d'arc} $a$, $b$ et $c$ appartenant à des \cgr{grands cercles} de la sphère}{is de figuur die ingesloten wordt door drie \cgr{boogsegmenten} $a$, $b$ en $c$ behorende tot \cgr{grootcirkels} van de bol}
+
+		\visible<2->{
+		\centering{} \scalebox{1.1}{
+		\input{./02-BOLDRIEHOEK/FIGS/boldriehoek.pdf_t}} }
+	\end{block}
+\end{frame}
+\begin{frame}
+	\frametitle{\taal{Trigonométrie sphérique}{Boldriehoeksmeetkunde}}
+	\begin{itemize}
+		\item \taal{Dans un triangle sphérique \pointer{} \cgr{6 éléments}}{In een boldriehoek \pointer{} \cgr{6 elementen}}
+		\begin{itemize}
+			\item \taal{les \cgr{côtés $a,b,c$} du triangle sphérique correspondent aux angles au centre}{de \cgr{zijden $a,b,c$} van de boldriehoek stemmen overeen met de hoeken in het centrum} $\widehat{BOC}$, $\widehat{AOC}$ \taal{et}{en} $\widehat{AOB}$
+			\item \taal{les \cgr{angles $A,B,C$} du triangle sphérique sont les angles formés par les segments d'arcs de grands cercles qui définissent le triangle sphérique}{de \cgr{hoeken $A,B,C$} van de boldriehoek zijn de hoeken ingesloten door de boogsegmenten van de grootcirkels die de boldriehoek bepalen}
+		\end{itemize}
+		\item<2-> \taal{\cgr{propriétés géométriques} d'un triangle sphérique}{\cgr{geometrische eigenschappen} van een boldriehoek }
+
+		\visible<3->{
+		\begin{displaymath}
+			\begin{array}
+				[h]{rcccl} 0 & \leq & a,b,c & \leq & \pi \\
+				0 & \leq & A,B,C & \leq & \pi \\
+				\pi & \leq & A+B+C & \leq & 3\pi \\
+				0 & \leq & a+b+c & \leq & 2\pi \\
+			\end{array}
+		\end{displaymath}
+		}
+	\end{itemize}
+\end{frame}
+\begin{frame}
+	\frametitle{\taal{Trigonométrie sphérique}{Boldriehoeksmeetkunde}}
+	\begin{block}
+		{ \taal{Définition~: le triangle polaire}{Definitie~: de pooldriehoek}}
+
+		\taal{A chaque triangle sphérique est attribué un \cgr{triangle polaire}. Il s'agit du triangle sphérique $A'B'C'$ dont les différents éléments sont donnés par}{Aan iedere boldriehoek wordt een \cgr{pooldriehoek} toegevoegd. Het is de boldriehoek $A'B'C'$ waarvan de elementen gegeven worden door}
+
+		\visible<2->{ \setlength{\MiniPageLeft}{0.5
+		\textwidth} \setlength{\MiniPageRight}{
+		\textwidth} \addtolength{\MiniPageRight}{-\MiniPageLeft}
+		\begin{minipage}
+			{\MiniPageLeft}
+			\centering{} \scalebox{0.5}{
+			\input{BOLDRIEHOEK/FIGS/pooldriehoek.pdf_t}}
+		\end{minipage}
+
+		%
+		\begin{minipage}
+			{\MiniPageRight}
+			\begin{itemize}
+				\item \taal{les côtés}{de zijden} \cgr{$a',b',c'$} {\small{
+				\begin{displaymath}
+					\begin{array}
+						[h]{rcl} a' &=& \pi-A \\
+						b' &=& \pi-B \\
+						c' &=& \pi-C \\
+					\end{array}
+				\end{displaymath}
+				}}
+				\item \taal{les angles}{de hoeken} \cgr{$A',B',C'$} {\small{
+				\begin{displaymath}
+					\begin{array}
+						[h]{rcl} A' &=& \pi-a \\
+						B' &=& \pi-b \\
+						C' &=& \pi-c \\
+					\end{array}
+				\end{displaymath}
+				}}
+			\end{itemize}
+		\end{minipage}
+
+		%
+		}
+
+		\visible<3->{ {\scriptsize{\taal{Le triangle sphérique $A,B,C$ est le triangle polaire du triangle sphérique $A',B',C'$}{De boldriehoek $A,B,C$ is de pooldriehoek van de boldriehoek $A',B',C'$}}}}
+	\end{block}
+\end{frame}
+\begin{frame}
+	\frametitle{\taal{Trigonométrie sphérique}{Boldriehoeksmeetkunde}}
+	\begin{itemize}
+		\item \taal{La somme des 3 côtés}{De som van de 3 hoeken}
+		\begin{itemize}
+			\item \taal{ triangle plan}{vlakke driehoek} \pointer{} $A + B + C = \pi$
+			\item<2-> \taal{cette particularité n'est pas conservée pour un triangle sphérique}{deze eigenschap niet bewaard blijft voor een boldriehoek}
+			\begin{block}
+				{ \taal{Définition~: l'excès sphérique}{Definitie~: het sferisch exces}}
+
+				\taal{L'\emph{excès sphérique} $\epsilon$ traduit la différence entre la somme des 3 angles $A+B+C$ et la valeur de $\pi$~:}{Het \emph{sferisch exces} $\epsilon$ geeft het verschil weer tussen de som van de 3 hoeken $A+B+C$ en de waarde $\pi$}
+				\begin{displaymath}
+					\epsilon = A+B+C - \pi
+				\end{displaymath}
+			\end{block}
+		\end{itemize}
+	\end{itemize}
+\end{frame}
+\begin{frame}
+	\frametitle{\taal{Trigonométrie sphérique}{Boldriehoeksmeetkunde}}
+	\begin{itemize}
+		\item \taal{Résoudre un triangle sphérique}{De oplossing van een boldriehoek}
+		\begin{itemize}
+			\item \taal{est entièrement déterminé si on en connaît \cgr{3 éléments}}{volledig bepaald wanneer men \cgr{3 elementen} kent}
+			\item<2-> \taal{6 éléments combinés 4 par 4}{6 elementen gecombineerd 4 bij 4}
+			\begin{itemize}
+				\item \taal{3 équations entre 3 côtés et 1 angle}{3 vergelijkingen tussen 3 zijden en 1 hoek}
+				\item \taal{3 équations entre 3 angles et 1 côté}{3 vergelijkingen tussen 3 hoeken en 1 zijde}
+				\item \taal{3 équations entre 2 côtés et 2 angles opposés}{3 vergelijkingen tussen 2 zijden en 2 overliggende hoeken}
+				\item \taal{6 équations entre 4 éléments successifs}{6 vergelijkingen tussen 4 opeenvolgende elemeneten}
+			\end{itemize}
+			\item<3-> \taal{6 éléments combinés 5 par 5}{6 elementen gecombineerd 5 bij 5}
+			\begin{itemize}
+				\item \taal{6 équations entre 3 angles et 2 côtés}{6 vergelijkingen tussen 3 hoeken en 2 zijden}
+				\item \taal{6 équations entre 2 angles et 3 côtés}{6 vergelijkingen tussen 2 hoeken en 3 zijden}
+			\end{itemize}
+		\end{itemize}
+		\item<4-> \taal{2 formules de base}{2 basisformules}
+		\begin{itemize}
+			\item \taal{règle du \cgr{cos}}{\cgr{cos}-regel}
+			\item \taal{analogie des \cgr{sin}}{analogie van de \cgr{sin}}
+		\end{itemize}
+	\end{itemize}
+\end{frame}
+\begin{frame}
+	\frametitle{\taal{Trigonométrie sphérique}{Boldriehoeksmeetkunde}}
+	\begin{itemize}
+		\item \taal{règle du \cgr{cos}}{\cgr{cos}-regel}
+
+		\visible<2->{
+		\centering{} \scalebox{0.6}{
+		\input{BOLDRIEHOEK/FIGS/cosregel.pdf_t}}
+
+		\cgr{
+		\begin{displaymath}
+			\cos a = \cos b \cos c + \sin b \sin c \cos A
+		\end{displaymath}
+		} }
+	\end{itemize}
+\end{frame}
+\begin{frame}
+	\frametitle{\taal{Trigonométrie sphérique}{Boldriehoeksmeetkunde}}
+	\begin{itemize}
+		\item \taal{analogie des \cgr{sin}}{analogie van de \cgr{sin}}
+
+		\visible<2->{
+		\centering{} \scalebox{0.6}{
+		\input{BOLDRIEHOEK/FIGS/sinregel.pdf_t}}
+
+		\cgr{
+		\begin{displaymath}
+			\frac{\sin a}{\sin A} = \frac{\sin b}{\sin B} = \frac{\sin c}{\sin C}
+		\end{displaymath}
+		} }
+	\end{itemize}
+\end{frame}
+
+\input{./02-BOLDRIEHOEK/slidesformularium}
+
+%%% Local Variables:
+%%% mode: latex
+%%% TeX-master: "../as002slidesmaster"
+%%% End:

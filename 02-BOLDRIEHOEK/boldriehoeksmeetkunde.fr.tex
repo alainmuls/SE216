@@ -1,0 +1,498 @@
+
+
+% -*- root: ../SE115master.fr.tex -*-
+\section{La trigonométrie sphérique}
+\label{sec:boldriehoek}
+
+L'indication d'une position dans un espace 3-dimensionnel, la détermination d'une distance sur Terre ou dans le système solaire, fait appel à la définition et la détermination d'un triangle sphérique sur la sphère céleste (paragraphe~\ref{sec:hemelsfeer-richtingindicator}).
+
+\subsection{Le triangle sphérique}
+\label{sec:sfer-boldr}
+\begin{deffr}
+	un triangle sphérique est la figure qui est formée par trois segments d'arc $a$, $b$ et $c$ appartenant à des grands cercles de la sphère (figure~\ref{fig:boldriehoek})
+\end{deffr}
+
+Un \emph{grand cercle sur une sphère} est chaque cercle défini sur la sphère par l'intersection d'un plan qui contient le centre de la sphère et cette sphère. Le rayon d'un grand cercle est égal au rayon de la sphère sur laquelle le grand cercle a été défini.
+\begin{figure}
+	[ht]
+	\begin{center}
+		\scalebox{1.4}{
+		\input{./02-BOLDRIEHOEK/FIGS/boldriehoek.pdf_t}}
+		\caption{Le triangle sphérique}
+		\label{fig:boldriehoek}
+	\end{center}
+\end{figure}
+
+Dans un triangle sphérique, on distingue 6 éléments~:
+\begin{compactenum}
+	\item \textbf{les côtés $a,b,c$ du triangle sphérique} correspondent aux angles au centre $\hat{BOC}$, $\hat{AOC}$ et $\hat{AOB}$~;
+	\item \textbf{les angles $A,B,C$ du triangle sphérique} sont les angles formés par les segments d'arcs de grands cercles qui définissent le triangle sphérique. Les angles correspondent aux angles formés par les tangentes aux segments d'arc aux points d'intersection des grands cercles. Ils correspondent donc aux angles entre les différents plans de la figure $OABC$.
+\end{compactenum}
+
+Les propriétés géométriques d'un triangle sphérique sont~:
+\begin{eqnarray*}
+	\mbox{propriétés de base} &~& \left\{
+	\begin{array}
+		[h]{rcccl} 0 & \leq & a,b,c & \leq & \pi \\
+		0 & \leq & A,B,C & \leq & \pi \\
+	\end{array}
+	\right. \\
+	\mbox{propriétés dérivées} &~& \left\{
+	\begin{array}
+		[h]{rcccl} \pi & \leq & A+B+C & \leq & 3\pi \\
+		0 & \leq & a+b+c & \leq & 2\pi \\
+	\end{array}
+	\right.
+\end{eqnarray*}
+
+\subsection{Le triangle polaire d'un triangle sphérique}
+\label{sec:triangle-polaire}
+
+A chaque triangle sphérique est attribué un triangle polaire. Il s'agit du triangle sphérique $A'B'C'$ dont les différents éléments sont donnés par (figure~\ref{fig:pooldriehoek})~:
+\begin{compactenum}
+	\item \textbf{Les côtés du triangle polaire~: $a',b',c'$} sont les angles supplémentaires des angles $A,B,C$ du triangle sphérique d'origine~;
+	\begin{center}
+		\begin{displaymath}
+			\begin{array}
+				[h]{rcl} a' &=& \pi-A \\
+				b' &=& \pi-B \\
+				c' &=& \pi-C \\
+			\end{array}
+		\end{displaymath}
+	\end{center}
+	\item \textbf{les angles du triangle polaire~: $A';B',C'$} sont les angles supplémentaires des côtés $a, b, c$ du triangle sphérique d'origine~:
+	\begin{center}
+		\begin{displaymath}
+			\begin{array}
+				[h]{rcl} A' &=& \pi-a \\
+				B' &=& \pi-b \\
+				C' &=& \pi-c \\
+			\end{array}
+		\end{displaymath}
+	\end{center}
+\end{compactenum}
+Le triangle polaire est obtenu en traçant par le centre de la sphère les lignes polaires $OA'$, $OB'$ et $OC'$ perpendiculairement aux plans respectifs $BOC$, $COA$ et $AOB$. Les coins $A', B', C'$ du triangle polaire sont les points d'intersection de ces lignes polaires avec la sphère. Le point d'intersection à conserver se trouve du même côté du grand cercle que le coin correspondant du triangle sphérique de départ.
+\begin{figure}
+	[htbp]
+	\begin{center}
+		\scalebox{0.8}{
+		\input{./02-BOLDRIEHOEK/FIGS/pooldriehoek.pdf_t}}
+		\caption{Le triangle polaire d'un triangle sphérique}
+		\label{fig:pooldriehoek}
+	\end{center}
+\end{figure}
+\begin{remfr}
+	Le triangle sphérique $A,B,C$ est le triangle polaire du triangle sphérique $A',B',C'$
+\end{remfr}
+
+\subsection{L'excès sphérique d'un triangle sphérique}
+\label{sec:sferisch-exces}
+
+Dans un triangle plan, la somme des angles $A,B,C$ est égale à $\pi$. Les propriétés géométriques d'un triangle sphérique prouvent que cette particularité n'est pas conservée pour un triangle sphérique. L'\emph{excès sphérique} $\epsilon$ traduit la différence entre la somme des 3 angles $A+B+C$ et la valeur de $\pi$~:
+\begin{displaymath}
+	\epsilon = A+B+C - \pi
+\end{displaymath}
+
+L'excès sphérique donne le rapport entre la surface enfermée sur la sphère par le triangle sphérique et la surface de la sphère. \\
+Soit $S$ la surface de la sphère et~: \\
+\begin{tabular}
+	[ht]{llll} $S_1$ & la surface du triangle sphérique & $ABC$ & défini sur la sphère \\
+	$S_2$ & & $AB'C$ & \\
+	$S_3$ & & $A'BC$ & \\
+	$S_4$ & & $A'B'C$ & \\
+\end{tabular}
+
+Les triangles sphériques $ABC$, $AB'C$, $A'BC$ et $A'B'C$ sont déterminés par les mêmes grands cercles et couvrent la moitié de la sphère (figure~\ref{fig:sferischexces}).
+\begin{figure}
+	[ht]
+	\begin{center}
+		\scalebox{0.8}{
+		\input{./02-BOLDRIEHOEK/FIGS/sferischexces.pdf_t}}
+		\caption{L'excès sphérique d'un triangle sphérique}
+		\label{fig:sferischexces}
+	\end{center}
+\end{figure}
+
+Donc~: $\frac{S}{2} = \sum_{k=1}^{4} S_k $. Les angles du triangle sphérique satisfont aux conditions suivantes~:
+\begin{displaymath}
+	\frac{A}{\pi} = \frac{S_1+S_2}{\frac{S}{2}} \qquad\qquad \frac{B}{\pi} = \frac{S_1+S_3}{\frac{S}{2}} \qquad\qquad
+\end{displaymath}
+
+Il s'en suit que~:
+\begin{eqnarray*}
+	\frac{A+B+C}{2\pi} = \frac{\pi+\epsilon}{2\pi} &=& \frac{3S_1+S_2+S_3+S_4}{S} \\
+	\frac{1}{2}+\frac{\epsilon}{2\pi} &=& \frac{S_1+S_2+S_3+S_4}{S} + \frac{2S_1}{S} = \frac{1}{2} + \frac{2S_1}{S} \\
+	\frac{\epsilon}{4\pi} &=& \frac{S_1}{S}
+\end{eqnarray*}
+
+La surface de la sphère est déterminée par $S=4\pi R^2$, où $R$ est le rayon de la sphère. Finalement, on obtient~:
+\begin{displaymath}
+	\epsilon = \frac{S_1}{R^2}
+\end{displaymath}
+
+% WEGGECOMMENTARIEERD, I.O.M. NL VERSIE VAN ALAIN :
+% Dans la littérature, on trouve un certain nombre de formules pratiques pour calculer l'excès sphérique. Posons que $a+b+c=2p$.\\
+% \begin{tabular}
+% 	[h]{rl} Formule de \textsc{Lhuilier} & $\tan\frac{\epsilon}{4} = \sqrt{\tan\frac{p}{2} \tan\frac{p-a}{2} \tan\frac{p-b}{2} \tan\frac{p-c}{2}}$ \\
+% 	~ & ~ \\
+% 	Formule de \textsc{Cagnoli} & $\tan\frac{\epsilon}{2} = \frac{\sqrt{\sin p \sin(p-a) \sin(p-b) \sin(p-c)}} {2 \cos\frac{a}{2} \cos\frac{b}{2} \cos\frac{c}{2}}$ \\
+% 	~ & ~ \\
+% 	Formule de \textsc{De Gua} & $\cot\frac{\epsilon}{2} = \frac{1+\cos a+\cos b+\cos c} {2\sqrt{\sin p \sin (p-a) \sin (p-b) \sin (p-c)}}$\\
+% \end{tabular}
+% \begin{remfr}
+% 	On prend la racine carrée positive.
+% \end{remfr}
+
+\subsection{Résoudre un triangle sphérique}
+\label{sec:oplossing-boldriehoek}
+
+Un triangle sphérique est entièrement déterminé si on en connaÃ®t 3 éléments. Les combinaisons suivantes d'éléments sont possibles~:
+\begin{compactdesc}
+	\item[6 éléments combinés 4 par 4] ~\\[-\baselineskip]
+	\begin{compactitem}
+		\item 3 équations entre 3 côtés et 1 angle~;
+		\item 3 équations entre 3 angles et 1 côté~;
+		\item 3 équations entre 2 côtés et 2 angles opposés~;
+		\item 6 équations entre 4 éléments successifs~;
+	\end{compactitem}
+	\item[6 éléments combinés 5 par 5] ~\\[-\baselineskip]
+	\begin{compactitem}
+		\item 6 équations entre 3 angles et 2 côtés~;
+		\item 6 équations entre 2 angles et 3 côtés.
+	\end{compactitem}
+\end{compactdesc}
+Il y a au total 27 équations qui nous permettent de résoudre un triangle sphérique. Ces équations sont dérivées uniquement de deux formules de base~: la \emph{formule fondamentale} et l'\emph{analogie des sinus}. La démonstration exposée ci-après est donnée à titre d'information.
+
+[\textbf{Démonstration de la formule fondamentale de la trigonométrie sphérique}] ~\\
+La formule fondamentale, ou la \emph{règle des cosinus}, est obtenue en couplant un système d'axes rectangulaires cartésiens au triangle sphérique (figure~\ref{fig:cosregel}).
+\begin{figure}
+	[!ht]
+	\begin{center}
+		\scalebox{0.8}{
+		\input{./02-BOLDRIEHOEK/FIGS/cosregel.pdf_t}}
+		\caption{La formule fondamentale d'un triangle sphérique}
+		\label{fig:cosregel}
+	\end{center}
+\end{figure}
+
+Le triangle sphérique $ABC$ est orienté de la façon suivante par rapport au système d'axes $Oxyz$~:
+\begin{compactitem}
+	\item l'axe $Oz$ correspond à la direction $OA$~;
+	\item le côté $c$ se trouve dans le plan $Oxz$.
+\end{compactitem}
+Les coordonnées des coins $B$ et $C$ sont exprimées par~:
+\begin{displaymath}
+	\begin{array}
+		[h]{lllllll} x_C &=& R \cos A \sin b &\qquad& x_B &=& R \sin c \\
+		y_C &=& R \sin A \sin b &\qquad& y_B &=& 0 \\
+		z_C &=& R \cos b &\qquad& z_B &=& R \cos c \\
+	\end{array}
+\end{displaymath}
+avec $R$ le rayon de la sphère.\\
+Le produit scalaire $\vec{OB}.\vec{OC}$ est déterminé par~:
+\begin{eqnarray*}
+	\vec{OB}.\vec{OC} &=& R^2 (\cos A \sin b \sin c + \cos b \cos c ) \\
+	\vec{OB}.\vec{OC} &=& R^2 \cos a
+\end{eqnarray*}
+En égalant les deux expressions du produit scalaire, on obtient la formule fondamentale~:
+\begin{equation*}
+	\cos a = \cos b \cos c + \sin b \sin c \cos A
+\end{equation*}
+
+La formule fondamentale appliquée à chaque côtés donne~:
+\begin{eqnarray}
+	\label{eq:cosregel} \cos a &=& \cos b \cos c + \sin b \sin c \cos A \\
+	\cos b &=& \cos c \cos a + \sin c \sin a \cos B \\
+	\cos c &=& \cos a \cos b + \sin a \sin b \cos C
+\end{eqnarray}
+
+\textbf{Démonstration de l'analogie des sinus de la trigonométrie sphérique} ~\\
+L'analogie des sinus est obtenue en effectuant une rotation de la figure~\ref{fig:cosregel} autour de l'axe $Oy$ avec une amplitude égale au côté $c$, par laquelle le coin $B$ reprend la position du point d'angle $A$ (figure~\ref{fig:sinregel}).
+\begin{figure}
+	[!ht]
+	\begin{center}
+		\scalebox{0.8}{
+		\input{./02-BOLDRIEHOEK/FIGS/sinregel.pdf_t}}
+		\caption{L'analogie des sinus}
+		\label{fig:sinregel}
+	\end{center}
+\end{figure}
+
+On a~: $y_C = R \sin B \sin a$ \\
+Etant donné que la rotation a été effectuée autour de l'axe $Oy$, les valeurs des coordonnées en $y$ des points d'angle ne sont pas modifiées et la valeur $y_C = R \sin A \sin b$ reste inchangée. On obtient~:
+\begin{eqnarray*}
+	R \sin a \sin B &=& R \sin A \sin b \\
+	\frac{\sin a}{\sin A} &=& \frac{\sin b}{\sin B}\\
+\end{eqnarray*}
+En permutant de façon cyclique les éléments du triangle sphérique, on obtient la formule de l'analogie des sinus~:
+\begin{equation*}
+	\frac{\sin a}{\sin A} = \frac{\sin b}{\sin B} = \frac{\sin c}{\sin C}
+\end{equation*}
+
+L'analogie des sinus est donnée par la formule de l'analogie des sinus~:
+\begin{equation}
+	\label{eq:sinregel} \frac{\sin a}{\sin A} = \frac{\sin b}{\sin B} = \frac{\sin c}{\sin C}
+\end{equation}
+
+De ces deux formules de base, on peux dériver toutes les autres formules d'un triangle sphérique (table~\ref{tab:sferform}). \\
+Dans le cas d'un triangle sphérique rectangle ($A = \degprint{90}$), on obtient le formulaire simplifié de la table~\ref{tab:sferformred}).
+
+% %\begin{oeffr}
+%   \Opensolutionfile{./OEFENINGEN/oefboldriehoek_fr}[./OEFENINGEN/oefboldriehoek_fr]
+%   \begin{ex}{Résolution d'un triangle sphérique} ~ \\
+%     Résolvez le triangle sphérique suivant~: \\
+%     Données~: $
+%     \begin{array}[t]{l}
+%       a = \dmsprint{6}{04}{24} \\
+%       b = \dmsprint{169}{40}{30} \\
+%       C = \dmsprint{79}{41}{48}
+%     \end{array} $ \\
+%     Demandé~: $A,B,c$
+%     \begin{solution3} ~\\ \rule{\linewidth}{.5pt}
+%       \begin{description}
+%       \item[Angle $A$ par la formule de 4 éléments consécutifs]~ \\[6mm]
+%         $\cot a  \sin b - \cot A  \sin C = \cos b  \cos C$ \\
+%         $\Rightarrow \quad 1,6753 - 0,9839  \cot A = -0,1760$ \\
+%         $\Rightarrow \quad A = \degprint{27.9895} =
+%         \dmsprint{27}{59}{22}$
+%       \item[Angle $B$ par la formule de 2 angles et 2 côtés] ~ \\[6mm]
+%         $\sin B = \sin b  \frac{\sin A}{\sin a}$ \\[0.1cm]
+%         $\Rightarrow \quad B = \dmsprint{52}{15}{04} \quad \vee \quad
+%         B = \dmsprint{127}{44}{56}$ \\
+%         2 solutions $\quad \rightarrow \quad$ laquelle choisir~? \\[0.3cm]
+%         \textbf{Application de la formule de 3 angles et 1 côté} \\
+%         $\cos B = - \cos C  \cos A + \sin C  \sin A  \cos b$ \\
+%         $\Rightarrow \quad \cos B = -0,1579 - 0,4543$ \\
+%         $\Rightarrow \quad B = \dmsprint{127}{44}{56}$
+%       \item[Côté $c$ par la formule de 3 côtés et 1 angle]~ \\
+%         $\cos c = \cos a  \cos b + \sin a  \sin b  \cos C$ \\
+%         $\Rightarrow \quad \cos c = -0,9782 + 0,0034$ \\
+%         $\Rightarrow \quad c = \dmsprint{167}{06}{49}$
+%       \end{description}
+%       \clearpage
+%     \end{solution3}
+%   \end{ex}
+%   \Closesolutionfile{./OEFENINGEN/oefboldriehoek_fr}
+% %\end{oeffr}
+\normalfont
+
+% %\begin{oeffr}
+%   \Opensolutionfile{./OEFENINGEN/oefboldriehoek2_fr}[./OEFENINGEN/oefboldriehoek2_fr]
+%   \begin{ex}{\protect{La règle des quadrants}} ~ \\
+%     Pour un triangle sphérique rectangle avec $A = \frac{\pi}{2}$,
+%     démontrez que~:
+%     \begin{compactenum}
+%     \item[1.a:] $b$ et $B$ sont dans le même quadrant
+%     \item[1.b:] $c$ et $C$ sont dans le même quadrant
+%     \end{compactenum}
+%     \begin{compactenum}
+%     \item[2.a:] $a<\frac{\Pi}{2} \quad \Rightarrow$ $b$ et $c$ sont
+%       dans
+%       le même quadrant \\[0.1cm]
+%     \item[2.b:] $a>\frac{\Pi}{2} \quad \Rightarrow$ $b$ en $c$ sont
+%       dans des quadrants différents
+%     \end{compactenum}
+%     \begin{solution4} ~\\ \rule{\linewidth}{.5pt}
+%       \begin{compactenum}
+%       \item[1.a:] $A = \frac{\pi}{2} \quad \Rightarrow \quad \sin C =
+%         \frac{\cos B}{\cos b}$ \hfill{} Eq 3a-1c\\[0.1cm]
+%         $0 < C < \pi \quad \Rightarrow \quad \sin C > 0$ \\[0.1cm]
+%         $\rightarrow \quad \cos B$ et $\cos b$ ont le même signe
+%         \\[0.1cm]
+%         $0 < b,B < \pi \quad \Rightarrow \quad B$ et $b$ dans le
+%         même quadrant
+%       \item[1.b:] idem avec $\sin B = \frac{\cos C}{\cos c}$
+%       \end{compactenum}
+%       \begin{compactenum}
+%       \item[2.a:] $A = \frac{\pi}{2} \quad \Rightarrow \quad \cos a =
+%         \cos b
+%         \cos c$ \hfill{} Eq 3c-1a\\[0.1cm]
+%         $a < \frac{\pi}{2} \quad \Rightarrow \quad \cos a >0$
+%         \\[0.1cm]
+%         $ \quad \Rightarrow \quad \cos b$ et $\cos c$ ont le même
+%         signe\\[0.1cm]
+%         $\quad \Rightarrow \quad b$ et $c$ dans le même quadrant
+%         \\[0.8cm]
+%       \item[2.b:] $A = \frac{\pi}{2} \quad \Rightarrow \quad \cos a =
+%         \cos b
+%         \cos c$ \hfill{} Eq 3c-1a \\[0.1cm]
+%         $a > \frac{\pi}{2} \quad \Rightarrow \quad \cos a <0$
+%         \\[0.1cm]
+%         $ \quad \Rightarrow \quad \cos b$ et $\cos c$ ont un signe
+%         différent\\[0.1cm]
+%         $\quad \Rightarrow \quad b$ et $c$ dans des quadrants
+%         différents
+%       \end{compactenum}
+%       Numérotation des quadrants~:
+%       \begin{center}
+%         \scalebox{0.8}{\input{./02-BOLDRIEHOEK/FIGS/BO_002_f1.pdf_t}}
+%       \end{center}
+%       \clearpage
+%     \end{solution4}
+%   \end{ex}
+%   \Closesolutionfile{./OEFENINGEN/oefboldriehoek2_fr}
+% %\end{oeffr}
+% \normalfont
+% %\begin{oeffr}
+%   \Opensolutionfile{./OEFENINGEN/oefboldriehoek3_fr}[./OEFENINGEN/oefboldriehoek3_fr]
+%   \begin{ex}{Interprétation des propriétés géométriques} ~
+%     \\
+%     Déterminez si les triangles sphériques suivants existent et
+%     expliquez pourquoi.
+%     \begin{compactenum}
+%     \item $c = \degprint{35}$ ; $a = \degprint{65}$ ; $b =
+%       \degprint{120}$
+%     \item $c = \degprint{150}$ ; $a = \degprint{100}$ ; $b =
+%       \degprint{120}$
+%     \item $A = \degprint{60}$ ; $B = \degprint{115}$ ; $C =
+%       \degprint{145}$
+%     \item $A = \degprint{60}$ ; $B = \degprint{20}$ ; $C =
+%       \degprint{90}$
+%     \end{compactenum}
+%     \begin{solution5} ~\\ \rule{\linewidth}{.5pt}
+%       Les triangles sphériques donnés n'existent pas car~: \\[6mm]
+%       \begin{compactenum}
+%       \item $c = \degprint{35}$ ; $a = \degprint{65}$ ; $b =
+%         \degprint{120}$
+%         \begin{displaymath}
+%           a+c \not\ge b
+%         \end{displaymath}\\[6mm]
+%       \item $c = \degprint{150}$ ; $a = \degprint{100}$ ; $b =
+%         \degprint{120}$
+%         \begin{displaymath}
+%           a+b+c \not\le 2\Pi
+%         \end{displaymath}\\[6mm]
+%       \item $A = \degprint{60}$ ; $B = \degprint{115}$ ; $C =
+%         \degprint{145}$
+%         \begin{eqnarray*}
+%           &~& a' = \degprint{120} ; b' = \degprint{65} ; c' =
+%           \degprint{35} \\
+%           &~& b'+c' \not\ge a'
+%         \end{eqnarray*}\\[6mm]
+%       \item $A = \degprint{60}$ ; $B = \degprint{20}$ ; $C =
+%         \degprint{90}$
+%         \begin{displaymath}
+%           \pi \not< A+B+C
+%         \end{displaymath}
+%       \end{compactenum}
+%       \clearpage
+%     \end{solution5}
+%   \end{ex}
+%   \Closesolutionfile{./OEFENINGEN/oefboldriehoek3_fr}
+% %\end{oeffr}
+% \normalfont
+\clearpage
+\begin{table}
+	[htbp]
+	\begin{center}
+		{\footnotesize{ \underline{\textbf{3 côtés et 1 angle}}
+		\begin{eqnarray*}
+			\cos a &=& \cos b \; \cos c + \sin b \; \sin c \; \cos A \\
+			\cos b &=& \cos c \; \cos a + \sin c \; \sin a \; \cos B \\
+			\cos c &=& \cos a \; \cos b + \sin a \; \sin b \; \cos C
+		\end{eqnarray*}
+
+		\underline{\textbf{3 angles et 1 côté}}
+		\begin{eqnarray*}
+			\cos A &=& - \cos B \; \cos C + \sin B \; \sin C \; \cos a \\
+			\cos B &=& - \cos C \; \cos A + \sin C \; \sin A \; \cos b \\
+			\cos C &=& - \cos A \; \cos B + \sin A \; \sin B \; \cos c
+		\end{eqnarray*}
+
+		\underline{\textbf{2 angles et 2 côtés}}
+		\begin{displaymath}
+			\frac{\sin a}{\sin A} = \frac{\sin b}{\sin B} = \frac{\sin c}{\sin C}
+		\end{displaymath}
+
+		\underline{\textbf{4 éléments consécutifs}}
+		\begin{eqnarray*}
+			\cot b \; \sin c - \cot B \; \sin A &=& \cos c \; \cos A \\
+			\cot c \; \sin b - \cot C \; \sin A &=& \cos b \; \cos A \\
+			\cot a \; \sin c - \cot A \; \sin B &=& \cos c \; \cos B \\
+			\cot c \; \sin a - \cot C \; \sin B &=& \cos a \; \cos B \\
+			\cot a \; \sin b - \cot A \; \sin C &=& \cos b \; \cos C \\
+			\cot b \; \sin a - \cot B \; \sin C &=& \cos a \; \cos C
+		\end{eqnarray*}
+
+		\underline{\textbf{3 côtés et 2 angles}}
+		\begin{eqnarray*}
+			\sin a \; \cos B &=& \sin c \; \cos b - \sin b \; \cos c \; \cos A \\
+			\sin a \; \cos C &=& \sin b \; \cos c - \sin c \; \cos b \; \cos A \\
+			\sin b \; \cos A &=& \sin c \; \cos a - \sin a \; \cos c \; \cos B \\
+			\sin b \; \cos C &=& \sin a \; \cos c - \sin c \; \cos a \; \cos B \\
+			\sin c \; \cos A &=& \sin b \; \cos a - \sin a \; \cos b \; \cos C \\
+			\sin c \; \cos B &=& \sin a \; \cos b - \sin b \; \cos a \; \cos C
+		\end{eqnarray*}
+
+		\underline{\textbf{3 angles et 2 côtés}}
+		\begin{eqnarray*}
+			\sin A \; \cos b &=& \sin C \; \cos B + \sin B \; \cos C \; \cos a \\
+			\sin A \; \cos c &=& \sin B \; \cos C + \sin C \; \cos B \; \cos a \\
+			\sin B \; \cos a &=& \sin C \; \cos A + \sin A \; \cos C \; \cos b \\
+			\sin B \; \cos c &=& \sin A \; \cos C + \sin C \; \cos A \; \cos b \\
+			\sin C \; \cos a &=& \sin B \; \cos A + \sin A \; \cos B \; \cos c \\
+			\sin C \; \cos b &=& \sin A \; \cos B + \sin B \; \cos A \; \cos c
+		\end{eqnarray*}
+		}}
+	\end{center}
+	\caption{Formulaire pour la résolution d'un triangle sphérique quelconque}
+	\label{tab:sferform}
+\end{table}
+\begin{table}
+	[htbp]
+	\begin{center}
+		{\footnotesize{ \underline{\textbf{3 côtés et 1 angle}}
+		\begin{eqnarray*}
+			\cos a &=& \cos b \; \cos c \\
+			\cos b &=& \cos c \; \cos a + \sin c \; \sin a \; \cos B \\
+			\cos c &=& \cos a \; \cos b + \sin a \; \sin b \; \cos C
+		\end{eqnarray*}
+
+		\underline{\textbf{3 angles et 1 côté}}
+		\begin{eqnarray*}
+			\cos B \; \cos C &=& \sin B \; \sin C \; \cos a \\
+			\cos B &=& \sin C \; \cos b \\
+			\cos C &=& \sin B \; \cos c
+		\end{eqnarray*}
+
+		\underline{\textbf{2 angles et 2 côtés}}
+		\begin{displaymath}
+			\sin a = \frac{\sin b}{\sin B} = \frac{\sin c}{\sin C}
+		\end{displaymath}
+
+		\underline{\textbf{4 éléments consécutifs}}
+		\begin{eqnarray*}
+			\cot b \; \sin c &=& \cot B \\
+			\cot c \; \sin b &=& \cot C \\
+			\cot a \; \sin c &=& \cos c \; \cos B \\
+			\cot c \; \sin a - \cot C \; \sin B &=& \cos a \; \cos B \\
+			\cot a \; \sin b &=& \cos b \; \cos C \\
+			\cot b \; \sin a - \cot B \; \sin C &=& \cos a \; \cos C
+		\end{eqnarray*}
+
+		\underline{\textbf{3 côtés et 2 angles}}
+		\begin{eqnarray*}
+			\sin a \; \cos B &=& \sin c \; \cos b \\
+			\sin a \; \cos C &=& \sin b \; \cos c \\
+			\sin c \; \cos a &=& \sin a \; \cos c \; \cos B \\
+			\sin b \; \cos C &=& \sin a \; \cos c - \sin c \; \cos a \; \cos B \\
+			\sin b \; \cos a &=& \sin a \; \cos b \; \cos C \\
+			\sin c \; \cos B &=& \sin a \; \cos b - \sin b \; \cos a \; \cos C
+		\end{eqnarray*}
+
+		\underline{\textbf{3 angles et 2 côtés}}
+		\begin{eqnarray*}
+			\cos b &=& \sin C \; \cos B + \sin B \; \cos C \; \cos a \\
+			\cos c &=& \sin B \; \cos C + \sin C \; \cos B \; \cos a \\
+			\sin B \; \cos a &=& \cos C \; \cos b \\
+			\sin B \; \cos c &=& \cos C \\
+			\sin C \; \cos a &=& \cos B \; \cos c \\
+			\sin C \; \cos b &=& \cos B
+		\end{eqnarray*}
+		}}
+	\end{center}
+	\caption{Formulaire pour la résolution d'un triangle sphérique rectangle $A=\degprint{90}$}
+	\label{tab:sferformred}
+\end{table}
+
+

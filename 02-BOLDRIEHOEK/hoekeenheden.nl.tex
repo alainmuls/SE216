@@ -1,0 +1,190 @@
+
+
+%!TEX root = ../SE115master.nl.tex
+\section{Eenheden van hoek en boog}
+\label{sec:EenhedenHoek}
+
+Het boogsegment van een cirkel en haar hoek in het middelpunt worden beide gemeten door hetzelfde getal. De eenheden zijn~:
+\begin{compactdesc}
+	\item[de radiaal] ([rad] of [-]) is de hoek in het centrum die een boog ondersteunt waarvan de lengte gelijk is aan de straal van de cirkel (zie figuur~\ref{fig:hoekboog}). De omtrek van de cirkel bedraagt $2 \cdot \pi$ radialen. De radiaal is de eenheid die bij voorkeur gebruikt wordt voor de berekeningen. In een uitdrukking waarin naast de hoek of boog eveneens trigonometrische functies voorkomen, dient men verplicht de berekeningen in radialen uit te voeren.
+	\begin{vbnl}
+		\radprint{2.40425276}
+	\end{vbnl}
+	\begin{figure}
+		[!ht]
+		\begin{center}
+			\scalebox{0.8}{
+			\input{./02-BOLDRIEHOEK/FIGS/hoekboog.pdf_t}}
+			\caption{Definitie van de radiaal}
+			\label{fig:hoekboog}
+		\end{center}
+	\end{figure}
+	\item[de zestigdelige of tiendelige graad] ([\degprint{1}]) vormt het 360$^e$ deel van de cirkelomtrek. Haar onderverdelingen kunnen zestigdelig (\degprint{1} = \mindegprint{60} en \mindegprint{1} = \secdegprint{60}) of tiendelig zijn. {\vbnl{\dmsprint{137}{45}{12.73} = \degprint{137.7535361}}}
+	\item[de gon] ([$^g$]) vormt het 400$^e$ deel van de cirkelomtrek. Zijn onderverdelingen zijn decimaal (\gonprint{1} = \mingonprint{100} en \mingonprint{1} = \secgonprint{100}) {\vbnl{\gmsprint{153}{05}{94.846} = \gonprint{153.0594846}}}
+	\item[het uur] ([$^h$]) vormt het 24$^e$ deel van de cirkelomtrek. Haar onderverdelingen zijn zestigdelig (\hrprint{1} = \minhrprint{60} en \minhrprint{1} = \sechrprint{60}) of tiendelig. {\vbnl{\hmsprint{9}{11}{00.849} = \hrprint{9.18356907}}}
+\end{compactdesc}
+
+Figuur~\ref{fig:verhouding} geeft een voorstelling van hoe de verschillende eenheden van hoek zich tot elkaar verhouden\footnote{De gon werd niet voorgesteld voor duidelijkheid in figuur~\ref{fig:verhouding}. Een hoek van $\gonprint{1}$ is net iets kleiner dan een hoek van $\degprint{1}$.}.
+\begin{figure}
+	[h!]
+	\centering \scalebox{0.8}{
+	\input{./02-BOLDRIEHOEK/FIGS/hoekvergelijking.pdf_t}}
+	\caption{Verhouding tussen de verschillende eenheden van boog en hoek}
+	\label{fig:verhouding}
+\end{figure}
+
+Bij de voorstelling van de waarde van een hoek of boogsegment dient men er voor te zorgen steeds de gepaste groepering van cijfers te voorzien. Het is bijvoorbeeld gevaarlijk de volgende waarde te noteren~:
+\begin{displaymath}
+	\gmsprint{134}{7}{34.62} \qquad \mbox{TE VERMIJDEN}
+\end{displaymath}
+aangezien bij het invoeren van deze waarde in de rekenmachine het gevaar bestaat dat men gebruik maakt van de waarde $\gonprint{134.73462}$ in plaats van $\gonprint{134.073462}$. De vorige waarde dient daarom steeds genoteerd te worden als~:
+\begin{displaymath}
+	\gmsprint{134}{07}{34.62} \qquad \mbox{JUIST}
+\end{displaymath}
+
+De omrekening van een hoekeenheid naar een andere hoekeenheid steunt op de toepassing van de regel van drie. Aangezien de radiaal de mathematisch eenheid voor hoek of boog is, wordt er aangeraden om steeds met deze eenheid te werken, hoewel dit strikt genomen geen vereiste is. De volgende formules geven een overzicht van een mogelijke omrekening.
+\begin{eqnarray*}
+	\dmsprint{137}{45}{12.73} &=& 137 + \frac{ \left( 45 + \frac{12,73}{60} \right)}{60} = \degprint{137.7535361} \\
+	&=& \numprint{137.7535361} \times \frac{\pi}{180} = \radprint{2.40425276} \\
+	&=& \numprint{2.40425276} \times \frac{200}{\pi} = \gonprint{153.0594846} = \gmsprint{153}{05}{94.846} \\
+	&=& \numprint{2.40425276} \times \frac{12}{\pi} = \hrprint{9.18356907} = \hmsprint{9}{11}{00.849}
+\end{eqnarray*}
+
+
+\section{Algemeenheden over coördinaatsystemen}
+\label{sec:Algem-over-coordsyst}
+
+
+\subsection{Algemeenheden over referentiesystemen}
+\label{sub:Algem-over-refsyst}
+
+Een punt wordt in de 3-dimensionale ruimte gepositioneerd door haar positievector. De cartesiaanse voorstelling van de positievector, voorgesteld in Figuur~\ref{fig:cartrefsyst}, geeft~:
+\begin{displaymath}
+	\vec{x}_P = \left[
+	\begin{array}
+		[!ht]{c} x_P \\
+		y_P \\
+		z_P
+	\end{array}
+	\right]
+\end{displaymath}
+waarbij $x_P$, $y_P$ en $z_P$ reële getallen voorstellen.
+\begin{figure}
+	[!ht]
+	\centering \scalebox{0.95}{
+	\input{./02-BOLDRIEHOEK/FIGS/cartrefsyst.pdf_t}}
+	\caption{Cartesische voorstelling van de positie van een punt in 3 dimensies}
+	\label{fig:cartrefsyst}
+\end{figure}
+
+Binnen deze cursus richten we onze aandacht naar de geocentrische\footnote{Het bijvoeglijk naamwoord \emph{geocentrisch} duidt erop dat de oorsprong van het referentiesystemen samenvalt met het massacentrum van de aarde.} referentiesystemen en beogen we de positie van een geografische locatie of van een hemellichaam\footnote{De term \emph{hemellichaam} groepeert de sterren, de planeten en de kunstmatige satellieten van de aarde.} te bepalen. Toegepast op het referentiestation van de \ac{KSB} te \textsc{Ukkel} wordt de positie gegeven door~:
+\begin{displaymath}
+	\vec{x}_{\mbox{KSB}} = \left[
+	\begin{array}
+		[!ht]{r} \numprint[m]{4027893.86} \\
+		\numprint[m]{307045.71} \\
+		\numprint[m]{4919475.03}
+	\end{array}
+	\right]
+\end{displaymath}
+Deze voorstelling van de geografische positie van een plaats op aarde is niet bruikbaar~: het is moeilijk om voor te stellen waar dit punt gelegen is op het oppervlakte van de aarde. Een visuele voorstelling van deze positie wordt bekomen door het bolvormige aspect van de aarde te vertalen in een sferische voorstelling en leidt tot de definitie van \textbf{sferische} of \textbf{bolvormige referentiesystemen} (Hoofdstuk~\ref{cha:sferindicator}). De sferische coördinaten $(\alpha,\beta,r)$ (Figuur~\ref{fig:cartrefsyst}) worden getransformeerd naar en van de cartesische coördinaten door~:
+\begin{equation}
+	\label{eq:1} \left\{
+	\begin{array}
+		[!ht]{lll} x &=& r \cos\alpha \cos\beta \\
+		y &=& r \sin\alpha \cos\beta \\
+		z &=& r \sin\beta
+	\end{array}
+	\right. \qquad\qquad \left\{
+	\begin{array}
+		[!ht]{lll} r &=& \sqrt{x^2 + y^2 + z^2} \\
+		\alpha &=& \arctan\frac{y}{x} \\
+		\beta &=& \arctan\frac{z}{\sqrt{x^2 + y^2}}
+	\end{array}
+	\right.
+\end{equation}
+Dikwijls wordt de hoek $\delta$ vervangen door haar complement $\beta = \degprint{90} - \delta$, waardoor de transformatieformules gegeven worden door~:
+\begin{equation}
+	\label{eq:2} \left\{
+	\begin{array}
+		[!ht]{lll} x &=& r \cos\alpha \sin\delta \\
+		y &=& r \sin\alpha \sin\delta \\
+		z &=& r \cos\delta
+	\end{array}
+	\right. \qquad\qquad \left\{
+	\begin{array}
+		[!ht]{lll} r &=& \sqrt{x^2 + y^2 + z^2} \\
+		\alpha &=& \arctan\frac{y}{x} \\
+		\delta &=& \arctan\frac{\sqrt{x^2 + y^2}}{z}
+	\end{array}
+	\right.
+\end{equation}
+
+Uitgedrukt binnen een sferische referentie, worden de coördinaten van \textsc{KSB} gegeven door~:
+\begin{displaymath}
+	\left\{
+	\begin{array}
+		[!ht]{lll} \alpha_{\mbox{KSB}} &=& \dmsprint{004}{21}{33.1827} \\
+		\beta_{\mbox{KSB}} &=& \dmsprint{050}{36}{33.1124} \\
+		r_{\mbox{KSB}} &=& \numprint[m]{6365488.244}
+	\end{array}
+	\right.
+\end{displaymath}
+De coördinaten $\alpha_{\mbox{KSB}}$ en $\delta_{\mbox{KSB}}$ zijn nu interpreteerbaar en laten een visuele voorstelling van de positie van het punt \textsc{KSB} toe. De geocentrische afstand $r_{\mbox{KSB}}$ bepaalt de afstand die het punt \textsc{KSB} scheidt tot het centrum van de bol. Deze voorstelling is nog niet intuïtief en wordt vervangen door de hoogtecomponent $H$, waarbij men deze hoogte voorstelt ten opzichte van een conventioneel referentievlak. Dit conventioneel referentievlak wordt meestal gelijk gekozen met het gemiddelde niveau van de zeeën verlengd onder de continenten en leidt tot~:
+\begin{displaymath}
+	\left\{
+	\begin{array}
+		[!ht]{lll} \alpha_{\mbox{KSB}} &=& \dmsprint{004}{21}{33.1827} \\
+		\beta_{\mbox{KSB}} &=& \dmsprint{050}{36}{33.1124} \\
+		H_{\mbox{KSB}} &=& \numprint[m]{103.6726}
+	\end{array}
+	\right.
+\end{displaymath}
+
+Diverse eenheden van hoek of boog kunnen gebruikt worden om de sferische coördinaten van het station voor te stellen. Tijdens de volgende paragrafen zullen we nader ingaan op de definitie van deze eenheden en het verband tussen de sferische richtingsindicatoren. Dit verband bepaalt de basis van de 2D positiebepaling of navigatie.
+
+
+%   % \begin{oefnl}
+%   \Opensolutionfile{./OEFENINGEN/oefhoekeenheden_nl}[./OEFENINGEN/oefhoekeenheden_nl]
+%   \begin{ex}{Omrekening van hoekeenheden} ~\\
+%     Reken de hoek \gmsprint{253}{25}{95} om naar alle andere
+%     hoekeenheden.
+%     \begin{solution2} ~\\ \rule{\linewidth}{.5pt}
+%       \begin{tabular}[!ht]{ll}
+%         $\Rightarrow$ 10-delige graden & $ \frac{\gonprint{253.2595}
+%         \times
+%         \degprint{360}}{\gonprint{400}} = \degprint{227.93355} $ \\[10mm]
+%         $\Rightarrow$ 60-delige graden & $\degprint{227.93355} =
+%         \degprint{227} + \degprint{0.93355}$
+%         \\
+%         & $\degprint{227} + \left( \degprint{0.93355} \times 60
+%         \right)'$ \\
+%         & $\degprint{227} + \numprint[']{56.013}$ \\
+%         & $\degprint{227} + \numprint[']{56} + \numprint[']{0.013}$ \\
+%         & $\degprint{227} + \numprint[']{56} + \left( 0.013 \times 60
+%         \right)''$ \\
+%         & $\degprint{227} + \numprint[']{56} + \numprint['']{0.78}$ \\
+%         & $\dmsprint{227}{56}{00.78}$ \\[10mm]
+%         $\Rightarrow$ radialen & $\frac{\gonprint{253.2595} \times
+%         \pi}{\gonprint{200}} = \radprint{3.978190923}$ \\[10mm]
+%         $\Rightarrow$ 10-delige uren & $\frac{\gonprint{253.2595}
+%         \times
+%         \hrprint{12}}{\gonprint{200}} = \hrprint{15.19557}$ \\[10mm]
+%         $\Rightarrow$ 60-delige uren &
+%         $\hrprint{15.19557} = \hrprint{15} + \hrprint{0.19557}$ \\
+%         & $\hrprint{15} + \left( 0.19557 \times 60
+%         \right)\minutes$ \\
+%         & $\hrprint{15} + \numprint[\minutes]{11.7342}$ \\
+%         & $\hrprint{15} + \numprint[\minutes]{11} +
+%         \numprint[\minutes]{0.7342}$ \\
+%         & $\hrprint{15} + \numprint[\minutes]{11} + \left( 0.7342\times
+%           60
+%         \right)\seconds$ \\
+%         & $\hmsprint{15}{11}{44.052}$
+%       \end{tabular}
+%       \clearpage
+%     \end{solution2}
+%   \end{ex}
+%   \Closesolutionfile{./OEFENINGEN/oefhoekeenheden_nl}
+%   % \end{oefnl}
+% \normalfont

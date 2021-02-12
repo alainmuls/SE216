@@ -1,0 +1,469 @@
+
+
+% -*- root: ../SE115master.nl.tex -*-
+\section{De boldriehoeksmeetkunde}
+\label{sec:boldriehoek}
+
+Het aanduiden van een positie in een 3-dimensionale ruimte, de bepaling van een afstand op Aarde of in het Zonnestelsel, doet een beroep op de definitie en de bepaling van een boldriehoek op de hemelsfeer (Sectie~\ref{sec:hemelsfeer}).
+
+\subsection{De sferische boldriehoek}
+\label{sec:sfer-boldr}
+
+{
+\defnl{~
+\begin{compactdesc}
+	\item [Boldriehoek~:] een boldriehoek is de figuur die ingesloten wordt door drie boogsegmenten $a$, $b$ en $c$ behorende tot grootcirkels van de bol (Figuur~\ref{fig:boldriehoek})
+\end{compactdesc}
+}}
+
+Een \emph{grootcirkel op een bol} is iedere cirkel bepaald op de bol door de intersectie van een vlak dat de oorsprong bevat met de bol. De straal van een grootcirkel is gelijk aan de straal van de bol waarop de grootcirkel werd gedefinieerd.
+\begin{figure}
+	[!ht]
+	\begin{center}
+		\scalebox{1.8}{
+		\input{./02-BOLDRIEHOEK/FIGS/boldriehoek.pdf_t}}
+		\caption{De boldriehoek}
+		\label{fig:boldriehoek}
+	\end{center}
+\end{figure}
+
+In een boldriehoek onderscheidt men 6 elementen~:
+\begin{compactdesc}
+	\item[de zijden $a,b,c$ van de boldriehoek] stemmen overeen met de hoeken $\widehat{BOC}$, $\widehat{AOC}$ en $\widehat{AOB}$ in het centrum~;
+	\item[de hoeken $A,B,C$ van de boldriehoek] zijn de hoeken ingesloten door de boogsegmenten van de grootcirkels die de boldriehoek bepalen. De hoeken stemmen overeen met de hoeken tussen de raaklijnen aan de boogsegmenten bepaald in de snijpunten van de grootcirkels. Zij stemmen dus overeen met de tweevlakshoeken van de figuur $OABC$.
+\end{compactdesc}
+
+De geometrische eigenschappen van een boldriehoek zijn~:
+\begin{eqnarray*}
+	\mbox{basiseigenschappen} &~& \left\{
+	\begin{array}
+		[!ht]{rcccl} 0 & \leq & a,b,c & \leq & \pi \\
+		0 & \leq & A,B,C & \leq & \pi \\
+	\end{array}
+	\right. \\
+	\mbox{afgeleide eigenschappen} &~& \left\{
+	\begin{array}
+		[!ht]{rcccl} \pi & \leq & A+B+C & \leq & 3\pi \\
+		0 & \leq & a+b+c & \leq & 2\pi \\
+	\end{array}
+	\right.
+\end{eqnarray*}
+
+\subsection{De pooldriehoek van een boldriehoek (Ter informatie)}
+\label{sec:triangle-polaire}
+
+Aan iedere boldriehoek wordt een pooldriehoek toegevoegd. Het is de boldriehoek $A'B'C'$ waarvan de elementen gegeven worden door (Figuur~\ref{fig:pooldriehoek})~:
+\begin{compactdesc}
+	\item[de zijden van de pooldriehoek $a',b',c'$] zijn de supplementaire hoeken van de hoeken $A,B,C$ van de oorspronkelijke boldriehoek~;
+	\begin{displaymath}
+		\begin{array}
+			[!ht]{rcl} a' &=& \pi-A \\
+			b' &=& \pi-B \\
+			c' &=& \pi-C \\
+		\end{array}
+	\end{displaymath}
+	\item[de hoeken van de pooldriehoek $A';B',C'$] zijn de supplementaire hoeken van de zijden $a,b,c$ van de oorspronkelijke boldriehoek~:
+	\begin{displaymath}
+		\begin{array}
+			[!ht]{rcl} A' &=& \pi-a \\
+			B' &=& \pi-b \\
+			C' &=& \pi-c \\
+		\end{array}
+	\end{displaymath}
+\end{compactdesc}
+De pooldriehoek wordt bekomen door vanuit het centrum van de bol de poollijnen $OA'$, $OB'$ en $OC'$ te bepalen loodrecht op respectievelijk de vlakken $BOC$, $COA$ en $AOB$. De hoekpunten $A', B', C'$ van de pooldriehoek zijn de snijpunten van deze poollijnen met de bol. Het te weerhouden snijpunt ligt langs dezelfde kant van de grootcirkel als het overeenstemmende hoekpunt van de genererende boldriehoek.
+\begin{figure}
+	[!ht]
+	\begin{center}
+		\scalebox{0.8}{
+		\input{./02-BOLDRIEHOEK/FIGS/pooldriehoek.pdf_t}}
+		\caption{De pooldriehoek van een boldriehoek}
+		\label{fig:pooldriehoek}
+	\end{center}
+\end{figure}
+
+{\opmnl{De boldriehoek $A,B,C$ is de pooldriehoek van de boldriehoek $A',B',C'$}}
+
+\subsection{Het sferisch exces van een boldriehoek}
+\label{sec:sferisch-exces}
+
+In een vlakke driehoek is de som van de de hoeken $A,B,C$ gelijk aan $\pi$. De geometrische eigenschappen van een boldriehoek tonen aan dat deze eigenschap niet bewaard blijft voor een boldriehoek. Het \textbf{sferisch exces} $\epsilon$ geeft het verschil weer tussen de som van de 3 hoeken $A+B+C$ en de waarde $\pi$~:
+\begin{displaymath}
+	\epsilon = A+B+C - \pi
+\end{displaymath}
+Het sferisch exces drukt het verband uit tussen de oppervlakte ingesloten op de bol door de boldriehoek en de oppervlakte van de bol. \\
+Zij $S$ de oppervlakte van de bol en
+\begin{tabbing}
+	\hspace*{6mm} \= $S_1$ \= de oppervlakte van de boldriehoek \= $ABC$ \= bepaald op de bol \\
+	\> $S_2$ \> \> $AB'C$ \> \\
+	\> $S_3$ \> \> $A'BC$ \> \\
+	\> $S_4$ \> \> $A'B'C$ \>
+\end{tabbing}
+
+De boldriehoeken $ABC$, $AB'C$, $A'BC$ en $A'B'C$ worden bepaald door dezelfde grootcirkels en bedekken de helft van de bol (Figuur~\ref{fig:exces}).
+\begin{figure}
+	[!ht]
+	\centering \scalebox{1.2}{
+	\input{./02-BOLDRIEHOEK/FIGS/sferischexces.pdf_t}}
+	\caption{Het sferisch exces van een boldriehoek}
+	\label{fig:exces}
+\end{figure}
+
+Er geldt dat~: $\frac{S}{2} = \sum_{k=1}^{4} S_k$. De hoeken van de boldriehoek voldoen aan de volgende voorwaarden~:
+\begin{displaymath}
+	\frac{A}{\pi} = \frac{S_1+S_2}{\frac{S}{2}} \qquad\qquad \frac{B}{\pi} = \frac{S_1+S_3}{\frac{S}{2}} \qquad\qquad \frac{C}{\pi} = \frac{S_1+S_4}{\frac{S}{2}}
+\end{displaymath}
+Waaruit volgt~:
+\begin{eqnarray*}
+	\frac{A+B+C}{2\pi} = \frac{\pi+\epsilon}{2\pi} &=& \frac{3S_1+S_2+S_3+S_4}{S} \\
+	\frac{1}{2}+\frac{\epsilon}{2\pi} &=& \frac{S_1+S_2+S_3+S_4}{S} + \frac{2S_1}{S} = \frac{1}{2} + \frac{2S_1}{S} \\
+	\frac{\epsilon}{4\pi} &=& \frac{S_1}{S}
+\end{eqnarray*}
+De oppervlakte van de bol wordt bepaald door $S=4\pi R^2$, waarin $R$ de straal is van de bol. Uiteindelijk bekomt men~:
+\begin{displaymath}
+	\epsilon = \frac{S_1}{R^2}
+\end{displaymath}
+
+% In de literatuur vindt men een aantal practische formules voor de berekening  van het sferisch exces. Stellen we $a+b+c=2p$.\\
+% \begin{tabular}[!ht]{rl}
+%   Formule de \textsc{Lhuilier} & $\tan\frac{\epsilon}{4} = \sqrt{\tan\frac{p}{2}
+%     \tan\frac{p-a}{2} \tan\frac{p-b}{2} \tan\frac{p-c}{2}}$ \\
+%   ~ & ~ \\
+%   Formule de \textsc{Cagnoli}  & $\tan\frac{\epsilon}{2} =
+%   \frac{\sqrt{\sin p \sin(p-a) \sin(p-b) \sin(p-c)}}
+%   {2 \cos\frac{a}{2} \cos\frac{b}{2} \cos\frac{c}{2}}$ \\
+%   ~ & ~ \\
+%   Formule de \textsc{De Gua}   & $\cot\frac{\epsilon}{2} = \frac{1+\cos a+\cos b+\cos c}
+%   {2\sqrt{\sin p \sin (p-a) \sin (p-b) \sin (p-c)}}$\\
+% \end{tabular}
+% {\opmnl{Men neemt de positieve vierkantswortel.}}
+\subsection{De oplossing van een boldriehoek}
+\label{sec:oplossing-boldriehoek}
+
+Een boldriehoek is volledig bepaald wanneer men 3 elementen kent. De volgende combinaties van elementen zijn mogelijk~:
+\begin{compactenum}
+	\item 6 elementen gecombineerd 4 bij 4~;
+	\begin{compactitem}
+		\item 3 vergelijkingen tussen 3 zijden en 1 hoek~;
+		\item 3 vergelijkingen tussen 3 hoeken en 1 zijde~;
+		\item 3 vergelijkingen tussen 2 zijden en 2 overliggende hoeken~;
+		\item 6 vergelijkingen tussen 4 opeenvolgende elementen~;
+	\end{compactitem}
+	\item 6 elementen gecombineerd 5 bij 5~:
+	\begin{compactitem}
+		\item 6 vergelijkingen tussen 3 hoeken en 2 zijden~;
+		\item 6 vergelijkingen tussen 2 hoeken en 3 zijden.
+	\end{compactitem}
+\end{compactenum}
+In totaal zijn er 27 vergelijkingen ter beschikking die toelaten een boldriehoek op te lossen. Deze vergelijkingen worden allen afgeleid van 2 basisformules~: de \textbf{fundamentele formule} en de \textbf{analogie der sinussen}.
+
+De fundamentele formule, of \textbf{de cosinus-regel}, wordt bekomen door aan de boldriehoek een rechthoekig cartesiaans assenstelsel te koppelen (Figuur~\ref{fig:cosregel}).
+\begin{figure}
+	[!ht]
+	\begin{center}
+		\scalebox{1.25}{
+		\input{./02-BOLDRIEHOEK/FIGS/cosregel.pdf_t}}
+		\caption{De fundamentele formule van een boldriehoek}
+		\label{fig:cosregel}
+	\end{center}
+\end{figure}
+
+De boldriehoek $ABC$ wordt op de volgende manier georiënteerd ten opzichte van het assenstelsel $Oxyz$~:
+\begin{compactitem}
+	\item de as $Oz$ valt samen met de richting $OA$~;
+	\item de zijde $c$ ligt in het vlak $Oxz$.
+\end{compactitem}
+De cartesische coördinaten van $B$ en $C$ worden uitgedrukt door~:
+\begin{displaymath}
+	\left\{
+	\begin{array}
+		[!ht]{rl} x_C =& R \cos A \sin b \\
+		y_C =& R \sin A \sin b \\
+		z_C =& R \cos b
+	\end{array}
+	\right. \qquad \left\{
+	\begin{array}
+		[!ht]{rl} x_B =& R \sin c \\
+		y_B =& 0 \\
+		z_B =& R \cos c \\
+	\end{array}
+	\right.
+\end{displaymath}
+met $R$ de (willekeurige) straal van de bol.\\
+Het scalaire product $\vec{OB}.\vec{OC}$ kan op 2 manieren berekend worden~:
+\begin{eqnarray*}
+	\Vec{OB}.\Vec{OC} = x_B x_C + y_B y_C + z_B z_C &=& R^2 (\cos A \sin b \sin c + \cos b \cos c ) \\
+	\Vec{OB}.\Vec{OC} = \left| \vec{x}_B \right| \left| \vec{x}_C \right| \cos\widehat{BOC} &=& R^2 \cos a
+\end{eqnarray*}
+Door beide uitdrukkingen van het scalaire product aan elkaar gelijk te stellen bekomt men de \textbf{fundamentele formule}~:
+\begin{equation}
+	\label{eq:cosregel} \cos a = \cos b \cos c + \sin b \sin c \cos A
+\end{equation}
+
+De \textbf{analogie der sinussen} wordt bekomen door de figuur~\ref{fig:cosregel} de roteren rond de as $Oy$ met een amplitude gelijk aan de zijde $c$, waardoor het hoekpunt $B$ de positie inneemt van het hoekpunt $A$ (Figuur~\ref{fig:sinregel}).
+\begin{figure}
+	[!ht]
+	\begin{center}
+		\scalebox{1.2}{
+		\input{./02-BOLDRIEHOEK/FIGS/sinregel.pdf_t}}
+		\caption{De analogie der sinussen}
+		\label{fig:sinregel}
+	\end{center}
+\end{figure}
+Men heeft~: $y_C = R \sin B \sin a$ \\
+Vermits de rotatie uitgevoerd werd om de $Oy$-as wijzigde de waarde van de $y$ coördinaten van de hoekpunten niet en blijft de waarde $y_C = R \sin A \sin b$ behouden. Men bekomt~:
+\begin{eqnarray*}
+	R \sin a \sin B &=& R \sin A \sin b \\
+	\frac{\sin a}{\sin A} &=& \frac{\sin b}{\sin B}\\
+\end{eqnarray*}
+Door de elementen van de boldriehoek cyclisch te permuteren bekomt men de formule van de \textbf{analogie der sinussen}~:
+\begin{equation}
+	\label{eq:sinregel} \frac{\sin a}{\sin A} = \frac{\sin b}{\sin B} = \frac{\sin c}{\sin C}
+\end{equation}
+Uit deze beide basisformules kan men alle andere formules binnen een boldriehoek afleiden (Tabel~\ref{tab:sferform}). In het geval van een rechthoekige boldriehoek ($A = \degprint{90}$), bekomt men het vereenvoudigde formularium (Tabel~\ref{tab:sferformred}).
+
+% % \begin{oefnl}
+% \Opensolutionfile{./OEFENINGEN/oefboldriehoek_nl}[./OEFENINGEN/oefboldriehoek_nl]
+% \begin{ex}{Oplossing van een boldriehoek} ~ \\
+%   Los de volgende boldriehoek op~: \\
+%   Gegevens~: $
+%   \begin{array}[t]{l}
+%     a = \dmsprint{6}{04}{24} \\
+%     b = \dmsprint{169}{40}{30} \\
+%     C = \dmsprint{79}{41}{48}
+%   \end{array} $ \\
+%   Gevraagd~: $A,B,c$
+%   \begin{solution3} ~\\ \rule{\linewidth}{.5pt}
+%     \begin{description}
+%     \item[Hoek $A$ door de formule van 4 opeenvolgende elementen]~ \\[6mm]
+%       $\cot a  \sin b - \cot A  \sin C = \cos b  \cos C$ \\
+%       $\Rightarrow \quad 1,6753 - 0,9839  \cot A = -0,1760$ \\
+%       $\Rightarrow \quad A = \degprint{27.9895} = \dmsprint{27}{59}{22}$
+%     \item[Hoek $B$ door de formule van 2 hoeken en 2 zijden] ~ \\[6mm]
+%       $\sin B = \sin b  \frac{\sin A}{\sin a}$ \\[0.1cm]
+%       $\Rightarrow \quad B = \dmsprint{52}{15}{04} \quad \vee \quad
+%       B = \dmsprint{127}{44}{56}$ \\
+%       2 solutions $\quad \rightarrow \quad$ laquelle choisir~? \\[0.3cm]
+%       \textbf{Toepassing van de formules van 3 hoeken en 1 zijde} \\
+%       $\cos B = - \cos C  \cos A + \sin C  \sin A  \cos b$ \\
+%       $\Rightarrow \quad \cos B = -0,1579 - 0,4543$ \\
+%       $\Rightarrow \quad B = \dmsprint{127}{44}{56}$
+%     \item[Hoek $c$ door de formule van 3 zijden en 1 hoek]~ \\
+%       $\cos c = \cos a  \cos b + \sin a  \sin b  \cos C$ \\
+%       $\Rightarrow \quad \cos c = -0,9782 + 0,0034$ \\
+%       $\Rightarrow \quad c = \dmsprint{167}{06}{49}$
+%     \end{description}
+%     \clearpage
+%   \end{solution3}
+% \end{ex}
+% \Closesolutionfile{./OEFENINGEN/oefboldriehoek_nl}
+% % \end{oefnl}
+% \normalfont
+% % \begin{oefnl}
+% \Opensolutionfile{./OEFENINGEN/oefboldriehoek2_nl}[./OEFENINGEN/oefboldriehoek2_nl]
+% \begin{ex}{De kwadrantenregel} ~ \\
+%   Voor een rechthoekige boldriehoek met $A = \frac{\pi}{2}$, toon aan dat~:
+%   \begin{compactenum}
+%   \item[1.a:] $b$ en $B$ liggen in hetzelfde kwadrant
+%   \item[1.b:] $c$ en $C$ liggen in hetzelfde kwadrant
+%   \end{compactenum}
+%   \begin{compactenum}
+%   \item[2.a:] $a<\frac{\Pi}{2} \quad \Rightarrow$ $b$ en $c$ liggen
+%     in hetzelfde kwadrant \\[0.1cm]
+%   \item[2.b:] $a>\frac{\Pi}{2} \quad \Rightarrow$ $b$ en $c$ liggen in
+%     verschillende kwadranten
+%   \end{compactenum}
+%   \begin{solution4} ~\\ \rule{\linewidth}{.5pt}
+%     \begin{compactenum}
+%     \item[1.a:] $A = \frac{\pi}{2} \quad \Rightarrow \quad \sin C =
+%       \frac{\cos B}{\cos b}$ \hfill{} Vgl 3a-1c\\[0.1cm]
+%       $0 < C < \pi \quad \Rightarrow \quad \sin C > 0$ \\[0.1cm]
+%       $\rightarrow \quad \cos B$ en $\cos b$ hebben hetzelfde teken
+%       \\[0.1cm]
+%       $0 < b,B < \pi \quad \Rightarrow \quad B$ en $b$ liggen in hetzelfde
+%       kwadrant
+%     \item[1.b:] idem met $\sin B = \frac{\cos C}{\cos c}$
+%     \end{compactenum}
+%     \begin{compactenum}
+%     \item[2.a:] $A = \frac{\pi}{2} \quad \Rightarrow \quad \cos a = \cos b
+%       \cos c$ \hfill{} Vgl 3c-1a\\[0.1cm]
+%       $a < \frac{\pi}{2} \quad \Rightarrow \quad \cos a >0$
+%       \\[0.1cm]
+%       $ \quad \Rightarrow \quad \cos b$ en $\cos c$ hebben hetzelfde
+%       teken \\[0.1cm]
+%       $\quad \Rightarrow \quad b$ en $c$ liggen in hetzelfde kwadrant
+%       \\[0.8cm]
+%     \item[2.b:] $A = \frac{\pi}{2} \quad \Rightarrow \quad \cos a = \cos b
+%       \cos c$ \hfill{} Vgl 3c-1a \\[0.1cm]
+%       $a > \frac{\pi}{2} \quad \Rightarrow \quad \cos a <0$
+%       \\[0.1cm]
+%       $ \quad \Rightarrow \quad \cos b$ en $\cos c$ hebben
+%       verschillend teken\\[0.1cm]
+%       $\quad \Rightarrow \quad b$ en $c$ in verschillende kwadranten
+%     \end{compactenum}
+%     Nummering van de kwadranten~:
+%     \begin{center}
+%       \scalebox{0.8}{\input{./02-BOLDRIEHOEK/FIGS/BO_002_f1.pdf_t}}
+%     \end{center}
+%     \clearpage
+%   \end{solution4}
+% \end{ex}
+% \Closesolutionfile{./OEFENINGEN/oefboldriehoek2_nl}
+% % \end{oefnl}
+% \normalfont
+% % \begin{oefnl}
+% \Opensolutionfile{./OEFENINGEN/oefboldriehoek3_nl}[./OEFENINGEN/oefboldriehoek3_nl]
+% \begin{ex}{Interpretatie van de geometrische eigenschappen} ~
+%   \\
+%   Bepaal of de boldriehoeken bestaan en leg uit waarom.
+%   \begin{compactenum}
+%   \item $c = \degprint{35}$ ; $a = \degprint{65}$ ; $b = \degprint{120}$
+%   \item $c = \degprint{150}$ ; $a = \degprint{100}$ ; $b = \degprint{120}$
+%   \item $A = \degprint{60}$ ; $B = \degprint{115}$ ; $C = \degprint{145}$
+%   \item $A = \degprint{60}$ ; $B = \degprint{20}$ ; $C = \degprint{90}$
+%   \end{compactenum}
+%   \begin{solution5} ~\\ \rule{\linewidth}{.5pt}
+%     De boldriehoeken bestaan niet omdat~: \\[6mm]
+%     \begin{compactenum}
+%     \item $c = \degprint{35}$ ; $a = \degprint{65}$ ; $b = \degprint{120}$
+%       \begin{displaymath}
+%         a+c \not\ge b
+%       \end{displaymath}\\[6mm]
+%     \item $c = \degprint{150}$ ; $a = \degprint{100}$ ; $b =
+%       \degprint{120}$
+%       \begin{displaymath}
+%         a+b+c \not\le 2\Pi
+%       \end{displaymath}\\[6mm]
+%     \item $A = \degprint{60}$ ; $B = \degprint{115}$ ; $C = \degprint{145}$
+%       \begin{eqnarray*}
+%         &~& a' = \degprint{120} ; b' = \degprint{65} ; c' =
+%         \degprint{35} \\
+%         &~& b'+c' \not\ge a'
+%       \end{eqnarray*}\\[6mm]
+%     \item $A = \degprint{60}$ ; $B = \degprint{20}$ ; $C = \degprint{90}$
+%       \begin{displaymath}
+%         \pi \not< A+B+C
+%       \end{displaymath}
+%     \end{compactenum}
+%     \clearpage
+%   \end{solution5}
+% \end{ex}
+% \Closesolutionfile{./OEFENINGEN/oefboldriehoek3_nl}
+% % \end{oefnl}
+% \normalfont
+\clearpage
+\begin{table}
+	[!ht] {\footnotesize{
+	\begin{center}
+		\textbf{3 zijden en 1 hoek}
+		\begin{eqnarray*}
+			\cos a &=& \cos b \; \cos c + \sin b \; \sin c \; \cos A \\
+			\cos b &=& \cos c \; \cos a + \sin c \; \sin a \; \cos B \\
+			\cos c &=& \cos a \; \cos b + \sin a \; \sin b \; \cos C
+		\end{eqnarray*}
+
+		\textbf{3 hoeken en 1 zijde}
+		\begin{eqnarray*}
+			\cos A &=& - \cos B \; \cos C + \sin B \; \sin C \; \cos a \\
+			\cos B &=& - \cos C \; \cos A + \sin C \; \sin A \; \cos b \\
+			\cos C &=& - \cos A \; \cos B + \sin A \; \sin B \; \cos c
+		\end{eqnarray*}
+
+		\textbf{2 hoeken en 2 zijden}
+		\begin{displaymath}
+			\frac{\sin a}{\sin A} = \frac{\sin b}{\sin B} = \frac{\sin c}{\sin C}
+		\end{displaymath}
+
+		\textbf{4 opeenvolgende elementen}
+		\begin{eqnarray*}
+			\cot b \; \sin c - \cot B \; \sin A &=& \cos c \; \cos A \\
+			\cot c \; \sin b - \cot C \; \sin A &=& \cos b \; \cos A \\
+			\cot a \; \sin c - \cot A \; \sin B &=& \cos c \; \cos B \\
+			\cot c \; \sin a - \cot C \; \sin B &=& \cos a \; \cos B \\
+			\cot a \; \sin b - \cot A \; \sin C &=& \cos b \; \cos C \\
+			\cot b \; \sin a - \cot B \; \sin C &=& \cos a \; \cos C
+		\end{eqnarray*}
+
+		\textbf{3 zijden en 2 hoeken}
+		\begin{eqnarray*}
+			\sin a \; \cos B &=& \sin c \; \cos b - \sin b \; \cos c \; \cos A \\
+			\sin a \; \cos C &=& \sin b \; \cos c - \sin c \; \cos b \; \cos A \\
+			\sin b \; \cos A &=& \sin c \; \cos a - \sin a \; \cos c \; \cos B \\
+			\sin b \; \cos C &=& \sin a \; \cos c - \sin c \; \cos a \; \cos B \\
+			\sin c \; \cos A &=& \sin b \; \cos a - \sin a \; \cos b \; \cos C \\
+			\sin c \; \cos B &=& \sin a \; \cos b - \sin b \; \cos a \; \cos C
+		\end{eqnarray*}
+
+		\textbf{3 hoeken en 2 zijden}
+		\begin{eqnarray*}
+			\sin A \; \cos b &=& \sin C \; \cos B + \sin B \; \cos C \; \cos a \\
+			\sin A \; \cos c &=& \sin B \; \cos C + \sin C \; \cos B \; \cos a \\
+			\sin B \; \cos a &=& \sin C \; \cos A + \sin A \; \cos C \; \cos b \\
+			\sin B \; \cos c &=& \sin A \; \cos C + \sin C \; \cos A \; \cos b \\
+			\sin C \; \cos a &=& \sin B \; \cos A + \sin A \; \cos B \; \cos c \\
+			\sin C \; \cos b &=& \sin A \; \cos B + \sin B \; \cos A \; \cos c
+		\end{eqnarray*}
+	\end{center}
+	\vspace*{-3mm}
+	\caption{Formularium voor het oplossen van een willekeurige boldriehoek}
+	\label{tab:sferform} }}
+\end{table}
+
+\clearpage
+\begin{table}
+	[!ht] {\footnotesize{
+	\begin{center}
+		\textbf{3 zijden en 1 hoek}
+		\begin{eqnarray*}
+			\cos a &=& \cos b \; \cos c \\
+			\cos b &=& \cos c \; \cos a + \sin c \; \sin a \; \cos B \\
+			\cos c &=& \cos a \; \cos b + \sin a \; \sin b \; \cos C
+		\end{eqnarray*}
+
+		\textbf{3 hoeken en 1 zijde}
+		\begin{eqnarray*}
+			\cos B \; \cos C &=& \sin B \; \sin C \; \cos a \\
+			\cos B &=& \sin C \; \cos b \\
+			\cos C &=& \sin B \; \cos c
+		\end{eqnarray*}
+
+		\textbf{2 hoeken en 2 zijden}
+		\begin{displaymath}
+			\sin a = \frac{\sin b}{\sin B} = \frac{\sin c}{\sin C}
+		\end{displaymath}
+
+		\textbf{4 opeenvolgende elementen}
+		\begin{eqnarray*}
+			\cot b \; \sin c &=& \cot B \\
+			\cot c \; \sin b &=& \cot C \\
+			\cot a \; \sin c &=& \cos c \; \cos B \\
+			\cot c \; \sin a - \cot C \; \sin B &=& \cos a \; \cos B \\
+			\cot a \; \sin b &=& \cos b \; \cos C \\
+			\cot b \; \sin a - \cot B \; \sin C &=& \cos a \; \cos C
+		\end{eqnarray*}
+
+		\textbf{3 zijden en 2 hoeken}
+		\begin{eqnarray*}
+			\sin a \; \cos B &=& \sin c \; \cos b \\
+			\sin a \; \cos C &=& \sin b \; \cos c \\
+			\sin c \; \cos a &=& \sin a \; \cos c \; \cos B \\
+			\sin b \; \cos C &=& \sin a \; \cos c - \sin c \; \cos a \; \cos B \\
+			\sin b \; \cos a &=& \sin a \; \cos b \; \cos C \\
+			\sin c \; \cos B &=& \sin a \; \cos b - \sin b \; \cos a \; \cos C
+		\end{eqnarray*}
+
+		\textbf{3 hoeken en 2 zijden}
+		\begin{eqnarray*}
+			\cos b &=& \sin C \; \cos B + \sin B \; \cos C \; \cos a \\
+			\cos c &=& \sin B \; \cos C + \sin C \; \cos B \; \cos a \\
+			\sin B \; \cos a &=& \cos C \; \cos b \\
+			\sin B \; \cos c &=& \cos C \\
+			\sin C \; \cos a &=& \cos B \; \cos c \\
+			\sin C \; \cos b &=& \cos B
+		\end{eqnarray*}
+	\end{center}
+	\vspace*{-3mm}
+	\caption{Formularium voor het oplossen van een rechthoekige boldriehoek $A=\degprint{90}$}
+	\label{tab:sferformred} }}
+\end{table}
+\clearpage

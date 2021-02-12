@@ -1,0 +1,568 @@
+
+
+% -*- root: ../SE115master.fr.tex -*-
+\section{Les références de l'astronomie}
+\label{sec:reference-geodesie-spatiale}
+
+Afin d'être capable de situer un événement, il est nécessaire de donner quatre coordonnées~: trois \textbf{spatiales} et une \textbf{temporelle}. Les théories physiques actuelles ne dissocient plus l'espace du temps mais pour des raisons pratiques, ceci sera encore réalisé dans ce chapitre. Bien qu'on ne doit trouver qu'un seul système de référence et qu'un seul temps, il y a bien des façons d'établir le système de référence ou de mesurer le temps.
+
+Les principes de la dynamique newtonienne (paragraphe~\ref{sec:NewtonMechanica}) ne s'appliquent que par rapport à des systèmes absolus ou \textbf{inertiels} dans lesquels il est possible de relier les accélérations rapportées à ces systèmes aux forces qui s'exercent entre les corps mobiles. En particulier les accélérations ne seront les mêmes dans deux systèmes de référence absolus que s'ils sont en mouvement de translation rectiligne et uniforme l'un par rapport à l'autre (c'est-à-dire des repères galiléens).
+
+De façon naturelle, plusieurs systèmes de référence apparaissent dans l'équation vectorielle d'observation d'un satellite proche de la Terre~:
+\begin{compactdesc}
+	\item[le repère inertiel] pour décrire la dynamique du système (le \emph{problème des deux corps} (chapitre~\ref{sec:ruimtegeodesie})~;
+	\item[le repère orbital] du satellite attaché au plan de l'orbite~;
+	\item[le repère terrestre] qui va permettre de préciser la position de la station terrestre d'observation~;
+	\item[le repère local] qui permet de décrire les observations.
+\end{compactdesc}
+
+Lorsque l'on définit un système de référence spatio-temporel en mécanique spatiale, il faut tenir compte de notions fondamentales comme le concept d'une référence, la \emph{matérialisation} du système, sa \emph{maintenance} et son \emph{accessibilité}, la \emph{précision} nécessaire suivant le problème posé, $\ldots$. L'existence naturelle d'une grande diversité de systèmes de référence fait que le passage (ou la \emph{transformation}) d'un système à l'autre devient un compagnon indispensable dans la résolution du problème.
+
+La description du mouvement d'un satellite, la modélisation des grandeurs observées et la détermination et l'interprétation des résultats doivent se dérouler dans un système de coordonnées spécifique bien défini et systématique. A cause de l'augmentation croissante de la précision des mesures vers des satellites géodésiques, les exigences qui sont posées pour la précision de ces systèmes de coordonnées sont également croissantes.
+
+Les systèmes de coordonnées en géodésie spatiale ont par nature un caractère global et géocentrique étant donné que le déplacement d'un satellite a lieu autour du centre de masse $G_{\earth}$. Par contre, les mesures terrestres sont locales et sont donc exprimées dans un système qui exprime la situation locale. Les relations entre ces systèmes doivent être connues avec une précision suffisamment haute. De par les mouvements qu'une station (locale) subit au sol, la position et l'orientation d'un lieu d'observation et le système de référence local sont fonction du temps. La mesure du temps joue donc un rôle important dans les techniques de géodésie spatiale.
+
+On doit être conscient que les résultats des différentes techniques de mesures utilisées en géodésie spatiale (VLBI, SLR, PRN-Range, $\ldots$) sont déterminés en fonction du système de référence (qui appartient à la technique spécifique appliquée). Ces différents systèmes de référence ne sont pas identiques puisqu'ils sont réalisés à l'aide d'appareils de mesure différents. Le rapport entre ces systèmes n'est pas toujours connu avec une précision qui correspond à la précision des mesures et cela peut engendrer des problèmes. La détermination du rapport existant entre les différents systèmes de coordonnées est une des missions essentielles de la géodésie.
+
+La littérature anglaise fait la distinction entre un ``\emph{reference system}'' et un ``\emph{reference frame}''\footnote{Ces deux termes peuvent être traduits respectivement par le \emph{système de référence} et le \emph{cadre de référence}, cependant la dénomination anglaise sera utilisée dans la suite de ce cours.}. On entend par le premier terme le concept qui est à la base du système de coordonnées, tandis que le deuxième terme se réfère à la réalisation pratique de ce système au moyen d'un set de coordonnées des stations d'observation (et sa variation dans le temps) obtenu par une série d'observations.
+
+\subsection{Généralités sur les système de coordonnées}
+\label{sec:coordsyst}
+
+Pour localiser un point dans un espace tridimensionnel, on utilise en général 3 systèmes de coordonnées. Le référentiel le plus souvent utilisé est celui des \emph{``coordonnées rectangulaires cartésiennes} $(x,y,z)$''. Les axes $x$, $y$ et $z$ sont perpendiculaires entre eux et leur intersection se trouve dans l'origine du système dont les coordonnées sont $(0,0,0)$. Un point $P (x_P,y_P,z_P)$ est obtenu en se déplaçant suivant l'axe des $x$ sur une distance $x_P$, ensuite on parcours suivant une parallèle à l'axe des $y$ la distance de $y_P$ unités et finalement, vers le haut, on compte $z_P$ unités de déplacement (figure~\ref{fig:coordsystcart})
+\begin{figure}
+	[ht]
+	\begin{center}
+		\scalebox{0.8}{
+		\input{./REFSYSTEMS/FIGS/coordsyst.pdf_t}}
+		\caption{Les systèmes de coordonnées classiques}
+		\label{fig:coordsystcart}
+	\end{center}
+\end{figure}
+
+Le \emph{``système de coordonnées cylindriques polaires} $(\rho,\varphi,z)$'' désigne le point P $(\rho_P,\varphi_P,z_P)$ en se déplaçant dans le plan $xy$ de la distance $\rho_P$ dans la direction qui forme un angle de $\varphi_P$ avec l'axe $x$, ensuite, vers le haut $z_P$ unités parallèles à l'axe des $z$. La relation avec les coordonnées cartésienne est~:
+\begin{displaymath}
+	\left\{
+	\begin{array}
+		[h]{rcl} x &=& \rho \cos \varphi \\
+		y &=& \rho \sin \varphi \\
+		z &=& z \\
+	\end{array}
+	\right.
+\end{displaymath}
+
+Finalement, les \emph{``coordonnées sphériques} $(r,\theta,\varphi)$'' détermine le point P $(r_P,\theta_P,\varphi_P)$ dans un espace 3-dimensionnel en s'éloignant de l'origine O d'une distance $r_P$ dans la direction déterminée par les angles $\theta_P,\varphi_P$. $\varphi_P$ détermine le demi-plan limité par l'axe $z$, tandis que $\theta_P$ indique la direction dans ce demi-plan. La relation avec les coordonnées cartésienne est~:
+\begin{displaymath}
+	\left\{
+	\begin{array}
+		[h]{rcl} x &=& r \sin \theta \cos \varphi \\
+		y &=& r \sin \theta \sin \varphi \\
+		z &=& r \cos \theta \\
+	\end{array}
+	\right.
+\end{displaymath}
+
+Un système de référence est représenté mathématiquement par un repère $(O,\vec{e})$ où $O$ est un point de l'espace et $\vec{e}$ une base orthogonale\footnote{La base $\vec{e}$ peut également ne pas être orthogonale. En géodésie, on essaie de définir un système qui est au minimum orthogonal et si possible un système orthonormé. Remarquons que les référentiels sphériques et ellipsoïdaux forment des références orthogonales.}. Le problème de la définition d'un système de référence paraît simple, mais les systèmes de référence sont affectés par des perturbations~: des planètes, de la Lune et du Soleil, de la Terre non sphérique. Ceci rend leurs définitions complexes et dépendantes du temps et les transformations de l'un vers l'autre sont délicates. De plus, la précision recherchée est grande dans la géodésie spatiale. Les observations réalisées dans ces systèmes de référence seront datées dans des échelles de temps (souvent issues d'horloges atomiques ou de quartz) qu'il faudra aussi relier entre elles et aux systèmes de référence spatiale.
+
+\subsection{Systèmes cartésiens de coordonnées et transformations de coordonnées}
+\label{sec:Cart-coordsystn}
+
+La position d'un point $M$ dans un système cartésien de coordonnées $(x,y,z)$ est définie par son vecteur position $\vec{x}_M=(x_M,y_M,z_M)^T$ (figure~\ref{fig:cartsyst-transf}).
+\begin{figure}
+	[htbp]
+	\begin{center}
+		\scalebox{0.8}{
+		\input{./02-BOLDRIEHOEK/FIGS/rotmatrix.pdf_t}}
+		\caption{Système de coordonnées cartésiennes}
+		\label{fig:cartsyst-transf}
+	\end{center}
+\end{figure}
+
+Lors du passage vers un deuxième système de référence cartésien $(x',y',z')$ avec la même origine $O$ qui est obtenu par rotation d'un angle $\gamma$ autour de l'axe $z$ dans le sens direct du premier système de coordonnées, l'opération matricielle est la suivante~:
+\begin{equation}
+	\label{eq-rmtg:1} \vec{x}'_M = \textbf{R}_3(\gamma) \vec{x}_M
+\end{equation}
+avec
+\begin{equation}
+	\label{eq-rmtg:2} \textbf{R}_3(\gamma) = \left[
+	\begin{array}
+		[h]{ccc} \cos\gamma & \sin\gamma & 0 \\
+		-\sin\gamma & \cos\gamma & 0 \\
+		0 & 0 & 1 \\
+	\end{array}
+	\right]
+\end{equation}
+
+{
+\deffr{~
+\begin{compactdesc}
+	\item [Matrice de rotation élémentaire~:] Une matrice élémentaire de rotation détermine le passage d'un système cartésien $(x_1,y_1,z_1)$ vers un deuxième système cartésien $(x_2,y_2,z_2)$ dont les origines et un axe coïncident par une rotation d'un angle $\theta$ dans le sens direct. Ces matrices sont représentées par le symbole $\textbf{R}_i(\theta)$, l'index $i$ représente l'axe autour duquel la rotation est effectuée, et ses éléments $r_{lm}$ satisfont aux relations suivantes~:
+	\begin{center}
+		\begin{tabularx}
+			{10cm}{XX} $j = (i \; \mbox{mod} \; 3) +1$ & $k = (j \; \mbox{mod} \; 3) +1$ \\
+			$r_{ii} = 1$ & $r_{ij} = r_{ji} = r_{ik} = r_{ki} = 0$ \\
+			$r_{jj}=r_{kk}= \cos \theta$ & $r_{jk} =-r_{kj} = \sin \theta$ \\
+		\end{tabularx}
+	\end{center}
+\end{compactdesc}
+}}
+
+D'une façon analogue, on définit la matrice de rotation élémentaire ${\mathcal{R}}_1(\alpha)$ autour de l'axe $x$ et ${\mathcal{R}}_2(\beta)$ autour de l'axe $y$~:
+\begin{displaymath}
+	{\mathcal{R}}_1(\alpha) = \left[
+	\begin{array}
+		[h]{ccc} 1 & 0 & 0 \\
+		0 & \cos\alpha & \sin\alpha \\
+		0 & -\sin\alpha & \cos\alpha \\
+	\end{array}
+	\right] \qquad {\mathcal{R}}_2(\beta) = \left[
+	\begin{array}
+		[h]{ccc} \cos\beta & 0 & -\sin\beta \\
+		0 & 1 & 0 \\
+		\sin\beta & 0 & \cos\beta \\
+	\end{array}
+	\right]
+\end{displaymath}
+Ces matrices de rotation élémentaire sont valables pour des systèmes de référence cartésiens directs. Un passage quelconque d'un premier système d'axes cartésiens $\vec{e} = (O,x,y,z)$ vers un deuxième système d'axes cartésiens $\vec{e}''' = (O,x''',y''',z''')$ peut être décomposé en une série de rotations élémentaires. La transformation complète (l'ordre de succession des matrices élémentaires dépend du problème à traiter)~:
+\begin{equation}
+	\label{eq-rmtg:3} \vec{x}'''_P = {\mathcal{R}}_1(\alpha) {\mathcal{R}}_2(\beta) {\mathcal{R}}_3(\gamma) \vec{x}_P = {\mathcal{R}}(\alpha,\beta,\gamma) \vec{x}_P
+\end{equation}
+
+\noindent Le traitement de cette transformation donne~:
+\begin{equation}
+	\label{eq:1} \vec{x}'''_P = \left[
+	\begin{array}
+		[h]{ccc} \cos\beta \cos\gamma & \cos\beta \sin\gamma & -\sin\beta \\
+		\sin\alpha \sin\beta \cos\gamma - \cos\alpha \sin\gamma & \sin\alpha \sin\beta \sin\gamma + \cos\alpha \cos\gamma & \sin\alpha \cos\beta \\
+		\cos\alpha \sin\beta \cos\gamma + \sin\alpha \sin\gamma & \cos\alpha \sin\beta \sin\gamma - \sin\alpha \cos\gamma & \cos\alpha \cos\beta
+	\end{array}
+	\right] \vec{x}_P
+\end{equation}
+
+\noindent Dans la géodésie par satellite, les angles de rotations sont la plupart du temps petits et l'on peut donc utiliser une forme linéarisée de la matrice de rotation ${\mathcal{R}(\alpha,\beta,\gamma)}$ ~:
+\begin{displaymath}
+	{\mathcal{R}}(\alpha,\beta,\gamma) = \left[
+	\begin{array}
+		[h]{ccc} 1 & \gamma & -\beta \\
+		-\gamma & 1 & \alpha \\
+		\beta & -\alpha & 1 \\
+	\end{array}
+	\right]
+\end{displaymath}
+
+\noindent Les propriétés des matrices de rotations élémentaires sont ~:
+\begin{compactenum}
+	\item la \textbf{grandeur} d'un vecteur reste inchangée après une rotation~;
+	\item des rotations élémentaires autour d'un même axe sont \textbf{additives}
+	\begin{displaymath}
+		{\mathcal{R}}_i(\alpha){\mathcal{R}}_i(\beta) = {\mathcal{R}}_i(\alpha+\beta)
+	\end{displaymath}
+	\item l'\textbf{inverse} d'une matrice de rotation élémentaire est égale à sa transposée
+	\begin{displaymath}
+		{\mathcal{R}}_i^{-1}(\alpha) = {\mathcal{R}}_1^T(\alpha) = {\mathcal{R}}_1(-\alpha)
+	\end{displaymath}
+	\item il est également vrai que
+	\begin{displaymath}
+		({\mathcal{R}}_i{\mathcal{R}}_j)^{-1} = ({\mathcal{R}}_j)^{-1} ({\mathcal{R}}_i)^{-1}
+	\end{displaymath}
+\end{compactenum}
+
+La permutation du sens d'un axe est obtenue par application d'une matrice miroir~:
+\begin{equation}
+	\label{eq-rmtg:4} {\mathcal{S}}_1 = \left[
+	\begin{array}
+		[h]{ccc} -1 & 0 & 0 \\
+		0 & 1 & 0 \\
+		0 & 0 & 1 \\
+	\end{array}
+	\right] \qquad {\mathcal{S}}_2 = \left[
+	\begin{array}
+		[h]{ccc} 1 & 0 & 0 \\
+		0 & -1 & 0 \\
+		0 & 0 & 1 \\
+	\end{array}
+	\right] \qquad {\mathcal{S}}_3 = \left[
+	\begin{array}
+		[h]{ccc} 1 & 0 & 0 \\
+		0 & 1 & 0 \\
+		0 & 0 & -1 \\
+	\end{array}
+	\right]
+\end{equation}
+
+%%% VOLGEND BLOK STAAT NU INTEGRAAL IN BOLDRIEHOEKSMEETKUNDE.FR.TEX
+%%% (P.Fardeau, Aug 2010)
+%   \section{La trigonométrie sphérique}
+%   \label{sec:boldriehoek}
+%   L'indication d'une position dans un espace 3-dimensionnel, la
+%   détermination d'une distance sur Terre ou dans le système solaire,
+%   fait appel à la définition et la détermination d'un triangle
+%   sphérique sur la sphère céleste
+%   (paragraphe~\vref{sec:hemelsfeer-1}).
+%   \subsection{Le triangle sphérique}
+%   \label{sec:sfer-boldr}
+%   {\deffr{~
+%       \begin{compactdesc}
+%       \item [Un triangle sphérique~] un triangle sphérique est la
+%         figure qui est formée par trois segments d'arc $a$, $b$ et $c$
+%         appartenant à des grands cercles de la sphère
+%         (figure~\vref{fig:boldriehoek})
+%       \end{compactdesc}
+%     }}
+%   Un \emph{grand cercle sur une sphère} est chaque cercle défini sur
+%   la sphère par l'intersection d'un plan qui contient le centre de la
+%   sphère et cette sphère. Le rayon d'un grand cercle est égal au rayon
+%   de la sphère sur laquelle le grand cercle a été défini.
+%   \begin{figure}[ht]
+%     \begin{center}
+%       \scalebox{0.8}{\input{./REFSYSTEMS/FIGS/boldriehoek.pdf_t}}
+%       \caption{Le triangle sphérique}
+%       \label{fig:boldriehoek}
+%     \end{center}
+%   \end{figure}
+%   Dans un triangle sphérique, on distingue 6 éléments~:
+%   \begin{compactdesc}
+%   \item[les côtés $a,b,c$ du triangle sphérique] correspondent aux
+%     angles au centre $\widehat{BOC}$, $\widehat{AOC}$ et
+%     $\widehat{AOB}$~;
+%   \item[les angles $A,B,C$ du triangle sphérique] sont les angles
+%     formés par les segments d'arcs de grands cercles qui définissent
+%     le triangle sphérique. Les angles correspondent aux angles formés
+%     par les tangentes aux segments d'arc aux points d'intersection des
+%     grands cercles. Ils correspondent donc aux angles entre les
+%     différents plans de la figure $OABC$.
+%   \end{compactdesc}
+%   Les propriétés géométriques d'un triangle sphérique sont~:
+%   \begin{center}
+%     \begin{displaymath}
+%       \begin{array}[h]{rcccl}
+%         0   & \leq & a,b,c & \leq & \pi \\
+%         0   & \leq & A,B,C & \leq & \pi \\
+%         \pi & \leq & A+B+C & \leq & 3\pi \\
+%         0   & \leq & a+b+c & \leq & 2\pi \\
+%       \end{array}
+%     \end{displaymath}
+%   \end{center}
+%   \subsection{Le triangle polaire d'un triangle sphérique}
+%   \label{sec:triangle-polaire}
+%   A chaque triangle sphérique est attribué un triangle polaire. Il
+%   s'agit du triangle sphérique $A'B'C'$ dont les différents éléments
+%   sont donnés par (figure~\vref{fig:pooldriehoek})~:
+%   \begin{compactdesc}
+%   \item[Les côtés du triangle polaire~: $a',b',c'$] sont les angles
+%     supplémentaires des angles $A,B,C$ du triangle sphérique
+%     d'origine~;
+%     \begin{center}
+%       \begin{displaymath}
+%         \begin{array}[h]{rcl}
+%           a' &=& \pi-A \\
+%           b' &=& \pi-B \\
+%           c' &=& \pi-C \\
+%         \end{array}
+%       \end{displaymath}
+%     \end{center}
+%   \item[les angles du triangle polaire~: $A',B',C'$] sont les angles
+%     supplémentaires des côtés $a, b, c$ du triangle sphérique
+%     d'origine~:
+%     \begin{center}
+%       \begin{displaymath}
+%         \begin{array}[h]{rcl}
+%           A' &=& \pi-a \\
+%           B' &=& \pi-b \\
+%           C' &=& \pi-c \\
+%         \end{array}
+%       \end{displaymath}
+%     \end{center}
+%   \end{compactdesc}
+%   Le triangle polaire est obtenu en traçant par le centre de la sphère
+%   les lignes polaires $OA'$, $OB'$ et $OC'$ perpendiculairement aux
+%   plans respectifs $BOC$, $COA$ et $AOB$. Les coins $A', B', C'$ du
+%   triangle polaire sont les points d'intersection de ces lignes
+%   polaires avec la sphère. Le point d'intersection à conserver se
+%   trouve du même côté du grand cercle que le coin correspondant du
+%   triangle sphérique de départ.
+%   \begin{figure}[htbp]
+%     \begin{center}
+%       \scalebox{0.8}{\input{./REFSYSTEMS/FIGS/pooldriehoek.pdf_t}}
+%       \caption{Le triangle polaire d'un triangle sphérique}
+%       \label{fig:pooldriehoek}
+%     \end{center}
+%   \end{figure}
+%   {\remfr{Le triangle sphérique $A,B,C$ est le triangle polaire du
+%       triangle sphérique $A',B',C'$}}
+%   \subsection{L'excès sphérique d'un triangle sphérique}
+%   \label{sec:sferisch-exces}
+%   Dans un triangle plan, la somme des angles $A,B,C$ est égale à
+%   $\pi$.  Les propriétés géométriques d'un triangle sphérique prouvent
+%   que cette particularité n'est pas conservée pour un triangle
+%   sphérique.  L'\emph{excès sphérique} $\epsilon$ traduit la
+%   différence entre la somme des 3 angles $A+B+C$ et la valeur de
+%   $\pi$~:
+%   \begin{displaymath}
+%     \epsilon = A+B+C - \pi
+%   \end{displaymath}
+%   L'excès sphérique donne le rapport entre la surface enfermée sur la
+%   sphère par le triangle sphérique et la surface de la sphère. \\
+%   Soit $S$ la surface de la sphère et~: \\
+%   \begin{tabular}[h]{llll}
+%     $S_1$ & la surface du triangle sphérique & $ABC$ & défini sur la sphère \\
+%     $S_2$ &                                  & $AB'C$ & \\
+%     $S_3$ &                                  & $A'BC$ & \\
+%     $S_4$ &                                  & $A'B'C$ & \\
+%   \end{tabular}
+%   Les triangles sphériques $ABC$, $AB'C$, $A'BC$ et $A'B'C$ sont
+%   déterminés par les mêmes grands cercles et couvrent la moitié de la
+%   sphère (figure~\vref{fig:sferischexces}).
+%   \begin{figure}[ht]
+%     \begin{center}
+%       \scalebox{0.8}{\input{./REFSYSTEMS/FIGS/sferischexces.pdf_t}}
+%       \caption{L'excès sphérique d'un triangle sphérique}
+%       \label{fig:sferischexces}
+%     \end{center}
+%   \end{figure}
+%   Donc~: $\frac{S}{2} = \sum_{k=1}^{4} S_k $. Les angles du triangle
+%   sphérique satisfont aux conditions suivantes~:
+%   \begin{displaymath}
+%     \frac{A}{\pi} = \frac{S_1+S_3}{\frac{S}{2}} \qquad\qquad
+%     \frac{B}{\pi} = \frac{S_1+S_2}{\frac{S}{2}} \qquad\qquad
+%     \frac{C}{\pi} = \frac{S_1+S_4}{\frac{S}{2}}
+%   \end{displaymath}
+%   Il s'en suit que~:
+%   \begin{eqnarray*}
+%     \frac{A+B+C}{2\pi} = \frac{\pi+\epsilon}{2\pi} &=& \frac{3S_1+S_2+S_3+S_4}{S} \\
+%     \frac{1}{2}+\frac{\epsilon}{2\pi} &=& \frac{S_1+S_2+S_3+S_4}{S} + \frac{2S_1}{S} = \frac{1}{2} + \frac{2S_1}{S} \\
+%     \frac{\epsilon}{4\pi} &=& \frac{S_1}{S}
+%   \end{eqnarray*}
+%   La surface de la sphère est déterminée par $S=4\pi R^2$, où $R$ est
+%   le rayon de la sphère. Finalement, on obtient~:
+%   \begin{displaymath}
+%     \epsilon = \frac{S_1}{R^2}
+%   \end{displaymath}
+%   Dans la littérature, on trouve un certain nombre de formules
+%   pratiques
+%   pour calculer l'excès sphérique. Posons que $a+b+c=2p$.\\
+%   \begin{tabular}[h]{rl}
+%     Formule de \textsc{Lhuilier} & $\tan\frac{\epsilon}{4} = \sqrt{\tan\frac{p}{2}
+%       \tan\frac{p-a}{2} \tan\frac{p-b}{2} \tan\frac{p-c}{2}}$ \\
+%     ~ & ~ \\
+%     Formule de \textsc{Cagnoli}  & $\tan\frac{\epsilon}{2} =
+%     \frac{\sqrt{\sin p \sin(p-a) \sin(p-b) \sin(p-c)}}
+%     {2 \cos\frac{a}{2} \cos\frac{b}{2} \cos\frac{c}{2}}$ \\
+%     ~ & ~ \\
+%     Formule de \textsc{De Gua}   & $\cot\frac{\epsilon}{2} = \frac{1+\cos a+\cos b+\cos c}
+%     {2\sqrt{\sin p \sin (p-a) \sin (p-b) \sin (p-c)}}$\\
+%   \end{tabular}
+%   {\remfr{On prend la racine carrée positive.}}
+%   \subsection{Résoudre un triangle sphérique}
+%   \label{sec:oplossing-boldriehoek}
+%   Un triangle sphérique est entièrement déterminé si on en connaît 3
+%   éléments. Les combinaisons suivantes d'éléments sont possibles~:
+%   \begin{compactenum}
+%   \item 6 éléments combinés 4 par 4~;
+%     \begin{compactitem}
+%     \item 3 équations entre 3 côtés et 1 angle~;
+%     \item 3 équations entre 3 angles et 1 côté~;
+%     \item 3 équations entre 2 côtés et 2 angles opposés~;
+%     \item 6 équations entre 4 éléments successifs~;
+%     \end{compactitem}
+%   \item 6 éléments combinés 5 par 5~:
+%     \begin{compactitem}
+%     \item 6 équations entre 3 angles et 2 côtés~;
+%     \item 6 équations entre 2 angles et 3 côtés.
+%     \end{compactitem}
+%   \end{compactenum}
+%   Il y a au total 27 équations qui nous permettent de résoudre un
+%   triangle sphérique. Ces équations sont dérivées uniquement de deux
+%   formules de base~: la \emph{formule fondamentale} et
+%   l'\emph{analogie des sinus}. La formule fondamentale, ou la
+%   \emph{règle des cosinus}, est obtenue en couplant un système d'axes
+%   rectangulaires cartésiens au triangle sphérique
+%   (figure~\vref{fig:cosregel}).
+%   \begin{figure}[ht]
+%     \begin{center}
+%       \scalebox{0.8}{\input{./REFSYSTEMS/FIGS/cosregel.pdf_t}}
+%       \caption{La formule fondamentale d'un triangle sphérique}
+%       \label{fig:cosregel}
+%     \end{center}
+%   \end{figure}
+%   Le triangle sphérique $ABC$ est orienté de la façon suivante par
+%   rapport au système d'axes $Oxyz$~:
+%   \begin{compactitem}
+%   \item l'axe $Oz$ correspond à la direction $OA$~;
+%   \item le côté $c$ se trouve dans le plan $Oxz$.
+%   \end{compactitem}
+%   Les coordonnées des coins $B$ et $C$ sont exprimées par~:
+%   \begin{displaymath}
+%     \left\{
+%       \begin{array}[h]{rl}
+%         x_C =& R \cos A \sin b \\
+%         y_C =& R \sin A \sin b \\
+%         z_C =& R \cos b
+%       \end{array}
+%     \right. \qquad
+%     \left\{
+%       \begin{array}[h]{rl}
+%         x_B =& R \sin c \\
+%         y_B =& 0 \\
+%         z_B =& R \cos c \\
+%       \end{array}
+%     \right.
+%   \end{displaymath}
+%   avec $R$ le rayon de la sphère.\\
+%   Le produit scalaire $\vec{OB}.\vec{OC}$ est déterminé par~:
+%   \begin{eqnarray*}
+%     \vec{OB}.\vec{OC} &=& R^2 (\cos A \sin b \sin c + \cos b \cos c ) \\
+%     \vec{OB}.\vec{OC} &=& R^2 \cos a
+%   \end{eqnarray*}
+%   En égalant les deux expressions du produit scalaire, on obtient la
+%   formule fondamentale~:
+%   \begin{equation}
+%     \label{eq:cosregel}
+%     \cos a = \cos b \cos c + \sin b \sin c \cos A
+%   \end{equation}
+%   L'analogie des sinus est obtenue en effectuant une rotation de la
+%   figure~\vref{fig:cosregel} autour de l'axe $Oy$ avec une amplitude
+%   égale au côté $c$, par laquelle le coin $B$ reprend la position du
+%   point d'angle $A$ (figure~\vref{fig:sinregel}).
+%   \begin{figure}[ht]
+%     \begin{center}
+%       \scalebox{0.8}{\input{./REFSYSTEMS/FIGS/sinregel.pdf_t}}
+%       \caption{L'analogie des sinus}
+%       \label{fig:sinregel}
+%     \end{center}
+%   \end{figure}
+%   On a~: $y_C = R \sin B \sin a$ \\
+%   Etant donné que la rotation a été effectuée autour de l'axe $Oy$,
+%   les valeurs des coordonnées en $y$ des points d'angle ne sont pas
+%   modifiées et la valeur $y_C = R \sin A \sin b$ reste inchangée.  On
+%   obtient~:
+%   \begin{eqnarray*}
+%     R \sin a \sin B &=& R \sin A \sin b \\
+%     \frac{\sin a}{\sin A} &=& \frac{\sin b}{\sin B}\\
+%   \end{eqnarray*}
+%   En permutant de façon cyclique les éléments du triangle sphérique,
+%   on obtient la formule de l'analogie des sinus~:
+%   \begin{equation}
+%     \label{eq:sinregel}
+%     \frac{\sin a}{\sin A} = \frac{\sin b}{\sin B} = \frac{\sin c}{\sin C}
+%   \end{equation}
+%   De ces deux formules de base, on peux dériver toutes les autres
+%   formules d'un triangle sphérique (table~\vref{tab:sferform}). \\
+%   Dans le cas d'un triangle sphérique rectangle ($A = \degprint{90}$), on
+%   obtient le formulaire simplifié de la table~\vref{tab:sferformred}.
+%   \clearpage
+%   \begin{table}[htbp]
+%     {\small{
+%         \begin{center}
+%           \textbf{3 côtés et 1 angle}
+%           \begin{eqnarray*}
+%             \cos a &=& \cos b \; \cos c + \sin b \; \sin c \; \cos A \\
+%             \cos b &=& \cos c \; \cos a + \sin c \; \sin a \; \cos B \\
+%             \cos c &=& \cos a \; \cos b + \sin a \; \sin b \; \cos C
+%           \end{eqnarray*}
+%           \textbf{3 angles et 1 côté}
+%           \begin{eqnarray*}
+%             \cos A &=& - \cos B \; \cos C + \sin B \; \sin C \; \cos a \\
+%             \cos B &=& - \cos C \; \cos A + \sin C \; \sin A \; \cos b \\
+%             \cos C &=& - \cos A \; \cos B + \sin A \; \sin B \; \cos c
+%           \end{eqnarray*}
+%           \textbf{2 angles et 2 côtés}
+%           \begin{displaymath}
+%             \frac{\sin a}{\sin A}
+%             = \frac{\sin b}{\sin B}
+%             = \frac{\sin c}{\sin C}
+%           \end{displaymath}
+%           \textbf{4 éléments consécutifs}
+%           \begin{eqnarray*}
+%             \cot b \; \sin c - \cot B \; \sin A &=& \cos c \; \cos A \\
+%             \cot c \; \sin b - \cot C \; \sin A &=& \cos b \; \cos A \\
+%             \cot a \; \sin c - \cot A \; \sin B &=& \cos c \; \cos B \\
+%             \cot c \; \sin a - \cot C \; \sin B &=& \cos a \; \cos B \\
+%             \cot a \; \sin b - \cot A \; \sin C &=& \cos b \; \cos C \\
+%             \cot b \; \sin a - \cot B \; \sin C &=& \cos a \; \cos C
+%           \end{eqnarray*}
+%           \textbf{3 côtés et 2 angles}
+%           \begin{eqnarray*}
+%             \sin a \; \cos B &=& \sin c \; \cos b - \sin b \; \cos c \; \cos A \\
+%             \sin a \; \cos C &=& \sin b \; \cos c - \sin c \; \cos b \; \cos A \\
+%             \sin b \; \cos A &=& \sin c \; \cos a - \sin a \; \cos c \; \cos B \\
+%             \sin b \; \cos C &=& \sin a \; \cos c - \sin c \; \cos a \; \cos B \\
+%             \sin c \; \cos A &=& \sin b \; \cos a - \sin a \; \cos b \; \cos C \\
+%             \sin c \; \cos B &=& \sin a \; \cos b - \sin b \; \cos a \; \cos C
+%           \end{eqnarray*}
+%           \textbf{3 angles et 2 côtés}
+%           \begin{eqnarray*}
+%             \sin A \; \cos b &=& \sin C \; \cos B + \sin B \; \cos C \; \cos a \\
+%             \sin A \; \cos c &=& \sin B \; \cos C + \sin C \; \cos B \; \cos a \\
+%             \sin B \; \cos a &=& \sin C \; \cos A + \sin A \; \cos C \; \cos b \\
+%             \sin B \; \cos c &=& \sin A \; \cos C + \sin C \; \cos A \; \cos b \\
+%             \sin C \; \cos a &=& \sin B \; \cos A + \sin A \; \cos B \; \cos c \\
+%             \sin C \; \cos b &=& \sin A \; \cos B + \sin B \; \cos A \; \cos c
+%           \end{eqnarray*}
+%         \end{center}
+%         \vspace*{-3mm}\caption{Formulaire pour la résolution d'un triangle sphérique quelconque}
+%         \label{tab:sferform}
+%       }}
+%   \end{table}
+%   \clearpage
+% \begin{table}[htbp]
+%   {\small{
+%       \begin{center}
+%         \textbf{3 côtés et 1 angle}
+%         \begin{eqnarray*}
+%           \cos a &=& \cos b \; \cos c \\
+%           \cos b &=& \cos c \; \cos a + \sin c \; \sin a \; \cos B \\
+%           \cos c &=& \cos a \; \cos b + \sin a \; \sin b \; \cos C
+%         \end{eqnarray*}
+%         \textbf{3 angles et 1 côté}
+%         \begin{eqnarray*}
+%           \cos B \; \cos C &=&  \sin B \; \sin C \; \cos a \\
+%           \cos B &=& \sin C \; \cos b \\
+%           \cos C &=& \sin B \; \cos c
+%         \end{eqnarray*}
+%         \textbf{2 angles et 2 côtés}
+%         \begin{displaymath}
+%           \sin a
+%           = \frac{\sin b}{\sin B}
+%           = \frac{\sin c}{\sin C}
+%         \end{displaymath}
+%         \textbf{4 éléments consécutifs}
+%         \begin{eqnarray*}
+%           \cot b \; \sin c &=& \cot B \\
+%           \cot c \; \sin b &=& \cot C \\
+%           \cot a \; \sin c &=& \cos c \; \cos B \\
+%           \cot c \; \sin a - \cot C \; \sin B &=& \cos a \; \cos B \\
+%           \cot a \; \sin b &=& \cos b \; \cos C \\
+%           \cot b \; \sin a - \cot B \; \sin C &=& \cos a \; \cos C
+%         \end{eqnarray*}
+%         \textbf{3 côtés et 2 angles}
+%         \begin{eqnarray*}
+%           \sin a \; \cos B &=& \sin c \; \cos b \\
+%           \sin a \; \cos C &=& \sin b \; \cos c \\
+%           \sin c \; \cos a &=& \sin a \; \cos c \; \cos B \\
+%           \sin b \; \cos C &=& \sin a \; \cos c - \sin c \; \cos a \; \cos B \\
+%           \sin b \; \cos a &=& \sin a \; \cos b \; \cos C \\
+%           \sin c \; \cos B &=& \sin a \; \cos b - \sin b \; \cos a \; \cos C
+%         \end{eqnarray*}
+%         \textbf{3 angles et 2 côtés}
+%         \begin{eqnarray*}
+%           \cos b &=& \sin C \; \cos B + \sin B \; \cos C \; \cos a \\
+%           \cos c &=& \sin B \; \cos C + \sin C \; \cos B \; \cos a \\
+%           \sin B \; \cos a &=& \cos C \; \cos b \\
+%           \sin B \; \cos c &=& \cos C \\
+%           \sin C \; \cos a &=& \cos B \; \cos c \\
+%           \sin C \; \cos b &=& \cos B
+%         \end{eqnarray*}
+%       \end{center}
+%       \vspace*{-3mm}\caption{Formulaire pour la résolution d'un
+%         triangle sphérique rectangle $A=\degprint{90}$}
+%       \label{tab:sferformred}
+%     }}
+% \end{table}
+% \clearpage
+%%% Local Variables:
+%%% mode: latex
+%%% TeX-master: "../as001master.fr"
+%%% eval: (ispell-change-dictionary "francais")
+%%% eval: (flyspell-mode 1)
+%%% End:

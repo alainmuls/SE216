@@ -32,12 +32,14 @@
 % % have vref not generate a fatal warning
 % % \refwarning
 \graphicspath{ %
-  {./01-METROLOGY/FIGS/} %
+  {./01-METROLOGY/FIGS/}, %
+  {./02-BOLDRIEHOEK/FIGS/} %
 }
 
 \includeonly{
   ./SE115ng-titlepage.nl, %
   ./01-METROLOGY/metrology-master.nl, %
+  ./02-BOLDRIEHOEK/boldriehoekmaster.nl, %
   ./NULL }
 
 \DeclareGraphicsExtensions{.pdf,.png,.eps,.jpg} %
@@ -54,8 +56,8 @@
 
 \input{./SE115ng-titlepage.nl} %% Te verwerken hoofdstukken
 
-\input{./01-METROLOGY/metrology-master.nl}
-% \input{./BOLDRIEHOEK/boldriehoekmaster.nl}
+\include{./01-METROLOGY/metrology-master.nl}
+\include{./02-BOLDRIEHOEK/boldriehoekmaster.nl}
 % \input{./REFSYSTEMS/refsystmaster.nl}
 % \input{./CARTOGRAPHY/cartomaster.nl}
 % \input{./RUIMTEGEODESIE/ruimtemaster.nl}
