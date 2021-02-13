@@ -42,11 +42,11 @@
     [
         {
                 "name": "NL: create course PDF",
-                "shell_cmd": "cd ${project_path}; make -f Makefile.NLtex2pdf"
+                "shell_cmd": "make -C ~/Documents/CURSUSSEN/SE115ng -f Makefile.NLtex2pdf"
         },
         {
                 "name": "NL: clean course PDF",
-                "shell_cmd": "cd ${project_path}; make -f Makefile.NLtex2pdf cleanall"
+                "shell_cmd": "make -C ~/Documents/CURSUSSEN/SE115ng -f Makefile.NLtex2pdf cleanall"
         },
         // {
         //         "name": "SE115ng: clean course PDF",
