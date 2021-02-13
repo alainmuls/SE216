@@ -1,4 +1,4 @@
-## Het onderwerp van de Geodesie
+<!-- ## Het onderwerp van de Geodesie
 
 - __De Geodetische Methodologie__
     + Combinatie van elementen
@@ -16,7 +16,7 @@
         1. de \alert{thematische informatie}: over welke installatie gaat het ?
         2. de \alert{geometrische informatie}: waar bevindt deze installatie zich ?
 
-
+ -->
 ## Het onderwerp van de Geodesie
 
 - __De (Geodetische) Metrologie__

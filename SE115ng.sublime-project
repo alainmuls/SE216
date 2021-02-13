@@ -52,10 +52,10 @@
         //         "name": "SE115ng: clean course PDF",
         //         "shell_cmd": "cd ~/Documents/CURSUSSEN/SE115ng; make -f Makefile.tex2pdf clean"
         // },
-        // {
-        //         "name": "SE115ng: create all slides",
-        //         "shell_cmd": "cd ~/Documents/CURSUSSEN/SE115ng; make -f Makefile"
-        // },
+        {
+                "name": "SE115ng: create all slides",
+                "shell_cmd": "cd ~/Documents/CURSUSSEN/SE115ng; make -f Makefile slides"
+        },
         // {
         //         "name": "SE115ng: create all handouts",
         //         "shell_cmd": "cd ~/Documents/CURSUSSEN/SE115ng; make -f Makefile handout"
