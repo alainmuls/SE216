@@ -10,6 +10,12 @@
   \selectfont}%
 \fi\endgroup%
 \begin{picture}(2780,2779)(865,-2800)
+\put(2296,-451){\makebox(0,0)[b]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,.56,0}$\pi$}%
+}}}}
+\put(1141,-1741){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,.56,0}$\pi$}%
+}}}}
+\put(2604,-2071){\makebox(0,0)[rb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,.56,0}$\pi$}%
+}}}}
 \put(1155,-421){\makebox(0,0)[b]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,1}$c$}%
 }}}}
 \put(1826,-2011){\makebox(0,0)[b]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,1}$b$}%

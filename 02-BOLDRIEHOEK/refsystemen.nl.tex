@@ -29,51 +29,51 @@ Wanneer men een ruimte-tijd referentie definieert dient men rekening te houden m
 
 De beschrijving van de beweging van een satelliet, de modellering van de waargenomen meetgrootheden en de bepaling en interpretatie van de resultaten dient te gebeuren in een specifiek, wel gedefinieerd en herhaalbaar coördinatensysteem. Door de toenemende precisie van de metingen en het gebruik van (geodetische) satellieten stijgen eveneens de eisen die gesteld worden aan de nauwkeurigheid van deze coördinatensystemen.
 
-Ruimtegeodetische coördinatensystemen hebben van nature uit een globaal en geocentrisch karakter, aangezien de beweging van de satelliet om het massacentrum $G_{\oplus}$ van de Aarde plaats grijpt. Terrestrische metingen daarentegen zijn lokaal en worden in een lokaal beschikbaar coördinatensysteem uitgedrukt. De betrekkingen tussen deze systemen dienen met een voldoende hoge nauwkeurigheid gekend te zijn. Door de bewegingen die een (lokaal) grondstation ondergaat, zijn de positie en de oriëntering van de waarnemingsplaats en het lokale referentiesysteem functie van de tijd. De tijdsmeting speelt hierdoor een belangrijke rol in de ruimtegeodetische technieken.
+Ruimtegeodetische coördinatensystemen hebben van nature uit een globaal en geocentrisch karakter, aangezien de beweging van de satelliet om het massacentrum $\oplus$ van de Aarde plaats grijpt\footnote{Het astronomische symbool voor de aarde is $\oplus$, voor de zon gebruikt men $\odot$}. Terrestrische metingen daarentegen zijn lokaal en worden in een lokaal beschikbaar coördinatensysteem uitgedrukt. De betrekkingen tussen deze systemen dienen met een voldoende hoge nauwkeurigheid gekend te zijn. Door de bewegingen die een (lokaal) grondstation ondergaat, zijn de positie en de oriëntering van de waarnemingsplaats en het lokale referentiesysteem functie van de tijd. De tijdsmeting speelt hierdoor een belangrijke rol in de ruimtegeodetische technieken.
 
 Men dient er zich bewust van te zijn dat de resultaten van verschillende ruimtegeodetische meettechnieken (\ac{VLBI}, \ac{SLR}, \ac{PRN} metingen, \ldots{}) bepaald worden met betrekking tot het referentiesysteem dat bij de specifiek toegepaste techniek behoort. Deze verschillende referentiesystemen zijn niet identiek, aangezien zij gerealiseerd werden aan de hand van verschillende meetapparaten. Het verband tussen deze systemen is niet steeds gekend met een nauwkeurigheid die overeenstemt met de meetnauwkeurigheid en daardoor problemen kan opleveren. Het leggen van het verband tussen de verschillende coördinatensystemen behoort tot één van de belangrijkste opdrachten van de geodesie.
 
 De literatuur maakt een onderscheid tussen een \textbf{reference system} en een \textbf{reference frame}\footnote{De beide termen kunnen respectievelijk vertaald worden door het \emph{referentiesysteem} en het \emph{referentiekader}, toch wordt in het vervolg van de cursus geopteerd voor de Engelstalige benaming}. Onder de eerste term verstaat men het concept dat aan de grond ligt van het coördinatensysteem, terwijl de tweede term verwijst naar de praktische realisatie van dit systeem door middel van een set van coördinaten van (waarnemings)stations tezamen met hun variaties in functie van de tijd, bekomen door een tijdsserie waarnemingen.
 
-\subsection{Algemeenheden over coördinaatsystemen}
-\label{sub:coordsyst}
+% \subsection{Algemeenheden over coördinaatsystemen}
+% \label{sub:coordsyst}
 
-Om een punt te lokaliseren in een 3-dimensionale ruimte, steunt men veelal op één van de drie volgende coördinaatsystemen. Het \emph{rechthoekige cartesiaanse coördinaatsysteem} $(x,y,z)$ is het meest gebruikte systeem. De assen $x$, $y$ en $z$ zijn onderling loodrecht en hun snijpunt bepaald de oorsprong van het coördinatensysteem $(0,0,0)$. De positie van een punt $P (x_P,y_P,z_P)$ wordt bekomen door zich volgens de $x$-as te verplaatsen over een afstand $x_P$, vervolgens verplaatst men zich over een afstand $y_P$ evenwijdig aan de $y$-as om uiteindelijk $z_P$ eenheden volgens een evenwijdige aan de $z$-as uit te zetten (Figuur~\ref{fig:coordsyst}).
-\begin{figure}
-	[!ht]
-	\begin{center}
-		\scalebox{1.0}{
-		\input{./02-BOLDRIEHOEK/FIGS/coordsyst.pdf_t}}
-		\caption{Het klassieke rechthoekige coördinatensysteem}
-		\label{fig:coordsyst}
-	\end{center}
-\end{figure}
+% Om een punt te lokaliseren in een 3-dimensionale ruimte, steunt men veelal op één van de drie volgende coördinaatsystemen. Het \emph{rechthoekige cartesiaanse coördinaatsysteem} $(x,y,z)$ is het meest gebruikte systeem. De assen $x$, $y$ en $z$ zijn onderling loodrecht en hun snijpunt bepaald de oorsprong van het coördinatensysteem $(0,0,0)$. De positie van een punt $P (x_P,y_P,z_P)$ wordt bekomen door zich volgens de $x$-as te verplaatsen over een afstand $x_P$, vervolgens verplaatst men zich over een afstand $y_P$ evenwijdig aan de $y$-as om uiteindelijk $z_P$ eenheden volgens een evenwijdige aan de $z$-as uit te zetten (Figuur~\ref{fig:coordsyst}).
+% \begin{figure}
+% 	[!ht]
+% 	\begin{center}
+% 		\scalebox{1.0}{
+% 		\input{./02-BOLDRIEHOEK/FIGS/coordsyst.pdf_t}}
+% 		\caption{Het klassieke rechthoekige coördinatensysteem}
+% 		\label{fig:coordsyst}
+% 	\end{center}
+% \end{figure}
 
-% De \emph{polaire cilindrische coördinaten} $(\rho,\varphi,z)$ bepalen de positie van het punt $P (\rho_P,\varphi_P,z_P)$ door in het $xy$ vlak de afstand $\rho_P$ uit te zetten volgens de richting die de hoek $\varphi_P$ insluit met de $x$-as. Vervolgens verplaatst men zich over $z_P$ eenheden evenwijdig aan de $z$-as. Het verband met de cartesiaanse rechthoekige coördinaten wordt gegeven door~:
+% % De \emph{polaire cilindrische coördinaten} $(\rho,\varphi,z)$ bepalen de positie van het punt $P (\rho_P,\varphi_P,z_P)$ door in het $xy$ vlak de afstand $\rho_P$ uit te zetten volgens de richting die de hoek $\varphi_P$ insluit met de $x$-as. Vervolgens verplaatst men zich over $z_P$ eenheden evenwijdig aan de $z$-as. Het verband met de cartesiaanse rechthoekige coördinaten wordt gegeven door~:
+% % \begin{displaymath}
+% % 	\left\{
+% % 	\begin{array}
+% % 		[!ht]{rcl} x &=& \rho \cos \varphi \\
+% % 		y &=& \rho \sin \varphi \\
+% % 		z &=& z \\
+% % 	\end{array}
+% % 	\right.
+% % \end{displaymath}
+
+% Uiteindelijk bepalen de \emph{sferische coördinaten} $(r,\alpha,\beta)$ de positie van het punt $P (r_P,\theta_P,\varphi_P)$ in de 3-dimensionale ruimte door zich over een afstand $r_P$ te verwijderen van de oorsprong $O$ in de richting bepaald door de hoeken $\alpha_P$ en $\beta_P$. $\alpha_P$ bepaalt een halfvlak beperkt door de $z$-as terwijl de hoek $\beta_P$ de richting van de verplaatsing aanduidt in dit halfvlak. Het verband met de rechthoekige cartesiaanse coördinaten wordt gegeven door~:
 % \begin{displaymath}
 % 	\left\{
-% 	\begin{array}
-% 		[!ht]{rcl} x &=& \rho \cos \varphi \\
-% 		y &=& \rho \sin \varphi \\
-% 		z &=& z \\
+% 	\begin{array}[!ht]{rclcl}
+% 		x &=& r \cos \beta \cos \alpha &=& r \sin \theta \cos \alpha\\
+% 		y &=& r \cos \beta \sin \alpha &=& r \sin \theta \sin \alpha \\
+% 		z &=& r \sin \beta &=& r \cos \theta\\
 % 	\end{array}
 % 	\right.
 % \end{displaymath}
 
-Uiteindelijk bepalen de \emph{sferische coördinaten} $(r,\alpha,\beta)$ de positie van het punt $P (r_P,\theta_P,\varphi_P)$ in de 3-dimensionale ruimte door zich over een afstand $r_P$ te verwijderen van de oorsprong $O$ in de richting bepaald door de hoeken $\alpha_P$ en $\beta_P$. $\alpha_P$ bepaalt een halfvlak beperkt door de $z$-as terwijl de hoek $\beta_P$ de richting van de verplaatsing aanduidt in dit halfvlak. Het verband met de rechthoekige cartesiaanse coördinaten wordt gegeven door~:
-\begin{displaymath}
-	\left\{
-	\begin{array}[!ht]{rclcl}
-		x &=& r \cos \beta \cos \alpha &=& r \sin \theta \cos \alpha\\
-		y &=& r \cos \beta \sin \alpha &=& r \sin \theta \sin \alpha \\
-		z &=& r \sin \beta &=& r \cos \theta\\
-	\end{array}
-	\right.
-\end{displaymath}
 
 
-
-Een cartesisch referentiesysteem wordt wiskundig voorgesteld door $(O,\vec{e})$ waarbij $O$ een punt van de ruimte is en $\vec{e}$ een orthonormale of orthogonale\footnote{De basis $\vec{e}$ kan ook een niet orthogonale of schuine basis zijn, in de geodesie streeft men ernaar minimaal een orthogonaal stelsel, en indien mogelijk een orthonormaal stelsel te definiëren. Merk op dat de sferische en ellipsoïdale referenties orthogonale referenties vormen.} basis is. Door zich enkel te baseren op deze wiskundige definitie, lijkt het eenvoudig een referentiesysteem te bepalen, maar in de realiteit zijn de geodetische referentiesystemen onderhevig aan een serie storingen te wijten aan de planeten, de maan en de Zon en de niet sferische Aarde, waardoor de definitie van een referentiesysteem complex en tijdsafhankelijk wordt en de transformaties tussen deze systemen een delicate operatie is. Bovendien zijn de nauwkeurigheidseisen in de geodetische toepassingen erg hoog en worden de metingen uitgevoerd binnen het referentiekader gedateerd op atoom- of kwartstijdsschalen, waartussen het onderlinge verband dient bepaald te worden.
+% Een cartesisch referentiesysteem wordt wiskundig voorgesteld door $(O,\vec{e})$ waarbij $O$ een punt van de ruimte is en $\vec{e}$ een orthonormale of orthogonale\footnote{De basis $\vec{e}$ kan ook een niet orthogonale of schuine basis zijn, in de geodesie streeft men ernaar minimaal een orthogonaal stelsel, en indien mogelijk een orthonormaal stelsel te definiëren. Merk op dat de sferische en ellipsoïdale referenties orthogonale referenties vormen.} basis is. Door zich enkel te baseren op deze wiskundige definitie, lijkt het eenvoudig een referentiesysteem te bepalen, maar in de realiteit zijn de geodetische referentiesystemen onderhevig aan een serie storingen te wijten aan de planeten, de maan en de Zon en de niet sferische Aarde, waardoor de definitie van een referentiesysteem complex en tijdsafhankelijk wordt en de transformaties tussen deze systemen een delicate operatie is. Bovendien zijn de nauwkeurigheidseisen in de geodetische toepassingen erg hoog en worden de metingen uitgevoerd binnen het referentiekader gedateerd op atoom- of kwartstijdsschalen, waartussen het onderlinge verband dient bepaald te worden.
 
 \subsection{Cartesische coördinatensystemen en coördinaattransformaties}
 \label{sub:Cart-coordsystn}
