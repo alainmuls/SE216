@@ -10,8 +10,8 @@ XFIGEPS=$(XFIGS:.fig=.eps)
 	@echo
 	@echo Generating figure $@ ...
 	$(FIG2PSTEX) $(notdir $<) $(dir $<)
-	$(FIG2EPS) $(notdir $<) $(dir $<)
 	$(FIG2PDFTEX) $(notdir $<) $(dir $<)
+	$(FIG2EPS) $(notdir $<) $(dir $<)
 
 
 xfig2eps:

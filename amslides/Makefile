@@ -1,7 +1,9 @@
 # main Makefile calling other Makefiles
+AUTHOR="Alain Muls"
+TITLE="SE115 - Military Geodesy"
 
 # dependencies for a chapter
-MDFILES := $(wildcard ./*.mdfiles)
+MDFILES := $(sort $(wildcard ./*/*.mdfiles))
 MDBASENAMES := $(basename $(MDFILES))
 
 all: NLcourse FRcourse
@@ -23,30 +25,36 @@ slides:
 	@echo "Processing markdown files:"
 		for file in $(MDBASENAMES); \
 		do \
-			echo "------------" \
+			echo "------------" ; \
+			echo `tput setaf 2` ; \
 			echo $$file ; \
-			echo $(MAKE) -f Makefile.slides PRESENTATION=`basename $$file`  ; \
-			$(MAKE) -f Makefile.slides PRESENTATION=`basename $$file`  ; \
+			echo `tput sgr0` ; \
+			echo $(MAKE) -f Makefile.slides PAPER=`basename $$file` ROOTDIR=`dirname $$file` ; \
+			$(MAKE) -f Makefile.slides PAPER=`basename $$file`  ROOTDIR=`dirname $$file`  ; \
 		done
 
 slidesclean:
 	@echo "Cleaning up markdown files:"
 		for file in $(MDBASENAMES); \
 		do \
-			echo "------------" \
+			echo "------------" ; \
+			echo `tput setaf 2` ; \
 			echo $$file ; \
-			echo $(MAKE) -f Makefile.slides PRESENTATION=`basename $$file` clean ; \
-			$(MAKE) -f Makefile.slides PRESENTATION=`basename $$file` clean ; \
+			echo `tput sgr0` ; \
+			echo $(MAKE) -f Makefile.slides PAPER=`basename $$file`  ROOTDIR=`dirname $$file` clean ; \
+			$(MAKE) -f Makefile.slides PAPER=`basename $$file`  ROOTDIR=`dirname $$file` clean ; \
 		done
 
 handout:
 	@echo "Processing markdown files:"
 		for file in $(MDBASENAMES); \
 		do \
-			echo "------------" \
+			echo "------------" ; \
+			echo `tput setaf 2` ; \
 			echo $$file ; \
-			echo $(MAKE) -f Makefile.slides PRESENTATION=`basename $$file` handout ; \
-			$(MAKE) -f Makefile.slides PRESENTATION=`basename $$file` handout ; \
+			echo `tput sgr0` ; \
+			echo $(MAKE) -f Makefile.slides PAPER=`basename $$file`  ROOTDIR=`dirname $$file` handout ; \
+			$(MAKE) -f Makefile.slides PAPER=`basename $$file`  ROOTDIR=`dirname $$file` handout ; \
 		done
 
 files:

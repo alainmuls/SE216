@@ -1,66 +1,68 @@
 .PHONY: clean run
 
-PRESENTATION := $(PAPER)
-# PRESENTATION = SC021-06-Tides
-
-# $(PRESENTATION).mdfiles contains the ordered list of markdown files to combine to get the output
-ifneq ("$(wildcard $(PRESENTATION).mdfiles)","")
-	MD_FILES=$(shell cat $(PRESENTATION).mdfiles)
-else
-	MD_FILES=$(PRESENTATION).md
-endif
-
 # check on what system we are compiling and set vars accordingly
 PANDOC=/usr/bin/pandoc
 PDFLATEX=/usr/bin/pdflatex
-PDFNUP=/usr/local/texlive/2018/bin/x86_64-linux/pdfnup
+PDFNUP=/home/amuls/bin/pdfnup
 PDF-PRESENTER-CONSOLE=/usr/bin/pdf-presenter-console
 TABLENOS=/home/amuls/.local/bin/pandoc-tablenos
 FIGNOS=/home/amuls/.local/bin/pandoc-fignos
 COLFILTER=/home/amuls/.local/bin/columnfilter.py
+CP=/bin/cp
 
-PDFSLIDE=$(PRESENTATION).pdf
-PDFHANDOUT=./handouts/$(PRESENTATION)-2x1.pdf
-DEP=$(shell find . -name "*.sty" -o -name "*.jpg" -o -name "*.png" -o -name "*.eps")
+HANDOUT=90-HANDOUTS
+
+# PAPER=$(PAPER).pdf
+MD_FILES=$(shell cat $(ROOTDIR)/$(PAPER).mdfiles)
+
+DEP=$(shell find ./$(ROOTDIR) -name "*.sty" -o -name "*.jpg" -o -name "*.png" -o -name "*.eps")
+PDFSLIDE=$(PAPER).pdf
+PDFHANDOUT=./$(HANDOUT)/$(PAPER)-2x1.pdf
 
 THEME=CISS
 AUTHOR="Alain Muls"
 TITLE="SC012 - Military Geodesy"
 
+# ROOTDIR := $(dir $(PAPER))
+# PDFBASENAME := $(basename $(PAPER))
+
+
 all: $(PDFSLIDE)
 
-$(PDFSLIDE): $(MD_FILES) $(DEP) $(PRESENTATION).mdfiles
+$(PDFSLIDE): $(MD_FILES) $(DEP) $(ROOTDIR)/$(PAPER).mdfiles
 	$(PANDOC) -st beamer -V theme:$(THEME) -V lang:en-EN --filter $(COLFILTER) $(MD_FILES) -o $(PDFSLIDE)
-	mkdir -p handouts
-	cp -f $(PDFSLIDE) handouts/$(PDFSLIDE)
+	mkdir -p $(HANDOUT)
+	$(CP) $(PDFSLIDE) $(HANDOUT)/$(PDFSLIDE)
 
 run: $(PDFSLIDE)
 	$(PDF-PRESENTER-CONSOLE) $(PDFSLIDE)
 
 # rule for creating handout
-$(PDFHANDOUT): $(PRESENTATION).pdf
-	echo $(PDFHANDOUT)
-	mkdir -p handouts
-	$(PDFNUP) --nup 1x2 --no-landscape --pdfauthor $(AUTHOR) --pdftitle $(TITLE) --pdfsubject $(PRESENTATION) --outfile handouts --suffix 2x1 $(PRESENTATION).pdf
-
 handout: $(PDFHANDOUT)
 
+$(PDFHANDOUT): $(PAPER).pdf
+	echo $(PDFHANDOUT)
+	mkdir -p $(HANDOUT)
+	$(PDFNUP) --nup 1x2 --no-landscape --pdfauthor $(AUTHOR) --pdftitle $(TITLE) --pdfsubject $(PAPER) --outfile $(HANDOUT) --suffix 2x1 $(PAPER).pdf
 
 clean:
 	rm -f $(PDFSLIDE)
 
 files:
 	@echo "----------------"
-	@echo $(DEP)
+	@echo "DEP = "$(DEP)
 	@echo "----------------"
-	@echo $(THEME)
+	@echo "THEME = "$(THEME)
 	@echo "----------------"
-	@echo ${MD_FILES}
+	@echo "MD_FILES = "$(MD_FILES)
 	@echo "----------------"
-	@echo ${PRESENTATION}
+	@echo "PAPER = "$(PAPER)
 	@echo "----------------"
-	@echo ${PDFSLIDE}
+	@echo "PDFSLIDE = "$(PDFSLIDE)
 	@echo "----------------"
-	@echo ${PDFHANDOUT}
+	@echo "PDFHANDOUT = "$(PDFHANDOUT)
 	@echo "----------------"
+	@echo "ROOTDIR = "$(ROOTDIR)
+	@echo "----------------"
+	@echo "ROOTDIR/PAPER.mdfiles = "$(ROOTDIR)/$(PAPER).mdfiles
 
