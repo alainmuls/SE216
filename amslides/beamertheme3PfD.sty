@@ -1,1 +1,122 @@
-rmaslides/beamertheme3PfD.sty
+\graphicspath{ %
+  {../KEPLER/FIGS/}, %
+  {../GNSS/FIGS/}, %
+  {../REFSYSTEMS/FIGS/}, %
+  {../SATGEODESY/FIGS/}, %
+} %
+
+
+% the 3 colors
+\definecolor{Color1}{HTML}{25567B}
+\definecolor{Color2}{HTML}{033E6B}
+\definecolor{Color3}{HTML}{4C37EF}
+% britishracinggreen
+\definecolor{brgr}{rgb}{0.0, 0.26, 0.15}
+% the logo on the title page
+\titlegraphic{\includegraphics[height=18mm]{./rmaslides/3PfD-logo.eps}}
+% the logo on every page
+\logo{\includegraphics[height=.05\textheight]{./rmaslides/3PfD-logo.eps}}
+% background image used
+% \usebackgroundtemplate%
+% {%
+%     \vspace*{.65\paperwidth}\includegraphics[height=.5\paperheight]{./rmaslides/bg-page.png}%
+% }
+
+\usepackage{booktabs}
+\usepackage{latexsym}
+% \usepackage{amssymb}
+\usepackage{wasysym}
+
+
+\hypersetup{colorlinks,linkcolor=,urlcolor=Color3}
+
+% \usetheme{Warsaw}
+% \usetheme{Warsaw}
+
+% \useoutertheme{miniframes}
+% \useoutertheme[hideallsubsections]{sidebar}
+% \useoutertheme{infolines}
+\usecolortheme{whale}
+% \usecolortheme{orchid}
+\useinnertheme[shadow]{rounded}
+
+% to disable the navigation bar
+\setbeamertemplate{navigation symbols}{}
+
+\definecolor{chromeyellow}{rgb}{1.0, 0.65, 0.0}
+\definecolor{darkorange}{rgb}{1.0, 0.55, 0.0}
+\definecolor{darkpastelred}{rgb}{0.76, 0.23, 0.13}
+
+\setbeamercolor{frametitle}{bg=gray!30,fg=darkpastelred}
+
+\setbeamercolor{palette primary}{bg=Color3,fg=white}
+\setbeamercolor{palette secondary}{bg=Color2}
+\setbeamercolor{palette tertiary}{bg=Color3}
+\setbeamercolor{palette quaternary}{bg=Color1}
+
+\setbeamercolor{normal text}{fg=Color1}
+\setbeamercolor{block title}{bg=Color2}
+\setbeamercolor{example text}{fg=Color3}
+\setbeamercolor{alerted text}{fg=darkpastelred}
+
+\setbeamercolor{item}{parent=normal text}
+\setbeamercolor{section in toc}{fg=Color3}
+
+% title blocks: can be better depending on selected colors
+%\setbeamercolor{titlelike}{bg=Color2,fg=white}
+
+% remove the caption from a figure
+\usepackage{caption}
+\captionsetup[figure]{labelformat=empty}
+
+\newcommand{\code}[1]{\textcolor{Color3}{\footnotesize{\texttt{#1}}}}
+\newcommand{\entity}[1]{\textcolor{Color2}{#1}}
+\newcommand{\good}{\textcolor{green}{\smiley}}
+\newcommand{\bad}{\textcolor{red}{\frownie}}
+\newcommand{\warn}{\textcolor{orange}{\frownie}}
+
+% Does not work when generated from markdown using pandoc
+%\AtBeginPart{\frame{\partpage}}
+%
+%\AtBeginSection[]
+%{
+%  \begin{frame}<beamer>
+%    \frametitle{Plan}
+%    \tableofcontents[currentsection]
+%  \end{frame}
+%}
+
+
+% \usepackage{numprint}
+
+% \DeclareSIUnit\bit{bit}
+\usepackage[squaren]{SIunits}
+\providecommand{\bit}{bit}
+\usepackage{texcmds}
+
+% \usepackage[utf8]{inputenc}
+% \DeclareUnicodeCharacter{U+21AA}{\ensuremath{{}^2}}
+
+\newcommand{\CLASSIFICATIONEN}{}
+\newcommand{\CLASSIFICATIONFR}{}
+
+% \renewcommand{\CLASSIFICATIONEN}{\textcolor{red}{R-EU}}
+% \renewcommand{\CLASSIFICATIONFR}{\textcolor{red}{EU-R}}
+
+% \renewcommand{\CLASSIFICATIONEN}{\textcolor{red}{C-EU}}
+% \renewcommand{\CLASSIFICATIONFR}{\textcolor{red}{EU-C}}
+
+% \renewcommand{\CLASSIFICATIONEN}{\textcolor{red}{S-EU}}
+% \renewcommand{\CLASSIFICATIONFR}{\textcolor{red}{EU-S}}
+
+\setbeamertemplate{footline}{
+  \leavevmode
+  \hbox{\begin{beamercolorbox}[wd=.5\paperwidth,ht=2.5ex,dp=1.125ex,leftskip=.3cm plus1fill,rightskip=.3cm]{author in head/foot}
+    \usebeamerfont{author in head/foot}{\insertshorttitle \quad \CLASSIFICATIONFR}
+  \end{beamercolorbox}%
+  \begin{beamercolorbox}[wd=.5\paperwidth,ht=2.5ex,dp=1.125ex,leftskip=.3cm,rightskip=.3cm plus1fil]{title in head/foot}%
+    \usebeamerfont{title in head/foot}{\CLASSIFICATIONEN \quad \insertshortauthor}
+    \usebeamerfont{date in head/foot}
+    \hfill\insertframenumber{} / \inserttotalframenumber\hspace*{2ex}
+  \end{beamercolorbox}}
+}

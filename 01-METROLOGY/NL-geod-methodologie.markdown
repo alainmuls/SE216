@@ -30,6 +30,17 @@
         &rarr; de \alert{interval} schaal \newline
         &rarr; de \alert{ratio(nele)} schaal
 
+## Het onderwerp van de Geodesie
+
+- __De (Geodetische) Metrologie__
+    + Variabele \alert{Officier}
+        * Attributen \newline
+            &rarr; __Graad__: Lt - Maj - Kol \newline
+            &rarr; __MTLG__: 10 Push-Ups - 20 Push-Ups - 30 Push-Ups \newline
+            &rarr; __Origine__: POL - SSMW - BURGER \newline
+            &rarr; __Wedde__: Lt - Maj - Kol
+        * Welke schaal toekennen aan deze attributen?
+
 
 ## Het onderwerp van de Geodesie
 
