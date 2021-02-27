@@ -9,4 +9,6 @@ header-includes:
     \usepackage{numprint}
     \usepackage{tabularx}
     \usepackage{texcmds}
+    \providecommand{\degree}{\ensuremath{^{\circ}}}
+    \providecommand{\hour}{\ensuremath{^{\text{h}}}}
 ---

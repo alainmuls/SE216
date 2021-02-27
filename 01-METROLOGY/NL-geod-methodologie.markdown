@@ -30,6 +30,11 @@
         &rarr; de \alert{interval} schaal \newline
         &rarr; de \alert{ratio(nele)} schaal
 
+            . . .
+
+    + Toegelaten operaties per meetschaal
+        ![](./01-METROLOGY/FIGS/measurement-scales.png "")
+
 ## Het onderwerp van de Geodesie
 
 - __De (Geodetische) Metrologie__
