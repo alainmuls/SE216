@@ -23,3 +23,100 @@
 
     + \alert{te vermijden $\gmsprint{134}{7}{34.62}$} &rarr; $\gmsprint{134}{07}{34.62}$
 
+## Algemeenheden over coördinaatsystemen
+
+- Positievector in \alert{3-dimensionale ruimte} 
+    + cartesiaanse voorstelling \alert{$\vec{x}_P = \left[x_P, y_P, z_P  \right]^T$} 
+
+::: columns
+
+:::: {.column width=50%}
+\centering ![](./02-BOLDRIEHOEK/FIGS/cartrefsyst.eps ""){width=70%}
+::::
+
+:::: {.column width=50%}
+- $\vec{x}_{\mbox{KSB}} = \left[\begin{array} [!ht]{r} \numprint[m]{4027893.86} \\ \numprint[m]{307045.71} \\ \numprint[m]{4919475.03} \end{array} \right]$
+
+    . . .
+
+- \alert{niet bruikbare voorstelling} voor positie op aarde
+::::
+
+:::
+
+- Positievector in \alert{3-dimensionale ruimte} 
+    + bolvormige aspect aarde &rarr; \alert{sferische voorstelling $(\alpha,\beta,r)$}
+        $$\left\{ \begin{array}[!ht]{lll} 
+            x &=& r \cos\alpha \cos\beta \\
+            y &=& r \sin\alpha \cos\beta \\
+            z &=& r \sin\beta
+        \end{array}
+        \right. \qquad \left\{
+        \begin{array}
+            [!ht]{lll} r &=& \sqrt{x^2 + y^2 + z^2} \\
+            \alpha &=& \arctan\frac{y}{x} \\
+            \beta &=& \arctan\frac{z}{\sqrt{x^2 + y^2}}
+        \end{array}
+        \right.$$
+
+## Algemeenheden over coördinaatsystemen
+
+- Positievector in \alert{3-dimensionale ruimte} 
+    + bolvormige aspect aarde &rarr; \alert{sferische voorstelling $(\alpha,\beta,r)$}
+
+::: columns
+
+:::: {.column width=33%}
+\tiny
+$$\left\{ \begin{array}[!ht]{lll} 
+            x &=& r \cos\alpha \cos\beta \\
+            y &=& r \sin\alpha \cos\beta \\
+            z &=& r \sin\beta
+        \end{array} \right.$$
+\normalsize
+::::
+
+:::: {.column width=33%}
+\tiny
+$$\left\{\begin{array} [!ht]{lll} 
+            r &=& \sqrt{x^2 + y^2 + z^2} \\
+            \alpha &=& \arctan\frac{y}{x} \\
+            \beta &=& \arctan\frac{z}{\sqrt{x^2 + y^2}}
+        \end{array} \right.$$
+\normalsize
+::::
+
+:::: {.column width=33%}
+\tiny
+$$\left\{\begin{array} [!ht]{lll} 
+        \alpha_{\mbox{KSB}} &=& \dmsprint{004}{21}{33.1827} \\
+        \beta_{\mbox{KSB}} &=& \dmsprint{050}{36}{33.1124} \\
+        h_{\mbox{KSB}} &=& \numprint[m]{103.6726}
+    \end{array} \right. $$
+\normalsize
+::::
+
+:::
+
+
+# De referentiesystemen in de geodesie
+
+- Gebeurtenis situeren &rarr; vier coördinaten \alert{$3D+T$}
+    + behandelen \alert{tijd} volgens de Newtoniaanse mechanica
+- Stel dat een marine officier de \alert{positie van zijn schip}, onderhevig aan een \alert{volledige stroompanne}, dient te bepalen door het enige overgebleven middel, namelijk het \alert{uitvoeren van astronomische waarnemingen} &rarr; \alert{welke referenties nodig ?}
+
+    . . .
+
+    + eigen positie vast verbonden  met  aarde \newline
+        &rarr; __terrestrische__ of __geografische referentie__
+    + positie van sterren / hemellichamen \newline
+        &rarr; __inertiële referentie__ 
+    + waarnemingen  naar sterren betrokken op  lokale verticaal \newline
+        &rarr; __lokale referentiesysteem__ of __horizontale systeem__
+    + datering van  metingen \newline
+        &rarr; __tijdreferentie__
+
+    . . .
+
+- \alert{Reference System (RS)} &rarr; materialisatie \alert{Reference Frame (RFyy)}
+
