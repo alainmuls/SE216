@@ -2,6 +2,7 @@
 
 ## Eenheden van hoek en boog
 
+
 - Het \alert{boogsegment} van een cirkel en haar \alert{hoek in het middelpunt} worden beide gemeten door hetzelfde getal.
 - De gebruikte eenheden zijn
     
@@ -19,7 +20,7 @@
                 &=& \hmsprint{16}{15}{30.6} &=& \hrprint{16.25849} 
             \end{array}$$
 
-    . . .
+        . . .
 
     + \alert{te vermijden $\gmsprint{134}{7}{34.62}$} &rarr; $\gmsprint{134}{07}{34.62}$
 
@@ -99,7 +100,7 @@ $$\left\{\begin{array} [!ht]{lll}
 :::
 
 
-# De referentiesystemen in de geodesie
+## De referentiesystemen in de geodesie
 
 - Gebeurtenis situeren &rarr; vier coördinaten \alert{$3D+T$}
     + behandelen \alert{tijd} volgens de Newtoniaanse mechanica

@@ -1,8 +1,8 @@
 ---
-author: Alain Muls (versie \today)
-title: Militaire Geodesie
-institute: RMA -- CISS
-subtitle: SE115
+author: "Alain Muls (versie \\today)"
+title: "Militaire Geodesie"
+institute: "RMA -- CISS"
+subtitle: "SE115"
 header-includes:
     \usepackage{tabularx}
     \usepackage{eqnarray}

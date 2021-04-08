@@ -19,9 +19,9 @@ DEP=$(shell find ./$(ROOTDIR) -name "*.sty" -o -name "*.jpg" -o -name "*.png" -o
 PDFSLIDE=$(PAPER).pdf
 PDFHANDOUT=./$(HANDOUT)/$(PAPER)-2x1.pdf
 
-THEME=CISS
+THEME=RMA
 AUTHOR="Alain Muls"
-TITLE="SC012 - Military Geodesy"
+TITLE="SE115 - Military Geodesy"
 
 # ROOTDIR := $(dir $(PAPER))
 # PDFBASENAME := $(basename $(PAPER))
