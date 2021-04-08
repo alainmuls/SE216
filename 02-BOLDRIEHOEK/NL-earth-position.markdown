@@ -80,9 +80,9 @@ $$\left\{ \begin{array}[!ht]{lll}
 :::: {.column width=33%}
 \tiny
 $$\left\{\begin{array} [!ht]{lll} 
-            r &=& \sqrt{x^2 + y^2 + z^2} \\
             \alpha &=& \arctan\frac{y}{x} \\
-            \beta &=& \arctan\frac{z}{\sqrt{x^2 + y^2}}
+            \beta &=& \arctan\frac{z}{\sqrt{x^2 + y^2}} \\
+            r &=& \sqrt{x^2 + y^2 + z^2} 
         \end{array} \right.$$
 \normalsize
 ::::
@@ -92,7 +92,36 @@ $$\left\{\begin{array} [!ht]{lll}
 $$\left\{\begin{array} [!ht]{lll} 
         \alpha_{\mbox{KSB}} &=& \dmsprint{004}{21}{33.1827} \\
         \beta_{\mbox{KSB}} &=& \dmsprint{050}{36}{33.1124} \\
-        h_{\mbox{KSB}} &=& \numprint[m]{103.6726}
+        r_{\mbox{KSB}} &=& \numprint[m]{6365488.244}
+    \end{array} \right. $$
+\normalsize
+::::
+
+:::
+
+. . .
+
+- Aanpassing voor de \alert{afstandscomponent}
+    + invoering van referentievlak voor de hoogte
+
+::: columns
+
+:::: {.column width=49%}
+\tiny
+$$\left\{\begin{array} [!ht]{lll} 
+            \alpha &=& \arctan\frac{y}{x} \\
+            \beta &=& \arctan\frac{z}{\sqrt{x^2 + y^2}} \\
+            H &=& \sqrt{x^2 + y^2 + z^2} - R_\oplus 
+        \end{array} \right.$$
+\normalsize
+::::
+
+:::: {.column width=49%}
+\tiny
+$$\left\{\begin{array} [!ht]{lll} 
+        \alpha_{\mbox{KSB}} &=& \dmsprint{004}{21}{33.1827} \\
+        \beta_{\mbox{KSB}} &=& \dmsprint{050}{36}{33.1124} \\
+        H_{\mbox{KSB}} &=& \numprint[m]{103.6726}
     \end{array} \right. $$
 \normalsize
 ::::
@@ -117,7 +146,4 @@ $$\left\{\begin{array} [!ht]{lll}
     + datering van  metingen \newline
         &rarr; __tijdreferentie__
 
-    . . .
-
-- \alert{Reference System (RS)} &rarr; materialisatie \alert{Reference Frame (RFyy)}
 
