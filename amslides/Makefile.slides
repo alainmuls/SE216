@@ -8,6 +8,7 @@ PDF-PRESENTER-CONSOLE=/usr/bin/pdf-presenter-console
 TABLENOS=/home/amuls/.local/bin/pandoc-tablenos
 FIGNOS=/home/amuls/.local/bin/pandoc-fignos
 COLFILTER=/home/amuls/.local/bin/columnfilter.py
+THEOREMFILTER=/home/amuls/.local/bin/pandoc-theorem-exe
 CP=/bin/cp
 
 HANDOUT=90-HANDOUTS

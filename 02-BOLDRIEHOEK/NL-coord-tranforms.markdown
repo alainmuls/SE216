@@ -1,4 +1,3 @@
-# De referentiesystemen in de geodesie 
 
 ## Cartesische coördinatensystemen en transformaties
 
@@ -21,12 +20,12 @@ $${\mathcal{R}}_3(\alpha) = \left[
         0 & 0 & 1 \\
     \end{array}
     \right]$$
-    + ${\mathcal{R}}_3$ is de elementaire rotatiematrix rond de $z$-as.
+    + ${\mathcal{R}}_3$ is de \alert{elementaire rotatiematrix rond de $z$-as}
 
 ## Cartesische coördinatensystemen en transformaties
 
 - __Definitie__
-    + \alert{Elementaire rotatiematrix} is een elementaire rotatiematrix bepaalt de transformatie tussen 2 referenties met een gemeenschappelijke oorsprong en een gemeenschappelijke as waarrond een draaiing in rechtstreekse zin over de hoek $\theta$ wordt uitgevoerd. De elementaire rotatiematrix wordt voorgesteld door het symbool $\mathcal{R}_i(\theta)$, waarbij de index $i$ het nummer van de as voorstelt rond de welke de rotatie uitgevoerd wordt. Zijn elementen $r_{lm}$ voldoen aan de volgende betrekkingen~:
+    + \alert{Elementaire rotatiematrix}  bepaalt de transformatie tussen 2 rechtstreekse cartesische referenties met een gemeenschappelijke oorsprong en een gemeenschappelijke as waarrond een draaiing in rechtstreekse zin over de hoek $\theta$ wordt uitgevoerd. De elementaire rotatiematrix wordt voorgesteld door het symbool $\mathcal{R}_i(\theta)$, waarbij de index $i$ het nummer van de as voorstelt rond dewelke de rotatie uitgevoerd wordt. Zijn elementen $r_{lm}$ voldoen aan de volgende betrekkingen:
     $$ \begin{tabular}{ll}
             $j = (i \; \mbox{mod} \; 3) +1$ & $k = (j \; \mbox{mod} \; 3) +1$ \\
             $r_{ii} = 1$ & $r_{ij} = r_{ji} = r_{ik} = r_{ki} = 0$ \\
@@ -35,21 +34,43 @@ $${\mathcal{R}}_3(\alpha) = \left[
 
         . . .
 
-    $$
-{\mathcal{R}}_1(\alpha) = \left[
+\tiny
+
+::: columns
+
+:::: {.column width=33%}
+$$ {\mathcal{R}}_1(\alpha) = \left[
     \begin{array}
         [!ht]{ccc} 1 & 0 & 0 \\
         0 & \cos\alpha & \sin\alpha \\
         0 & -\sin\alpha & \cos\alpha \\
     \end{array}
-    \right] \quad {\mathcal{R}}_2(\beta) = \left[
+    \right]$$
+::::
+
+:::: {.column width=33%}
+$$ {\mathcal{R}}_2(\beta) = \left[
     \begin{array}
         [!ht]{ccc} \cos\beta & 0 & -\sin\beta \\
         0 & 1 & 0 \\
         \sin\beta & 0 & \cos\beta \\
     \end{array}
     \right]$$
+::::
 
+:::: {.column width=33%}
+$${\mathcal{R}}_3(\alpha) = \left[
+    \begin{array}
+        [!ht]{ccc} \cos\alpha & \sin\alpha & 0 \\
+        -\sin\alpha & \cos\alpha & 0 \\
+        0 & 0 & 1 \\
+    \end{array}
+    \right]$$
+::::
+
+:::
+
+\normalfont
 
 ## Cartesische coördinatensystemen en transformaties
 
@@ -66,23 +87,44 @@ $${\mathcal{R}}_3(\alpha) = \left[
         . . .
 
     + indien \alert{niet rechtstreekse systemen}
+
+        . . . 
+        
         * gebruik van \alert{spiegelmatrices $S_i$}
-        $${\mathcal{S}}_1 = \left[
+
+
+\tiny
+
+::: columns
+
+:::: {.column width=33%}
+$${\mathcal{S}}_1 = \left[
     \begin{array}
         [!ht]{ccc} -1 & 0 & 0 \\
         0 & 1 & 0 \\
         0 & 0 & 1 \\
     \end{array}
-    \right] \quad {\mathcal{S}}_2 = \left[
+    \right] $$
+::::
+
+:::: {.column width=33%}
+ $${\mathcal{S}}_2 = \left[
     \begin{array}
         [!ht]{ccc} 1 & 0 & 0 \\
         0 & -1 & 0 \\
         0 & 0 & 1 \\
     \end{array}
-    \right] \quad {\mathcal{S}}_3 = \left[
+    \right]$$
+::::
+
+:::: {.column width=33%}
+$${\mathcal{S}}_3 = \left[
     \begin{array}
         [!ht]{ccc} 1 & 0 & 0 \\
         0 & 1 & 0 \\
         0 & 0 & -1 \\
     \end{array}
     \right]$$
+::::
+
+:::
