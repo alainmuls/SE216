@@ -28,6 +28,7 @@
 % load as late as possible ???
 \usepackage[dutch,tight]{minitoc} %
 % \usepackage{mtcoff} %
+\usepackage{booktabs}
 
 % % have vref not generate a fatal warning
 % % \refwarning
@@ -35,6 +36,7 @@
   {./01-METROLOGY/FIGS/}, %
   {./02-BOLDRIEHOEK/FIGS/}, %
   {./03-REFSYSTEMS/FIGS/}, %
+  {./04-GEODMODELS/FIGS/}, %
 }
 
 \includeonly{
@@ -42,6 +44,7 @@
   ./01-METROLOGY/metrology-master.nl, %
   ./02-BOLDRIEHOEK/boldriehoekmaster.nl, %
   ./03-REFSYSTEMS/refsystmaster.nl, %
+  ./04-GEODMODELS/geodmodels-master, %
   ./NULL }
 
 \DeclareGraphicsExtensions{.pdf,.png,.eps,.jpg} %
@@ -61,6 +64,8 @@
 \include{./01-METROLOGY/metrology-master.nl}
 \include{./02-BOLDRIEHOEK/boldriehoekmaster.nl}
 \include{./03-REFSYSTEMS/refsystmaster.nl}
+\include{./04-GEODMODELS/geodmodels-master}
+
 % \input{./CARTOGRAPHY/cartomaster.nl}
 % \input{./RUIMTEGEODESIE/ruimtemaster.nl}
 % \input{./PHYSGEODESY/physgeodmaster.nl}

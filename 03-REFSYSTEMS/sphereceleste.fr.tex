@@ -190,7 +190,7 @@ La conséquence de l'existence de 3 surfaces (paragraphe~\vref{sec:surfaces-geod
 	\end{compactenum}
 	Suivant le choix du demi-plan origine $\alpha$ on distingue les \textbf{coordonnées géographiques astronomiques} et les \textbf{coordonnées géographiques géodésiques} (figure~\vref{fig:coordgeographiques})~:
 	\begin{compactitem}
-		\item les \textbf{coordonnées géographiques astronomiques} $(\lambda',\varphi')$ du point $M'$ dont le demi-plan origine est déterminé par le méridien supérieur astronomique de \textsc{Greenwich}~;
+		\item les \textbf{coordonnées géographiques astronomiques} $(\lambda,\varphi')$ du point $M'$ dont le demi-plan origine est déterminé par le méridien supérieur astronomique de \textsc{Greenwich}~;
 		\item de \textbf{coordonnées géographiques géodésiques} $(\lambda,\varphi)$ du point $M$ dont le demi-plan origine est déterminé par le méridien supérieur géodésique de \textsc{Greenwich}.
 	\end{compactitem}
 	\begin{figure}
@@ -206,7 +206,7 @@ La conséquence de l'existence de 3 surfaces (paragraphe~\vref{sec:surfaces-geod
 
 Les coordonnées géographiques astronomiques (figure~\vref{fig:astrogeografischecoord}) ont comme demi-plan de référence le plan méridien astronomique et se réfère au modèle physique de la Terre, le géoïde. Par conséquent, la direction primaire de ce système est la verticale. Les coordonnées de ce système sont~:
 \begin{compactenum}
-	\item \textbf{la longitude astronomique $\lambda'$} comptée sur l'équateur de \degprint{0} à \degprint{360} à partir du méridien origine de \textsc{Greenwich}. La longitude astronomique est compté positivement dans le sens direct (vers l'Est), négativement dans le sens rétrograde (vers l'Ouest).
+	\item \textbf{la longitude astronomique $\lambda$} comptée sur l'équateur de \degprint{0} à \degprint{360} à partir du méridien origine de \textsc{Greenwich}. La longitude astronomique est compté positivement dans le sens direct (vers l'Est), négativement dans le sens rétrograde (vers l'Ouest).
 	\item \textbf{la latitude astronomique $\varphi'$} comptée sur le méridien astronomique du lieu à partir de l'équateur positivement vers le pôle nord $P$ de \degprint{0} à \degprint{90}, négativement vers le pôle sud $P'$ de \degprint{0} à \degprint{-90}.
 \end{compactenum}
 \begin{figure}
@@ -242,7 +242,7 @@ Les coordonnées géographiques astronomiques (figure~\vref{fig:astrogeografisch
 \end{compactenum}
 }}
 
-{\exfr{Les coordonnées géographiques astronomiques de l'Observatoire d'\textsc{Uccle} sont $(\lambda' $= E \dmsprint{4}{21}{29,20}~;~$\varphi'$=N \dmsprint{50}{47}{54,72}).}}
+{\exfr{Les coordonnées géographiques astronomiques de l'Observatoire d'\textsc{Uccle} sont $(\lambda $= E \dmsprint{4}{21}{29,20}~;~$\varphi'$=N \dmsprint{50}{47}{54,72}).}}
 
 \subsection{Les coordonnées uranographiques ou les coordonnées équatoriales universelles}
 \label{sec:uranographique}
@@ -401,11 +401,11 @@ Les éléments de ce triangle de position sont~: \\
 	$\omega$ & $\ldots$ & l'angle de parallaxe
 \end{tabular}
 
-Remarquons que la longitude astronomique $\lambda'$ est fonction de l'angle horaire local de l'étoile~: $$ \mbox{LHA} + \alpha = \mbox{GST} + \lambda' \qquad \Rightarrow \qquad \lambda' = \alpha + \mbox{LHA} - \mbox{GST} $$
+Remarquons que la longitude astronomique $\lambda$ est fonction de l'angle horaire local de l'étoile~: $$ \mbox{LHA} + \alpha = \GAST + \lambda \qquad \Rightarrow \qquad \lambda = \alpha + \mbox{LHA} - \GAST $$
 
 L'angle horaire local $LHA$ est mesuré à partir du méridien supérieur local vers le méridien supérieur de l'étoile. Sa valeur s'obtient en général par une mesure de temps. Suite à la rotation diurne de la Terre, les étoiles décrivent des orbites apparentes sur la sphère céleste qui correspondent aux cercles parallèles. La grandeur de ces cercles parallèles et la vitesse apparente de l'étoile sont fonction de la déclinaison de l'étoile. La vitesse vaut $15 \times \cos\delta ``/\mbox{s}$.
 
-Par rapport à la position de l'observateur $(\lambda',\varphi')$, on peut distinguer différents types d'étoiles (figure~\vref{fig:positionetoile})~:
+Par rapport à la position de l'observateur $(\lambda,\varphi')$, on peut distinguer différents types d'étoiles (figure~\vref{fig:positionetoile})~:
 \begin{compactitem}
 	\item $\star_{1}$ ~: une étoile nord est toujours visible vers le nord, c'est une étoile circumpolaire ($\delta \geq \varphi'$)~;
 	\item $\star_{2}$ ~: une étoile sud qui est toujours visible ($\varphi' > \delta \geq \degprint{90}-\varphi'$)~;

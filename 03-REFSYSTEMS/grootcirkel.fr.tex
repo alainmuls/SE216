@@ -33,16 +33,16 @@ Cette unité est souvent confondue avec le \textbf{mille géographique} qui corr
 % %\begin{oeffr}
 % \Opensolutionfile{./OEFENINGEN/oefgrootcirkel_fr}[./OEFENINGEN/oefgrootcirkel_fr]
 % \begin{ex}
-% 	{D\'eterminez la longueur du mille marin} Calculez la longueur du mille marin si le rayon de la terre est \'egal \`a $R_03-REFSYSTEMS = \numprint[m]{6366.2}$
+% 	{D\'eterminez la longueur du mille marin} Calculez la longueur du mille marin si le rayon de la terre est \'egal \`a $R_\oplus = \numprint[m]{6366.2}$
 % 	\begin{solution}
 % 		~\\
-% 		\rule{\linewidth}{.5pt} Le mille marin correspond à la longueur d'un segment d'arc \mindegprint{1} mesur\'e suivant le m\'eridien. Sur la sph\`ere c\'eleste de rayon \'egal \`a $R_03-REFSYSTEMS$, cette longueur est d\'etermin\'ee par~:
+% 		\rule{\linewidth}{.5pt} Le mille marin correspond à la longueur d'un segment d'arc \mindegprint{1} mesur\'e suivant le m\'eridien. Sur la sph\`ere c\'eleste de rayon \'egal \`a $R_\oplus$, cette longueur est d\'etermin\'ee par~:
 % 		\begin{displaymath}
-% 			s = R_03-REFSYSTEMS \times \alpha
+% 			s = R_\oplus \times \alpha
 % 		\end{displaymath}
 % 		avec $\alpha$ exprim\'e en radians.
 % 		\begin{eqnarray*}
-% 			s &=& R_03-REFSYSTEMS \times \frac{ \left( \frac{1}{60} \right) \times \pi}{180} \\
+% 			s &=& R_\oplus \times \frac{ \left( \frac{1}{60} \right) \times \pi}{180} \\
 % 			&=& \numprint[m]{1851.85}
 % 		\end{eqnarray*}
 % 		\begin{figure}
@@ -86,9 +86,9 @@ On a~:
 	\end{array}
 	\right] = \left[
 	\begin{array}
-		[h]{c} R_03-REFSYSTEMS \cos\lambda_A \cos\varphi_A \\
-		R_03-REFSYSTEMS \sin\lambda_A \cos\varphi_A \\
-		R_03-REFSYSTEMS \sin\varphi_A
+		[h]{c} R_\oplus \cos\lambda_A \cos\varphi_A \\
+		R_\oplus \sin\lambda_A \cos\varphi_A \\
+		R_\oplus \sin\varphi_A
 	\end{array}
 	\right] \qquad \qquad B = \left[
 	\begin{array}
@@ -98,19 +98,19 @@ On a~:
 	\end{array}
 	\right] = \left[
 	\begin{array}
-		[h]{c} R_03-REFSYSTEMS \cos\lambda_B \cos\varphi_B \\
-		R_03-REFSYSTEMS \sin\lambda_B \cos\varphi_B \\
-		R_03-REFSYSTEMS \sin\varphi_B
+		[h]{c} R_\oplus \cos\lambda_B \cos\varphi_B \\
+		R_\oplus \sin\lambda_B \cos\varphi_B \\
+		R_\oplus \sin\varphi_B
 	\end{array}
 	\right]
 \end{displaymath}
 de sorte que~:
 \begin{eqnarray*}
-	{D_{AB}}^2 &=& \left( R_03-REFSYSTEMS \cos\lambda_A \cos\varphi_A - R_03-REFSYSTEMS \cos\lambda_B \cos\varphi_B \right)^2 \\
-	&~& \quad + \left( R_03-REFSYSTEMS \sin\lambda_A \cos\varphi_A - R_03-REFSYSTEMS \sin\lambda_B \cos\varphi_B \right)^2 \\
-	&~& \quad + \left( R_03-REFSYSTEMS \sin\varphi_A - R_03-REFSYSTEMS \sin\varphi_B \right)^2 \\
+	{D_{AB}}^2 &=& \left( R_\oplus \cos\lambda_A \cos\varphi_A - R_\oplus \cos\lambda_B \cos\varphi_B \right)^2 \\
+	&~& \quad + \left( R_\oplus \sin\lambda_A \cos\varphi_A - R_\oplus \sin\lambda_B \cos\varphi_B \right)^2 \\
+	&~& \quad + \left( R_\oplus \sin\varphi_A - R_\oplus \sin\varphi_B \right)^2 \\
 	&~& \\
-	&=& {R_03-REFSYSTEMS}^2 \times
+	&=& {R_\oplus}^2 \times
 	\begin{array}
 		[t]{ll} \left[ ~ \right.& \left( \cos^2\lambda_A \cos^2\varphi_A + \cos^2\lambda_B \cos^2\varphi_B - 2 \cos\lambda_A \cos\varphi_A \cos\lambda_B \cos\varphi_B \right) \\
 		+ & \left( \sin^2\lambda_A \cos^2\varphi_A + \sin^2\lambda_B \cos^2\varphi_B - 2 \sin\lambda_A \cos\varphi_A \sin\lambda_B \cos\varphi_B \right) \\
@@ -118,7 +118,7 @@ de sorte que~:
 	\end{array}
 	\\
 	&~& \\
-	&=& {R_03-REFSYSTEMS}^2 \times
+	&=& {R_\oplus}^2 \times
 	\begin{array}
 		[t]{ll} \left[ ~ \right. & \left( \cos^2\varphi_A + \cos^2\varphi_B - 2 \cos\lambda_A \cos\varphi_A \cos\lambda_B \cos\varphi_B \right) \\
 		+ & \left( \hspace*{\gnat} - 2 \sin\lambda_A \cos\varphi_A \sin\lambda_B \cos\varphi_B \right) \\
@@ -126,7 +126,7 @@ de sorte que~:
 	\end{array}
 	\\
 	&~& \\
-	&=& 2 {R_03-REFSYSTEMS}^2 \times
+	&=& 2 {R_\oplus}^2 \times
 	\begin{array}
 		[t]{rl} \left( 1 - \right. & \cos\lambda_A \cos\varphi_A \cos\lambda_B \cos\varphi_B \\
 		\left. - \right.& \sin\lambda_A \cos\varphi_A \sin\lambda_B \cos\varphi_B \\
@@ -134,17 +134,17 @@ de sorte que~:
 	\end{array}
 	\\
 	&~& \\
-	&=& 2 {R_03-REFSYSTEMS}^2 \times
+	&=& 2 {R_\oplus}^2 \times
 	\begin{array}
 		[t]{rl} \left[ 1 - \right. & \left( \cos\lambda_A \cos\lambda_B + \sin\lambda_A \sin\lambda_B \right) \cos\varphi_A \cos\varphi_B \\
 		\left. - \right.& \left. \sin\varphi_A \sin\varphi_B \right]
 	\end{array}
 	\\
-	&=& 2 {R_03-REFSYSTEMS}^2 \times \left[ 1 - \cos \left( \lambda_A - \lambda_B \right) \cos\varphi_A \cos\varphi_B - \sin\varphi_A \sin\varphi_B \right]
+	&=& 2 {R_\oplus}^2 \times \left[ 1 - \cos \left( \lambda_A - \lambda_B \right) \cos\varphi_A \cos\varphi_B - \sin\varphi_A \sin\varphi_B \right]
 \end{eqnarray*}
 de sorte que la distance euclidienne est déterminée par~:
 \begin{equation}
-	\label{eq:gc-5} D_{AB} = \sqrt{2} R_03-REFSYSTEMS \times \left[ 1 - \cos \left( \lambda_A - \lambda_B \right) \cos\varphi_A \cos\varphi_B - \sin\varphi_A \sin\varphi_B \right]^{1/2}
+	\label{eq:gc-5} D_{AB} = \sqrt{2} R_\oplus \times \left[ 1 - \cos \left( \lambda_A - \lambda_B \right) \cos\varphi_A \cos\varphi_B - \sin\varphi_A \sin\varphi_B \right]^{1/2}
 \end{equation}
 On ne doit pas perdre de vue que cette distance entre $A$ et $B$ est la distance la plus courte suivant la norme euclidienne mais que cela exige qu'un tunnel soit creusé entre les deux points. Cette distance est donc sans utilité pratique.
 
@@ -204,7 +204,7 @@ L'angle $\widehat{AOB}$ est le double de l'angle au centre $\widehat{AOT}$, dont
 \begin{displaymath}
 	\sin\widehat{AOT} = \frac{D_{AT}}{D_{OA}}
 \end{displaymath}
-où la distance $D_{OA}$ est égale au rayon $R_03-REFSYSTEMS$ de la terre et le segment de corde $D_{AT}$ vaut la moitié de la distance euclidienne $D_{AB}$ entre les points $A$ et $B$. On obtient~:
+où la distance $D_{OA}$ est égale au rayon $R_\oplus$ de la terre et le segment de corde $D_{AT}$ vaut la moitié de la distance euclidienne $D_{AB}$ entre les points $A$ et $B$. On obtient~:
 \begin{eqnarray*}
 	\widehat{AOB} &=& 2 \times \arcsin \left\{ \left[ \frac{1 - \cos \left( \lambda_A - \lambda_B \right) \cos\varphi_A \cos\varphi_B - \sin\varphi_A \sin\varphi_B }{2} \right]^{1/2} \right\}
 \end{eqnarray*}
@@ -279,24 +279,24 @@ Sur une terre sphérique, la longueur d'un parallèle $\varphi$ par rapport à l
 \end{figure}
 La différence de longitude entre les méridiens passant par les points $A$ et $B$ (et par les points $C$ et $D$) est constante, bien que la distance ($s_{AB}$ et $s_{CD}$ exprimée en unité de longueur) diminue à mesure que l'on se déplace de l'équateur vers les pôles. Cela correspond à un rétrécissement (\emph{shrink}) des distances correspondantes. Comparons la distance à la hauteur du parallèle avec la distance mesurée sur l'équateur entre les points $A$ et $B$~:
 \begin{eqnarray*}
-	s_{AB} &=& R_03-REFSYSTEMS \times \Delta\lambda \\
+	s_{AB} &=& R_\oplus \times \Delta\lambda \\
 	s_{CD} &=& R_{//} \times \Delta\lambda \\
-	&=& R_03-REFSYSTEMS \cos\varphi \times \Delta\lambda \\
+	&=& R_\oplus \cos\varphi \times \Delta\lambda \\
 \end{eqnarray*}
 La différence en distance est donc fonction de la latitude et elle est mise à l'échelle par le facteur $\cos\varphi$ sur une terre sphérique. Puisque que la projection de Mercator représente les méridiens par des droites parallèles, la distance sur l'équateur est conservée pour chaque parallèle après projection. Cela correspond à un élargissement $\sigma(\varphi)$ de la distance pour chaque parallèle suivant le facteur $\sigma(\varphi) = \sec\varphi = \frac{1}{\cos\varphi}$. Ce raisonnement peut être étendu au véritable modèle mathématique de la terre, qui est une ellipsoïde de révolution ayant un demi grand axe $a$ et une excentricité $e$\footnote{Le demi grand axe et l'excentricité de la terre valent (suivant le modèle WGS84)~: $a=\numprint[m]{6378137.0}$ et $e \approx 0,0818$.}. Le rayon utilisé est posé égal au demi grand axe $a$ et l'élargissement $\sigma(\varphi)$ causé par l'application de la projection de Mercator est égal à~:
 \begin{displaymath}
 	\sigma(\varphi) = \frac{ \left( 1-e^2 \right) \sec\varphi}{1-e^2 \sin^2\varphi}
 \end{displaymath}
 
-Considérons sur la sphère céleste de rayon $R_03-REFSYSTEMS$ une loxodromie à partir d'un point de départ $A$ jusqu'au point d'arrivée $B$ suivant un azimut $A'$. La figure~\ref{fig:lengteloxodroom} présente un segment infiniment petit de cette loxodromie qui est situé entre les points intermédiaires $M$ et $P$ dont les coordonnées sont déterminées par~:
+Considérons sur la sphère céleste de rayon $R_\oplus$ une loxodromie à partir d'un point de départ $A$ jusqu'au point d'arrivée $B$ suivant un azimut $A'$. La figure~\ref{fig:lengteloxodroom} présente un segment infiniment petit de cette loxodromie qui est situé entre les points intermédiaires $M$ et $P$ dont les coordonnées sont déterminées par~:
 \begin{displaymath}
 	M(\lambda,\varphi) \qquad P(\lambda+d\lambda,\varphi+d\varphi)
 \end{displaymath}
 La distance $ds$ entre les deux points $M$ et $P$ peut être scindée en une distance mesurée suivant le parallèle $ds_{//}$ et une distance suivant le méridien $ds_m$ et qui sont déterminées par~:
 \begin{eqnarray}
-	\label{eq:7} ds_m &=& R_03-REFSYSTEMS d\varphi \\
-	\label{eq:8} ds_{//} &=& R_{//} d\lambda = R_03-REFSYSTEMS \cos\varphi d\lambda \\
-	&=& ds_m \tan A = R_03-REFSYSTEMS d\varphi \tan A
+	\label{eq:7} ds_m &=& R_\oplus d\varphi \\
+	\label{eq:8} ds_{//} &=& R_{//} d\lambda = R_\oplus \cos\varphi d\lambda \\
+	&=& ds_m \tan A = R_\oplus d\varphi \tan A
 \end{eqnarray}
 \begin{figure}
 	[!ht]
@@ -318,9 +318,9 @@ où $\mbox{C}$ est une constante d'intégration.
 
 Puisque la distance $ds$ entre les points $M$ et $P$ suivant la loxodromie peut être calculée dans le triangle rectangle courbé de la figure~\ref{fig:lengteloxodroom}, l'intégration entre le point de départ $A$ et le point d'arrivée $B$ de la loxodromie mène à la relation suivante~:
 \begin{eqnarray}
-	\nonumber ds &=& \frac{ds_m}{\cos A} = \frac{R_03-REFSYSTEMS d\varphi}{\cos A} \\
-	\nonumber s_{AB} &=& \int_A^B ds = \int_A^B \frac{R_03-REFSYSTEMS d\varphi}{\cos A} = \frac{R_03-REFSYSTEMS}{\cos A} \int_A^B d\varphi \\
-	\label{eq:6} s_{AB} &=& \frac{R_03-REFSYSTEMS}{\cos A} \left| \varphi_B - \varphi_A \right|
+	\nonumber ds &=& \frac{ds_m}{\cos A} = \frac{R_\oplus d\varphi}{\cos A} \\
+	\nonumber s_{AB} &=& \int_A^B ds = \int_A^B \frac{R_\oplus d\varphi}{\cos A} = \frac{R_\oplus}{\cos A} \int_A^B d\varphi \\
+	\label{eq:6} s_{AB} &=& \frac{R_\oplus}{\cos A} \left| \varphi_B - \varphi_A \right|
 \end{eqnarray}
 \begin{remfr}
 	Dans la formule~\ref{eq:6} on prend la valeur absolue de la différence de latitude puisqu'une distance est toujours positive et que nous ne savons pas si la latitude du point de départ est plus grande ou plus petite que celle du point d'arrivée.
@@ -343,7 +343,7 @@ Puisque la distance $ds$ entre les points $M$ et $P$ suivant la loxodromie peut 
 
 % 		La distance euclidienne est donn\'ee par la relation~(\vref{eq:5})~:
 % 		\begin{eqnarray*}
-% 			D_{AB} &=& \sqrt{2} R_03-REFSYSTEMS \times \left[ 1 - \cos \left( \lambda_A - \lambda_B \right) \cos\varphi_A \cos\varphi_B - \sin\varphi_A \sin\varphi_B \right]^{1/2} \\
+% 			D_{AB} &=& \sqrt{2} R_\oplus \times \left[ 1 - \cos \left( \lambda_A - \lambda_B \right) \cos\varphi_A \cos\varphi_B - \sin\varphi_A \sin\varphi_B \right]^{1/2} \\
 % 			&=& \sqrt{2} \times \numprint[\kilo\meter]{6366.2} \times 0.562784351524 \\
 % 			&=& \numprint[\kilo\meter]{5066.841} \\
 % 			&=& \numprint[nmi]{2735.875}
@@ -360,7 +360,7 @@ Puisque la distance $ds$ entre les points $M$ et $P$ suivant la loxodromie peut 
 
 % 		La loxodromie suivant l'azimut $A'=\degprint{0}$ correspond au demi cercle polaire. La distance est donn\'ee par l'\'equation~(\vref{eq:8})~:
 % 		\begin{eqnarray*}
-% 			ds_{//} &=& R_{//} d\lambda = R_03-REFSYSTEMS \cos\varphi d\lambda \\
+% 			ds_{//} &=& R_{//} d\lambda = R_\oplus \cos\varphi d\lambda \\
 % 			&=& \numprint[km]{6366.2} \cos\degprint{66.55} \Pi \\
 % 			&=& \numprint[km]{7959.0} = \numprint[nmi]{4297.0}
 % 		\end{eqnarray*}

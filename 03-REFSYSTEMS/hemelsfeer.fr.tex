@@ -171,7 +171,7 @@ On peut discerner trois conséquences de l'existence de 3 surfaces (Section~\ref
 			\label{fig:2azimuts}
 		\end{center}
 	\end{figure}
-	\item \textbf{L'existence de 2 sortes de coordonnées géographiques}, notamment les \textbf{coordonnées géographiques astronomiques} $\left( \lambda', \varphi' \right)$ et les \textbf{coordonnées géographiques géodésiques} $\left( \lambda, \varphi \right)$ comme expliqué dans la section~\ref{sec:geogr-coord}.
+	\item \textbf{L'existence de 2 sortes de coordonnées géographiques}, notamment les \textbf{coordonnées géographiques astronomiques} $\left( \lambda, \varphi' \right)$ et les \textbf{coordonnées géographiques géodésiques} $\left( \lambda, \varphi \right)$ comme expliqué dans la section~\ref{sec:geogr-coord}.
 \end{compactenum}
 
 \subsection{L'indicatrice de direction des coordonnées géographiques}
@@ -190,13 +190,13 @@ Les composantes du système de référence des coordonnées géographiques sont~
 
 Selon le choix du demi-plan origine $\alpha$, on distingue les \textbf{coordonnées géographiques astronomiques} et les \textbf{coordonnées géographiques géodésiques} (Figure~\ref{fig:coordgeographiques})~:
 \begin{compactitem}
-	\item les \textbf{coordonnées géographiques astronomiques} $(\lambda',\varphi')$ du point $M'$ dont le demi-plan origine est déterminé par le méridien supérieur astronomique de \textsc{Greenwich}~;
+	\item les \textbf{coordonnées géographiques astronomiques} $(\lambda,\varphi')$ du point $M'$ dont le demi-plan origine est déterminé par le méridien supérieur astronomique de \textsc{Greenwich}~;
 	\item les \textbf{coordonnées géographiques géodésiques} $(\lambda,\varphi)$ du point $M$ dont le demi-plan origine est déterminé par le méridien supérieur géodésique de \textsc{Greenwich}.
 \end{compactitem}
 
 Le demi-plan origine des coordonnées géographiques (figure~\ref{fig:geografischecoord}) est le méridien supérieur de \textsc{Greenwich}. La direction principale de ce système est la verticale $v'$ définie par rapport au géoïde. Les coordonnées de ce système sont~:
 \begin{compactenum}
-	\item \textbf{la longitude $\lambda'$} est mesurée sur l'équateur à partir du méridien origine jusqu'au méridien supérieur de la station d'observation. La longitude astronomique est compté positivement dans le sens direct (vers l'Est) et est comprise entre $\degprint{0}$ et $\degprint{360}$.
+	\item \textbf{la longitude $\lambda$} est mesurée sur l'équateur à partir du méridien origine jusqu'au méridien supérieur de la station d'observation. La longitude astronomique est compté positivement dans le sens direct (vers l'Est) et est comprise entre $\degprint{0}$ et $\degprint{360}$.
 	\item \textbf{la latitude $\varphi'$} est mesurée sur le méridien supérieur de la station d'observation à partir de l'équateur suivant le segment d'arc le plus court. Elle est positive (de $\degprint{0}$ à $\degprint{+90}$) vers le pôle nord et négative dans l'hémisphère sud (de $\degprint{0}$ à $\degprint{-90}$)
 \end{compactenum}
 \begin{figure}
@@ -227,7 +227,7 @@ Le demi-plan origine des coordonnées géographiques (figure~\ref{fig:geografisc
 	On remplace parfois la latitude par son complément algébrique~: la colatitude $\theta=\degprint{90}-\varphi$.
 \end{remfr}
 \begin{exfr}
-	Les coordonnées géographiques astronomiques de l'Observatoire d'\textsc{Uccle} sont $(\lambda' = E \dmsprint{004}{21}{29,20} ; \varphi'=N \dmsprint{050}{47}{54,72}$
+	Les coordonnées géographiques astronomiques de l'Observatoire d'\textsc{Uccle} sont $(\lambda = E \dmsprint{004}{21}{29,20} ; \varphi'=N \dmsprint{050}{47}{54,72}$
 \end{exfr}
 
 \subsection{L'indicatrice de direction des coordonnées uranographiques ou des coordonnées équatoriales universelles}
@@ -386,9 +386,9 @@ Le triangle de position est le triangle formé par le pôle nord $P$ (ou le pôl
 	\end{center}
 \end{figure}
 
-Remarquons que la longitude astronomique $\lambda'$ est fonction de l'angle horaire local de l'étoile~:
+Remarquons que la longitude astronomique $\lambda$ est fonction de l'angle horaire local de l'étoile~:
 \begin{displaymath}
-	\mbox{LHA} + \alpha = \mbox{GST} + \lambda' \qquad \Rightarrow \qquad \lambda' = \alpha + \mbox{LHA} - \mbox{GST}
+	\mbox{LHA} + \alpha = \GAST + \lambda \qquad \Rightarrow \qquad \lambda = \alpha + \mbox{LHA} - \GAST
 \end{displaymath}
 
 L'angle horaire local $LHA$ est mesuré à partir du méridien supérieur local vers le cercle horaire de l'étoile. Sa valeur s'obtient en général par une mesure de temps. Suite à la rotation diurne de la Terre, les étoiles décrivent des orbites apparentes sur la sphère céleste qui correspondent aux cercles parallèles. La grandeur de ces cercles parallèles et la vitesse apparente de l'étoile sont fonction de la déclinaison de l'étoile. La vitesse vaut $15 \times \cos\delta~ "/\mbox{s}$.
@@ -401,7 +401,7 @@ L'angle horaire local $LHA$ est mesuré à partir du méridien supérieur local 
 	\end{center}
 \end{figure}
 
-En fonction de la position relative de l'étoile par rapport à l'observateur $(\lambda',\varphi')$, on distingue différentes catégories d'étoiles (figure~\ref{fig:positionetoile})~:
+En fonction de la position relative de l'étoile par rapport à l'observateur $(\lambda,\varphi')$, on distingue différentes catégories d'étoiles (figure~\ref{fig:positionetoile})~:
 \begin{compactitem}
 	\item $\star 1$~: une étoile nord est toujours visible vers le nord, c'est une étoile \textbf{circumpolaire} ($\delta \geq \varphi'$)~;
 	\item $\star 2$~: une étoile sud qui est toujours visible ($\varphi' > \delta \geq 90^\circ-\varphi'$)~;
@@ -441,13 +441,13 @@ En fonction de la position relative de l'étoile par rapport à l'observateur, l
 
 % 	\textbf{Données~:} \\
 % 	\begin{tabular}
-% 		{l|rr} \hline &\multicolumn{1}{c}{$\varphi'$} &\multicolumn{1}{c}{$\lambda'$} \\
+% 		{l|rr} \hline &\multicolumn{1}{c}{$\varphi'$} &\multicolumn{1}{c}{$\lambda$} \\
 % 		\hline \texttt{Bruxelles} &$\hdmprint{N}{50}{48}$ &$\hdmprint{E}{4}{22}$ \\
 % 		\texttt{Kinshasa} &$\hdmprint{S}{4}{30}$ &$\hdmprint{E}{15}{15}$ \\
 % 		\hline
 % 	\end{tabular}
 % 	\\[6mm]
-% 	hauteur de vol $H = \numprint[m]{10000}$, $R_03-REFSYSTEMS = \numprint[km]{6371}$
+% 	hauteur de vol $H = \numprint[m]{10000}$, $R_\oplus = \numprint[km]{6371}$
 
 % 	\textbf{Demandé~:} calculez la distance $D$ de \texttt{Bruxelles} à \texttt{Kinshasa}
 % 	\begin{solution6}
@@ -467,7 +467,7 @@ En fonction de la position relative de l'étoile par rapport à l'observateur, l
 % 			\begin{compactitem}
 % 				[(a)]
 % 				\item $\cos a = \cos b \cos c + \sin b \sin c \cos A \quad \Rightarrow \quad \mathbf{a = \dmprint{56}{05}}$
-% 				\item $D = a^{\mbox(rad)} \left( R_03-REFSYSTEMS + H \right) \quad \Rightarrow \quad D = \mathbf{\numprint[km]{6246}}$
+% 				\item $D = a^{\mbox(rad)} \left( R_\oplus + H \right) \quad \Rightarrow \quad D = \mathbf{\numprint[km]{6246}}$
 % 			\end{compactitem}
 % 		\end{description}
 
@@ -482,7 +482,7 @@ En fonction de la position relative de l'étoile par rapport à l'observateur, l
 % %\begin{oeffr}
 % \Opensolutionfile{./OEFENINGEN/oefrefsyst2_fr}[./OEFENINGEN/oefrefsyst2_fr]
 % \begin{exfr}
-% 	{Lever et coucher d'astre} Calculez le \texttt{Greenwich siderale time} GST du coucher de l'\'etoile \textsc{Vega} ($SHA=\hmsprint{5}{25}{13}, \delta=\hmsprint{38}{43}{00}$) en un endroit caract\'eris\'e par les coordonn\'ees : $\lambda' = \hmsprint{5}{43}{52}, \varphi' =\hmsprint{48}{35}{00}$.
+% 	{Lever et coucher d'astre} Calculez le \texttt{Greenwich siderale time} GST du coucher de l'\'etoile \textsc{Vega} ($SHA=\hmsprint{5}{25}{13}, \delta=\hmsprint{38}{43}{00}$) en un endroit caract\'eris\'e par les coordonn\'ees : $\lambda = \hmsprint{5}{43}{52}, \varphi' =\hmsprint{48}{35}{00}$.
 % 	\begin{solution7}
 % 		~\\
 % 		\rule{\linewidth}{.5pt} Coucher $\Rightarrow z=\degprint{90}$ et $\hrprint{0} < \mbox{LHA} < \hrprint{12}$
@@ -512,17 +512,17 @@ En fonction de la position relative de l'étoile par rapport à l'observateur, l
 % 			\left.
 % 			\begin{array}
 % 				[ht]{lll} \alpha &=& 2.\pi-\mbox{SHA} \\
-% 				\alpha + \mbox{LHA} &=& \mbox{GST}+\lambda'
+% 				\alpha + \mbox{LHA} &=& \GAST+\lambda
 % 			\end{array}
-% 			\right\} \quad \Rightarrow \quad \mbox{GST}=2.\pi-\mbox{SHA}+\mbox{LHA}-\lambda'
+% 			\right\} \quad \Rightarrow \quad \GAST=2.\pi-\mbox{SHA}+\mbox{LHA}-\lambda
 % 		\end{displaymath}
 % 		\begin{displaymath}
 % 			\left.
 % 			\begin{array}
 % 				[ht]{lll} \mbox{SHA} &=& \radprint{1.419025} \\
-% 				\lambda' &=& \radprint{0.100027}
+% 				\lambda &=& \radprint{0.100027}
 % 			\end{array}
-% 			\right\} \quad \Rightarrow \quad \mbox{GST} = \radprint{7.475176} = \hmsprint{4}{33}{11}
+% 			\right\} \quad \Rightarrow \quad \GAST = \radprint{7.475176} = \hmsprint{4}{33}{11}
 % 		\end{displaymath}
 % 		\begin{remfr}
 % 			Lors du lever de l'\'etoile, on a~:$z=\degprint{90}$ et $LHA>\hrprint{12}$
@@ -561,7 +561,7 @@ En fonction de la position relative de l'étoile par rapport à l'observateur, l
 % 				\input{./03-REFSYSTEMS/FIGS/RF_005_f1.pdf_t}
 % 			\end{center}
 % 			\begin{displaymath}
-% 				-\alpha + \mbox{GST} = -\lambda + \mbox{LHA}_{\star}
+% 				-\alpha + \GAST = -\lambda + \mbox{LHA}_{\star}
 % 			\end{displaymath}
 % 		\end{minipage}
 % 		\hfill
@@ -571,14 +571,14 @@ En fonction de la position relative de l'étoile par rapport à l'observateur, l
 % 				\input{./03-REFSYSTEMS/FIGS/RF_005_f2.pdf_t}
 % 			\end{center}
 % 			\begin{displaymath}
-% 				\mbox{GST} + \lambda = + \mbox{LHA}_{\star} \alpha
+% 				\GAST + \lambda = + \mbox{LHA}_{\star} \alpha
 % 			\end{displaymath}
 % 		\end{minipage}
 
 % 		\vspace{0.2cm}
 % 		\begin{displaymath}
 % 			\begin{array}{ll}
-% 				\Rightarrow \;\; \alpha &= \mbox{GST} + \lambda - \mbox{LHA}_{\star} \\
+% 				\Rightarrow \;\; \alpha &= \GAST + \lambda - \mbox{LHA}_{\star} \\
 % 				&= \hmsprint{18}{48}{21}
 % 			\end{array}
 % 		\end{displaymath}

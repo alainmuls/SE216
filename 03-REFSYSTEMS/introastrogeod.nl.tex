@@ -19,7 +19,7 @@ In de geodesie worden de metingen uitgevoerd in een punt $M''$ dat behoort tot h
 
 De geoïde wordt bepaald door een equipotentiaal oppervlak van de zwaartekracht beschreven door een reeks van harmonische functies van \textsc{Bessel} (Sectie~\ref{sec:Reeksontwikkeling-V})~:
 \begin{equation}
-	\label{eq-asge:6} U = \frac{GM_03-REFSYSTEMS}{r} \left[ 1 + \sum_{n=2}^\infty \sum_{k=0}^n \; \left( \frac{a}{r} \right)^n \left( C_{nk} \cos k\lambda + S_{nk} \sin k\lambda \right) P_{nk}(\cos \theta) \right]
+	\label{eq-asge:6} U = \frac{GM_\oplus}{r} \left[ 1 + \sum_{n=2}^\infty \sum_{k=0}^n \; \left( \frac{a}{r} \right)^n \left( C_{nk} \cos k\lambda + S_{nk} \sin k\lambda \right) P_{nk}(\cos \theta) \right]
 \end{equation}
 \begin{tabular}
 	[h]{lrl} met~: & $\lambda$ & \ldots de geodetische lengte \\
@@ -28,11 +28,11 @@ De geoïde wordt bepaald door een equipotentiaal oppervlak van de zwaartekracht 
 	& $C_{nk}, S_{nk}$ & \ldots de harmonische coëfficiënten van de aardse graviteitspotentiaal.
 \end{tabular}
 
-De eerste term van deze ontwikkeling $\frac{GM_03-REFSYSTEMS}{r}$ stemt overeen met een ideale aarde, de andere termen worden gezamenlijk gegroepeerd onder de titel \textbf{de (gravitatie)stoorpotentiaal} $R$. De centrifugale versnelling wordt uit de potentiaal $V = \frac{1}{2} \omega^2 r_{p}^{2}$ afgeleid, waarbij $r_p$ de straal van de parallelcirkel is.
+De eerste term van deze ontwikkeling $\frac{GM_\oplus}{r}$ stemt overeen met een ideale aarde, de andere termen worden gezamenlijk gegroepeerd onder de titel \textbf{de (gravitatie)stoorpotentiaal} $R$. De centrifugale versnelling wordt uit de potentiaal $V = \frac{1}{2} \omega^2 r_{p}^{2}$ afgeleid, waarbij $r_p$ de straal van de parallelcirkel is.
 
 De potentiaal van de zwaartekracht wordt aldus bekomen door~:
 \begin{equation}
-	\label{eq-asge:7} W = \frac{GM_03-REFSYSTEMS}{r} + R + V
+	\label{eq-asge:7} W = \frac{GM_\oplus}{r} + R + V
 \end{equation}
 
 De geoïde is een equipotentiaaloppervlak van de zwaartekracht, zodat $W=\mbox{C}^{\mbox{te}}$. Tussen het oneindig aantal potentiaalvlakken (ook \emph{hoogtevlakken} of \emph{niveauvlakken} genoemd) wordt de geoïde gekozen als het equipotentiaaloppervlak van de zwaartekracht dat overeenstemt met het gemiddelde niveau van de oceanen verlengd onder de continenten.
@@ -78,20 +78,20 @@ De figuur~\ref{fig:geoid} toont de geoïdeondulatie bekomen door hoog nauwkeurig
 %   \left\{
 %   \begin{array}[h]{rcl}
 %     \epsilon & = & \varphi' - \varphi \\
-%     \eta & = & (\lambda' - \lambda) \cos \varphi'
+%     \eta & = & (\lambda - \lambda) \cos \varphi'
 %   \end{array}
 %   \right.
 % \end{equation}
 % De \emph{controle van \textsc{Laplace}} laat toe het geodetisch azimut $A$ te bepalen~:
 % \begin{displaymath}
-%   A = A' + (\lambda' - \lambda) \sin \varphi'
+%   A = A' + (\lambda - \lambda) \sin \varphi'
 % \end{displaymath}
 \subsection{De referentiesystemen in de astronomische geodesie}
 \label{sec:syst-coord-astrogeod}
 
 De referentiesystemen in de astronomische geodesie zijn \emph{richtingindicatoren}~: ze duiden een richting aan zonder aan de afstand belang te hechten en baseren zich op de boldriehoeksmeetkunde. De punten, richtingen en cirkels worden geprojecteerd op de hemelsfeer waarvan de oorsprong gekozen wordt in functie van het te behandelen probleem. De meest voorkomende sferische referentiesystemen en hun gebruik zijn~:
 \begin{compactitem}
-	\item de astronomische en geodetische \textbf{geografische coördinaten}, respectievelijk $(\lambda',\varphi')$ en $(\lambda,\varphi)$, gebruikt voor het vastleggen van de \textbf{positie van een waarnemer}~;
+	\item de astronomische en geodetische \textbf{geografische coördinaten}, respectievelijk $(\lambda,\varphi')$ en $(\lambda,\varphi)$, gebruikt voor het vastleggen van de \textbf{positie van een waarnemer}~;
 	\item de \textbf{uranografische coördinaten} $(\alpha,\delta)$ leggen de \textbf{positie van hemellichamen} vast~;
 	\item de \textbf{horizontale coördinaten} $(A',z)$ soms ook aangeduid door de benaming \emph{lokale coördinaten} worden gebruikt voor het uitvoeren van de \textbf{metingen}~;
 	\item de \textbf{uurcoördinaten} $(\LHA,\delta)$ vormen de basis voor de \textbf{datering} of \textbf{tijdsmeting}.

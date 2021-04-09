@@ -4,7 +4,7 @@
 \section{De grootcirkel navigatie}
 \label{sec:grootc-navig}
 
-Het gezegde \emph{De rechte lijn is de kortste afstand tussen twee punten} is enkel geldig in een twee dimensionale ruimte en niet van toepassing voor het uitvoeren van navigatie op of boven het oppervlak van de aarde. De beste mathematische voorstelling van de aarde wordt bepaald door een \textbf{omwentelingsellipsoïde}, die wanneer de nauwkeurigheid minder groot is, vervangen kan worden door een bol of de hemelsfeer. In het vervolg van deze cursus zullen we verder veronderstellen dat de hemelsfeer het mathematische model van de aarde is.
+Het gezegde ``\emph{de rechte lijn is de kortste afstand tussen twee punten}'' is enkel geldig in een twee dimensionale ruimte en niet van toepassing voor het uitvoeren van navigatie op of boven het oppervlak van de aarde. De beste mathematische voorstelling van de aarde wordt bepaald door een \textbf{omwentelingsellipsoïde}, die wanneer de nauwkeurigheid minder groot is, vervangen kan worden door een bol of de hemelsfeer. In het vervolg van deze cursus zullen we verder veronderstellen dat de hemelsfeer het mathematische model van de aarde is.
 \begin{defnl}
 	De omwentelingsellipsoïde wordt bekomen door een ellips met halve grote as $a$ en halve kleine as $b$ te nemen. De kleine as $b$ wordt georiënteerd volgens de rotatieas $PP'$ van de aarde, zodat de halve grote as $a$ in het evenaarsvlak ligt. Wanneer deze ellips rond haar kleine as draait, vormt zich de drie dimensionale omwentelingsellipsoïde.
 \end{defnl}
@@ -29,16 +29,16 @@ Deze eenheid wordt dikwijls verward met de \textbf{geografische mijl} die overee
 % % \begin{oefnl}
 % \Opensolutionfile{./OEFENINGEN/oefgrootcirkel_nl}[./OEFENINGEN/oefgrootcirkel_nl]
 % \begin{ex}
-% 	{Bepaal de grootte van de zeemijl} Bereken de lengte van een zeemijl wanneer de straal van de aarde gelijk is aan $R_03-REFSYSTEMS = \numprint[m]{6366.2}$
+% 	{Bepaal de grootte van de zeemijl} Bereken de lengte van een zeemijl wanneer de straal van de aarde gelijk is aan $R_\oplus = \numprint[m]{6366.2}$
 % 	\begin{solution8}
 % 		~\\
-% 		\rule{\linewidth}{.5pt} De zeemijl stemt overeen met de lengte van een boogsegment van \mindegprint{1} gemeten volgens een meridiaan. Op de hemelsfeer met straal gelijk aan $R_03-REFSYSTEMS$, wordt deze lengte bepaald door~:
+% 		\rule{\linewidth}{.5pt} De zeemijl stemt overeen met de lengte van een boogsegment van \mindegprint{1} gemeten volgens een meridiaan. Op de hemelsfeer met straal gelijk aan $R_\oplus$, wordt deze lengte bepaald door~:
 % 		\begin{displaymath}
-% 			s = R_03-REFSYSTEMS \times \alpha
+% 			s = R_\oplus \times \alpha
 % 		\end{displaymath}
 % 		met $\alpha$ uitgedrukt in radialen.
 % 		\begin{eqnarray*}
-% 			s &=& R_03-REFSYSTEMS \times \frac{ \left( \frac{1}{60} \right) \times \pi}{180} \\
+% 			s &=& R_\oplus \times \frac{ \left( \frac{1}{60} \right) \times \pi}{180} \\
 % 			&=& \numprint[m]{1851.85}
 % 		\end{eqnarray*}
 % 		\begin{figure}
@@ -78,9 +78,9 @@ We hebben~:
 	\end{array}
 	\right] = \left[
 	\begin{array}
-		[h]{c} R_03-REFSYSTEMS \cos\lambda_A \cos\varphi_A \\
-		R_03-REFSYSTEMS \sin\lambda_A \cos\varphi_A \\
-		R_03-REFSYSTEMS \sin\varphi_A
+		[h]{c} R_\oplus \cos\lambda_A \cos\varphi_A \\
+		R_\oplus \sin\lambda_A \cos\varphi_A \\
+		R_\oplus \sin\varphi_A
 	\end{array}
 	\right] \qquad \qquad B = \left[
 	\begin{array}
@@ -90,19 +90,19 @@ We hebben~:
 	\end{array}
 	\right] = \left[
 	\begin{array}
-		[h]{c} R_03-REFSYSTEMS \cos\lambda_B \cos\varphi_B \\
-		R_03-REFSYSTEMS \sin\lambda_B \cos\varphi_B \\
-		R_03-REFSYSTEMS \sin\varphi_B
+		[h]{c} R_\oplus \cos\lambda_B \cos\varphi_B \\
+		R_\oplus \sin\lambda_B \cos\varphi_B \\
+		R_\oplus \sin\varphi_B
 	\end{array}
 	\right]
 \end{displaymath}
 zodat~:
 \begin{eqnarray*}
-	{D_{AB}}^2 &=& \left( R_03-REFSYSTEMS \cos\lambda_A \cos\varphi_A - R_03-REFSYSTEMS \cos\lambda_B \cos\varphi_B \right)^2 \\
-	&~& \quad + \left( R_03-REFSYSTEMS \sin\lambda_A \cos\varphi_A - R_03-REFSYSTEMS \sin\lambda_B \cos\varphi_B \right)^2 \\
-	&~& \quad + \left( R_03-REFSYSTEMS \sin\varphi_A - R_03-REFSYSTEMS \sin\varphi_B \right)^2 \\
+	{D_{AB}}^2 &=& \left( R_\oplus \cos\lambda_A \cos\varphi_A - R_\oplus \cos\lambda_B \cos\varphi_B \right)^2 \\
+	&~& \quad + \left( R_\oplus \sin\lambda_A \cos\varphi_A - R_\oplus \sin\lambda_B \cos\varphi_B \right)^2 \\
+	&~& \quad + \left( R_\oplus \sin\varphi_A - R_\oplus \sin\varphi_B \right)^2 \\
 	&~& \\
-	&=& {R_03-REFSYSTEMS}^2 \times
+	&=& {R_\oplus}^2 \times
 	\begin{array}
 		[t]{lcl} \left[ ~ \right.& & \left( \cos^2\lambda_A \cos^2\varphi_A + \cos^2\lambda_B \cos^2\varphi_B - 2 \cos\lambda_A \cos\varphi_A \cos\lambda_B \cos\varphi_B \right) \\
 		& + & \left( \sin^2\lambda_A \cos^2\varphi_A + \sin^2\lambda_B \cos^2\varphi_B - 2 \sin\lambda_A \cos\varphi_A \sin\lambda_B \cos\varphi_B \right) \\
@@ -110,7 +110,7 @@ zodat~:
 	\end{array}
 	\\
 	&~& \\
-	&=& {R_03-REFSYSTEMS}^2 \times
+	&=& {R_\oplus}^2 \times
 	\begin{array}
 		[t]{lcl} \left[ ~ \right. & & \left( \cos^2\varphi_A + \cos^2\varphi_B - 2 \cos\lambda_A \cos\varphi_A \cos\lambda_B \cos\varphi_B \right) \\
 		& + & \left( \hspace*{\gnat} - 2 \sin\lambda_A \cos\varphi_A \sin\lambda_B \cos\varphi_B \right) \\
@@ -118,7 +118,7 @@ zodat~:
 	\end{array}
 	\\
 	&~& \\
-	&=& 2 {R_03-REFSYSTEMS}^2 \times
+	&=& 2 {R_\oplus}^2 \times
 	\begin{array}
 		[t]{rcl} \left( 1 \right. & - & \cos\lambda_A \cos\varphi_A \cos\lambda_B \cos\varphi_B \\
 		& - & \sin\lambda_A \cos\varphi_A \sin\lambda_B \cos\varphi_B \\
@@ -126,17 +126,17 @@ zodat~:
 	\end{array}
 	\\
 	&~& \\
-	&=& 2 {R_03-REFSYSTEMS}^2 \times
+	&=& 2 {R_\oplus}^2 \times
 	\begin{array}
 		[t]{rcl} \left[ 1 \right. & - & \left( \cos\lambda_A \cos\lambda_B + \sin\lambda_A \sin\lambda_B \right) \cos\varphi_A \cos\varphi_B \\
 		& - & \left. \sin\varphi_A \sin\varphi_B \right]
 	\end{array}
 	\\
-	&=& 2 {R_03-REFSYSTEMS}^2 \times \left[ 1 - \cos \left( \lambda_A - \lambda_B \right) \cos\varphi_A \cos\varphi_B - \sin\varphi_A \sin\varphi_B \right]
+	&=& 2 {R_\oplus}^2 \times \left[ 1 - \cos \left( \lambda_A - \lambda_B \right) \cos\varphi_A \cos\varphi_B - \sin\varphi_A \sin\varphi_B \right]
 \end{eqnarray*}
 zodat de euclidische afstand bepaald wordt door~:
 \begin{equation}
-	\label{eq:gc-5} D_{AB} = \sqrt{2} R_03-REFSYSTEMS \times \left[ 1 - \cos \left( \lambda_A - \lambda_B \right) \cos\varphi_A \cos\varphi_B - \sin\varphi_A \sin\varphi_B \right]^{1/2}
+	\label{eq:gc-5} D_{AB} = \sqrt{2} R_\oplus \times \left[ 1 - \cos \left( \lambda_A - \lambda_B \right) \cos\varphi_A \cos\varphi_B - \sin\varphi_A \sin\varphi_B \right]^{1/2}
 \end{equation}
 Men mag niet uit het oog verliezen dat deze afstand tussen $A$ en $B$ de kortste afstand is volgens de euclidische norm maar dat deze vereist dat een tunnel gegraven zou worden tussen de beide punten. Deze afstand is dus zonder praktisch nut.
 
@@ -191,7 +191,7 @@ De hoek $\widehat{AOB}$ is het dubbel van de hoek in het centrum $\widehat{AOT}$
 \begin{displaymath}
 	\sin\widehat{AOT} = \frac{D_{AT}}{D_{OA}}
 \end{displaymath}
-waarbij de afstand $D_{OA}$ gelijk is aan de straal $R_03-REFSYSTEMS$ van de aarde en het koordesegment $D_{AT}$ de helft is van de euclidische afstand $D_{AB}$ tussen de punten $A$ en $B$. We bekomen~:
+waarbij de afstand $D_{OA}$ gelijk is aan de straal $R_\oplus$ van de aarde en het koordesegment $D_{AT}$ de helft is van de euclidische afstand $D_{AB}$ tussen de punten $A$ en $B$. We bekomen~:
 \begin{eqnarray*}
 	\widehat{AOB} &=& 2 \times \arcsin \left\{ \left[ \frac{1 - \cos \left( \lambda_A - \lambda_B \right) \cos\varphi_A \cos\varphi_B - \sin\varphi_A \sin\varphi_B }{2} \right]^{1/2} \right\}
 \end{eqnarray*}
@@ -265,24 +265,24 @@ Op een bolvormige aarde is de lengte van een parallellel $\varphi$ ten opzichte 
 \end{figure}
 Het lengteverschil tussen de meridianen doorheen de punten $A$ en $B$ (en door de punten $C$ en $D$) is constant, hoewel de afstand ($s_{AB}$ en $s_{CD}$ uitgedrukt in een lengtemaat) afneemt naarmate men zich van de evenaar naar de polen toe verplaatst. Dit stemt overeen met een inkrimping (\emph{schrink}) van de overeenstemmende afstanden. Vergelijken we de afstand ter hoogte van de parallel met de afstand gemeten op de evenaar tussen de punten $A$ en $B$.
 \begin{eqnarray*}
-	s_{AB} &=& R_03-REFSYSTEMS \times \Delta\lambda \\
+	s_{AB} &=& R_\oplus \times \Delta\lambda \\
 	s_{CD} &=& R_{//} \times \Delta\lambda \\
-	&=& R_03-REFSYSTEMS \cos\varphi \times \Delta\lambda \\
+	&=& R_\oplus \cos\varphi \times \Delta\lambda \\
 \end{eqnarray*}
 Het verschil in afstand is dus functie van de breedteligging en de lengte wordt geschaald door de factor $\cos\varphi$ op een bolvormige aarde. Aangezien de Mercator projectie de meridianen als evenwijdige rechten afbeeldt, wordt de afstand op de evenaar bewaard voor iedere breedtegraad na projectie. Dit komt overeen met een verbreding $\sigma(\varphi)$ van de afstand voor iedere breedtegraad volgens de factor $\sigma(\varphi) = \sec\varphi = \frac{1}{\cos\varphi}$. Deze redenering kan uitgebreid worden naar het ware mathematische model van de aarde, dat een omwentelingsellipsoïde is met halve grote as $a$ en excentriciteit $e$\footnote{De halve grote as en de excentriciteit van de aarde bedragen volgens het WGS84 model $a=\numprint[m]{6378137.0}$ en $e \approx 0.0818$}. De gebruikte straal wordt gelijkgesteld aan de halve grote as $a$ en de verbreding $\sigma(\varphi)$ teweeg gebracht door de toepassing van de Mercator projectie is gelijk aan~:
 \begin{displaymath}
 	\sigma(\varphi) = \frac{ \left( 1-e^2 \right) \sec\varphi}{1-e^2 \sin^2\varphi}
 \end{displaymath}
 
-Beschouwen we op de hemelsfeer met straal $R_03-REFSYSTEMS$ een loxodroom vanaf een vertrekpunt $A$ tot het eindpunt $B$ volgens het azimut $A'$. De figuur~\ref{fig:lengteloxodroom} stelt een oneindig klein segment van deze loxodroom voor gelegen tussen de tussenpunten $M$ en $P$ waarvan de coördinaten bepaald zijn door~:
+Beschouwen we op de hemelsfeer met straal $R_\oplus$ een loxodroom vanaf een vertrekpunt $A$ tot het eindpunt $B$ volgens het azimut $A'$. De figuur~\ref{fig:lengteloxodroom} stelt een oneindig klein segment van deze loxodroom voor gelegen tussen de tussenpunten $M$ en $P$ waarvan de coördinaten bepaald zijn door~:
 \begin{displaymath}
 	M(\lambda,\varphi) \qquad P(\lambda+d\lambda,\varphi+d\varphi)
 \end{displaymath}
 De afstand $ds$ tussen de beide punten $M$ en $P$ kan opgesplitst worden in de afstand gemeten volgens de parallel $ds_{//}$ en de afstand volgens de meridiaan $ds_m$, bepaald door~:
 \begin{eqnarray}
-	\label{eq:gc-7} ds_m &=& R_03-REFSYSTEMS d\varphi \\
-	\label{eq:gc-8} ds_{//} &=& R_{//} d\lambda = R_03-REFSYSTEMS \cos\varphi d\lambda \\
-	&=& ds_m \tan A = R_03-REFSYSTEMS d\varphi \tan A
+	\label{eq:gc-7} ds_m &=& R_\oplus d\varphi \\
+	\label{eq:gc-8} ds_{//} &=& R_{//} d\lambda = R_\oplus \cos\varphi d\lambda \\
+	&=& ds_m \tan A = R_\oplus d\varphi \tan A
 \end{eqnarray}
 \begin{figure}
 	[!ht]
@@ -304,9 +304,9 @@ waarin $\mbox{C}$ een integratieconstante is.
 
 Aangezien de afstand $ds$ volgens de loxodroom tussen de punten $M$ en $P$ kan berekend worden in de gearceerde rechthoekige driehoek op figuur~\ref{fig:lengteloxodroom}, leidt de integratie tussen het beginpunt $A$ en eindpunt $B$ van de loxodroom tot de volgende vergelijking~:
 \begin{eqnarray}
-	\nonumber ds &=& \frac{ds_m}{\cos A} = \frac{R_03-REFSYSTEMS d\varphi}{\cos A} \\
-	\nonumber s_{AB} &=& \int_A^B ds = \int_A^B \frac{R_03-REFSYSTEMS d\varphi}{\cos A} = \frac{R_03-REFSYSTEMS}{\cos A} \int_A^B d\varphi \\
-	\label{eq:6} s_{AB} &=& \frac{R_03-REFSYSTEMS}{\cos A} \left| \varphi_B - \varphi_A \right|
+	\nonumber ds &=& \frac{ds_m}{\cos A} = \frac{R_\oplus d\varphi}{\cos A} \\
+	\nonumber s_{AB} &=& \int_A^B ds = \int_A^B \frac{R_\oplus d\varphi}{\cos A} = \frac{R_\oplus}{\cos A} \int_A^B d\varphi \\
+	\label{eq:6} s_{AB} &=& \frac{R_\oplus}{\cos A} \left| \varphi_B - \varphi_A \right|
 \end{eqnarray}
 \begin{opmnl}
 	In de formule~(\ref{eq:6}) nemen we de absolute waarde van het breedteverschil, aangezien een afstand steeds positief is en we niet a priori weten of de breedte van het vertrekpunt groter of kleiner is dan de breedte van het eindpunt.
@@ -325,7 +325,7 @@ Aangezien de afstand $ds$ volgens de loxodroom tussen de punten $M$ en $P$ kan b
 % 		\rule{\linewidth}{.51pt} De breedteligging van de noordpoolcirkel bedraagt $\varphi = 90^{\circ} - \epsilon$, waarbij de schuinheid van de ecliptica gelijk is aan $\epsilon \approx \dmprint{23}{27}$, zodat $\varphi_A = \varphi_B = \dmprint{66}{33} = \degprint{66.55} = \radprint{1.1615166172}$.
 % 		De euclidische afstand wordt gegeven door vergelijking~(\ref{eq:gc-5})~:
 % 		\begin{eqnarray*}
-% 			D_{AB} &=& \sqrt{2} R_03-REFSYSTEMS \times \left[ 1 - \cos \left( \lambda_A - \lambda_B \right) \cos\varphi_A \cos\varphi_B - \sin\varphi_A \sin\varphi_B \right]^{1/2} \\
+% 			D_{AB} &=& \sqrt{2} R_\oplus \times \left[ 1 - \cos \left( \lambda_A - \lambda_B \right) \cos\varphi_A \cos\varphi_B - \sin\varphi_A \sin\varphi_B \right]^{1/2} \\
 % 			&=& \sqrt{2} \times \numprint[km]{6366.2} \times 0.562784351524 \\
 % 			&=& \numprint[km]{5066.841} \\
 % 			&=& \numprint[nmi]{2735.875}
@@ -340,7 +340,7 @@ Aangezien de afstand $ds$ volgens de loxodroom tussen de punten $M$ en $P$ kan b
 % 		\end{eqnarray*}
 % 		De loxodroom volgens azimut $A'=\degprint{0}$ stemt overeen met de halve poolcirkel. De afstand wordt gegeven door vergelijking~(\ref{eq:gc-8})~:
 % 		\begin{eqnarray*}
-% 			ds_{//} &=& R_{//} d\lambda = R_03-REFSYSTEMS \cos\varphi d\lambda \\
+% 			ds_{//} &=& R_{//} d\lambda = R_\oplus \cos\varphi d\lambda \\
 % 			&=& \numprint[km]{6366.2} \cos\degprint{66.55} \Pi \\
 % 			&=& \numprint[km]{7959.0} = \numprint[nmi]{4297.0}
 % 		\end{eqnarray*}

@@ -1,0 +1,176 @@
+%!TEX root = ../sc021master.tex
+
+\section{3D Reference Systems} % (fold)
+\label{sec:3d_reference_systems}
+
+
+Satellites orbit the earth and their  motion is modelled based on the laws of mechanics. Observations are (mostly) conducted on land. The laws of mechanic are valid in an inertial reference system which is fixed to the stars. Within such an inertial system, the earth rotates around its rotation axis. Describing the earth-bound results of  satellite (or astronomical) observations needs a suitable reference system bound to earth.
+
+Geodesy therefore defines 3 reference systems
+\begin{inparaenum}[(a)]
+	\item the \textbf{\acf{ECI}} in which the laws of mechanic are valid,
+	\item the \textbf{\acf{ECEF}} used to represent the results of the observations and
+	\item the \textbf{\acf{NEU}} is directly accessible by the observer.
+\end{inparaenum}
+
+\subsection{\acf{ECEF} reference system} % (fold)
+\label{sub:earth_centred_earth_fixed_reference_system}
+
+The \acf{ECEF}\footnote{The \ac{ECEF} system is also known as the \ac{CTS}.} reference system is useful for describing the location of a station and to interpret satellite or astronomical observations on the earth's surface. This system is a right-handed Cartesian system $(X, Y, Z)$ (see Figure~\ref{fig:ECEF}) and is defined by~\cite{3DRefSystems}~:
+\begin{enumerate}
+	\item the \textbf{origin} coincides with the centre of mass $\oplus$ of the earth,
+	\item the \textbf{$Z$-axis} coincides with the mean\footnote{Due to several motions of the earth, the system is referenced at a specific time or time period and a mean orientation of the rotation axis over this period is used. } rotational axis $PP'$. The mean pole $P$, defined by international convention, is called the \acf{CIO},
+	\item the \textbf{$X$-axis} points to the mean Greenwich meridian, also known as the \emph{meridian of origin} or \emph{prime meridian},
+	\item the \textbf{$Y$-axis} lies in the mean equatorial plane and is oriented towards \hdegprint{E}{90} to complete the right-handed reference system.
+\end{enumerate}
+
+\begin{figure}[!ht]
+	\centering
+	\scalebox{0.99}{\input{./04-GEODMODELS/FIGS/ECEF.pdf_t}}
+	\caption{The \acs{ECEF} reference system}
+	\label{fig:ECEF}
+\end{figure}
+
+The \ac{ECEF} reference system is related to the spherical direction indicator of geographic coordinates $(\lambda, \varphi)$ and the ellipsoidal height $h$. Depending on the mathematical model of the earth, the conversion formulas between the cartesian $(X, Y, Z)$ and geographic/height coordinates $(\lambda, \varphi, h)$ are~:
+\begin{itemize}
+	\item \textbf{spherical mathematical model} of the earth ($a = b = R_\oplus$)~:
+	\begin{itemize}
+		\item geocentric distance of $M$~: $r = R_\oplus + h$
+		\item cartesian to geographic conversion~:
+		\begin{equation}
+			\label{eq:XYZ2llh-spher}
+			\displaystyle
+			\left[
+				\begin{array}{c}
+					\lambda \\[4mm] \varphi \\[4mm] r
+				\end{array}
+			\right]
+			=
+			\displaystyle
+			\left[
+				\begin{array}{c}
+					\arctan \frac{Y}{X} \\[4mm]
+					\arctan \frac{Z}{\sqrt{X^2 + Y^2}} \\[4mm]
+					\sqrt{X^2 + Y^2 + Z^2}
+				\end{array}
+			\right]
+		\end{equation}
+		\item geographic to cartesian conversion~:
+		\begin{equation}
+			\label{eq:llh2XYZ-spher}
+			\displaystyle
+			\left[
+				\begin{array}{c}
+					X \\[4mm] Y \\[4mm] Z
+				\end{array}
+			\right]
+			=
+			\displaystyle
+			\left[
+				\begin{array}{c}
+					r \cos\varphi \cos\lambda \\[4mm]
+					r \cos\varphi \sin\lambda \\[4mm]
+					r \sin\varphi
+				\end{array}
+			\right]
+		\end{equation}
+	\end{itemize}
+	\item \textbf{ellipsoidal mathematical model} of the earth $(a, f)$~:
+	\begin{itemize}
+		\item cartesian to geographic conversion~:
+		\begin{equation}
+			\label{eq:XYZ2llh-ellipsoid}
+			\displaystyle
+			\left[
+				\begin{array}{c}
+					\lambda \\[4mm] \varphi \\[4mm] h
+				\end{array}
+			\right]
+			=
+			\displaystyle
+			\left[
+				\begin{array}{c}
+					\arctan \frac{Y}{X} \\[4mm]
+					\arctan
+						\left[ \frac{Z}{\sqrt{X^2 + Y^2}
+							\left(
+								1 - e^2 \frac{N}{N + h}
+							\right)}
+						\right] \\[4mm]
+					\frac{\sqrt{X^2 + Y^2}}{\cos\varphi} - N
+				\end{array}
+			\right]
+		\end{equation}
+		\item geographic to cartesian conversion~:
+		\begin{equation}
+			\label{eq:llh2XYZ-ellipsoid}
+			\displaystyle
+			\left[
+				\begin{array}{c}
+					X \\[4mm] Y \\[4mm] Z
+				\end{array}
+			\right]
+			=
+			\displaystyle
+			\left[
+				\begin{array}{c}
+					(N + h) \cos\varphi \cos\lambda \\[4mm]
+					(N + h) \cos\varphi \sin\lambda \\[4mm]
+					\left( N (1-e^2) + h \right) \sin\varphi
+				\end{array}
+			\right]
+		\end{equation}
+		where the radius of curvature of the prime vertical $N$ (see Figure~\ref{fig:ECEF}) is given by~:
+		\begin{equation}
+			\label{eq:N-prime-vertical}
+			N = \frac{a}{\sqrt{1 - e^2 \sin^2 \varphi}}
+		\end{equation}
+		In equation~\ref{eq:XYZ2llh-ellipsoid}, $\lambda$ and $h$ must be solved by iteration. However, the iteration process converges quickly, since $h \ll N$.
+	\end{itemize}
+\end{itemize}
+
+
+
+
+\subsection{\acf{ECI} reference system} % (fold)
+\label{sub:eci-reference-system}
+
+
+The motion of the satellites follows Newtonian mechanics which is valid and expressed in an inertial reference system. The \acf{CCRS} or \acf{ECI} (see Figure~\ref{fig:ECI-reference-system}) is the international inertial reference used and is defined by~:
+\begin{enumerate}
+	\item the \textbf{origin} coincides with the centre of mass $\oplus$ of the earth,
+	\item the \textbf{$Z$-axis} is the \acf{CIO},
+	\item the \textbf{$X$-axis} points to the vernal equinox $\gamma$ of J2000.0\footnote{J2000.0 is the Julian date for 1 January 2000 at \hrprint{12}. The orientation of the vernal equinox is fixed at this time.},
+	\item the \textbf{$Y$-axis} lies in the equatorial plane and completes the right-handed cartesian system.
+\end{enumerate}
+This systems rotates around the sun however, without rotating with respect to the \ac{CIO}.
+
+\begin{figure}[!ht]
+	\centering
+	\scalebox{0.99}{\input{./04-GEODMODELS/FIGS/ECI.pdf_t}}
+	\caption{The \acs{ECI} reference system}
+	\label{fig:ECI-reference-system}
+\end{figure}
+
+The \ac{ECI} system is directly related to the direction indicator of uranographic coordinates $(\alpha, \delta)$ used for indicating the direction of celestial body $\star$. The conversion between $(X_\text{ECI}, Y_\text{ECI}, Z_\text{ECI})$ and $(\alpha, \delta, r_\star)$ is similar to the conversions~\ref{eq:XYZ2llh-spher} and~\ref{eq:llh2XYZ-spher}.
+
+
+\subsection{The local level or local geodetic frame} % (fold)
+\label{sub:the_local_level_or_local_geodetic_frame}
+
+The reference system accessible by an observer in point $M$ is a local system tied to the $ZZ'$-axis\footnote{The $ZZ'$ axis is the local vertical $v'$ when referenced to the physical model or the geoid and is the local normal $n$ when referenced to the mathematical model or ellipsoid.}  of the observer. It materialises the local vertical (or normal) and the local horizon of the observer and is directly related to the direction indicator of horizontal coordinates $(A_\star, \delta_\star, r_\star)$. The local geodetic reference system also indicated by \acf{NEU}, (see Figure~\ref{fig:NEU-reference-system}) is defined by~:
+\begin{enumerate}
+	\item the \textbf{origin} coincides with the local position of the observer $M$,
+	\item the \textbf{$N$-axis} is oriented towards North and lies in the local horizontal plane,
+	\item the \textbf{$E$-axis} is oriented towards east and lies in the local horizontal plane,
+	\item the \textbf{$U$-axis} is oriented towards the zenith $Z$ and lies on the local vertical $v'$ or local normal $n$.
+\end{enumerate}
+
+\begin{figure}[!ht]
+	\centering
+	\scalebox{1.15}{\input{./04-GEODMODELS/FIGS/NEU.pdf_t}}
+	\caption{The local \acs{NEU} reference system}
+	\label{fig:NEU-reference-system}
+\end{figure}
+
+Remark that this \ac{NEU} system is left-handed, thus an indirect system. The \acf{NED} is obtained by switching the $U$-axis to a $D$-axis obtaining a direct or right-handed system.

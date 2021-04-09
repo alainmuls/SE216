@@ -148,7 +148,7 @@ De metingen worden uitgevoerd met meetinstrumenten (theodolieten, astronomische 
 
 \noindent Het halve oorsprongsvlak van de astronomische geografische coördinaten (Figuur~\ref{fig:geografischecoord}) is het astronomisch bovenmeridiaanvlak van \textsc{Greenwich} en refereert naar het fysische model van de aarde, de geoïde. De hoofdrichting van dit systeem is bijgevolg de verticaal $v'$ gedefinieerd ten opzichte van de geoïde. De coördinaten van dit systeem zijn~:
 \begin{compactenum}
-	\item \textbf{de astronomische lengte $\lambda'$} gemeten op de evenaar vanaf de oorsprongsmeridiaan tot de bovenmeridiaan van het waarnemingsstation. Zij wordt positief geteld in de rechtstreekse zin (naar het oosten) en is begrepen tussen \degprint{0} en \degprint{360}.
+	\item \textbf{de astronomische lengte $\lambda$} gemeten op de evenaar vanaf de oorsprongsmeridiaan tot de bovenmeridiaan van het waarnemingsstation. Zij wordt positief geteld in de rechtstreekse zin (naar het oosten) en is begrepen tussen \degprint{0} en \degprint{360}.
 	\item \textbf{de astronomische breedte $\varphi'$} wordt gemeten op de bovenmeridiaan van het waarnemingsstation vanaf de evenaar volgens het kortste boogsegment. Zij is positief (van \degprint{0} tot \degprint{+90}) naar de noordpool toe en negatief in het zuidelijk halfrond (van \degprint{0} tot \degprint{-90})
 \end{compactenum}
 \begin{figure}
@@ -177,13 +177,13 @@ De metingen worden uitgevoerd met meetinstrumenten (theodolieten, astronomische 
 \end{figure}
 
 {\opmnl{~\\
-Het overeenstemmende punt op het topografische oppervlak wordt aangeduid door de coördinaten $(\lambda'',\varphi'')$}}
+Het overeenstemmende punt op het topografische oppervlak wordt aangeduid door de coördinaten $(\lambda',\varphi'')$}}
 
 {\opmnl{~\\
 Soms vervangt men de breedte door haar algebraïsch complement $\theta=\degprint{90}-\varphi$, genaamd de co-breedte.}}
 
 {\vbnl{~\\
-De astronomische geografische coördinaten van de Koninklijke Sterrenwacht te \textsc{Ukkel} zijn $(\lambda' = \hdmsprint{E}{004}{21}{29.20} ; \varphi'=\hdmsprint{N}{050}{47}{54.72})$} }
+De astronomische geografische coördinaten van de Koninklijke Sterrenwacht te \textsc{Ukkel} zijn $(\lambda = \hdmsprint{E}{004}{21}{29.20} ; \varphi'=\hdmsprint{N}{050}{47}{54.72})$} }
 
 \subsection{De richtingsindicator van de uranografische coördinaten of de universele equatoriale coördinaten}
 \label{sec:uranographique}
@@ -365,7 +365,7 @@ De gevolgen van het bestaan van 3 oppervlakken (Sectie~\ref{sec:surfaces-geod}) 
 	\end{compactenum}
 	Volgens de keuze van het halve oorsprongsvlak $\alpha$ onderscheidt men de \textbf{astronomische geografische coördinaten} en de \textbf{geodetische geografische coördinaten} (Figuur~\ref{fig:coordgeographiques})~:
 	\begin{compactitem}
-		\item de \textbf{astronomisch geografische coördinaten} $(\lambda',\varphi')$ van het punt $M'$ waarvan het half oorsprongsvlak bepaald wordt door het astronomisch bovenmeridaanvlak van \textsc{Greenwich}~;
+		\item de \textbf{astronomisch geografische coördinaten} $(\lambda,\varphi')$ van het punt $M'$ waarvan het half oorsprongsvlak bepaald wordt door het astronomisch bovenmeridaanvlak van \textsc{Greenwich}~;
 		\item de \textbf{geodetisch geografische coördinaten} $(\lambda,\varphi)$ van het punt $M$ waarvan het half oorsprongsvlak bepaald wordt door het geodetisch bovenmeridaanvlak van \textsc{Greenwich}.
 	\end{compactitem}
 	\begin{figure}
@@ -401,9 +401,9 @@ De positiedriehoek is de boldriehoek gevormd door de noordpool $P$ (of de zuidpo
 	\end{center}
 \end{figure}
 
-\noindent Merken we op dat de astronomische lengte $\lambda'$ functie is van de lokale uurhoek van de ster volgens~:
+\noindent Merken we op dat de astronomische lengte $\lambda$ functie is van de lokale uurhoek van de ster volgens~:
 \begin{displaymath}
-	\mbox{LHA} + \alpha = \mbox{GST} + \lambda' \qquad \Rightarrow \qquad \lambda' = \alpha + \mbox{LHA} - \mbox{GST}
+	\mbox{LHA} + \alpha = \GAST + \lambda \qquad \Rightarrow \qquad \lambda = \alpha + \mbox{LHA} - \GAST
 \end{displaymath}
 
 \noindent De lokale uurhoek $\LHA$ wordt gemeten vanaf de lokale bovenmeridiaan tot de uurhoek van de ster en wordt bekomen door een tijdmeting.
@@ -422,7 +422,7 @@ Tengevolge van de dagelijkse rotatiebeweging van de aarde beschrijven de sterren
 	\end{center}
 \end{figure}
 
-Volgens de relatieve positie ten opzichte van de waarnemer $(\lambda',\varphi')$ onderscheidt men verschillende categorieën van sterren (Figuur~\ref{fig:positionetoile})~:
+Volgens de relatieve positie ten opzichte van de waarnemer $(\lambda,\varphi')$ onderscheidt men verschillende categorieën van sterren (Figuur~\ref{fig:positionetoile})~:
 \begin{compactitem}
 	\item $\star 1$ of een noordelijke ster is steeds zichtbaar naar het noorden toe, het is een \textbf{circumpolaire} ster ($\delta \geq \varphi'$)~;
 	\item $\star 2$ of een zuidelijke ster die steeds zichtbaar is ($\varphi' > \delta \geq \degprint{90}-\varphi'$)~;

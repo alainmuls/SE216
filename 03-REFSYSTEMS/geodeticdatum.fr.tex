@@ -179,14 +179,14 @@ Afin de pouvoir combiner des hauteurs ellipsoïdales $h$ dérivées des techniqu
 	\label{fig:hBG03}
 \end{figure}
 
-La direction de la vertical astronomique $v'$ est déterminée dans le point fondamental $M$ par les coordonnées géographiques astronomiques $(\lambda',\varphi')$ de ce point. Cette verticale $v'$ forme avec la normale $n$ par le point $M$ un angle $\theta$ qui est appelé \textbf{déviation de la verticale}. Ces déviations sont causées par la présence de montagnes et d'irrégularités géologiques dans la densité massique interne de la terre. Elles vont de \secdegprint{10} en terrain plat jusqu'à \secdegprint{20}--\secdegprint{50} en terrain fort montagneux. La valeur est en général faible dans les vallées, tandis qu'elle devient plus importante sur des flancs de montagne à forte pente.
+La direction de la vertical astronomique $v'$ est déterminée dans le point fondamental $M$ par les coordonnées géographiques astronomiques $(\lambda,\varphi')$ de ce point. Cette verticale $v'$ forme avec la normale $n$ par le point $M$ un angle $\theta$ qui est appelé \textbf{déviation de la verticale}. Ces déviations sont causées par la présence de montagnes et d'irrégularités géologiques dans la densité massique interne de la terre. Elles vont de \secdegprint{10} en terrain plat jusqu'à \secdegprint{20}--\secdegprint{50} en terrain fort montagneux. La valeur est en général faible dans les vallées, tandis qu'elle devient plus importante sur des flancs de montagne à forte pente.
 
 Le fait de connaître la déviation de la verticale permet de calculer la transition entre les coordonnées géodésiques locales et les coordonnées astronomiques locales. La déviation de la verticale est subdivisée en deux composantes (selon respectivement le méridien $\epsilon$ et la verticale première $\eta$)~:
 \begin{equation}
 	\label{eq-rmtg:22} \left\{
 	\begin{array}
 		[h]{l} \epsilon = \varphi' - \varphi \\
-		\eta = (\lambda' - \lambda) \cos \varphi'
+		\eta = (\lambda - \lambda) \cos \varphi'
 	\end{array}
 	\right.
 \end{equation}
@@ -414,7 +414,7 @@ de sorte que les différences (de coordonnées) soient données en longitude et 
 \begin{equation}
 	\label{eq:16}
 	\begin{array}
-		[h]{l} \Delta\lambda'' = \displaystyle \frac{\Delta E}{L_E} \\
+		[h]{l} \Delta\lambda' = \displaystyle \frac{\Delta E}{L_E} \\
 		\Delta\varphi'' = \displaystyle \frac{\Delta N}{L_N}
 	\end{array}
 \end{equation}

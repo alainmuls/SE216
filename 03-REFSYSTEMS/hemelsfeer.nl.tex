@@ -145,7 +145,7 @@ De coördinaten van het punt $M$, dat zich in het halfvlak $\gamma$ (begrensd do
 \begin{figure}
 	[!ht]
 	\begin{center}
-		\scalebox{2}{
+		\scalebox{1.65}{
 		\input{./03-REFSYSTEMS/FIGS/sferischsysteem.pdf_t}}
 		\caption{Definitie van een sferische richtingsindicator}
 		\label{fig:sferischsysteem}
@@ -179,7 +179,7 @@ De \textbf{geografische coördinaten} (Figuur~\ref{fig:geografischecoord}) zijn~
 \begin{figure}
 	[!ht]
 	\begin{center}
-		\scalebox{1}{
+		\scalebox{0.9}{
 		\input{./03-REFSYSTEMS/FIGS/geodgeografischecoord.pdf_t}}
 		\caption{De geografische coördinaten}
 		\label{fig:geografischecoord}
@@ -191,21 +191,25 @@ De \textbf{geografische coördinaten} (Figuur~\ref{fig:geografischecoord}) zijn~
 
 
 
-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 
 
 \subsection{De richtingsindicator van de uranografische coördinaten of de universele equatoriale coördinaten}
 \label{sec:uranographique}
 
-Teneinde de sterren te karteren is het nodig een coördinatensysteem te introduceren dat onafhankelijk is van de dagelijkse rotatiebeweging van de aarde. Dit systeem wordt gekenmerkt door een referentievlak $\beta$ en een half oorsprongsvlak $\alpha$ die vast verbonden zijn met de sterren. De uranografische coördinaten zijn eigen aan de sterren, onafhankelijk van de locatie van het waarnemingsstation en van de dagelijkse rotatiebeweging van de aarde.
+Teneinde hemellichamen (sterren, planeten, satellieten, \ldots{}) te karteren is het nodig een coördinatensysteem te introduceren dat onafhankelijk is van de dagelijkse rotatiebeweging van de aarde. Dit systeem wordt gekenmerkt door een referentievlak $\beta$ en een half oorsprongsvlak $\alpha$ die vast verbonden zijn met de sterren.
 
-De componenten van het uranografische richtingsindicator zijn~:
+De uranografische coördinaten zijn eigen aan de hemellichamen, onafhankelijk van de locatie van het waarnemingsstation en van de dagelijkse rotatiebeweging van de aarde.
+
+De componenten van de uranografische richtingsindicator zijn~:
 \begin{compactenum}
 	\item het centrum $A$ is het geocentrum $\oplus$~;
+
 	\item de as $a$ is de rotatieas $PP'$ positief georiënteerd naar de noordpool $P$ toe~;
-	\item het referentievlak $\beta$ is het evenaarsvlak~;
-	\item het halve oorsprongsvlak $\alpha$ is het halve uurvlak dat het lenteequinox $\gamma$ bevat. Het lenteequinox $\gamma$ is het snijpunt tussen de evenaar en de ecliptica\footnote{De ecliptica is het spoor van het schijnbare orbiet van de zon rond de aarde geprojecteerd op de hemelsfeer}. De evenaar en de ecliptica snijden elkaar in twee punten~: de zon gaat over van het zuidelijke naar het noordelijke halfrond in het lenteequinox, en voert de omgekeerde beweging uit in het herfstequinox. \\
-	Het lenteequinox is niet absoluut een vast punt in de ruimte en zijn positie wordt gedefinieerd in functie van de tijd (Sectie~\ref{sec:precessie-en-nutatie}).
+
+	\item het referentievlak $\beta$ is het evenaarsvlak, de primaire cirkel is de evenaar~;
+
+	\item het halve oorsprongsvlak $\alpha$ is het halve uurvlak dat het lenteequinox $\gamma$ bevat. Het lenteequinox $\gamma$ is het snijpunt tussen de evenaar en de ecliptica\footnote{De ecliptica is het spoor van het schijnbare orbiet van de zon rond de aarde geprojecteerd op de hemelsfeer}. De evenaar en de ecliptica snijden elkaar in twee punten~: de zon gaat over van het zuidelijke naar het noordelijke halfrond in het lenteequinox $<gamma$, en voert de omgekeerde beweging uit in het herfstequinox $\gamma'$. \\
+	Het lenteequinox is niet absoluut een vast punt in de ruimte en zijn positie wordt gedefinieerd in functie van de tijd.
 
 	\item de rotatiezin is rechtstreeks.
 \end{compactenum}
@@ -236,8 +240,8 @@ De componenten van de richtingsindicator der uurcoördinaten zijn (Figuur~\ref{f
 \begin{compactenum}
 	\item het centrum $A$ is het geocentrum $\oplus$~;
 	\item de as $a$ is de rotatieas $PP'$ van de aarde, positief georiënteerd naar de noordpool $P$~;
-	\item het referentievlak $\beta$ is het evenaarsvlak~;
-	\item het halve oorsprongsvlak $\alpha$ is het bovenmeridiaanvlak van het waarnemingsstation~;
+	\item het referentievlak $\beta$ is het evenaarsvlak, de primaire cirkel is de evenaar~;
+	\item het halve oorsprongsvlak $\alpha$ is het bovenmeridiaanvlak van het waarnemingsstation, de oorsprongscirkel is de bovenmeridiaan van de waarnemer~;
 	\item de rotatiezin is onrechtstreeks.
 \end{compactenum}
 \begin{figure}
@@ -256,7 +260,9 @@ De coördinaten van het uursysteem zijn~:
 	\item \textbf{de declinatie $\delta$} geteld op de uurhoek van het hemellichaam vanaf de evenaar volgens het kortste boogsegment. De declinatie wordt positief geteld in het noordelijke halfrond van \degprint{0} tot \degprint{+90} en negatief in het zuidelijk halfrond van \degprint{0} tot \degprint{-90}.
 \end{compactenum}
 \begin{opmnl}
-	Wanneer het halve oorsprongsvlak samenvalt met het bovenmeridiaanvlak van \textsc{Greenwich} dan spreekt men van het \emph{fundamentele oorsprongsvlak} en van de \emph{fundamentele equatoriale coördinaten}. De uurhoek wordt aangeduid door de \emph{lokale uurhoek van \textsc{Greenwich}} of de \emph{Greenwich Hour Angle (GHA)}
+	Wanneer het halve oorsprongsvlak samenvalt met het bovenmeridiaanvlak van \textsc{Greenwich} dan spreekt men van het \emph{fundamentele oorsprongsvlak} en van de \emph{fundamentele equatoriale coördinaten}. De uurhoek wordt aangeduid door de \emph{lokale uurhoek van \textsc{Greenwich}} of de \emph{Greenwich Hour Angle $\GHA$}.
+
+	Indien de Greenwich Hour Angle $\GHA$ gemeten wordt naar het lenteequinox $\gamma$, dan  wordt deze uurhoek aangeduid door de \emph{Greenwich (Apparent) Sidereal Time $\GAST = \GHA{_\gamma}$}
 \end{opmnl}
 % TOEGEVOEGD, OM OP TE LIJNEN MET FR VERSIE :
 % \begin{figure}
@@ -278,16 +284,16 @@ De waarnemingsinstrumenten worden bovendien \emph{in station} gebracht volgens d
 
 De componenten van het sferische richtingsindicatoren der horizontale coördinaten zijn (Figuur~\ref{fig:horizontalecoord})~:
 \begin{compactenum}
-	\item het centrum $A$ is de positie van het waarnemingsstation $T$ op het topografische oppervlak of het geocentrum $\oplus$~;
-	\item de as $a$ is de lokale verticaal, positief georiënteerd naar het zenit toe~;
-	\item het referentievlak $\beta$ is het horizonvlak van het topocentrum of het geocentrische horizonvlak~;
-	\item het halve oorsprongsvlak $\alpha$ is het noordelijke meridiaanvlak van het waarnemingsstation~;
+	\item het centrum $A$ is de positie van het waarnemingsstation $T$ op het topografische oppervlak dat we herleiden tot het geocentrum $\oplus$~;
+	\item de as $a$ is de lokale verticaal, positief georiënteerd naar het zenit $Z$ toe~;
+	\item het referentievlak $\beta$ is het horizonvlak van het topocentrum of het geocentrische horizonvlak, de primaire cirkel is de horizon~;
+	\item het halve oorsprongsvlak $\alpha$ is het noordelijke meridiaanvlak van het waarnemingsstation zodat de oorsprongscirkel de noordelijke meridiaan is~;
 	\item de rotatiezin is onrechtstreeks.
 \end{compactenum}
 \begin{figure}
 	[!ht]
 	\begin{center}
-		\scalebox{1.2}{
+		\scalebox{1.5}{
 		\input{./03-REFSYSTEMS/FIGS/horizontalecoord.pdf_t}}
 		\caption{De horizontale coördinaten}
 		\label{fig:horizontalecoord}
@@ -296,10 +302,13 @@ De componenten van het sferische richtingsindicatoren der horizontale coördinat
 
 De horizontale coördinaten zijn~;
 \begin{compactenum}
-	\item \textbf{het azimut $A'$} gemeten op de horizon (topocentrisch of geocentrisch) vanaf de noordelijke meridiaan in onrechtstreekse zin tot de verticaalcirkel van het hemellichaam. Het azimut wordt gemeten in onrechtstreekse zin en varieert van \degprint{0} tot \degprint{360}~;
+	\item \textbf{het azimut $A$} gemeten op de horizon (topocentrisch of geocentrisch) vanaf de noordelijke meridiaan in onrechtstreekse zin tot de verticaalcirkel van het hemellichaam. Het azimut wordt gemeten in onrechtstreekse zin en varieert van \degprint{0} tot \degprint{360}~;
 	\item \textbf{de hoogtehoek $h$} gemeten op de verticaalcirkel van het hemellichaam vanaf de horizon volgens het kortste boogsegment. De hoogtehoek varieert van \degprint{0} tot \degprint{+90} voor een hemellichaam boven de horizon en van \degprint{0} tot \degprint{-90} voor een hemellichaam beneden de horizon. \\
 	De hoogtehoek wordt dikwijls vervangen door de \textbf{zenitale afstand $z$} geteld op de uurcirkel van het hemellichaam vanaf het zenit $z=\degprint{90} - h$. Zij varieert van \degprint{0} tot \degprint{180}.
 \end{compactenum}
+
+
+\hfill{\color{blue}{\textbf{Ter informatie -- begin}}}
 
 \subsection{De richtingsindicator van de ecliptische coördinaten}
 \label{sec:ecliptique}
@@ -317,7 +326,7 @@ De componenten van het ecliptische richtingsindicator zijn (Figuur~\ref{fig:ecli
 \begin{figure}
 	[!ht]
 	\begin{center}
-		\scalebox{1.2}{
+		\scalebox{1.6}{
 		\input{./03-REFSYSTEMS/FIGS/ecliptischecoord.pdf_t}}
 		\caption{De ecliptische coördinaten}
 		\label{fig:ecliptischecoord}
@@ -330,46 +339,60 @@ De coördinaten van het ecliptische systeem zijn~:
 	\item \textbf{de ecliptische breedte $\Phi$} gemeten op het vlak begrensd door de poollijn van de ecliptica $\Pi\Pi'$ vanaf de ecliptica volgens het kortste boogsegment. Zij varieert tussen \degprint{0} en \degprint{+90} naar de noordelijke ecliptische pool $\Pi$ toe en van \degprint{0} en \degprint{-90} naar de zuidelijke ecliptische pool $\Pi'$ toe.
 \end{compactenum}
 
+\hfill{\color{blue}{\textbf{Ter informatie -- einde}}}
+
+
+
 \subsection{Enkele bedenkingen over de sferische richtingsindicatoren}
 \label{sec:Cons-conc-systm}
 
 De \textbf{equatoriale systemen} zijn sferische coördinaatstelsels die de rotatieas van de aarde $PP'$ als as hebben en de evenaar als referentievlak.
+\begin{compactitem}
+	\item De \textbf{geografische richtingsindicator} is vast verbonden met de aarde en wordt gebruikt om de richtingen van waarnemingsstations vast te leggen.
 
-De \emph{geografische richtingsindicator} is vast verbonden met de aarde en wordt gebruikt om de richtingen van waarnemingsstations vast te leggen. De \emph{uranografische richtingsindicator} is onafhankelijk van de dagelijkse rotatiebeweging van de aarde. Dit systeem vormt de basis voor het opstellen van de sterrencatalogussen of voor het bepalen van de efemeriden\footnote{Efemeriden zijn tabellen of formules die toelaten de positie van een hemellichaam (een ster of een kunstmatige satelliet) te bepalen.}. Het \emph{systeem der uurcoördinaten} steunt op de dagelijkse rotatiebeweging van de aarde en laat toe de tijd te meten.
+	\item De \textbf{uranografische richtingsindicator} is onafhankelijk van de dagelijkse rotatiebeweging van de aarde. Dit systeem vormt de basis voor het opstellen van de sterrencatalogussen of voor het bepalen van de efemeriden\footnote{Efemeriden zijn tabellen of formules die toelaten de positie van een hemellichaam (een ster of een kunstmatige satelliet) te bepalen.}
+
+	\item Het \textbf{systeem der uurcoördinaten} steunt op de dagelijkse rotatiebeweging van de aarde en laat toe de tijd te meten.
+\end{compactitem}
+
 
 De \textbf{horizontale systemen} hebben de lokale verticaal als referentieas en de horizon vormt het referentievlak. Deze systemen zijn rechtstreeks toegankelijk voor de waarnemer. Het in station brengen van de waarnemingsinstrumenten houdt in dat de primaire as van deze toestellen samenvallen met de lokale verticaal. Transformatieformules zijn nodig om van het horizontale systeem over te gaan naar de equatoriale systemen of de uursystemen.
 
 Het \textbf{ecliptische systeem} heeft de poollijn van de ecliptica $\Pi\Pi'$ als as en het eclipticavlak als referentievlak.
 
+
+
 \subsection{De positiedriehoek~: verband tussen de richtingsindicatoren}
 \label{sec:positiedriehoek}
 
-De positiedriehoek is de boldriehoek gevormd door de noordpool $P$ (of de zuidpool $P'$), het zenit van de waarnemer $Z$ en de waargenomen ster geprojecteerd op de geocentrische hemelsfeer (Figuur~\ref{fig:tripos}). De elementen van deze boldriehoek zijn~: \\
-\begin{tabularx}
-	{\linewidth}{rX} $\varphi'$ & \ldots de astronomische breedte van de waarnemer \\
+De positiedriehoek is de boldriehoek gevormd door de noordpool $P$ (of de zuidpool $P'$), het zenit van de waarnemer $Z$ en het waargenomen hemellichaam, allen geprojecteerd op de geocentrische hemelsfeer (Figuur~\ref{fig:tripos}). De elementen van deze boldriehoek zijn~: \\
+\begin{tabularx}{\linewidth}{rX}
+	$\varphi$ & \ldots de astronomische breedte van de waarnemer \\
 	$z$ & \ldots de zenitale afstand \\
 	$\delta$ & \ldots de declinatie van de ster \\
-	$A'$ & \ldots het astronomische azimut van de ster \\
+	$A$ & \ldots het astronomische azimut van de ster \\
 	$\mbox{LHA}$ & \ldots de lokale uurhoek van de ster \\
-	$\omega$ & \ldots de hoek aan het hemellichaam
+	$\omega$ & \ldots de ongekende hoek aan het hemellichaam (deze hoek kunnen we niet meten)
 \end{tabularx}
-\begin{figure}
-	[!ht]
+
+
+\begin{figure}[!ht]
 	\begin{center}
-		\input{./03-REFSYSTEMS/FIGS/positiedriehoek.pdf_t}
+		\scalebox{1.2}{\input{./03-REFSYSTEMS/FIGS/positiedriehoek.pdf_t}}
 		\caption{De positiedriehoek en het verband in het evenaarsvlak}
 		\label{fig:tripos}
 	\end{center}
 \end{figure}
 
-Merken we op dat de astronomische lengte $\lambda'$ functie is van de lokale uurhoek van de ster volgens~:
+In het evenaarsvlak vinden we het verband tussen coördinaten van de equatoriale systemen.
 \begin{displaymath}
-	\mbox{LHA} + \alpha = \mbox{GST} + \lambda' \qquad \Rightarrow \qquad \lambda' = \alpha + \mbox{LHA} - \mbox{GST}
+	\mbox{LHA} + \alpha = \GAST + \lambda \qquad \Rightarrow \qquad \lambda = \alpha + \mbox{LHA} - \GAST
 \end{displaymath}
 
+\hfill{\color{blue}{\textbf{Ter informatie -- begin}}}
+
 De lokale uurhoek $\LHA$ wordt gemeten vanaf de lokale bovenmeridiaan tot de uurhoek van de ster en wordt bekomen door een tijdmeting. Ten gevolge van de dagelijkse rotatiebeweging van de aarde beschrijven de sterren schijnbare orbieten op de hemelsfeer die samenvallen met de parallelcirkels. De grootte van deze schijnbare orbieten en de schijnbare snelheid van de ster is functie van de declinatie van de ster. De snelheid bedraagt $15 \times \cos\delta~ "/\mbox{s}$. \marginnote{\crd{PUF: eenheid snelheid??}}
-\begin{figure}
-	[!ht]
+\begin{figure} [!ht]
 	\begin{center}
 		\input{./03-REFSYSTEMS/FIGS/orbiteetoile.pdf_t}
 		\caption{De positie van een ster}
@@ -377,7 +400,7 @@ De lokale uurhoek $\LHA$ wordt gemeten vanaf de lokale bovenmeridiaan tot de uur
 	\end{center}
 \end{figure}
 
-Volgens de relatieve positie ten opzichte van de waarnemer $(\lambda',\varphi')$ onderscheidt men verschillende categorieën van sterren (Figuur~\ref{fig:positionetoile})~:
+Volgens de relatieve positie ten opzichte van de waarnemer $(\lambda,\varphi')$ onderscheidt men verschillende categorieën van sterren (Figuur~\ref{fig:positionetoile})~:
 \begin{compactitem}
 	\item $\star 1$ of een noordelijke ster is steeds zichtbaar naar het noorden toe, het is een \textbf{circumpolaire} ster ($\delta \geq \varphi'$)~;
 	\item $\star 2$ of een zuidelijke ster die steeds zichtbaar is ($\varphi' > \delta \geq \degprint{90}-\varphi'$)~;
@@ -406,18 +429,20 @@ Volgens de relatieve positie van de ster ten opzichte van de waarnemer neemt de 
 	\end{center}
 \end{figure}
 
+\hfill{\color{blue}{\textbf{Ter informatie -- einde}}}
+
 % \asssmw{
 %   % \begin{oefnl}
 %   \Opensolutionfile{./OEFENINGEN/oefrefsyst_nl}[./OEFENINGEN/oefrefsyst_nl]
 %   \begin{ex}{Geografische richtingsindicator} ~ \\
 %     \textbf{Gegevens~:} \\
 %     \begin{tabular}{l|rr} \hline &\multicolumn{1}{c}{$\varphi'$}
-%       &\multicolumn{1}{c}{$\lambda'$} \\ \hline
+%       &\multicolumn{1}{c}{$\lambda$} \\ \hline
 %       \texttt{Brussel}  &$\hdmprint{N}{50}{48}$ &$\hdmprint{E}{4}{22}$ \\
 %       \texttt{Kinshasa} &$\hdmprint{S}{4}{30}$ &$\hdmprint{E}{15}{15}$ \\
 %       \hline
 %     \end{tabular} \\[6mm]
-%     vluchthoogte $H = \numprint[m]{10000}$, $R_03-REFSYSTEMS =
+%     vluchthoogte $H = \numprint[m]{10000}$, $R_\oplus =
 %     \numprint[km]{6371}$
 %     \textbf{Gevraagd~:} bereken de afstand $D$ van \texttt{Brussel} naar
 %     \texttt{Kinshasa}
@@ -436,7 +461,7 @@ Volgens de relatieve positie van de ster ten opzichte van de waarnemer neemt de 
 %         \begin{compactitem}[(a)]
 %         \item $\cos a = \cos b \cos c + \sin b \sin c \cos A \quad
 %           \Rightarrow \quad \mathbf{a = \dmprint{56}{05}}$
-%         \item $D = a^{\mbox(rad)} \left( R_03-REFSYSTEMS + H \right) \quad
+%         \item $D = a^{\mbox(rad)} \left( R_\oplus + H \right) \quad
 %           \Rightarrow \quad D = \mathbf{\numprint[km]{6246}}$
 %         \end{compactitem}
 %       \end{description}
@@ -452,7 +477,7 @@ Volgens de relatieve positie van de ster ten opzichte van de waarnemer neemt de 
 %     Bereken de \texttt{Greenwich} siderale tijd GST van de ondergang
 %     van de ster \textsc{Vega} ($SHA = \hmsprint{5}{25}{13}$, $\delta =
 %     \hmsprint{38}{43}{00}$) in een plaats gekenmerkt door de
-%     coördinaten : $\lambda' = \hmsprint{5}{43}{52}$, $\varphi'
+%     coördinaten : $\lambda = \hmsprint{5}{43}{52}$, $\varphi'
 %     =\hmsprint{48}{35}{00}$.
 %     \begin{solution7}
 %       ~\\ \rule{\linewidth}{.5pt}
@@ -488,17 +513,17 @@ Volgens de relatieve positie van de ster ten opzichte van de waarnemer neemt de 
 %         \left.
 %           \begin{array}[h]{lll}
 %             \alpha &=& 2.\pi-\mbox{SHA} \\
-%             \alpha + \mbox{LHA} &=& \mbox{GST}+\lambda'
+%             \alpha + \mbox{LHA} &=& \GAST+\lambda
 %           \end{array}
-%         \right\} \quad \Rightarrow \quad \mbox{GST}=2.\pi-\mbox{SHA}+\mbox{LHA}-\lambda'
+%         \right\} \quad \Rightarrow \quad \GAST=2.\pi-\mbox{SHA}+\mbox{LHA}-\lambda
 %       \end{displaymath}
 %       \begin{displaymath}
 %         \left.
 %           \begin{array}[h]{lll}
 %             \mbox{SHA} &=& \radprint{1.419025} \\
-%             \lambda' &=& \radprint{0.100027}
+%             \lambda &=& \radprint{0.100027}
 %           \end{array}
-%         \right\} \quad \Rightarrow \quad \mbox{GST} =
+%         \right\} \quad \Rightarrow \quad \GAST =
 %         \radprint{7.475176} = \hmsprint{4}{33}{11}
 %       \end{displaymath}
 %       \begin{opmnl}
@@ -537,7 +562,7 @@ Volgens de relatieve positie van de ster ten opzichte van de waarnemer neemt de 
 %           \input{./03-REFSYSTEMS/FIGS/RF_005_f1.pdf_t}
 %         \end{center}
 %         \begin{displaymath}
-%           -\alpha + \mbox{GST} = -\lambda + \mbox{LHA}_{\star}
+%           -\alpha + \GAST = -\lambda + \mbox{LHA}_{\star}
 %         \end{displaymath}
 %       \end{minipage}
 %       \hfill
@@ -548,12 +573,12 @@ Volgens de relatieve positie van de ster ten opzichte van de waarnemer neemt de 
 %           \input{./03-REFSYSTEMS/FIGS/RF_005_f2.pdf_t}
 %         \end{center}
 %         \begin{displaymath}
-%           \mbox{GST} + \lambda = + \mbox{LHA}_{\star} \alpha
+%           \GAST + \lambda = + \mbox{LHA}_{\star} \alpha
 %         \end{displaymath}
 %       \end{minipage}
 %       \begin{displaymath}
 %         \begin{array}{ll}
-%           \Rightarrow \;\; \alpha &= \mbox{GST} + \lambda - \mbox{LHA}_{\star} \\
+%           \Rightarrow \;\; \alpha &= \GAST + \lambda - \mbox{LHA}_{\star} \\
 %           &= \hmsprint{18}{48}{21}
 %         \end{array}
 %       \end{displaymath}

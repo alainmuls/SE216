@@ -4,13 +4,13 @@
 
 Les mesures terrestres sont effectuées sur la surface topographique et ne se prêtent pas à être directement décrites dans un système d'axes géocentrique. Les mesures classiques de topographie sont liées à la verticale locale $v''$ et, après transfert, à la verticale $v'$ liée au géoïde. Par contre, les instruments de mesures en géodésie spatiale sont installés suivant cette verticale $v''$ mais sont décrits par rapport au modèle mathématique de la Terre qui défini la normale $n$ comme direction principale. Ces mesures sont donc le mieux décrites dans un système de coordonnées qui est lié au point d'observation $M$ avec la verticale $v'$.
 
-La verticale $v'$ est obtenue en général par l'astronomie géodésique qui détermine la latitude géographique astronomique $\varphi'$ et la longitude géographique astronomique $\lambda'$. Les cosinus directeurs de la verticale $v'$ sont~:
+La verticale $v'$ est obtenue en général par l'astronomie géodésique qui détermine la latitude géographique astronomique $\varphi'$ et la longitude géographique astronomique $\lambda$. Les cosinus directeurs de la verticale $v'$ sont~:
 \begin{equation}
 	\label{eq-rmtg:14} v' = \left[
 	\begin{array}
-		[h]{c} \cos\varphi' \cos\lambda' \\
-		\cos\varphi' \sin\lambda' \\
-		\sin\lambda'
+		[h]{c} \cos\varphi' \cos\lambda \\
+		\cos\varphi' \sin\lambda \\
+		\sin\lambda
 	\end{array}
 	\right]
 \end{equation}
@@ -62,14 +62,14 @@ La transformation de différences de coordonnées observées (dans le système t
 \end{displaymath}
 où~:
 \begin{displaymath}
-	\textbf{A} = \textbf{R}_3(180^\circ-\lambda') \textbf{R}_2(90^\circ-\varphi') \textbf{S}_2
+	\textbf{A} = \textbf{R}_3(180^\circ-\lambda) \textbf{R}_2(90^\circ-\varphi') \textbf{S}_2
 \end{displaymath}
 Par application de la matrice miroir $\textbf{S}_2$, on réalise le passage d'un système indirect vers un système direct. Après traitement on obtient~:
 \begin{equation}
 	\label{eq-rmtg:16} \textbf{A} = \left[
 	\begin{array}
-		[h]{ccc} -\sin\varphi' \cos\lambda' & -\sin\lambda' & \cos\varphi' \cos\lambda' \\
-		-\sin\varphi' \sin\lambda' & \cos\lambda' & \cos\varphi' \sin\lambda' \\
+		[h]{ccc} -\sin\varphi' \cos\lambda & -\sin\lambda & \cos\varphi' \cos\lambda \\
+		-\sin\varphi' \sin\lambda & \cos\lambda & \cos\varphi' \sin\lambda \\
 		\cos\varphi' & 0 & \sin\varphi'
 	\end{array}
 	\right]
@@ -228,12 +228,12 @@ Entre la hauteur orthométrique nivelée $H$ (par rapport au géoïde), la haute
 \end{equation}
 Pour pouvoir combiner les hauteurs ellipsoïdales $h$ déduites de techniques de géodésie spatiale avec des hauteurs orthométriques terrestres nivelées $H$, on doit disposer de l'ondulation du géoïde $N$.
 
-La direction de la verticale astronomique $v'$ est déterminée au point d'observation $M$ par les coordonnées astronomiques géographiques $(\lambda',\varphi')$ de ce point (équation~\vref{eq-rmtg:14}). Cette verticale $v'$ forme au point $M$ avec la normale $n$ un angle $\theta$ qui est appelé la \textbf{déviation de la verticale}. La connaissance de cette déviation permet de calculer le passage entre les coordonnées locales géodésiques et astronomiques. La déviation de la verticale est scindée en deux composants~:
+La direction de la verticale astronomique $v'$ est déterminée au point d'observation $M$ par les coordonnées astronomiques géographiques $(\lambda,\varphi')$ de ce point (équation~\vref{eq-rmtg:14}). Cette verticale $v'$ forme au point $M$ avec la normale $n$ un angle $\theta$ qui est appelé la \textbf{déviation de la verticale}. La connaissance de cette déviation permet de calculer le passage entre les coordonnées locales géodésiques et astronomiques. La déviation de la verticale est scindée en deux composants~:
 \begin{equation}
 	\label{eq-rmtg:22} \left\{
 	\begin{array}
 		[h]{rcl} \epsilon & = & \varphi' - \varphi \\
-		\eta & = & (\lambda' - \lambda) \cos \varphi'
+		\eta & = & (\lambda - \lambda) \cos \varphi'
 	\end{array}
 	\right.
 \end{equation}

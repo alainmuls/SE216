@@ -19,7 +19,7 @@ En astronomie géodésique, les mesures se font en un point $M''$ appartenant à
 % \begin{compactitem}
 % 	\item la force de gravitation\footnote{On admet comme hypothèse que la Terre est une sphère complète de densité homogène}
 % 	\begin{equation}
-% 		\label{eq-asge:2} \vec{F}_g = -\frac{GM_03-REFSYSTEMS m}{r^2} \vec{u}_r \qquad \Rightarrow \qquad g_g = \frac{GM_03-REFSYSTEMS}{r^2}
+% 		\label{eq-asge:2} \vec{F}_g = -\frac{GM_\oplus m}{r^2} \vec{u}_r \qquad \Rightarrow \qquad g_g = \frac{GM_\oplus}{r^2}
 % 	\end{equation}
 % 	\item la force centrifuge
 % 	\begin{equation}
@@ -38,7 +38,7 @@ En astronomie géodésique, les mesures se font en un point $M''$ appartenant à
 
 % L'accélération gravifique et l'accélération centrifuge peuvent être dérivées de fonctions potentielles (Section~\vref{sec:Fysische-Geodesie})~:
 % \begin{eqnarray}
-% 	\label{eq-asge:4} \vec{g}_g = \nabla U \qquad & \Rightarrow & \qquad U = \frac{GM_03-REFSYSTEMS}{r} \\
+% 	\label{eq-asge:4} \vec{g}_g = \nabla U \qquad & \Rightarrow & \qquad U = \frac{GM_\oplus}{r} \\
 % 	\label{eq-asge:5} \vec{g}_c = \nabla V \qquad & \Rightarrow & \qquad V = \frac{1}{2} \omega^2 r_p^2
 % \end{eqnarray}
 % On démontre facilement que le laplacien du potentiel gravifique $U$ est égal à $0$~: $\nabla^2 U = 0$, tandis que le laplacien du potentiel de l'accélération centrifuge ne l'est pas~: $\nabla^2 V \neq 0$. C'est-à-dire que $U$ est une \emph{fonction harmonique}~: quand sa valeur est connue en 1 point, on peut calculer sa valeur dans n'importe quel autre point.
@@ -46,7 +46,7 @@ En astronomie géodésique, les mesures se font en un point $M''$ appartenant à
 Le géoïde est déterminé par une surface equipotentielle de la force de pesanteur, décrite par une série de fonctions harmonique de \textsc{Bessel}:
 % En réalité, on ne peut pas admettre que la Terre est un corps sphérique de densité homogène. Le potentiel gravifique réel de la Terre, développé en fonctions harmoniques de \textsc{Bessel}, s'écrit comme suit~:
 \begin{equation}
-	\label{eq-asge:6} U = \frac{GM_03-REFSYSTEMS}{r} \left[ 1 + \sum_{n=2}^\infty \sum_{k=0}^n \; \left( \frac{a}{r} \right)^n \left( C_{nk} \cos k\lambda + S_{nk} \sin k\lambda \right) P_{nk}(\cos \theta) \right]
+	\label{eq-asge:6} U = \frac{GM_\oplus}{r} \left[ 1 + \sum_{n=2}^\infty \sum_{k=0}^n \; \left( \frac{a}{r} \right)^n \left( C_{nk} \cos k\lambda + S_{nk} \sin k\lambda \right) P_{nk}(\cos \theta) \right]
 \end{equation}
 \begin{tabular}
 	[h]{lrcl} avec~: & $\lambda$ & $\ldots$ & la longitude géodésique \\
@@ -55,11 +55,11 @@ Le géoïde est déterminé par une surface equipotentielle de la force de pesan
 	& $C_{nk}, S_{nk}$ & $\ldots$ & les coefficients harmoniques du potentiel gravifique terrestre.
 \end{tabular}
 
-Le premier terme de ce développement $\frac{GM_03-REFSYSTEMS}{r}$ correspond au cas idéal de la Terre, les autres termes sont désignés par la dénomination ``\textbf{le potentiel perturbateur gravifique} R''. L'accélération centrifuge est déduite à partir du potentiel $V = \frac{1}{2} \omega^2 r_{p}^{2}$, où $r_p$ représente le rayon du cercle parallèle.
+Le premier terme de ce développement $\frac{GM_\oplus}{r}$ correspond au cas idéal de la Terre, les autres termes sont désignés par la dénomination ``\textbf{le potentiel perturbateur gravifique} R''. L'accélération centrifuge est déduite à partir du potentiel $V = \frac{1}{2} \omega^2 r_{p}^{2}$, où $r_p$ représente le rayon du cercle parallèle.
 
 Le potentiel de la pesanteur s'écrit comme~:
 \begin{equation}
-	\label{eq-asge:7} W = \frac{GM_03-REFSYSTEMS}{r} + R + V
+	\label{eq-asge:7} W = \frac{GM_\oplus}{r} + R + V
 \end{equation}
 
 Le géoïde est une surface équipotentielle de la pesanteur, c'est-à-dire que $W=\mbox{C}^{\mbox{te}}$. Parmi l'infinité de plans potentiels (également appelés ``\emph{plans de niveau}''), le géoïde est le plan équipotentiel de la pesanteur qui correspond à la surface moyenne des mers prolongée sous les continents.
@@ -114,18 +114,18 @@ La figure~\ref{fig:geoid} montre un géoïde déterminé par des observations sa
 % 	\label{eq-asge:1} \left\{
 % 	\begin{array}
 % 		[h]{rcl} \epsilon & = & \varphi' - \varphi \\
-% 		\eta & = & (\lambda' - \lambda) \cos \varphi'
+% 		\eta & = & (\lambda - \lambda) \cos \varphi'
 % 	\end{array}
 % 	\right.
 % \end{equation}
-% Le ``\emph{contrôle de Laplace}'' correspondant permet de déterminer l'azimut géodésique $A$~: $$ A = A' + (\lambda' - \lambda) \sin \varphi' $$
+% Le ``\emph{contrôle de Laplace}'' correspondant permet de déterminer l'azimut géodésique $A$~: $$ A = A' + (\lambda - \lambda) \sin \varphi' $$
 
 \subsection{Les systèmes de référence de l'astronomie géodésique}
 \label{sec:syst-coord-astrogeod}
 
 Les systèmes de référence de l'astronomie géodésique sont des \emph{indicatrices de direction}~: ils indiquent une direction sans se soucier des distances et se basent sur la trigonométrie sphérique. Les points, les directions et les cercles sont projetés sur la sphère céleste dont l'origine est choisie en fonction du problème à traiter. Les référentiels sphériques les plus utilisés sont~:
 \begin{compactitem}
-	\item les \textbf{coordonnées géographiques} astronomiques $(\lambda',\varphi')$ et géodésiques $(\lambda,\varphi)$~;
+	\item les \textbf{coordonnées géographiques} astronomiques $(\lambda,\varphi')$ et géodésiques $(\lambda,\varphi)$~;
 	\item les \textbf{coordonnées uranographiques} $(\alpha,\delta)$~;
 	\item les \textbf{coordonnées horizontales} $(A',z)$, parfois désignées par le nom ``\emph{les coordonnées locales}''
 	\item les \textbf{coordonnées horaires} $(\LHA,\delta)$.
