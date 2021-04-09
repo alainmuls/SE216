@@ -1,0 +1,43 @@
+\begin{picture}(0,0)%
+\includegraphics{hemelsfeerrotatievertikale.pdf}%
+\end{picture}%
+\setlength{\unitlength}{4144sp}%
+%
+\begingroup\makeatletter\ifx\SetFigFont\undefined%
+\gdef\SetFigFont#1#2#3#4#5{%
+  \reset@font\fontsize{#1}{#2pt}%
+  \fontfamily{#3}\fontseries{#4}\fontshape{#5}%
+  \selectfont}%
+\fi\endgroup%
+\begin{picture}(4441,4589)(1183,-3846)
+\put(3511,-1996){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}$G$}%
+}}}}
+\put(2656,-241){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}$P$}%
+}}}}
+\put(4726,-2761){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}$P^{'}$}%
+}}}}
+\put(3781,-3166){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}$Z^{'}$}%
+}}}}
+\put(3781,119){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}$Z$}%
+}}}}
+\put(5446,-2491){\makebox(0,0)[lb]{\smash{{\SetFigFont{14}{16.8}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{.5,.17,0}\taal{m\'eridien sud}{zuidelijke meridiaan}}%
+}}}}
+\put(2566,-2581){\makebox(0,0)[rb]{\smash{{\SetFigFont{14}{16.8}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{1,0,0}\taal{m\'eridien inf\'erieur}{benedenmeridiaan}}%
+}}}}
+\put(2521,-286){\makebox(0,0)[rb]{\smash{{\SetFigFont{14}{16.8}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{1,.84,0}\taal{m\'eridien nord}{noordelijke meridiaan}}%
+}}}}
+\put(3466,-421){\makebox(0,0)[lb]{\smash{{\SetFigFont{14}{16.8}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,.56,0}\taal{premier vertical}{eerste verticaal}}%
+}}}}
+\put(4591,-646){\makebox(0,0)[lb]{\smash{{\SetFigFont{14}{16.8}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}\taal{m\'eridien}{meridiaan}}%
+}}}}
+\put(4096, 29){\makebox(0,0)[lb]{\smash{{\SetFigFont{14}{16.8}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,1}\taal{m\'eridien sup\'erieur}{bovenmeridiaan}}%
+}}}}
+\put(3976,-1681){\makebox(0,0)[lb]{\smash{{\SetFigFont{14}{16.8}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,.82}\taal{ligne m\'eridienne}{meridiaanlijn}}%
+}}}}
+\put(3573,-1630){\rotatebox{322.0}{\makebox(0,0)[b]{\smash{{\SetFigFont{14}{16.8}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{.75,.38,0}\taal{trace de la premi\`ere verticale}{spoor van de eerste verticaal}}%
+}}}}}
+\put(2311,-1839){\makebox(0,0)[lb]{\smash{{\SetFigFont{14}{16.8}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{.69,0,.69}horizon}%
+}}}}
+\put(2102,-3759){\makebox(0,0)[b]{\smash{{\SetFigFont{14}{16.8}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}\taal{plan m\'eridien}{meridiaanvlak}}%
+}}}}
+\end{picture}%

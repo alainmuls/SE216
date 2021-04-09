@@ -1,0 +1,209 @@
+
+
+% -*- root: ../SE115master.nl.tex -*-
+\section{Ruimtegeodetische 3D referentiesystemen }
+\label{sec:Reference-Systems-Frames}
+
+\subsection{Inleiding}
+\label{sec:inleidingrefsyst}
+
+%%% BEGIN AM
+Eén van de voornaamste doelen van de (ruimte)geodesie is het bepalen van coördinaten voor punten op de oppervlakte van de aarde. De posities van grondstations zijn noch rechtstreeks waar te nemen noch absolute (of rationele (Sectie~\ref{sec:metrologie})) grootheden. De posities worden gerefereerd naar een \textbf{referentie}. Een geodetische referentie wordt gevormd door een \textbf{System} (\emph{systeem}) of het mathematische model en door een \textbf{Frame} (\emph{materialisatie}) welke de verwezenlijking op een bepaald tijdstip is van het systeem.
+
+Een referentiesysteem wordt gerealiseerd door het uitvoeren van metingen die toelaten de coördinaten van de punten van het frame te berekenen. Veelal wordt gebruik gemaakt van ruimte-geodetische technieken om deze coördinaten te bepalen. De systemen en frames dienen rekening te houden met de dynamica van de aarde~: bewegingen van de aarde, platentektoniek en vervormingen van de aardkorst, drukeffecten van de atmosfeer en de oceanen, \ldots{}.
+
+\subsection{Terminologie}
+\label{sec:terminologie}
+
+Een \textbf{systeem (system)} is een geheel van definities en conventies die de theoretische grondslag van de referentie bepalen. Het \textbf{frame} is de materialisatie ervan en steunt op meettechnieken die toelaten de coördinaten van punten te bepalen. We onderscheiden~:
+\begin{compactitem}
+	\item \textbf{\ac{IRS} of Ideaal Referentie Systeem} is een zuiver theoretisch begrip en niet toegankelijk of realiseerbaar~:
+	\item \textbf{\ac{CRS} of Conventioneel Referentie Systeem} is een geheel van conventies, constanten en algoritmen die gebruikt worden om de posities van de diverse voorwerpen binnen het IRS te bepalen~:
+	\item \textbf{\ac{CRF} of Conventioneel Referentie Implementatie} is een geheel van materiële voorwerpen met hun coördinaten. Zij implementeren het IRS en maken het toegankelijk voor de gebruiker. Aangezien voorwerpen in de ruimte of op aarde onderhevig zijn aan bewegingen, behoort eveneens de variatie van deze waarden met de tijd gedetailleerd te worden~:
+	\item \textbf{\ac{CS} of Coördinaten Systeem} bepaalt het formaat van de coördinaten van de materiële voorwerpen~: cartesisch $(X,Y,Z)$, geodetisch $(\varphi,\lambda,h$, \ldots{}
+\end{compactitem}
+
+\subsection{Het ideaal referentiesysteem en coördinaatsystemen}
+\label{sec:het-idea-refer}
+
+Een ideaal referentiesysteem is een wiskundig begrip dat niet gematerialiseerd kan worden. De gedefinieerde referentiesystemen trachten een ideaal referentiesysteem zo goed mogelijk te benaderen.
+
+{
+\defnl{Een \textbf{ideaal referentiesysteem} wordt in wiskundige zin gedefinieerd in een Euclidische affiene ruimte met dimensie 3 bepaald door~:
+\begin{equation}
+	\label{eq:eucl-2} \left( O,\vec E \right)
+\end{equation}
+\begin{tabular}
+	[h]{llll} met~: & $O$ & \ldots{} & een punt in de ruimte dat de oorsprong vormt\\
+	& $\vec E$ & \ldots{}& een orthonormale basis $\left( \vec e_1, \vec e_2,\vec e_3 \right)$ zodat $\vec e_i . \vec e_j = \delta_{ij}$
+\end{tabular}
+}}
+Mogelijke coördinatensystemen verbonden aan een referentiesysteem worden op figuur~\ref{fig:ruimtecoordsyst} voorgesteld.
+\begin{figure}[ht]
+\centering
+	\subfigure[Op een bol]{
+		\scalebox{.8}{\input{./03-REFSYSTEMS/FIGS/coordsystbol.pdf_t}}
+		\label{fig:subfig1}
+	}
+	\subfigure[Op een omwentelingsellipsoïde]{
+		\scalebox{.8}{\input{./03-REFSYSTEMS/FIGS/coordsystrevell.pdf_t}}
+		\label{fig:subfig2}
+	}
+	\caption{Coördinaatsystemen verbonden aan een referentiesysteem}
+	\label{fig:ruimtecoordsyst}
+\end{figure}
+\begin{compactitem}
+	\item \textbf{cartesisch}~: $\left( X_P,Y_P,Z_P \right)$
+	\item \textbf{sferisch}~: $\left( r_P,\theta_P,\lambda_P \right)$
+	\item \textbf{cilindrisch}~: $\left( \rho_P,\lambda_P,Z_P \right)$
+	\item \textbf{ellipsoïdaal}~: $\left( \varphi_P,\lambda_P,h_P \right)$
+	\item \textbf{cartografisch}~: $\left( E_P,N_P \right)$ (na projectie, zie sectie~\ref{sec:kartografie}) en $H_P$
+\end{compactitem}
+
+De omrekening van de sferische coördinaten $(r,\lambda,\theta)_P$ naar de cartesische componenten $(X,Y,Z)_P$ steunt op de betrekkingen~:
+\begin{equation}
+	\label{eq-rmtg:7} \left\{
+	\begin{array}
+		[h]{rl} X =& r \cos\theta \cos\lambda \\
+		Y =& r \cos\theta \sin\lambda \\
+		Z =& r \sin\theta
+	\end{array}
+	\right. \qquad \left\{
+	\begin{array}
+		[h]{rl} r =& \sqrt{X^2 + Y^2 + Z^2} \\
+		\lambda =& \arctan\displaystyle\frac{Y}{X} \\
+		\theta =& \arctan\displaystyle\frac{Z}{\sqrt{X^2 + Y^2}}
+	\end{array}
+	\right.
+\end{equation}
+terwijl dit op de omwentelingsellipsoïde $(X,Y,Z)_P \Leftrightarrow (\varphi,\lambda,h)_P$ steunt op de volgende betrekkingen~:
+\begin{equation}
+	\label{eq:rsrg-3} \left\{
+	\begin{array}
+		[h]{rl} X =& (N+h) \cos\varphi\cos\lambda \\
+		Y =& (N+h) \cos\varphi\sin\lambda \\
+		Z =& \left( N (1-e^2) + h \right) \sin\varphi
+	\end{array}
+	\right. \qquad \left\{
+	\begin{array}
+		[h]{rl} \lambda =& \arctan \left( \displaystyle\frac{Y}{X} \right) \\
+		\varphi =& \arctan \left( \displaystyle\frac{Z + e^2 N \sin\varphi}{\sqrt{X^2+Y^2}} \right) \\
+		h =& \displaystyle\frac{\sqrt{X^2+Y^2}}{\cos\varphi} - N
+	\end{array}
+	\right.
+\end{equation}
+\begin{tabular}
+	[h]{lll} met~: & $N = \displaystyle\frac{a}{\sqrt{1-e^2\sin^2\varphi}}$ & \ldots{} de kromtestraal volgens de eerste verticaal
+\end{tabular}
+
+%% sommige zaken zijn weggelaten
+%%% END AM
+\subsection{Het \acl{ICRS} en \acl{ITRS}}
+\label{sec:CRFrame}
+
+De ruimtegeodesie (Sectie~\ref{sec:ruimtegeodesie}) steunt hoofdzakelijk op twee referentiesystemen\footnote{Voor bijkomende inlichtingen kan men terecht op het URL http://hpiers.obspm.fr van het \ac{IERS}}~:
+\begin{compactitem}
+	\item een ruimtevast inertieel referentiesysteem (\textbf{\acl{ICRS}}) waarin de bewegingsvergelijkingen van \textsc{Newton} geïntegreerd kunnen worden~;
+	\item een aardvast terrestrisch referentiesysteem (\textbf{\acl{ITRS}}) waaraan de waarnemingsstations gebonden zijn en waarin de resultaten van de ruimtegeodetische technieken beschreven worden.
+\end{compactitem}
+Deze referentiesystemen worden beïnvloed door geodynamische effecten waardoor enerzijds referentierichtingen en anderzijds de coördinaten van de grondstations evolueren in functie van de tijd. De volgende paragrafen behandelen deze systemen en schetsen de invloed en modellering van deze geodynamische effecten.
+
+\subsubsection{Het \acl{ICRS}}
+\label{sec:icrs-systeem}
+
+Strikt genomen gelden de newtoniaanse bewegingsvergelijkingen enkel in een absoluut inertieel referentiestelsel, dit wil zeggen dat het referentiesysteem in absolute rust is of enkel onderhevig is aan een rechtlijnige niet-versnelde beweging.
+
+Sinds 1994 heeft de \ac{IAU} het \ac{ICRS} gedefinieerd als het nieuwe fundamentele referentiesysteem. Het \ac{ICRS} wordt gerealiseerd door een ICRF (\emph{International Celestial Reference Frame}) gebaseerd op de posities van ongeveer 400 extra-galactische radiobronnen (of \emph{quasars}) die door \ac{VLBI} technieken worden waargenomen. Deze radiobronnen liggen op zeer grote afstanden waardoor zij geen schijnbare bewegingen vertonen.
+
+\ac{VLBI} betekent vrij vertaald interferometrie met zeer lange basis en is een type interferometrie dat gebruikt wordt in de astronomie~\cite{schluter2007international}. Het is gebaseerd op gelijktijdig waarnemen van een object met meerdere radiotelescopen. De beelden van de telescopen worden dan samengesteld. Op deze manier wordt één telescoop gesimuleerd met een diameter gelijk aan de afstand van de twee uiterste telescopen: de zogenaamde basislijn. De gegevens van elke antenne worden voorzien van een tijdstempel van een lokale atoomklok en vervolgens opgeslagen op magneetband of harde schijf. Daarna worden deze gegevens gecorreleerd om één resulterend beeld te geven. In het Nederlands spreekt men daarom van synthese radiotelescoop (Figuur~\ref{fig:principe-VLBI}).
+\begin{figure}
+	[!htbp]
+	\centering
+	\includegraphics[width=0.5
+	\textwidth]{./03-REFSYSTEMS/FIGS/VLBI1.jpg}
+	\caption{Principe van \acs{VLBI} metingen}
+	\label{fig:principe-VLBI}
+\end{figure}
+De resolutie die met interferometrie kan verkregen worden is proportioneel met de frequentie waarop geobserveerd wordt en de lengte van de basislijn. Door deze VLBI-techniek kan deze basislijn veel groter zijn dan bij de klassieke interferometrie waarbij de antennes fysisch moeten verbonden zijn. \\
+
+{
+\defnl{Het \textbf{\acl{ICRS}} wordt bepaald door~:
+\begin{compactitem}
+	\item de oorsprong valt samen met het barycentrum van het zonnestelsel
+	\item de assen zijn onveranderlijk ten opzichte van de ruimte. \\
+\end{compactitem}
+}} De oriëntatie van het \ac{ICRS} systeem heeft een nauwkeurigheid van \numprint[mas]{0.3}\footnote{\numprint[mas]{1} (milli-arc-second) = \secdegprint{0.001} of één duizendste van een boogseconde}.
+
+Het \textbf{barycentrum} tussen twee massa's wordt gedefinieerd als het punt waarrond de beide massa's balanceren onder invloed van elkaars gravitatiekrachten. Wanneer een maan rond een planeet haar orbiet beschrijft, of wanneer een planeet rond haar ster een orbiet aflegt, dan beschrijven de beide lichamen een orbiet rond een punt dat iets verwijderd is van het massacentrum van het zwaardere hemellichaam. Het barycentrum is één van de beide brandpunten van het (ellipsvormig) orbiet (Sectie~\ref{sec:ruimtegeodesie}) beschreven door ieder hemellichaam.
+
+Voor het eenvoudige geval van twee hemellichamen wordt de afstand $r_1$ van het eerste hemellichaam tot het barycentrum bepaald door~:
+\begin{displaymath}
+	r_1 = a \frac{m_2}{m_1+m_2} = \frac{a}{1+\frac{m_1}{m_2}}
+\end{displaymath}
+\begin{tabularx}
+	{
+	\textwidth{}}{lllX} met~: & $a$ & \ldots{} & de afstand tussen de massacentra van de beide lichamen \\
+	& $m_1$ en $m_2$ & \ldots{} & de massa van de beide lichamen.
+\end{tabularx}
+Het massacentrum van het tweede lichaam is gelegen op de afstand $r_2 = a - r_1$ van het barycentrum (Figuur~\ref{fig:barycentrum}).
+\begin{figure}
+	[!ht]
+	\centering \scalebox{.8}{
+	\input{./03-REFSYSTEMS/FIGS/barycentrumzonaarde.pdf_t}}
+	\caption{Het barycentrum van twee hemellichamen}
+	\label{fig:barycentrum}
+\end{figure}
+
+Toepassing op het systeem zon--aarde met $m_03-REFSYSTEMS = 1$, $m_{\odot} = \numprint{333000} \times m_03-REFSYSTEMS$, $a = \numprint[AU]{1} \approx \numprint[\kilo\meter]{150000000}$ geeft $r_1 = \numprint[\kilo\meter]{449} = \numprint{0.000646} a$.
+
+De \textbf{pool}, en bijgevolg de \textbf{evenaar}, van het \ac{ICRS} wordt bepaald door \ac{VLBI} metingen, gecorrigeerd in overeenstemming met de precessie- en nutatiemodellen (Sectie~\ref{sec:mouv-terre}).
+
+Het \ac{ICRS} systeem stemt (nagenoeg) overeen met de richtingsindicator van de uranografische coördinaten $\left( \alpha,\delta \right)$ (Sectie~\ref{sec:uranographique}).
+\begin{figure}
+	[!ht]
+	\begin{center}
+		\scalebox{0.9}{
+		\input{./03-REFSYSTEMS/FIGS/universequatsyst.pdf_t}}
+		\caption{Het \acl{ICRS}}
+		\label{fig:equat-univers-syst}
+	\end{center}
+\end{figure}
+Men dient op te letten met de keuze van de oorsprong van het \ac{ICRS}. Voor interplanetaire vluchten van satellieten wordt het centrum samenvallend genomen met het barycentrum van het zonnestelsel, terwijl voor aardse satellieten dit centrum omwille van praktische overwegingen samenvalt met het massacentrum van de aarde.
+
+Merken we nog op dat de algemene relativiteit aantoont dat een inertieel systeem slechts geldig is een lokale omgeving, waardoor het correcter is te spreken van een \textbf{quasi-inertieel systeem}. Dit is zeker het geval wanneer het centrum van het referentiesysteem gelegen is in het massacentrum van de aarde, aangezien dit punt (kleine) versnellingen ondergaat ten gevolge van de gravitationele werking van de zon, de maan, de planeten en het Melkwegstelsel.
+
+\subsubsection{Het \acl{ITRS}}
+\label{sec:itrs-systeem}
+
+Een terrestrisch referentiesysteem is van nature uit vast verbonden met de uitwendige korst van de aarde waarop de terrestrische stations gelegen zijn. Aangezien de aarde vervormbaar is en omwille van de tektonische bewegingen van de aardkorst dienen voor de definitie van het \textbf{\acf{ITRS}} voorwaarden opgelegd te worden aan de translatie- en rotatiebewegingen van de oppervlakte van de aarde. \\
+
+{
+\defnl{Het \textbf{\acl{ITRS}} (Figuur~\ref{fig:terrefsyst}), is gebaseerd op de coördinaten van waarnemingsstations bepaald in een globaal geodetisch netwerk
+\begin{compactitem}
+	\item De oorsprong van dit systeem valt samen met het massacentrum $\oplus$ van de aarde, inclusief de oceanen en de atmosfeer. Huidige metingen tonen aan dat seizoensgebonden variaties een afwijking in de ligging van het massacentrum veroorzaken gaande van enkele millimeter tot \numprint[\centi\meter]{1}~;
+	\item de positieve $Z$-as is gericht naar de \textbf{\acf{CIO}}. Deze pool stemt overeen met het snijpunt tussen de gemiddelde positie van de rotatieas van de aarde gedurende de periode 1900-1905 en de hemelsfeer~;
+	\item de positieve $X$-as wijst naar de gemiddelde astronomische bovenmeridiaan van \textsc{Greenwich}~;
+	\item de $Y$-as, gelegen in het evenaarsvlak, vervolledigt het rechtstreeks, rechts-draaiend cartesische systeem.
+\end{compactitem}
+\begin{figure}
+	[!ht]
+	\begin{center}
+		\scalebox{0.9}{
+		\input{./03-REFSYSTEMS/FIGS/terrefsyst.pdf_t}}
+		\caption{Het \acl{ITRS}}
+		\label{fig:terrefsyst}
+	\end{center}
+\end{figure}
+}}
+
+Jaarlijks wordt door het \ac{IERS} een materialisatie van het \ac{ITRS} gerealiseerd. Deze realisaties worden aangeduid door de \textbf{\acs{ITRF}xx} waarbij \textbf{xx} het jaartal aanduid, bvb. \acs{ITRF}94, \acs{ITRF}00, \acs{ITRF}07, \ldots{}. Deze materialisaties steunen op een combinatie van oplossingen berekend in diverse analysecentra door gebruik te maken van diverse technieken uit de ruimtegeodesie~: \ac{GPS}, \ac{VLBI}, \ac{SLR}, \ac{LLR} en \ac{DORIS}. Deze ruimtegeodetische technieken maken gebruik van wereldwijd verspreide stations, waarbij eventueel een aantal van de technieken gecolloceerd zijn (Figuur~\ref{fig:itrfcollocatie}).
+\begin{figure}
+	[!ht]
+	\centering
+	\includegraphics[width=.7
+	\textwidth]{./03-REFSYSTEMS/FIGS/colocatedrift}
+	\caption{Overzicht van de grondstations die deelnemen aan de materialisatie van het \acs{ITRS}}
+	\label{fig:itrfcollocatie}
+\end{figure}
+
+Dit systeem stemt overeen met de richtingsindicator der geografische coördinaten $(\lambda, \varphi)$ (Sectie~\ref{sec:geogr-coord}).

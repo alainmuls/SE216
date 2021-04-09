@@ -1,0 +1,47 @@
+\begin{picture}(0,0)%
+\includegraphics{horizontalecoord.pdf}%
+\end{picture}%
+\setlength{\unitlength}{2030sp}%
+%
+\begingroup\makeatletter\ifx\SetFigFont\undefined%
+\gdef\SetFigFont#1#2#3#4#5{%
+  \reset@font\fontsize{#1}{#2pt}%
+  \fontfamily{#3}\fontseries{#4}\fontshape{#5}%
+  \selectfont}%
+\fi\endgroup%
+\begin{picture}(6560,5288)(-561,-4425)
+\put(3106,-2041){\makebox(0,0)[rb]{\smash{{\SetFigFont{6}{7.2}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,1}$\oplus$}%
+}}}}
+\put(4051,-331){\makebox(0,0)[lb]{\smash{{\SetFigFont{6}{7.2}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{1,.84,0}$z$}%
+}}}}
+\put(4411,-3841){\makebox(0,0)[lb]{\smash{{\SetFigFont{6}{7.2}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}$P'$}%
+}}}}
+\put(3196,-4291){\makebox(0,0)[lb]{\smash{{\SetFigFont{6}{7.2}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}$Z'$}%
+}}}}
+\put(3151,389){\makebox(0,0)[lb]{\smash{{\SetFigFont{6}{7.2}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}$Z$}%
+}}}}
+\put(1936,119){\makebox(0,0)[lb]{\smash{{\SetFigFont{6}{7.2}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}$P$}%
+}}}}
+\put(136,-3211){\makebox(0,0)[b]{\smash{{\SetFigFont{6}{7.2}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,1}\taal{plan horizontal g\'eocentrique}{geocentrisch horizonvlak}}%
+}}}}
+\put(969,704){\makebox(0,0)[b]{\smash{{\SetFigFont{6}{7.2}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{1,0,0}\taal{plan m\'eridien nord}{noordeljk meridiaanvlak}}%
+}}}}
+\put(5028,-2493){\makebox(0,0)[b]{\smash{{\SetFigFont{6}{7.2}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,.56,0}$A'$}%
+}}}}
+\put(3281,-1533){\makebox(0,0)[b]{\smash{{\SetFigFont{6}{7.2}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,.56,0}$A'$}%
+}}}}
+\put(4583,-1853){\makebox(0,0)[lb]{\smash{{\SetFigFont{6}{7.2}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{.56,0,.56}$h$}%
+}}}}
+\put(4050,-1816){\makebox(0,0)[lb]{\smash{{\SetFigFont{6}{7.2}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{.56,0,.56}$h$}%
+}}}}
+\put(3519,-721){\makebox(0,0)[lb]{\smash{{\SetFigFont{6}{7.2}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{1,.84,0}$z$}%
+}}}}
+\put(5693,-323){\makebox(0,0)[lb]{\smash{{\SetFigFont{6}{7.2}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{.75,.38,0}verticaalvlak door $\star$}%
+}}}}
+\put(5693,-120){\makebox(0,0)[lb]{\smash{{\SetFigFont{6}{7.2}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{.75,.38,0}plan vertical par $\star$}%
+}}}}
+\put(5724,524){\makebox(0,0)[lb]{\smash{{\SetFigFont{6}{7.2}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{.75,.38,0}$\star$}%
+}}}}
+\put(4411,-946){\makebox(0,0)[lb]{\smash{{\SetFigFont{6}{7.2}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{.75,.38,0}$\star_P$}%
+}}}}
+\end{picture}%

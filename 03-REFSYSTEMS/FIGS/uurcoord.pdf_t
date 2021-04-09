@@ -1,0 +1,47 @@
+\begin{picture}(0,0)%
+\includegraphics{uurcoord.pdf}%
+\end{picture}%
+\setlength{\unitlength}{2030sp}%
+%
+\begingroup\makeatletter\ifx\SetFigFont\undefined%
+\gdef\SetFigFont#1#2#3#4#5{%
+  \reset@font\fontsize{#1}{#2pt}%
+  \fontfamily{#3}\fontseries{#4}\fontshape{#5}%
+  \selectfont}%
+\fi\endgroup%
+\begin{picture}(6768,5046)(177,-4268)
+\put(3016,-4201){\makebox(0,0)[lb]{\smash{{\SetFigFont{6}{7.2}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}$P'$}%
+}}}}
+\put(1621,-2041){\makebox(0,0)[rb]{\smash{{\SetFigFont{6}{7.2}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,1}\taal{\'equateur}{evenaar}}%
+}}}}
+\put(1283,-3354){\makebox(0,0)[rb]{\smash{{\SetFigFont{6}{7.2}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}$Z'$}%
+}}}}
+\put(2941,284){\makebox(0,0)[lb]{\smash{{\SetFigFont{6}{7.2}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}$P$}%
+}}}}
+\put(1418,-1111){\makebox(0,0)[rb]{\smash{{\SetFigFont{6}{7.2}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{.69,0,.69}$\delta$}%
+}}}}
+\put(2881,-1906){\makebox(0,0)[rb]{\smash{{\SetFigFont{6}{7.2}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}$\oplus$}%
+}}}}
+\put(6346,-2716){\makebox(0,0)[b]{\smash{{\SetFigFont{6}{7.2}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,1}\taal{plan de l'\'equateur}{evenaarsvlak}}%
+}}}}
+\put(4891,471){\makebox(0,0)[b]{\smash{{\SetFigFont{6}{7.2}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{1,0,0}\taal{plan m\'eridien sup\'erieur}{bovenmeridiaanvlak}}%
+}}}}
+\put(4583,-526){\makebox(0,0)[lb]{\smash{{\SetFigFont{6}{7.2}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{1,0,0}$Z$}%
+}}}}
+\put(3601,-384){\makebox(0,0)[lb]{\smash{{\SetFigFont{6}{7.2}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,.56,0}GR}%
+}}}}
+\put(2499,-3202){\makebox(0,0)[lb]{\smash{{\SetFigFont{6}{7.2}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{.69,0,.69}LHA}%
+}}}}
+\put(2626,-2566){\makebox(0,0)[lb]{\smash{{\SetFigFont{6}{7.2}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{.63,.25,0}GHA}%
+}}}}
+\put(2356,  4){\makebox(0,0)[rb]{\smash{{\SetFigFont{6}{7.2}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{.63,.25,0}$\delta'$}%
+}}}}
+\put(1509,457){\makebox(0,0)[lb]{\smash{{\SetFigFont{6}{7.2}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}$\star$}%
+}}}}
+\put(1906,-373){\makebox(0,0)[rb]{\smash{{\SetFigFont{6}{7.2}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}$\star_P$}%
+}}}}
+\put(1126,607){\makebox(0,0)[rb]{\smash{{\SetFigFont{6}{7.2}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}\taal{plan horaire}{uurvlak} $\star$}%
+}}}}
+\put(2079,-3638){\makebox(0,0)[rb]{\smash{{\SetFigFont{6}{7.2}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}\taal{cercle horaire}{uurcirkel} $\star$}%
+}}}}
+\end{picture}%

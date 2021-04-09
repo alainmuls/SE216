@@ -1,0 +1,202 @@
+
+% -*- root: ../SE115master.fr.tex -*-
+\section{Les éléments de la géodésie}
+\label{sec:elementsastrogeod}
+
+% WEGGECOMMENTARIEERD, I.O.V. VERSIE VAN ALAIN :
+% Les réseaux géodésiques de la géodésie classique sont orientés et renforcés par des observations astronomiques. La détermination de la latitude astronomique, la longitude astronomique et l'azimut astronomique permet de déterminer la valeur de la déviation de la verticale en un point. La détermination de cette valeur permet de faire un choix judicieux de l'ellipsoïde de révolution et de l'orienter de manière telle qu'elle coïncide le mieux possible avec le géoïde. Le référentiel national s'oriente également à l'aide d'un azimut astronomique.
+
+\subsection{Les surfaces de la géodésie}
+\label{sec:surfaces-geod}
+
+En astronomie géodésique, les mesures se font en un point $M''$ appartenant à la \textbf{surface topographique}. Cette surface correspond avec la surface réelle (actuelle) de la Terre~: elle est très irrégulière et sa forme change continuellement sous l'action de la nature (érosion, volcanisme, $\ldots$) et de l'homme (construction, agriculture, $\ldots$). Cette surface ne se prête pas aux calculs ou à l'établissement de liens entre différents points. Ainsi, le géodésien fait appel à deux surfaces artificielles (figure~\ref{fig:3oppgeodesie} et paragraphe~\ref{sec:geodetische-datum})~:
+\begin{compactdesc}
+	\item[le géoïde] qui est la surface équipotentielle de la pesanteur qui coïncide le mieux avec le niveau moyen des mers, prolongé sous les continents. C'est le modèle physique de la Terre qui sert comme surface de référence pour le report des coordonnées planimétriques et la cote altimétrique d'un point. Les mesures réalisées sur la surface topographique sont rapportées au géoïde~;
+	\item[l'ellipsoïde de révolution] est le modèle mathématique, permettant d'exprimer des distances (et des relations) entre les points par un calcul ou une formule sur un corps géométrique.
+\end{compactdesc}
+
+% Le géoïde est une surface équipotentielle de la pesanteur terrestre. Cette pesanteur se compose de~:
+% \begin{compactitem}
+% 	\item la force de gravitation\footnote{On admet comme hypothèse que la Terre est une sphère complète de densité homogène}
+% 	\begin{equation}
+% 		\label{eq-asge:2} \vec{F}_g = -\frac{GM_03-REFSYSTEMS m}{r^2} \vec{u}_r \qquad \Rightarrow \qquad g_g = \frac{GM_03-REFSYSTEMS}{r^2}
+% 	\end{equation}
+% 	\item la force centrifuge
+% 	\begin{equation}
+% 		\label{eq-asge:3} \vec{F}_c = m \omega^2 r_p \vec{u}_r \qquad \Rightarrow \qquad g_c = \omega^2 r_p = \omega^2 r \cos \varphi'
+% 	\end{equation}
+% \end{compactitem}
+% \begin{figure}
+% 	[htbp]
+% 	\begin{center}
+% 		\scalebox{0.8}{
+% 		\input{./03-REFSYSTEMS/FIGS/gravitation.pdf_t}}
+% 		\caption{Les composantes de la pesanteur terrestre}
+% 		\label{fig:pesanteurterre}
+% 	\end{center}
+% \end{figure}
+
+% L'accélération gravifique et l'accélération centrifuge peuvent être dérivées de fonctions potentielles (Section~\vref{sec:Fysische-Geodesie})~:
+% \begin{eqnarray}
+% 	\label{eq-asge:4} \vec{g}_g = \nabla U \qquad & \Rightarrow & \qquad U = \frac{GM_03-REFSYSTEMS}{r} \\
+% 	\label{eq-asge:5} \vec{g}_c = \nabla V \qquad & \Rightarrow & \qquad V = \frac{1}{2} \omega^2 r_p^2
+% \end{eqnarray}
+% On démontre facilement que le laplacien du potentiel gravifique $U$ est égal à $0$~: $\nabla^2 U = 0$, tandis que le laplacien du potentiel de l'accélération centrifuge ne l'est pas~: $\nabla^2 V \neq 0$. C'est-à-dire que $U$ est une \emph{fonction harmonique}~: quand sa valeur est connue en 1 point, on peut calculer sa valeur dans n'importe quel autre point.
+
+Le géoïde est déterminé par une surface equipotentielle de la force de pesanteur, décrite par une série de fonctions harmonique de \textsc{Bessel}:
+% En réalité, on ne peut pas admettre que la Terre est un corps sphérique de densité homogène. Le potentiel gravifique réel de la Terre, développé en fonctions harmoniques de \textsc{Bessel}, s'écrit comme suit~:
+\begin{equation}
+	\label{eq-asge:6} U = \frac{GM_03-REFSYSTEMS}{r} \left[ 1 + \sum_{n=2}^\infty \sum_{k=0}^n \; \left( \frac{a}{r} \right)^n \left( C_{nk} \cos k\lambda + S_{nk} \sin k\lambda \right) P_{nk}(\cos \theta) \right]
+\end{equation}
+\begin{tabular}
+	[h]{lrcl} avec~: & $\lambda$ & $\ldots$ & la longitude géodésique \\
+	& $\theta = 90^\circ - \varphi$ & $\ldots$ & la colatitude géodésique \\
+	& $P_{nk}$ & $\ldots$ & les fonctions associées de Legendre \\
+	& $C_{nk}, S_{nk}$ & $\ldots$ & les coefficients harmoniques du potentiel gravifique terrestre.
+\end{tabular}
+
+Le premier terme de ce développement $\frac{GM_03-REFSYSTEMS}{r}$ correspond au cas idéal de la Terre, les autres termes sont désignés par la dénomination ``\textbf{le potentiel perturbateur gravifique} R''. L'accélération centrifuge est déduite à partir du potentiel $V = \frac{1}{2} \omega^2 r_{p}^{2}$, où $r_p$ représente le rayon du cercle parallèle.
+
+Le potentiel de la pesanteur s'écrit comme~:
+\begin{equation}
+	\label{eq-asge:7} W = \frac{GM_03-REFSYSTEMS}{r} + R + V
+\end{equation}
+
+Le géoïde est une surface équipotentielle de la pesanteur, c'est-à-dire que $W=\mbox{C}^{\mbox{te}}$. Parmi l'infinité de plans potentiels (également appelés ``\emph{plans de niveau}''), le géoïde est le plan équipotentiel de la pesanteur qui correspond à la surface moyenne des mers prolongée sous les continents.
+
+Un point $M''$ sur la surface topographique (figure~\ref{fig:3oppgeodesie}) est caractérisé par la direction de la verticale $v''$ perpendiculaire au plan de niveau passant par $M''$. Cette verticale $v''$ est tangente à la ligne de force de la pesanteur. Le point $M'$ correspondant sur le géoïde est le point d'intersection entre la ligne de force qui passe par le point $M''$ et le géoïde. La direction caractéristique de $M'$ est la verticale $v'$ tangente à la ligne de force sur le géoïde. En abaissant par $M'$ la normale $n$ à l'ellipsoïde de révolution, on obtient le point $M$ sur l'ellipsoïde de révolution qui correspond au point $M''$ de la surface topographique. La direction caractéristique dans ce point $M$ est la normale $n$, qui est perpendiculaire à la figure géométrique qu'est l'ellipsoïde de révolution.
+\begin{figure}
+	[htbp]
+	\begin{center}
+		\scalebox{.8}{
+		\input{./03-REFSYSTEMS/FIGS/geodet_oppervl.pdf_t}}
+		\caption{Les 3 surfaces de la géodésie}
+		\label{fig:3oppgeodesie}
+	\end{center}
+\end{figure}
+
+La \textbf{hauteur orthométrique} $H$ du point $M''$ est la distance mesurée suivant la ligne de force entre les points $M''$ et $M'$~: cette hauteur réfère à la surface physique, le géoïde. La hauteur du géoïde ou \textbf{l'ondulation du géoïde} $N$ est la distance rectiligne suivant la normale $n$ entre le géoïde (point $M'$) et l'ellipsoïde de révolution (point $M$). La \textbf{hauteur ellipsoïdale} $h$ est la hauteur mesurée suivant la normale $n$ au-dessus de l'ellipsoïde de révolution. Elle est presque égale à la somme des distances $H$ et $N$~: $h \approx H+N$.
+
+La figure~\ref{fig:geoid} montre un géoïde déterminé par des observations satellitaires à haute précision.
+% \begin{figure}
+% 	[!ht]
+% 	\centering
+% 	\includegraphics[width=.7\linewidth]{./03-REFSYSTEMS/FIGS/gracegeoid}
+% 	\caption{Le géoïde déduit d'observations satellitaires}
+% 	\label{fig:geoidgrace}
+% \end{figure}
+\begin{figure}
+	[htbp]
+	\centering
+	\includegraphics[width=0.55
+	\textwidth]{./03-REFSYSTEMS/FIGS/geoid-height-2.png}
+
+	%
+	\hspace*{3mm}
+
+	%
+
+	\includegraphics[width=0.4
+	\textwidth]{./03-REFSYSTEMS/FIGS/geoids-sm.jpg}
+	\caption{Le géoïde déduit d'observations satellitaires}
+	\label{fig:geoid}
+\end{figure}
+
+% \subsection{La déviation de la verticale}
+% \label{sec:deviation-verticale}
+
+% La déviation de la verticale $\theta$ est l'angle inclus entre la normale $n$ à l'ellipsoïde de révolution au point $M$ et la verticale $v'$ sur le géoïde au point $M'$. La mesure de cet angle $\theta$ se fait au point $M''$ sur la surface topographique. Comme les surfaces équipotentielles ne sont pas parallèles entre elles, la ligne de force est une ligne courbée (Cfr figure~\vref{fig:3oppgeodesie}). Cette courbure introduit une erreur $\theta'$ sur la mesure, que l'on peut en général négliger.
+
+% Des mesures astronomiques ou gravimétriques permettent de déterminer la valeur de la déviation de la verticale. Le nivellement (de précision) permet d'obtenir la hauteur $H$ du point $M$ au-dessus du géoïde, tandis que la hauteur du géoïde $N$ s'obtient par un nivellement astronomique. Les mesures satellitaires (GPS p.ex.) déterminent la hauteur ellipsoïdale $h=N+H$.
+
+% Les composantes de la déviation de la verticale du point $Z$ dans le méridien $\epsilon$ et dans le premier vertical $\eta$ sont~:
+% \begin{equation}
+% 	\label{eq-asge:1} \left\{
+% 	\begin{array}
+% 		[h]{rcl} \epsilon & = & \varphi' - \varphi \\
+% 		\eta & = & (\lambda' - \lambda) \cos \varphi'
+% 	\end{array}
+% 	\right.
+% \end{equation}
+% Le ``\emph{contrôle de Laplace}'' correspondant permet de déterminer l'azimut géodésique $A$~: $$ A = A' + (\lambda' - \lambda) \sin \varphi' $$
+
+\subsection{Les systèmes de référence de l'astronomie géodésique}
+\label{sec:syst-coord-astrogeod}
+
+Les systèmes de référence de l'astronomie géodésique sont des \emph{indicatrices de direction}~: ils indiquent une direction sans se soucier des distances et se basent sur la trigonométrie sphérique. Les points, les directions et les cercles sont projetés sur la sphère céleste dont l'origine est choisie en fonction du problème à traiter. Les référentiels sphériques les plus utilisés sont~:
+\begin{compactitem}
+	\item les \textbf{coordonnées géographiques} astronomiques $(\lambda',\varphi')$ et géodésiques $(\lambda,\varphi)$~;
+	\item les \textbf{coordonnées uranographiques} $(\alpha,\delta)$~;
+	\item les \textbf{coordonnées horizontales} $(A',z)$, parfois désignées par le nom ``\emph{les coordonnées locales}''
+	\item les \textbf{coordonnées horaires} $(\LHA,\delta)$.
+\end{compactitem}
+
+Les coordonnées uranographiques $(\alpha,\delta)$ d'une étoile ne dépendent que très peu du temps. Les facteurs qui introduisent une faible variation temporelle sont~:
+\begin{compactitem}
+	\item le mouvement propre de l'étoile~;
+	\item la précession et la nutation~;
+	\item les mouvements de la Terre. 2 facteurs interviennent~:
+	\begin{compactitem}
+		\item le déplacement de la Terre provoque le parallaxe annuel et journalier~;
+		\item la vitesse de la Terre est à l'origine de l'aberration annuelle et journalière.
+	\end{compactitem}
+\end{compactitem}
+
+L'observation optique d'une étoile est influencée par des facteurs systématiques qui ont comme origine un effet physique ou un effet instrumental. Des (petites) corrections sont à apporter pour la réfraction astronomique, le parallaxe, l'aberration et les erreurs instrumentales.
+
+% WEGGECOMMENTARIEERD OM IN OVEREENSTEMMING TE ZIJN MET VERSIE VAN ALAIN :
+% \subsubsection{La réfraction astronomique}
+% \label{sec:refr-astronomique}
+
+% Le rayon lumineux provenant d'une étoile traverse l'atmosphère terrestre avant d'atteindre l'instrument de mesure. Ce rayon lumineux rencontre successivement des couches atmosphériques de plus en plus denses et est soumis à une réfraction progressive. Le résultat de ces réfractions est un effet de courbure vers le bas (figure~\vref{fig:refraction}).
+
+% La détermination de la valeur de la réfraction part d'un modèle des couches atmosphériques présentant une symétrie radiale. Lorsque la distance zénithale $z$ est inférieure à \degprint{45}, on peut négliger la courbure de la Terre. La figure~\vref{fig:refraction} présente plusieures couches atmosphériques parallèles entre elles, chacune étant caractérisée par son indice de réfraction $n_1,~n_2,~\ldots,~ n=1$. A partir du point $M''$, l'angle zénithal observé est $z_1$, tandis que l'angle d'incidence du rayon lumineux est $z$.
+% \begin{figure}
+% 	[htbp]
+% 	\begin{center}
+% 		\input{./03-REFSYSTEMS/FIGS/refraction.pdf_t}
+% 		\caption{La réfraction astronomique}
+% 		\label{fig:refraction}
+% 	\end{center}
+% \end{figure}
+% L'application successive de la règle de Snellius-Descartes donne~: $$ \sin z = n_n \sin z_n = n_{n-1} \sin z_{n-1} = \ldots = n_2 \sin z_2 = n_1 \sin z_1 $$ ce qui mène à~: $ \sin z = n_1 \sin z_1$. \\
+% Posons $z=z_1+r$, $r$ étant la correction pour la réfraction. Après substitution, le développement en série donne~: $$ \sin (z_1+r) = \sin z_1 + \frac{r}{\kappa} \cos z_1 = n_1 \sin z_1 $$ avec $\kappa = \frac{360^\circ}{2 \pi} 3600 = 206264'',8$. La correction pour la réfraction devient~:
+% \begin{equation}
+% 	\label{eq-asge:8} r = (n_1 - 1) \kappa \tan z_1
+% \end{equation}
+
+% L'expression~(\vref{eq-asge:8}) montre qu'il suffit de déterminer l'indice de réfraction $n_1$ de la couche inférieure de l'atmosphère. Cet indice $n_1$ dépend principalement de la pression $P$ et de la température $T$, observées aux environs directs de l'observateur. L'indice de réfraction s'obtient par la formule empirique~:
+% \begin{equation}
+% 	\label{eq-asge:9} (n_1-1) \kappa = 60'',1 \frac{P}{760} \frac{270}{270+T}
+% \end{equation}
+% \begin{tabular}
+% 	[h]{lrll} avec~: & $P$ & $\ldots$ & la pression atmosphérique en Torr (mm Hg) \\
+% 	& $T$ & $\ldots$ & la température en degré Celcius ($^\circ C$)
+% \end{tabular}
+
+% La substitution de~(\vref{eq-asge:9}) dans~(\vref{eq-asge:8}) mène en tenant compte de la courbure terrestre (dernier terme) à~:
+% \begin{equation}
+% 	\label{eq-asge:10} r = \frac{P}{270+T} \frac{270}{760} \left( 60'',1 \tan z_1 - 0'',072 \tan^3 z_1 \right) + \frac{P}{270+T} R
+% \end{equation}
+% Le facteur $R$ dans l'équation~(\vref{eq-asge:10}) est uniquement fonction de l'angle zénithal et peut être repris dans des tables ou calculé. La table~\vref{tab:corrrefraction} donne quelques valeurs pour la correction $r$ en fonction de la distance zénithale croissante pour une atmosphère standard ($P=\numprint[mmHg]{760}$, $T=\numprint[\ensuremath{^{\mbox{C}}}]{15}$). Remarquons que la correction $r$ est positive et que l'application de la formule est conseillée pour des distances zénithales inférieures à \degprint{60}. Lorsque la distance zénithale devient plus importante, il faut essayer d'utiliser des techniques de mesures qui éliminent l'influence de la réfraction astronomique pour tenir compte des erreurs systématiques toujours croissantes.
+% \begin{table}
+% 	[htbp]
+% 	\begin{center}
+% 		\begin{tabular}
+% 			[h]{>{\columncolor[gray]{.8}}cccccccccc} \hline \textbf{z [$^\circ$]} & 0 & 10 & 20 & 30 & 40 & 50 & 60 & 70 & 90 \\
+% 			\hline \textbf{r ['']} & 0 & 10,0 & 20,7 & 32,9 & 47,7 & 67,7 & 98,3 & 155,0 & 2100 \\
+% 			\hline
+% 		\end{tabular}
+% 		\caption{La correction à la réfraction astronomique}
+% 		\label{tab:corrrefraction}
+% 	\end{center}
+% \end{table}
+
+% \subsubsection{L'influence du parallaxe et de l'aberration}
+% \label{sec:influence-parallax}
+
+% La direction sous laquelle une étoile est observée change sous l'influence du déplacement de l'observateur. Le parallaxe annuel ou stellaire est dû au mouvement de révolution de la Terre autour du Soleil, tandis que la rotation diurne de la Terre provoque l'effet du parallaxe journalier (négligeable pour les observations vers les étoiles).
+
+% L'aberration est causée par la vitesse de l'observateur et provoque un déplacement apparent de la direction observée vers l'étoile. Comme c'est le cas pour le parallaxe, l'aberration annuelle est prise en compte pour les observations astronomiques.
+
+

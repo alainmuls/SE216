@@ -1,0 +1,35 @@
+\begin{picture}(0,0)%
+\includegraphics{meridiaanvlak.pstex}%
+\end{picture}%
+\setlength{\unitlength}{4475sp}%
+%
+\begingroup\makeatletter\ifx\SetFigFont\undefined%
+\gdef\SetFigFont#1#2#3#4#5{%
+  \reset@font\fontsize{#1}{#2pt}%
+  \fontfamily{#3}\fontseries{#4}\fontshape{#5}%
+  \selectfont}%
+\fi\endgroup%
+\begin{picture}(3342,3555)(589,-2908)
+\put(1981,-1231){\makebox(0,0)[lb]{\smash{{\SetFigFont{11}{13.2}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}$G_\oplus$}%
+}}}}
+\put(2206,-2761){\makebox(0,0)[rb]{\smash{{\SetFigFont{11}{13.2}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}$P'$}%
+}}}}
+\put(2251,119){\makebox(0,0)[rb]{\smash{{\SetFigFont{11}{13.2}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}$P$}%
+}}}}
+\put(3151,344){\makebox(0,0)[rb]{\smash{{\SetFigFont{11}{13.2}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,1}$//PP'$}%
+}}}}
+\put(3511,524){\makebox(0,0)[lb]{\smash{{\SetFigFont{11}{13.2}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,1}$v'$}%
+}}}}
+\put(3691,299){\makebox(0,0)[lb]{\smash{{\SetFigFont{11}{13.2}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{1,0,0}$n$}%
+}}}}
+\put(1936, 29){\makebox(0,0)[rb]{\smash{{\SetFigFont{11}{13.2}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,1}\taal{g\'eo\"{\i}de}{geo\"{\i}de}}%
+}}}}
+\put(811,-1456){\makebox(0,0)[lb]{\smash{{\SetFigFont{11}{13.2}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{1,0,0}ellipso\"{\i}de}%
+}}}}
+\put(2971,-1681){\makebox(0,0)[b]{\smash{{\SetFigFont{11}{13.2}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,1}\taal{plan m\'eridien astronomique}{astronmisch meridiaanvlak}}%
+}}}}
+\put(2566,-691){\makebox(0,0)[b]{\smash{{\SetFigFont{11}{13.2}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{1,0,0}\taal{plan m\'eridien g\'eod\'esique}{geodetisch meridiaanvlak}}%
+}}}}
+\put(2296,389){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{1,0,0}$PP'$}%
+}}}}
+\end{picture}%

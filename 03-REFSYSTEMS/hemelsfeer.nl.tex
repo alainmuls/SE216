@@ -1,0 +1,567 @@
+
+
+% -*- root: ../SE115master.nl.tex -*-
+\section{De hemelsfeer}
+\label{sec:hemelsfeer-richtingindicator}
+
+\subsection{Inleiding}
+\label{sec:hemelsfeer}
+
+Tijdens het karteren van de hemel krijgt ieder hemellichaam een positie toegewezen in de ruimte. De 3-dimensionale positie kan uitgedrukt worden in een rechthoekig cartesiaans assenstelsel $(O;X,Y,Z)$ of een sferisch assenstelsel $(O; r,\alpha,\beta)$ (Sectie~\ref{sec:Algem-over-coordsyst}). In de geodetische astronomie interesseert men zich hoofdzakelijk aan de \textbf{richting} van het hemellichaam. Deze richting wordt nagenoeg uitsluitend beschreven in een sferisch referentiestelsel zonder dat waarde gehecht wordt aan de dimensie afstand, uitgedrukt door de $r$-component van het sferische assenstelsel. Volgens deze werkwijze worden alle hemellichamen geprojecteerd op de \textbf{hemelsfeer}.
+\begin{defnl}
+	De hemelsfeer is een bol met onbepaalde straal waarvan het centrum samenvalt met een specifiek gekozen punt.
+\end{defnl}
+
+Wanneer dit specifiek punt het gravitatiecentrum van de aarde is, spreekt men over de geocentrische hemelsfeer. Op analoge wijze kan men spreken over de heliocentrische hemelsfeer, wanneer het centrum samenvalt met de zon. Op de hemelsfeer worden de sferische richtingsindicatoren gedefinieerd.
+\begin{defnl}
+	Een sferische richtingsindicator is een coördinatensysteem in het welke men de richting of de verplaatsing van een hemellichaam kan uitdrukken.
+\end{defnl}
+Op de geocentrische hemelsfeer worden 2 hoofdrichtingen onderscheiden~:
+\begin{compactdesc}
+	\item[de \textbf{rotatieas} $PP'$] bepaald door de dagelijkse rotatieas van de aarde. Deze as snijdt de hemelsfeer in het noordelijk halfrond in de noordpool $P$, terwijl de snijding in het zuidelijk halfrond de zuidpool $P'$ bepaald,
+
+	\item [de \textbf{verticaal} $ZZ'$] die rechtstreeks in verband staat met de metingen verricht door een waarnemer. De verticaal snijdt de hemelsfeer boven de waarnemer in het zenitale punt of zenit $Z$, terwijl ze beneden de waarnemer de hemelsfeer snijdt in het nadirale punt of nadir $Z'$.  De juiste definitie van de verticaal zal gegeven worden in sectie~\ref{sec:Fysische-Geodesie}. De verticaal stemt overeen met de richting van het schietlood.
+\end{compactdesc}
+
+\subsection{Definities in verband met de rotatieas $PP'$}
+\label{sec:Defin-verb-met-PP}
+\begin{compactitem}
+	\item \textbf{de rotatieas} van de hemelsfeer is de lijn der polen $PP'$, waarbij $P$ de noordpool en $P'$ de zuidpool van de aarde is.
+	\item \textbf{het evenaarsvlak} is het vlak dat door het gravitatiecentrum $\oplus$ van de aarde gaat en loodrecht staat op de rotatieas $PP'$
+	\item \textbf{de evenaar} is de grootcirkel bekomen door de snijding van het evenaarsvlak met de hemelsfeer
+	\item \textbf{een uurvlak} is ieder vlak dat de rotatieas $PP'$ bevat
+	\item \textbf{een uurcirkel} is een grootcirkel bekomen door de snijding van de hemelsfeer met een uurvlak
+	\item \textbf{een parallelvlak} is ieder vlak dat loodrecht staat op de rotatieas $PP'$ dat niet door het gravitatiecentrum $\oplus$ van de aarde gaat
+	\item \textbf{een parallel} of parallelcirkel is de snijding van een parallelvlak met de hemelsfeer en vormt geen grootcirkel van de hemelsfeer.
+\end{compactitem}
+\begin{figure}
+	[!ht]
+	\begin{center}
+		\scalebox{1}{
+		\input{./03-REFSYSTEMS/FIGS/hemelsfeerrotatieas.pdf_t}}
+		\caption{Definities in verband met de rotatieas}
+		\label{fig:hemelsfeerrotatieas}
+	\end{center}
+\end{figure}
+
+\subsection{Definities in verband met de verticaal $ZZ'$}
+\label{sec:Defin-verb-ZZ}
+\begin{compactitem}
+	\item \textbf{de verticaal} van een waarnemer wordt gevormd door de richting van de zwaartekracht. De doorsteekpunten van de verticaal met de hemelsfeer zijn het \textbf{Zenit} $Z$ en het \textbf{Nadir} $Z'$
+	\item \textbf{het horizonvlak} is het vlak dat loodrecht staat op de verticaal $ZZ'$ en dat het geocentrum $\oplus$ van de aarde bevat
+	\item \textbf{de horizon} is de grootcirkel bekomen door de snijding van het horizonvlak met de hemelsfeer
+	\item \textbf{een verticaal vlak} is ieder vlak dat de verticaal $ZZ'$ bevat
+	\item \textbf{een verticaal cirkel} is een grootcirkel bekomen door de snijding van een verticaal vlak met de hemelsfeer
+	\item \textbf{een hoogtevlak} is ieder vlak dat loodrecht staat op de verticaal $ZZ'$ en niet het gravitatiecentrum $\oplus$ van de aarde bevat
+	\item \textbf{een hoogtecirkel} is de snijding van een hoogtevlak met de hemelsfeer
+\end{compactitem}
+\begin{figure}
+	[!ht]
+	\begin{center}
+		\scalebox{1}{
+		\input{./03-REFSYSTEMS/FIGS/hemelsfeervertikale.pdf_t}}
+		\caption{Definities in verband met de verticaal}
+		\label{fig:hemelsfeervertikale}
+	\end{center}
+\end{figure}
+
+\subsection{Definities in verband met de rotatieas $PP'$ en de verticaal $ZZ'$}
+\label{sec:Defin-verb-ZZ-PP}
+\begin{compactitem}
+	\item \textbf{het meridiaanvlak} is het verticale vlak dat de rotatieas $PP'$ bevat, of is het uurvlak dat de verticaal $ZZ'$ bevat. Het meridiaanvlak is gebonden aan de positie van de waarnemer.
+	\item \textbf{de meridiaan (van de waarnemer)} is de snijding van het meridiaanvlak met de hemelsfeer.
+
+	De rechten $PP'$ en $ZZ'$ verdelen het meridiaanvlak in twee halfvlakken.
+
+	Wanneer de meridiaan verdeeld wordt volgens de verticaal $ZZ'$ onderscheidt men~:
+	\begin{compactitem}
+		\item \textbf{de noordelijke meridiaan} is het gedeelte dat de noordpool $P$ bevat~;
+		\item \textbf{de zuidelijke meridiaan} is het gedeelte dat de zuidpool $P'$ bevat.
+	\end{compactitem}
+	Wanneer de meridiaan verdeeld wordt volgens de rotatieas $PP'$ onderscheidt men~:
+	\begin{compactitem}
+		\item \textbf{de bovenmeridiaan} is het gedeelte dat het zenit $Z$ bevat~;
+		\item \textbf{de benedenmeridiaan} is het gedeelte dat het nadir $Z'$ bevat.
+	\end{compactitem}
+	\item \textbf{het spoor van het meridiaanvlak} of de \textbf{meridiaanlijn} is de snijlijn van het meridiaanvlak met het horizonvlak.
+	\item \textbf{het vlak van de eerste verticaal} is het verticaalvlak dat loodrecht staat op het meridiaanvlak
+	\item \textbf{de eerste verticaal} is de snijding van het vlak van de eerste verticaal met de hemelsfeer
+	\item \textbf{het spoor van de eerste verticaal} is de snijlijn van het vlak van de eerste verticaal met de hemelsfeer
+\end{compactitem}
+De meridiaan snijdt de horizon in twee punten~:
+\begin{compactitem}
+	\item \textbf{het Noorden N (\emph{North})} is het snijpunt van de noordelijke meridiaan met de horizon
+	\item \textbf{het Zuiden S (\emph{South})} is het snijpunt van de zuidelijke meridiaan met de horizon
+\end{compactitem}
+De eerste verticaal snijdt de horizon in twee punten~:
+\begin{compactitem}
+	\item \textbf{het Westen W (\emph{West})}
+	\item \textbf{het Oosten E (\emph{East})}
+\end{compactitem}
+Wanneer men de horizon doorloopt in onrechtstreekse zin, komt men vervolgens het N $\rightarrow$ E $\rightarrow$ S $\rightarrow$ W tegen.
+\begin{figure}
+	[!ht]
+	\begin{center}
+		\scalebox{1}{
+		\input{./03-REFSYSTEMS/FIGS/hemelsfeerrotatievertikale.pdf_t}}
+		\caption{Definities in verband met de rotatieas en de verticaal}
+		\label{fig:hemelsfeerrotatie+vertikale}
+	\end{center}
+\end{figure}
+\begin{opmnl}
+	Men mag het noorden N niet verwarren met de noordpool $P$, het noorden bevindt zich in het horizonvlak en geeft de richting in dit vlak weer van de noordpool.
+\end{opmnl}
+% \begin{opmnl}
+% 	Het substellaire punt van een ster op een gegeven tijdstip is het punt van het aardse oppervlak waarin de verticaal van de waarnemer samenvalt met de straalvector van de ster. Het substellaire punt is dus de plaats waarvoor de ster zich in het zenit bevindt.
+% \end{opmnl}
+
+
+\section{De sferische richtingsindicatoren} % (fold)
+\label{sec:de_sferische_richtingsindicatoren}
+
+In sectie~\ref{sub:reference-geodesie-spatiale} werden de referentiesystemen geïntroduceerd die nodig zijn om een positiebepaling aan de hand van astronomische waarnemingen uit te voeren. De sferische richtingsindicator vertalen deze systemen op de geocentrische hemelsfeer zodat de afstand bij deze systemen geen rol speelt.
+
+Iedere sferische richtingsindicator is opgebouwd volgens hetzelfde stramien maar ieder heeft zijn eigen rol.
+
+\subsection{De componenten van een sferische richtingsindicator}
+\label{sec:comp-sfer-refsyst}
+
+Een sferische richtingsindicator wordt opgebouwd uit (Figuur~\ref{fig:sferischsysteem})~:
+\begin{compactenum}
+	\item \textbf{het centrum $A$}, dat samenvalt met de oorsprong van de hemelsfeer
+	\item \textbf{de as $a$} is een georiënteerde rechte die door het centrum $A$ loopt
+	\item \textbf{het referentievlak $\beta$} is het vlak dat het centrum $A$ bevat en dat loodrecht staat op de as $a$ van het systeem. De snijding van het referentievlak met de hemelsfeer bepaalt de \emph{primaire cirkel} van de richtingsindicator
+	\item \textbf{een half oorsprongsvlak $\alpha$} is een halfvlak dat begrensd wordt door de as $a$. De snijding van dit halve oorsprongsvlak met de hemelsfeer bepaalt de \emph{oorsprongscirkel} of \emph{secundaire (half)cirkel} van de richtingsindicator
+	\item \textbf{de rotatiezin} rond de as $a$. Zij is \emph{direct} of \emph{rechtstreeks} wanneer zij overeenstemt met de trigonometrische rotatiezin voor een waarnemer die naar de  zijde van de as $a$ kijkt. In het andere geval wordt de rotatiezin aangeduid door de term \emph{onrechtstreeks}.
+\end{compactenum}
+
+Een punt $M$ in de ruimte wordt geprojecteerd in het punt $M{_P}$ van de hemelsfeer volgens de richting $AM$. Doorheen het geprojecteerde punt $M{{_P}}$ identificeren we het halfvlak $\gamma$ analoog aan het oorsprongsvlak $\alpha$, dit vlak $\gamma$ bepaalt de halfcirkel doorheen $M{{_P}}$ dat overeenstemt met de secundaire cirkel.
+
+De coördinaten van het punt $M$, dat zich in het halfvlak $\gamma$ (begrensd door de as $a$) bevindt, zijn~:
+\begin{compactitem}
+	\item \textbf{de hoek $u$} wordt gemeten op de primaire cirkel, gelegen in het referentievlak $\beta$, vanaf het halve oorsprongsvlak $\alpha$ tot het halfvlak $\gamma$ volgens de gekozen rotatiezin
+	\item \textbf{de hoek $v$} wordt gemeten op de cirkel bepaald door de snijding van het halfvlak $\gamma$ en de hemelsfeer, vanaf de primaire cirkel volgens het kortste boogsegment.
+\end{compactitem}
+\begin{figure}
+	[!ht]
+	\begin{center}
+		\scalebox{2}{
+		\input{./03-REFSYSTEMS/FIGS/sferischsysteem.pdf_t}}
+		\caption{Definitie van een sferische richtingsindicator}
+		\label{fig:sferischsysteem}
+	\end{center}
+\end{figure}
+
+
+\subsection{De richtingsindicator van de geografische coördinaten}
+\label{sec:geogr-coord}
+
+De metingen worden uitgevoerd met meetinstrumenten (theodolieten, astronomische kijkers, telescopen, $\ldots$) die \emph{in station} worden gebracht volgens de verticaal $ZZ'$ van de waarnemingspositie.
+
+De componenten van de richtingsindicator der geografische coördinaten zijn~:
+\begin{compactenum}
+	\item het centrum $A$ is het geocentrum $\oplus$~;
+	\item de as $a$ is de rotatieas $PP'$ van de aarde, positief georiënteerd naar de noordpool $P$~;
+	\item het referentievlak $\beta$ is het vlak van de evenaar~;
+	\item het halve oorsprongsvlak $\alpha$ is het bovenmeridiaanvlak van \textsc{Greenwich}~;
+	\item de rotatiezin is rechtstreeks.
+\end{compactenum}
+
+De \textbf{geografische coördinaten} (Figuur~\ref{fig:geografischecoord}) zijn~:
+
+\begin{compactenum}
+	\item \textbf{de geodetische lengte $\lambda$} gemeten op de evenaar vanaf de oorsprongsmeridiaan tot de bovenmeridiaan van het waarnemingsstation. Zij wordt positief geteld in de rechtstreekse zin (naar het oosten) en is begrepen tussen \degprint{0} tot \degprint{360}.
+
+	% Gebruikte notaties: $(\lambda, \varphi) = (\hdmsprint{E}{005}{51}{23.5}, \hdmsprint{N}{50}{12}{47.4})$
+
+	\item \textbf{de geodetische breedte $\varphi$} wordt gemeten op de bovenmeridiaan van het waarnemingsstation vanaf de evenaar volgens het kortste boogsegment. Zij is positief (van \degprint{0} tot \degprint{+90}) naar de noordpool toe en negatief in het zuidelijk halfrond (van \degprint{0} tot \degprint{-90})
+\end{compactenum}
+\begin{figure}
+	[!ht]
+	\begin{center}
+		\scalebox{1}{
+		\input{./03-REFSYSTEMS/FIGS/geodgeografischecoord.pdf_t}}
+		\caption{De geografische coördinaten}
+		\label{fig:geografischecoord}
+	\end{center}
+\end{figure}
+\begin{opmnl}
+	Soms vervangt men de breedte door haar algebraïsch complement, de co-breedte $\theta=\degprint{90}-\varphi$
+\end{opmnl}
+
+
+
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+
+
+\subsection{De richtingsindicator van de uranografische coördinaten of de universele equatoriale coördinaten}
+\label{sec:uranographique}
+
+Teneinde de sterren te karteren is het nodig een coördinatensysteem te introduceren dat onafhankelijk is van de dagelijkse rotatiebeweging van de aarde. Dit systeem wordt gekenmerkt door een referentievlak $\beta$ en een half oorsprongsvlak $\alpha$ die vast verbonden zijn met de sterren. De uranografische coördinaten zijn eigen aan de sterren, onafhankelijk van de locatie van het waarnemingsstation en van de dagelijkse rotatiebeweging van de aarde.
+
+De componenten van het uranografische richtingsindicator zijn~:
+\begin{compactenum}
+	\item het centrum $A$ is het geocentrum $\oplus$~;
+	\item de as $a$ is de rotatieas $PP'$ positief georiënteerd naar de noordpool $P$ toe~;
+	\item het referentievlak $\beta$ is het evenaarsvlak~;
+	\item het halve oorsprongsvlak $\alpha$ is het halve uurvlak dat het lenteequinox $\gamma$ bevat. Het lenteequinox $\gamma$ is het snijpunt tussen de evenaar en de ecliptica\footnote{De ecliptica is het spoor van het schijnbare orbiet van de zon rond de aarde geprojecteerd op de hemelsfeer}. De evenaar en de ecliptica snijden elkaar in twee punten~: de zon gaat over van het zuidelijke naar het noordelijke halfrond in het lenteequinox, en voert de omgekeerde beweging uit in het herfstequinox. \\
+	Het lenteequinox is niet absoluut een vast punt in de ruimte en zijn positie wordt gedefinieerd in functie van de tijd (Sectie~\ref{sec:precessie-en-nutatie}).
+
+	\item de rotatiezin is rechtstreeks.
+\end{compactenum}
+
+De uranografische coördinaten zijn~:
+\begin{compactenum}
+	\item \textbf{de rechte klimming $\alpha$} gemeten op de evenaar vanaf het lenteequinox $\gamma$ in rechtstreekse zin tot de uurcirkel van de ster. De rechte klimming wordt meestal uitgedrukt in uren van \hrprint{0} tot \hrprint{24}. \\
+	Men definieert eveneens de \textbf{Sidereal Hour Angle (SHA)} gemeten op de evenaar vanaf het lenteequinox $\gamma$ in onrechtstreekse zin tot de uurcirkel van de ster. Zij wordt eveneens meestal uitgedrukt in uren van \hrprint{0} tot \hrprint{24}.
+	\item \textbf{de declinatie $\delta$} gemeten volgens het kortste boogsegment op de uurcirkel van de ster vanaf de evenaar. Zij is positief voor een ster in het noordelijk halfrond (van \degprint{0} tot \degprint{+90}) naar de noordpool toe en negatief in het zuidelijk halfrond (van \degprint{0} tot \degprint{-90}). \\
+	Men vervangt de declinatie dikwijls door de \textbf{poolafstand $\delta'$} die het complement is van de declinatie $\delta'=\degprint{90} - \delta$. Zij wordt geteld vanaf de noordpool en varieert tussen \degprint{0} en \degprint{180}.
+\end{compactenum}
+\begin{figure}
+	[!ht]
+	\begin{center}
+		\scalebox{1}{
+		\input{./03-REFSYSTEMS/FIGS/uranografischecoord.pdf_t}}
+		\caption{De uranografische coördinaten}
+		\label{fig:uranografischecoord}
+	\end{center}
+\end{figure}
+
+\subsection{De richtingsindicator van de uurcoördinaten of de lokale equatoriale coördinaten}
+\label{sec:horaire}
+
+De dagelijkse beweging van de aarde rond haar rotatieas bepaalt de lokale tijd. De uurcoördinaten meten de dagelijkse rotatiebeweging van de aarde door de uurhoek. Als men zich beperkt tot voldoende korte tijdsintervallen kan men in een eerste benadering aannemen dat de uurhoek uniform toeneemt met de tijd, waardoor dit systeem geschikt is voor het meten van de tijd.
+
+De componenten van de richtingsindicator der uurcoördinaten zijn (Figuur~\ref{fig:uurcoord})~:
+\begin{compactenum}
+	\item het centrum $A$ is het geocentrum $\oplus$~;
+	\item de as $a$ is de rotatieas $PP'$ van de aarde, positief georiënteerd naar de noordpool $P$~;
+	\item het referentievlak $\beta$ is het evenaarsvlak~;
+	\item het halve oorsprongsvlak $\alpha$ is het bovenmeridiaanvlak van het waarnemingsstation~;
+	\item de rotatiezin is onrechtstreeks.
+\end{compactenum}
+\begin{figure}
+	[!ht]
+	\begin{center}
+		\scalebox{1.4}{
+		\input{./03-REFSYSTEMS/FIGS/uurcoord.pdf_t}}
+		\caption{De uurcoördinaten}
+		\label{fig:uurcoord}
+	\end{center}
+\end{figure}
+
+De coördinaten van het uursysteem zijn~:
+\begin{compactenum}
+	\item \textbf{de lokale uurhoek of \emph{Local Hour Angle} (LHA)} gemeten op de evenaar vanaf de bovenmeridiaan van het waarnemingsstation tot de uurcirkel van het hemellichaam in onrechtstreekse zin. De uurhoek wordt uitgedrukt in uren van \hrprint{0} tot \hrprint{24}~;
+	\item \textbf{de declinatie $\delta$} geteld op de uurhoek van het hemellichaam vanaf de evenaar volgens het kortste boogsegment. De declinatie wordt positief geteld in het noordelijke halfrond van \degprint{0} tot \degprint{+90} en negatief in het zuidelijk halfrond van \degprint{0} tot \degprint{-90}.
+\end{compactenum}
+\begin{opmnl}
+	Wanneer het halve oorsprongsvlak samenvalt met het bovenmeridiaanvlak van \textsc{Greenwich} dan spreekt men van het \emph{fundamentele oorsprongsvlak} en van de \emph{fundamentele equatoriale coördinaten}. De uurhoek wordt aangeduid door de \emph{lokale uurhoek van \textsc{Greenwich}} of de \emph{Greenwich Hour Angle (GHA)}
+\end{opmnl}
+% TOEGEVOEGD, OM OP TE LIJNEN MET FR VERSIE :
+% \begin{figure}
+% 	[h]
+% 	\begin{center}
+% 		\scalebox{1.4}{
+% 		\input{./03-REFSYSTEMS/FIGS/uurcoord.pdf_t}}
+% 		\caption{De uurcoördinaten}
+% 		\label{fig:uurcoord}
+% 	\end{center}
+% \end{figure}
+
+\subsection{De richtingsindicator van de horizontale coördinaten}
+\label{sec:horizontales}
+
+De horizontale coördinaten zijn het sferische richtingsindicator dat toegankelijk is voor de waarnemer. Om in een lokaal waarnemingsstation de veranderlijke positie van de hemelsfeer of, meer algemeen een richting waar te nemen, steunt men op een richtingsindicator dat gebonden is aan dit waarnemingsstation. De waargenomen posities zijn gebonden aan de topocentrische hemelsfeer, waarvan het centrum samenvalt met de positie van het waarnemingsstation. Deze lokale topocentrische metingen worden getransformeerd naar het geocentrum, en dus naar de geocentrische hemelsfeer, en krijgen een geocentrisch karakter. De door te voeren correctie stemt overeen met de correctie voor de parallax.
+
+De waarnemingsinstrumenten worden bovendien \emph{in station} gebracht volgens de lokale verticaal. De metingen, en bijgevolg de horizontale coördinaten, vertonen dus een uitgesproken lokaal karakter. Voor eenzelfde waarnemingsstation en voor eenzelfde hemellichaam veranderen de metingen ten gevolge van de dagelijkse rotatiebeweging van de aarde en dus met de tijd. De meting van een richting dient dus steeds vergezeld te worden door een tijdsmeting.
+
+De componenten van het sferische richtingsindicatoren der horizontale coördinaten zijn (Figuur~\ref{fig:horizontalecoord})~:
+\begin{compactenum}
+	\item het centrum $A$ is de positie van het waarnemingsstation $T$ op het topografische oppervlak of het geocentrum $\oplus$~;
+	\item de as $a$ is de lokale verticaal, positief georiënteerd naar het zenit toe~;
+	\item het referentievlak $\beta$ is het horizonvlak van het topocentrum of het geocentrische horizonvlak~;
+	\item het halve oorsprongsvlak $\alpha$ is het noordelijke meridiaanvlak van het waarnemingsstation~;
+	\item de rotatiezin is onrechtstreeks.
+\end{compactenum}
+\begin{figure}
+	[!ht]
+	\begin{center}
+		\scalebox{1.2}{
+		\input{./03-REFSYSTEMS/FIGS/horizontalecoord.pdf_t}}
+		\caption{De horizontale coördinaten}
+		\label{fig:horizontalecoord}
+	\end{center}
+\end{figure}
+
+De horizontale coördinaten zijn~;
+\begin{compactenum}
+	\item \textbf{het azimut $A'$} gemeten op de horizon (topocentrisch of geocentrisch) vanaf de noordelijke meridiaan in onrechtstreekse zin tot de verticaalcirkel van het hemellichaam. Het azimut wordt gemeten in onrechtstreekse zin en varieert van \degprint{0} tot \degprint{360}~;
+	\item \textbf{de hoogtehoek $h$} gemeten op de verticaalcirkel van het hemellichaam vanaf de horizon volgens het kortste boogsegment. De hoogtehoek varieert van \degprint{0} tot \degprint{+90} voor een hemellichaam boven de horizon en van \degprint{0} tot \degprint{-90} voor een hemellichaam beneden de horizon. \\
+	De hoogtehoek wordt dikwijls vervangen door de \textbf{zenitale afstand $z$} geteld op de uurcirkel van het hemellichaam vanaf het zenit $z=\degprint{90} - h$. Zij varieert van \degprint{0} tot \degprint{180}.
+\end{compactenum}
+
+\subsection{De richtingsindicator van de ecliptische coördinaten}
+\label{sec:ecliptique}
+
+De ecliptica, bepaald door de snijding van het orbietvlak van de aarde om de zon met de hemelsfeer, varieert minder ten opzichte van de sterren dan het evenaarsvlak en is dus geschikt voor het weergeven van de richtingen naar de sterren.
+
+De componenten van het ecliptische richtingsindicator zijn (Figuur~\ref{fig:ecliptischecoord})~:
+\begin{compactenum}
+	\item het centrum $A$ is het geocentrum $\oplus$~;
+	\item de as $a$ is de lijn van de ecliptische polen $\Pi\Pi'$ positief georiënteerd naar de ecliptische noordpool $\Pi$~;
+	\item het referentievlak $\beta$ is het vlak van de ecliptica~;
+	\item het halve oorsprongsvlak $\alpha$ is het vlak dat begrensd wordt door de ecliptische poollijn $\Pi\Pi'$ en het lenteequinox $\gamma$ bevat~;
+	\item de rotatiezin is rechtstreeks.
+\end{compactenum}
+\begin{figure}
+	[!ht]
+	\begin{center}
+		\scalebox{1.2}{
+		\input{./03-REFSYSTEMS/FIGS/ecliptischecoord.pdf_t}}
+		\caption{De ecliptische coördinaten}
+		\label{fig:ecliptischecoord}
+	\end{center}
+\end{figure}
+
+De coördinaten van het ecliptische systeem zijn~:
+\begin{compactenum}
+	\item \textbf{de ecliptische lengte $\Lambda$} gemeten op de ecliptica vanaf het lenteequinox tot het vlak begrensd door de poollijn van de ecliptica $\Pi\Pi'$ dat de ster bevat. De ecliptische lengte wordt in rechtstreekse zin geteld en varieert tussen \degprint{0} en \degprint{360}~;
+	\item \textbf{de ecliptische breedte $\Phi$} gemeten op het vlak begrensd door de poollijn van de ecliptica $\Pi\Pi'$ vanaf de ecliptica volgens het kortste boogsegment. Zij varieert tussen \degprint{0} en \degprint{+90} naar de noordelijke ecliptische pool $\Pi$ toe en van \degprint{0} en \degprint{-90} naar de zuidelijke ecliptische pool $\Pi'$ toe.
+\end{compactenum}
+
+\subsection{Enkele bedenkingen over de sferische richtingsindicatoren}
+\label{sec:Cons-conc-systm}
+
+De \textbf{equatoriale systemen} zijn sferische coördinaatstelsels die de rotatieas van de aarde $PP'$ als as hebben en de evenaar als referentievlak.
+
+De \emph{geografische richtingsindicator} is vast verbonden met de aarde en wordt gebruikt om de richtingen van waarnemingsstations vast te leggen. De \emph{uranografische richtingsindicator} is onafhankelijk van de dagelijkse rotatiebeweging van de aarde. Dit systeem vormt de basis voor het opstellen van de sterrencatalogussen of voor het bepalen van de efemeriden\footnote{Efemeriden zijn tabellen of formules die toelaten de positie van een hemellichaam (een ster of een kunstmatige satelliet) te bepalen.}. Het \emph{systeem der uurcoördinaten} steunt op de dagelijkse rotatiebeweging van de aarde en laat toe de tijd te meten.
+
+De \textbf{horizontale systemen} hebben de lokale verticaal als referentieas en de horizon vormt het referentievlak. Deze systemen zijn rechtstreeks toegankelijk voor de waarnemer. Het in station brengen van de waarnemingsinstrumenten houdt in dat de primaire as van deze toestellen samenvallen met de lokale verticaal. Transformatieformules zijn nodig om van het horizontale systeem over te gaan naar de equatoriale systemen of de uursystemen.
+
+Het \textbf{ecliptische systeem} heeft de poollijn van de ecliptica $\Pi\Pi'$ als as en het eclipticavlak als referentievlak.
+
+\subsection{De positiedriehoek~: verband tussen de richtingsindicatoren}
+\label{sec:positiedriehoek}
+
+De positiedriehoek is de boldriehoek gevormd door de noordpool $P$ (of de zuidpool $P'$), het zenit van de waarnemer $Z$ en de waargenomen ster geprojecteerd op de geocentrische hemelsfeer (Figuur~\ref{fig:tripos}). De elementen van deze boldriehoek zijn~: \\
+\begin{tabularx}
+	{\linewidth}{rX} $\varphi'$ & \ldots de astronomische breedte van de waarnemer \\
+	$z$ & \ldots de zenitale afstand \\
+	$\delta$ & \ldots de declinatie van de ster \\
+	$A'$ & \ldots het astronomische azimut van de ster \\
+	$\mbox{LHA}$ & \ldots de lokale uurhoek van de ster \\
+	$\omega$ & \ldots de hoek aan het hemellichaam
+\end{tabularx}
+\begin{figure}
+	[!ht]
+	\begin{center}
+		\input{./03-REFSYSTEMS/FIGS/positiedriehoek.pdf_t}
+		\caption{De positiedriehoek en het verband in het evenaarsvlak}
+		\label{fig:tripos}
+	\end{center}
+\end{figure}
+
+Merken we op dat de astronomische lengte $\lambda'$ functie is van de lokale uurhoek van de ster volgens~:
+\begin{displaymath}
+	\mbox{LHA} + \alpha = \mbox{GST} + \lambda' \qquad \Rightarrow \qquad \lambda' = \alpha + \mbox{LHA} - \mbox{GST}
+\end{displaymath}
+
+De lokale uurhoek $\LHA$ wordt gemeten vanaf de lokale bovenmeridiaan tot de uurhoek van de ster en wordt bekomen door een tijdmeting. Ten gevolge van de dagelijkse rotatiebeweging van de aarde beschrijven de sterren schijnbare orbieten op de hemelsfeer die samenvallen met de parallelcirkels. De grootte van deze schijnbare orbieten en de schijnbare snelheid van de ster is functie van de declinatie van de ster. De snelheid bedraagt $15 \times \cos\delta~ "/\mbox{s}$. \marginnote{\crd{PUF: eenheid snelheid??}}
+\begin{figure}
+	[!ht]
+	\begin{center}
+		\input{./03-REFSYSTEMS/FIGS/orbiteetoile.pdf_t}
+		\caption{De positie van een ster}
+		\label{fig:positionetoile}
+	\end{center}
+\end{figure}
+
+Volgens de relatieve positie ten opzichte van de waarnemer $(\lambda',\varphi')$ onderscheidt men verschillende categorieën van sterren (Figuur~\ref{fig:positionetoile})~:
+\begin{compactitem}
+	\item $\star 1$ of een noordelijke ster is steeds zichtbaar naar het noorden toe, het is een \textbf{circumpolaire} ster ($\delta \geq \varphi'$)~;
+	\item $\star 2$ of een zuidelijke ster die steeds zichtbaar is ($\varphi' > \delta \geq \degprint{90}-\varphi'$)~;
+	\item $\star 3$ of een zuidelijke ster die gedurende het grootste deel van haar orbiet zichtbaar is ($\degprint{90}-\varphi' > \delta \geq \degprint{0}$)~;
+	\item $\star 4$ of een zuidelijke ster die voor het grootste deel van de tijd onder de horizon vertoeft ($\degprint{0} > \delta \geq -(\degprint{90}-\varphi')$)~;
+	\item $\star 5$ of een zuidelijke ster die nooit zichtbaar is ($ -(\degprint{90}-\varphi') > \delta$).
+\end{compactitem}
+
+Volgens de relatieve positie van de ster ten opzichte van de waarnemer neemt de positiedriehoek een specifieke vorm aan (Figuur~\ref{fig:etoilepassages}). Men onderscheidt de volgende kenmerkende posities van de ster~:
+\begin{compactitem}
+	\item de \textbf{meridiaandoorgang} (zuidelijk of noordelijk)~:
+	\begin{compactenum}
+		\item de \textbf{boven culminatie}~: $\mbox{LHA} = \hrprint{0}$, $A' = \degprint{0}$ of $A'=\degprint{180}$ en $\omega=\degprint{180}$ of $\omega=\degprint{0}$~;
+		\item de \textbf{beneden culminatie}~: $\mbox{LHA} = \hrprint{12}$, $A' = \degprint{0}$ en $\omega=\degprint{0}$~;
+	\end{compactenum}
+	\item de \textbf{doorgang doorheen de eerste verticaal} (oostelijk of westelijk)~: $A'= \degprint{0}$ of $A'= \degprint{270}$. De voorwaarde hiertoe is dat $\varphi' > \delta$~;
+	\item de \textbf{(maximale) elongatie} (oostelijk of westelijk)~: $\omega=\degprint{90}$ of $\omega=\degprint{270}$. De voorwaarde hiertoe is dat $\delta > \varphi'$.
+\end{compactitem}
+\begin{figure}
+	[!ht]
+	\begin{center}
+		\scalebox{1}{
+		\input{./03-REFSYSTEMS/FIGS/sterposition.pdf_t}}
+		\caption{De specifieke doorgangen van een ster}
+		\label{fig:etoilepassages}
+	\end{center}
+\end{figure}
+
+% \asssmw{
+%   % \begin{oefnl}
+%   \Opensolutionfile{./OEFENINGEN/oefrefsyst_nl}[./OEFENINGEN/oefrefsyst_nl]
+%   \begin{ex}{Geografische richtingsindicator} ~ \\
+%     \textbf{Gegevens~:} \\
+%     \begin{tabular}{l|rr} \hline &\multicolumn{1}{c}{$\varphi'$}
+%       &\multicolumn{1}{c}{$\lambda'$} \\ \hline
+%       \texttt{Brussel}  &$\hdmprint{N}{50}{48}$ &$\hdmprint{E}{4}{22}$ \\
+%       \texttt{Kinshasa} &$\hdmprint{S}{4}{30}$ &$\hdmprint{E}{15}{15}$ \\
+%       \hline
+%     \end{tabular} \\[6mm]
+%     vluchthoogte $H = \numprint[m]{10000}$, $R_03-REFSYSTEMS =
+%     \numprint[km]{6371}$
+%     \textbf{Gevraagd~:} bereken de afstand $D$ van \texttt{Brussel} naar
+%     \texttt{Kinshasa}
+%     \begin{solution6}
+%       ~\\ \rule{\linewidth}{.5pt}
+%       \begin{center}
+%         \input{./03-REFSYSTEMS/FIGS/RF_002_f1.pdf_t}
+%       \end{center}
+%       \begin{description}
+%       \item[boldriehoek] ~\\
+%         $b = \degprint{90} - \varphi_B = \dmprint{39}{12}$ \\
+%         $c = \degprint{90} - \varphi_K = \dmprint{94}{30}$ \\
+%         $A = \lambda_K - \lambda_B = \degprint{10}{53}$ \\[6mm]
+%         $\rightarrow a = ?$
+%       \item[berekening] ~\\
+%         \begin{compactitem}[(a)]
+%         \item $\cos a = \cos b \cos c + \sin b \sin c \cos A \quad
+%           \Rightarrow \quad \mathbf{a = \dmprint{56}{05}}$
+%         \item $D = a^{\mbox(rad)} \left( R_03-REFSYSTEMS + H \right) \quad
+%           \Rightarrow \quad D = \mathbf{\numprint[km]{6246}}$
+%         \end{compactitem}
+%       \end{description}
+%       \clearpage
+%     \end{solution6}
+%   \end{ex}
+%   \Closesolutionfile{./OEFENINGEN/oefrefsyst_nl}
+%   % \end{oefnl}
+% \normalfont
+% %\begin{oefnl}
+%   \Opensolutionfile{./OEFENINGEN/oefrefsyst2_nl}[./OEFENINGEN/oefrefsyst2_nl]
+%   \begin{ex}{Opkomst en ondergang van een hemellichaam} ~ \\
+%     Bereken de \texttt{Greenwich} siderale tijd GST van de ondergang
+%     van de ster \textsc{Vega} ($SHA = \hmsprint{5}{25}{13}$, $\delta =
+%     \hmsprint{38}{43}{00}$) in een plaats gekenmerkt door de
+%     coördinaten : $\lambda' = \hmsprint{5}{43}{52}$, $\varphi'
+%     =\hmsprint{48}{35}{00}$.
+%     \begin{solution7}
+%       ~\\ \rule{\linewidth}{.5pt}
+%       Ondergang $\Rightarrow z=\degprint{90}$ et $\hrprint{0} <
+%       \mbox{LHA} < \hrprint{12}$
+%       \begin{center}
+%         \scalebox{1}{\input{./03-REFSYSTEMS/FIGS/RF_004_f1.pdf_t}}
+%         \hspace{1cm}
+%         \scalebox{1}{\input{./03-REFSYSTEMS/FIGS/RF_004_f2.pdf_t}}
+%         \hspace{1cm}
+%         \scalebox{1}{\input{./03-REFSYSTEMS/FIGS/RF_004_f3.pdf_t}}
+%       \end{center}
+%       \begin{displaymath}
+%         \left.
+%           \begin{array}[h]{lll}
+%             \varphi' = \radprint{147939} &\Rightarrow& a =
+%             \radprint{0.722857} \\
+%             \delta = \radprint{0.675733} &\Rightarrow&  b =
+%             \radprint{195063} \\
+%             &~& c = \frac{\pi}{2} \; \mbox{rad}
+%           \end{array}
+%         \right\} \quad \Rightarrow C ?
+%       \end{displaymath}
+%       3 zijden en 1 hoek~:
+%       \begin{displaymath}
+%         \cos C = \frac{\cos c - \cos a \cos b}{\sin a \sin b}= -0,908736
+%         \quad \Rightarrow \quad C = \radprint{2.711043} \\
+%       \end{displaymath}
+%       \begin{displaymath}
+%         \Rightarrow LHA=\radprint{2.711043} = \hmsprint{10}{21}{19}
+%       \end{displaymath}
+%       \begin{displaymath}
+%         \left.
+%           \begin{array}[h]{lll}
+%             \alpha &=& 2.\pi-\mbox{SHA} \\
+%             \alpha + \mbox{LHA} &=& \mbox{GST}+\lambda'
+%           \end{array}
+%         \right\} \quad \Rightarrow \quad \mbox{GST}=2.\pi-\mbox{SHA}+\mbox{LHA}-\lambda'
+%       \end{displaymath}
+%       \begin{displaymath}
+%         \left.
+%           \begin{array}[h]{lll}
+%             \mbox{SHA} &=& \radprint{1.419025} \\
+%             \lambda' &=& \radprint{0.100027}
+%           \end{array}
+%         \right\} \quad \Rightarrow \quad \mbox{GST} =
+%         \radprint{7.475176} = \hmsprint{4}{33}{11}
+%       \end{displaymath}
+%       \begin{opmnl}
+%         Bij opkomst van de ster geldt $\Rightarrow z=\degprint{90}$ en
+%         $LHA>\hrprint{12}$
+%       \end{opmnl}
+%       \begin{center}
+%         \scalebox{0.9}{\input{./03-REFSYSTEMS/FIGS/RF_004_f4.pdf_t}}
+%       \end{center}
+%       \clearpage
+%     \end{solution7}
+%   \end{ex}
+%   \Closesolutionfile{./OEFENINGEN/oefrefsyst2_nl}
+% %\end{oefnl}
+% \normalfont
+% %\begin{oefnl}
+%   \Opensolutionfile{./OEFENINGEN/oefrefsyst3_nl}[./OEFENINGEN/oefrefsyst3_nl]
+%   \begin{ex}{Uranografische richtingsindicator} ~ \\
+%     Een ster heeft een lokale uurhoek $\mbox{LHA}_\star$ op het
+%     tijdstip $t$ voor een waarnemer met coördinaten ($\lambda$,
+%     $\varphi$).
+%     \begin{displaymath}
+%       \begin{array}[h]{rlllrll}
+%         \mbox{LHA}_{\star} &=& \hmsprint{5}{51}{44} & \qquad & \lambda
+%         &=& \hdegprint{W}{60} \\
+%         t &=& \hmsprint{22}{04}{40} \quad \mbox{05 Apr 1980 (GST)} &
+%         \qquad & \varphi &=& \hdegprint{N}{51}
+%       \end{array}
+%     \end{displaymath}
+%     Bereken de uranografische coördinaten van de ster.
+%     \begin{solution8}
+%       ~\\ \rule{\linewidth}{.5pt}
+%       \begin{minipage}{.45\linewidth}
+%         Rekening houdend met de gegevens~:
+%         \begin{center}
+%           \input{./03-REFSYSTEMS/FIGS/RF_005_f1.pdf_t}
+%         \end{center}
+%         \begin{displaymath}
+%           -\alpha + \mbox{GST} = -\lambda + \mbox{LHA}_{\star}
+%         \end{displaymath}
+%       \end{minipage}
+%       \hfill
+%       \begin{minipage}{.45\linewidth}
+%         Enkel met de tekenconventies: \\
+%         Uniquement avec les conventions de signe:
+%         \begin{center}
+%           \input{./03-REFSYSTEMS/FIGS/RF_005_f2.pdf_t}
+%         \end{center}
+%         \begin{displaymath}
+%           \mbox{GST} + \lambda = + \mbox{LHA}_{\star} \alpha
+%         \end{displaymath}
+%       \end{minipage}
+%       \begin{displaymath}
+%         \begin{array}{ll}
+%           \Rightarrow \;\; \alpha &= \mbox{GST} + \lambda - \mbox{LHA}_{\star} \\
+%           &= \hmsprint{18}{48}{21}
+%         \end{array}
+%       \end{displaymath}
+%       Berekening van $\delta$ is onmogelijk.
+%       \clearpage
+%     \end{solution8}
+%   \end{ex}
+%   \Closesolutionfile{./OEFENINGEN/oefrefsyst3_nl}
+% %\end{oefnl}
+% \normalfont
+% }

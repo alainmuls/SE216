@@ -1,0 +1,595 @@
+
+% -*- root: ../SE115master.fr.tex -*-
+\section{La sphère céleste et les systèmes de référence sphériques}
+\label{sec:hemelsfeer-richtingindicator}
+
+\subsection{La sphère céleste}
+\label{sec:la-sphere-celeste}
+
+Pour cartographier le ciel, chaque corps céleste est désigné par une position dans l'espace. La position tridimensionnelle peut être exprimée dans un référentiel cartésien rectangulaire $(O;X,Y,Z)$ ou un système d'axes sphérique $(O;r,\theta,\varphi)$. En géodésie astronomique, on s'intéresse principalement à la \textbf{direction} des corps célestes. qui est presqu'invariablement exprimée dans un référentiel sphérique sans que l'on attache de l'importance à la dimension 'distance', exprimée par la composante $r$ du système d'axes sphériques. De cette manière, les corps célestes sont tous projetés sur la \textbf{sphère céleste}~:
+\begin{deffr}
+	La sphère céleste est une sphère de rayon indéterminé dont le centre correspond à un point spécifique choisit.
+\end{deffr}
+
+Si ce point spécifique est le centre de gravité de la Terre, on parle d'une sphère céleste géocentrique. De même, on peut parler d'une sphère céleste héliocentrique (centrée sur le soleil). Les systèmes de références sphériques sont définis sur la sphère céleste.
+\begin{deffr}
+	Un système de référence sphérique est un système de coordonnées dans lequel on peut indiquer la position d'un corps céleste ou exprimer le mouvement de ce corps.
+\end{deffr}
+Sur la sphère céleste géocentrique~, on distingue deux directions principales, \textbf{l'axe de rotation} ($PP'$), définit par la rotation diurne de la Terre, et \textbf{la verticale} en relation directe avec les observations faites par un observateur. La définition exacte de la verticale ne sera pas donnée ici, mais elle correspond avec la direction du fil à plomb.
+
+\subsection{Définitions en rapport l'axe de rotation}
+\label{sec:Defin-verb-met-PP}
+\begin{compactitem}
+	\item \textbf{L'axe de rotation} de la sphère céleste est la ligne des pôles terrestres $PP'$, $P$ étant le pôle nord et $P'$ le pôle sud de la Terre.
+	\item \textbf{Le plan équateur} ou \textbf{équatorial} est le plan passant par le centre de gravité $G$ de la Terre et perpendiculaire à l'axe de rotation $PP'$.
+	\item \textbf{L'équateur} est le grand cercle défini par l'intersection de la sphère céleste et du plan équateur.
+	\item \textbf{Un plan horaire} est tout plan contenant l'axe de rotation $PP'$
+	\item \textbf{Un cercle horaire} est un grand cercle défini par l'intersection de la sphère céleste et d'un plan horaire quelconque.
+	\item \textbf{Un plan parallèle} est tout plan perpendiculaire à l'axe de rotation $PP'$ ne passant pas par le centre de gravité $\oplus$.
+	\item \textbf{Un parallèle} est l'intersection de la sphère céleste et d'un plan parallèle quelconque. C'est un petit cercle de la sphère céleste.
+\end{compactitem}
+\begin{figure}
+	[ht]
+	\begin{center}
+		\scalebox{0.8}{
+		\input{./03-REFSYSTEMS/FIGS/hemelsfeerrotatieas.pdf_t}}
+		\caption{Définitions en rapport l'axe de rotation}
+		\label{fig:hemelsfeerrotatieas}
+	\end{center}
+\end{figure}
+
+\subsection{Définitions se rapportant à la verticale}
+\label{sec:Defin-verb-ZZ}
+\begin{compactitem}
+	\item \textbf{La verticale} d'un observateur est la direction de la pesanteur. Les points de percée de la verticale dans la sphère céleste sont \textbf {le Zénith $Z$} ou le point zénithal et \textbf{le Nadir $Z'$}.
+	\item \textbf{Le plan horizon} est le plan passant par le centre de gravité $\oplus$ de la Terre et perpendiculaire à la verticale $ZZ'$.
+	\item \textbf{L'horizon} est le grand cercle défini par l'intersection de la sphère céleste et du plan horizon.
+	\item \textbf{Un plan vertical} est tout plan qui contient la verticale $ZZ'$
+	\item \textbf{Un cercle vertical} est un grand cercle défini par l'intersection de la sphère céleste et d'un plan vertical.
+	\item \textbf{Un plan de hauteur} est tout plan perpendiculaire à la verticale $ZZ'$ ne passant pas par le centre de gravité $\oplus$.
+	\item \textbf{Un cercle de hauteur} est l'intersection de la sphère céleste et d'un plan de hauteur. C'est un petit cercle de la sphère céleste.
+\end{compactitem}
+\begin{figure}
+	[ht]
+	\begin{center}
+		\scalebox{0.8}{
+		\input{./03-REFSYSTEMS/FIGS/hemelsfeervertikale.pdf_t}}
+		\caption{Définitions se rapportant à la verticale}
+		\label{fig:hemelsfeervertikale}
+	\end{center}
+\end{figure}
+
+\subsection{Définitions se rapportant à la verticale et à l'axe de rotation}
+\label{sec:Defin-verb-ZZ-PP}
+\begin{compactitem}
+	\item \textbf{Le plan méridien} est le plan vertical qui contient l'axe de rotation $PP'$. Il se rapporte à un point déterminé.
+	\item \textbf{Le méridien (du lieu)} est l'intersection de la sphère céleste avec le plan méridien.
+
+	Les droites $PP'$ et $ZZ'$ divisent le plan méridien en deux demi-plans qui portent des noms propres.\\
+
+	Dans le cas où le plan méridien est divisé par la verticale $ZZ'$ on distingue~:
+	\begin{compactitem}
+		\item \textbf{le méridien nord} est la partie qui contient le pôle nord $P$~;
+		\item \textbf{le méridien sud} est la partie qui contient le pôle sud $P'$.
+	\end{compactitem}
+	Dans le cas où le plan méridien est divisé par l'axe de rotation $PP'$ on distingue~:
+	\begin{compactitem}
+		\item \textbf{le méridien supérieur} est la partie qui contient le zénith $Z$~;
+		\item \textbf{le méridien inférieur} est la partie qui contient le nadir $Z'$.
+	\end{compactitem}
+	\item \textbf{La trace du plan méridien} ou \textbf{la ligne méridienne} est l'intersection du plan horizon avec le plan méridien.
+	\item \textbf{Le plan du premier vertical} est le plan vertical perpendiculaire au plan méridien passant par le centre de gravité de la Terre $G$.
+	\item \textbf{Le premier vertical} est l'intersection du plan du premier vertical et la sphère céleste.
+	\item \textbf{La trace du plan du premier vertical} ou \textbf{la ligne verticale} est l'intersection du plan horizon avec le plan du premier vertical.
+\end{compactitem}
+Le méridien coupe l'horizon en deux points~:
+\begin{compactitem}
+	\item \textbf{le Nord N (\emph{North})} est le point d'intersection du méridien nord avec l'horizon
+	\item \textbf{le Sud S S (\emph{South})} est le point d'intersection du méridien sud avec l'horizon
+\end{compactitem}
+Le premier vertical coupe l'horizon en deux points~:
+\begin{compactitem}
+	\item \textbf{l'Est W (\emph{West})}
+	\item \textbf{l'Ouest E (\emph{East})}
+\end{compactitem}
+Si on parcourt l'horizon dans le sens indirect ou rétrograde (le sens des aiguilles d'une montre) on rencontre successivement le $N \rightarrow E \rightarrow S \rightarrow W$.
+\begin{figure}
+	[ht]
+	\begin{center}
+		\scalebox{0.8}{
+		\input{./03-REFSYSTEMS/FIGS/hemelsfeerrotatievertikale.pdf_t}}
+		\caption{Définitions se rapportant à la verticale et à l'axe de rotation}
+		\label{fig:hemelsfeerrotatievertikale}
+	\end{center}
+\end{figure}
+\begin{remfr}
+	Il ne faut pas confondre le nord N avec le pôle nord $P$, le nord N étant situé dans le plan horizon et donne la direction du pôle nord dans ce plan.
+\end{remfr}
+\begin{remfr}
+	Le point substellaire d'un astre à un instant déterminé est le point de la surface terrestre par lequel la verticale du lieu coïncide avec le vecteur rayon de cet astre. C'est donc le point pour lequel le corps céleste se trouve au zénith.
+\end{remfr}
+
+\subsection{Les composantes d'un système de référence sphérique}
+\label{sec:comp-sfer-refsyst}
+\label{sec:de_sferische_richtingsindicatoren}
+
+Un système de référence de coordonnées sphériques astronomique comporte (figure~\ref{fig:sferischsysteem})~:
+\begin{compactenum}
+	\item \textbf{un centre du système $A$}, coïncidant avec le centre de la sphère céleste
+	\item \textbf{un axe $a$} qui est une droite orientée passant par le centre du système $A$
+	\item \textbf{un plan de référence $\beta$} est le plan mené par le centre $A$ et perpendiculaire à l'axe $a$. Ce plan donne le nom au système. L'intersection entre ce plan de référence et la sphère céleste détermine le \emph{cercle primaire} du système de référence
+	\item \textbf{un demi-plan origine $\alpha$} est un demi-plan passant par l'axe $a$ et délimité par cet axe $a$. L'intersection entre ce demi-plan origine et la sphère céleste est le \emph{cercle secondaire} du système de référence
+	\item \textbf{un sens de rotation} autour de l'axe $a$. Le sens est \emph{direct} s'il est vu comme le sens trigonométrique pour un observateur regardant vers la partie négative de l'axe $a$, il est \emph{rétrograde} dans le sens contraire. Le système est dit \emph{direct} ou \emph{rétrograde}
+\end{compactenum}
+Un point $M$ de l'espace est projeté dans le point $M'$ de la sphère céleste suivant la direction $AM$. Les coordonnées du point $M$, se trouvant dans le demi-plan $\gamma$ délimité par l'axe $a$, sont~:
+\begin{compactitem}
+	\item \textbf{l'angle $u$} est mesuré sur le cercle primaire à partir du demi-plan origine $\alpha$ dans le plan de référence $\beta$ vers le demi-plan $\gamma$ dans le sens direct
+	\item \textbf{l'angle $v$} est mesuré sur le cercle formé par l'intersection du demi-plan $\gamma$ et de la sphère céleste, à partir du plan de référence $\beta$ suivant l'arc le plus court entre $M'$ et le cercle primaire
+\end{compactitem}
+\begin{figure}
+	[ht]
+	\begin{center}
+		\scalebox{1.4}{
+		\input{./03-REFSYSTEMS/FIGS/sferischsysteem.pdf_t}}
+		\caption{Définition d'un système de référence sphérique}
+		\label{fig:sferischsysteem}
+	\end{center}
+\end{figure}
+
+\subsection{Les conséquences de l'existence des surfaces géodésiques}
+\label{sec:gevolgen-3opp}
+
+On peut discerner trois conséquences de l'existence de 3 surfaces (Section~\ref{sec:surfaces-geod}) dans la géodésie~:
+\begin{compactenum}
+	\item \textbf{L'existence de 2 plans méridien}, on distingue (Figure~\ref{fig:2plansmeridiens})~:
+	\begin{compactitem}
+		\item le \emph{plan méridien astronomique} est le plan formé par la verticale $v'$ à partir du point $M'$ et par la droite parallèle à l'axe de rotation $PP'$ passant par le point $M'$. \\
+		Le \emph{méridien astronomique} est par conséquent déterminé par l'intersection du plan méridien astronomique avec la sphère céleste. Le \emph{méridien origine astronomique} est le méridien déterminé par la verticale d'un point bien déterminé de l'Observatoire de \textsc{Greenwich (UK)}~;
+		\item le \emph{plan méridien géodésique} est le plan formé par la normale $n$ à partir du point $M$ et par l'axe de rotation $PP'$ de la terre. Ces deux droites se coupent vu que l'ellipsoïde de révolution est un corps géométrique qui est symmétrique par rapport à l'axe de rotation $PP'$. \\
+		Le \emph{méridien géodésique} est l'intersection du plan méridien géodésique avec la sphère céleste. Le \emph{méridien origine géodésique} est le méridien déterminé par la normale à partir d'un point bien déterminé de l'Observatoire de \textsc{Greenwich (UK)}.
+	\end{compactitem}
+	\begin{figure}
+		[htbp]
+		\begin{center}
+			\scalebox{.8}{
+			\input{./03-REFSYSTEMS/FIGS/plansmeridiens.pdf_t}}
+			\caption{Le plan méridien astronomique et géodésique}
+			\label{fig:2plansmeridiens}
+		\end{center}
+	\end{figure}
+	\item \textbf{L'existence de 2 azimuts} (la définition de l'azimut soit dans Section~\ref{sec:horizontales}), on distingue (Figure~\ref{fig:2azimuts})~:
+	\begin{compactitem}
+		\item l'\textbf{azimut astronomique} $A'$ est l'angle entre la trace du plan méridien astronomique dans le plan horizontal du point $M'$ et la projection de la direction visée dans ce plan horizontal~;
+		\item l'\textbf{azimut géodésique} $A$ est l'angle entre la trace du plan méridien géodésique dans le plan horizontal du point $M'$ et la projection de la direction visée dans ce plan horizontal.
+	\end{compactitem}
+	\begin{figure}
+		[htbp]
+		\begin{center}
+			\scalebox{0.9}{
+			\input{./03-REFSYSTEMS/FIGS/azimuts.pdf_t}}
+			\caption{L'azimut astronomique et géodésique}
+			\label{fig:2azimuts}
+		\end{center}
+	\end{figure}
+	\item \textbf{L'existence de 2 sortes de coordonnées géographiques}, notamment les \textbf{coordonnées géographiques astronomiques} $\left( \lambda', \varphi' \right)$ et les \textbf{coordonnées géographiques géodésiques} $\left( \lambda, \varphi \right)$ comme expliqué dans la section~\ref{sec:geogr-coord}.
+\end{compactenum}
+
+\subsection{L'indicatrice de direction des coordonnées géographiques}
+\label{sec:geogr-coord}
+
+Les mesures sont effectuées à l'aide d'instruments de mesures (théodolites, lunettes astronomiques, téléscopes $\ldots$) qui sont mis \emph{en station} selon la verticale $v''$ de la position d'observation. Cette position se trouve sur la surface topographique. La \textbf{verticale $v'$} est la direction qui est couplée au géoïde, ce qui fait que les mesures se rapportent au géoïde. Les calculs sont effectués sur le modèle mathématique, l'ellipsoïde de révolution, pour lequel la direction orthogonale est appelée la \textbf{normale $n$}. Le lien entre ces surfaces, les observations et les positions mutuelles doivent être élaborés (Section~\ref{sec:surfaces-geod}).
+
+Les composantes du système de référence des coordonnées géographiques sont~:
+\begin{compactenum}
+	\item le centre $A$ est le géocentre $\oplus$~;
+	\item l'axe $a$ est l'axe de rotation $PP'$ de la Terre, orienté positivement vers le pôle nord $P$~;
+	\item le plan de référence $\beta$ est le plan de l'équateur~;
+	\item le demi-plan origine $\alpha$ est le plan méridien de \textsc{Greenwich}. Suivant le modèle retenu pour la terre, on choisit le méridien supérieur astronomique ou géodésique~;
+	\item le sens de rotation est le sens direct.
+\end{compactenum}
+
+Selon le choix du demi-plan origine $\alpha$, on distingue les \textbf{coordonnées géographiques astronomiques} et les \textbf{coordonnées géographiques géodésiques} (Figure~\ref{fig:coordgeographiques})~:
+\begin{compactitem}
+	\item les \textbf{coordonnées géographiques astronomiques} $(\lambda',\varphi')$ du point $M'$ dont le demi-plan origine est déterminé par le méridien supérieur astronomique de \textsc{Greenwich}~;
+	\item les \textbf{coordonnées géographiques géodésiques} $(\lambda,\varphi)$ du point $M$ dont le demi-plan origine est déterminé par le méridien supérieur géodésique de \textsc{Greenwich}.
+\end{compactitem}
+
+Le demi-plan origine des coordonnées géographiques (figure~\ref{fig:geografischecoord}) est le méridien supérieur de \textsc{Greenwich}. La direction principale de ce système est la verticale $v'$ définie par rapport au géoïde. Les coordonnées de ce système sont~:
+\begin{compactenum}
+	\item \textbf{la longitude $\lambda'$} est mesurée sur l'équateur à partir du méridien origine jusqu'au méridien supérieur de la station d'observation. La longitude astronomique est compté positivement dans le sens direct (vers l'Est) et est comprise entre $\degprint{0}$ et $\degprint{360}$.
+	\item \textbf{la latitude $\varphi'$} est mesurée sur le méridien supérieur de la station d'observation à partir de l'équateur suivant le segment d'arc le plus court. Elle est positive (de $\degprint{0}$ à $\degprint{+90}$) vers le pôle nord et négative dans l'hémisphère sud (de $\degprint{0}$ à $\degprint{-90}$)
+\end{compactenum}
+\begin{figure}
+	[ht]
+	\begin{center}
+		\scalebox{0.8}{
+		\input{./03-REFSYSTEMS/FIGS/astrogeografischecoord.pdf_t}}
+		\caption{Les coordonnées géographiques astronomiques}
+		\label{fig:geografischecoord}
+	\end{center}
+\end{figure}
+
+\noindent Le demi-plan origine des coordonnées géographiques géodésiques (Figure~\ref{fig:geodgeografischecoord}) est le plan méridien supérieur géodésique de \textsc{Greenwich} et se réfère au modèle mathématique de la terre, l'ellipsoïde de révolution. La direction principale de ce système est par conséquent la normale $n$ définie par rapport à l'ellipsoïde de révolution. Les coordonnées de ce système sont~:
+\begin{compactenum}
+	\item \textbf{la longueur géodésique $\lambda$} mesurée sur l'équateur à partir du méridien origine jusqu'au méridien supérieur de la station d'observation. Elle est comptée positivement dans le sens direct (vers l'est) et est comprise entre \degprint{0} à \degprint{360}.
+	\item \textbf{la latitude géodésique $\varphi$} est mesurée sur le méridien supérieur de la station d'observation à partir de l'équateur le long du segment d'arc le plus court. Elle est comptée positivement (de \degprint{0} à \degprint{+90}) vers le pôle nord en negativement dans l'hémisphère sud (de \degprint{0} à \degprint{-90})
+\end{compactenum}
+\begin{figure}
+	[!ht]
+	\begin{center}
+		\scalebox{0.8}{
+		\input{./03-REFSYSTEMS/FIGS/geodgeografischecoord.pdf_t}}
+		\caption{Les coordonnées géographiques géodésiques}
+		\label{fig:geodgeografischecoord}
+	\end{center}
+\end{figure}
+\begin{remfr}
+	On remplace parfois la latitude par son complément algébrique~: la colatitude $\theta=\degprint{90}-\varphi$.
+\end{remfr}
+\begin{exfr}
+	Les coordonnées géographiques astronomiques de l'Observatoire d'\textsc{Uccle} sont $(\lambda' = E \dmsprint{004}{21}{29,20} ; \varphi'=N \dmsprint{050}{47}{54,72}$
+\end{exfr}
+
+\subsection{L'indicatrice de direction des coordonnées uranographiques ou des coordonnées équatoriales universelles}
+\label{sec:uranographique}
+
+Pour repérer les étoiles indépendamment du mouvement diurne de la Terre on est amené à définir un système de coordonnées dont le plan de référence $\beta$ et le demi-plan d'origine $\alpha$ sont liés aux étoiles. Les coordonnées uranographiques sont propres à l'étoile, indépendantes du lieu de l'observateur et du mouvement diurne de la Terre.
+
+Les composantes du système de référence des coordonnées uranographiques sont~:
+\begin{compactenum}
+	\item le centre $A$ est le géocentre $\oplus$~;
+	\item l'axe $a$ est l'axe de rotation $PP'$ de la Terre, orienté positivement vers le pôle nord $P$~;
+	\item le plan de référence $\beta$ est le plan de l'équateur~;
+	\item le demi-plan origine $\alpha$ est le demi-plan horaire passant par le point vernal $\gamma$. Le point vernal $\gamma$ est le point d'intersection entre l'équateur et l'écliptique\footnote{L'écliptique est la trace de l'orbite apparente du soleil autour de la terre projetée sur la sphère céleste}. L'équateur et l'écliptique se coupent mutuellement en 2 points~: le soleil passe de l'hémisphère sud à l'hémisphère nord à l'équinoxe de printemps et fait le mouvement inverse à l'équinoxe d'automne. Le point vernal $\gamma$ n'est pas rigoureusement fixe et sa position est à définir en fonction du temps.
+	\item le sens de rotation est direct.
+\end{compactenum}
+
+Les coordonnées du système uranographique sont~:
+\begin{compactenum}
+	\item \textbf{l'ascension droite $\alpha$} comptée sur l'équateur de $0^h$ à $24^h$ à partir du point vernal $\gamma$ dans le sens direct vers le cercle horaire de l'étoile. \\
+	On se sert également du \textbf{Sideral Hour Angle (SHA)}\footnote{L'Angle Horaire Sidéral} mesuré sur l'équateur de $0^h$ à $24^h$ à partir du point vernal $\gamma$ dans le sens rétrograde vers le cercle horaire de l'étoile.
+	\item \textbf{la déclinaison $\delta$} mesurée suivant le plus court segment d'arc sur le cercle horaire de l'étoile à partir de l'équateur. Elle est positive pour une étoile dans l'hémisphère nord (de $\degprint{0}$ à $\degprint{+90}$) et est négative pour une étoile dans l'hémisphère sud (de $\degprint{0}$ à $\degprint{-90}$). \\
+	On peut remplacer la déclinaison $\delta$ par son complément à $\degprint{90}$, la \textbf{distance polaire $\delta'$}. $\delta'=\degprint{90} - \delta$. Elle est comptée à partir du pôle nord et varie de $\degprint{0}$ à $\degprint{180}$.
+\end{compactenum}
+\begin{figure}
+	[ht]
+	\begin{center}
+		\scalebox{0.8}{
+		\input{./03-REFSYSTEMS/FIGS/uranografischecoord.pdf_t}}
+		\caption{Les coordonnées uranographiques}
+		\label{fig:uranografischecoord}
+	\end{center}
+\end{figure}
+
+\subsection{L'indicatrice de direction des coordonnées horaires ou coordonnées équatoriales locales}
+\label{sec:horaire}
+
+Le mouvement diurne de la Terre autour de son axe détermine le temps local. Les coordonnées horaires font intervenir ce mouvement diurne à l'aide d'un angle de rotation ou angle horaire. Si on se limite à des périodes assez courtes (quelques heures) on admet que l'angle horaire croît uniformément avec le temps. Ainsi, le système horaire peut servir à mesurer le temps.
+
+Les composantes du système de référence des coordonnées horaires sont (figure~\ref{fig:uurcoord})~:
+\begin{compactenum}
+	\item le centre $A$ est le géocentre $\oplus$~;
+	\item l'axe $a$ est l'axe de rotation $PP'$ de la Terre, orienté positivement vers le pôle nord $P$~;
+	\item le plan de référence $\beta$ est le plan de l'équateur~;
+	\item le demi-plan origine $\alpha$ est le plan méridien supérieur du lieu~;
+	\item le sens de rotation est le sens rétrograde.
+\end{compactenum}
+
+Les coordonnées du système horaire sont~:
+\begin{compactenum}
+	\item \textbf{l'angle horaire local ou \emph{Local Hour Angle} (LHA)} mesuré sur l'équateur à partir du méridien supérieur de la station d'observation jusqu'au cercle horaire du corps céleste dans le sens indirect. L'angle horaire est exprimé en heures de $0^h$ à $24^h$~;
+	\item \textbf{la déclinaison $\delta$} comptée sur le cercle horaire de l'astre à partir de l'équateur suivant le segment d'arc le plus court. La déclinaison est comptée positivement dans l'hémisphère nord de $\degprint{0}$ à $\degprint{+90}$ et négativement dans l'hémisphère sud de $\degprint{0}$ à $\degprint{-90}$.
+\end{compactenum}
+\begin{remfr}
+	Si le plan origine est le méridien supérieur de \textsc{Greenwich} on parle de \emph{plan origine fondamental} et de \emph{coordonnées équatoriales fondamentales}. L'angle horaire devient l'\emph{angle horaire de\textsc{Greenwich}} ou le \emph{Greenwich Hour Angle} (GHA)
+\end{remfr}
+% WEGGECOMMENTARIEERD OM OP TE LIJNEN MET NL VERSIE VAN ALAIN :
+\begin{figure}
+	[h]
+	\begin{center}
+		\scalebox{1.4}{
+		\input{./03-REFSYSTEMS/FIGS/uurcoord.pdf_t}}
+		\caption{Les coordonnées horaires}
+		\label{fig:uurcoord}
+	\end{center}
+\end{figure}
+
+\subsection{L'indicatrice des coordonnées horizontales}
+\label{sec:horizontales}
+
+Les coordonnées horizontales forment un système de référence qui est accessible à l'observateur. Pour repérer en un lieu de la Terre les positions successives de la sphère céleste et pour repérer de façon générale une direction, on utilise un système de coordonnées liées à ce lieu. Les directions observées sont liées à la sphère topocentrique. Le centre de cette sphère se trouve dans la position de l'observateur. Il faut rapporter ces observations au géocentre et donc à la sphère céleste (géocentrique) en apportant la correction du parallaxe.
+
+En outre, les instruments de mesure sont mis \emph{en station} suivant la verticale du lieu. Les mesures, et par conséquent les coordonnées horizontales, ont un caractère local. Pour un même lieu et une même étoile, elles varient avec le mouvement diurne, donc avec le temps. La mesure d'une direction doit être complétée par une mesure de l'heure.
+
+Les composantes du système de référence des coordonnées horizontales sont (figure~\ref{fig:horizontalecoord})~:
+\begin{compactenum}
+	\item le centre $A$ est le lieu de l'observateur $T$ sur la surface topographique ou le géocentre $\oplus$~;
+	\item l'axe $a$ est la verticale du lieu, orienté positivement vers le point zénithal~;
+	\item le plan de référence $\beta$ est le plan horizontal du topocentre ou le plan horizontal géocentrique~;
+	\item le demi-plan origine $\alpha$ est le plan méridien nord du lieu~;
+	\item le sens de rotation est le sens rétrograde.
+\end{compactenum}
+\begin{figure}
+	[ht]
+	\begin{center}
+		\scalebox{1.4}{
+		\input{./03-REFSYSTEMS/FIGS/horizontalecoord.pdf_t}}
+		\caption{Les coordonnées horizontales}
+		\label{fig:horizontalecoord}
+	\end{center}
+\end{figure}
+
+Les coordonnées du système horizontal sont~:
+\begin{compactenum}
+	\item \textbf{l'azimut $A'$} compté sur l'horizon (topocentrique ou géocentrique) de $\degprint{0}$ à $\degprint{360}$ dans le sens rétrograde à partir du méridien nord du lieu vers le cercle vertical de l'astre~;
+	\item \textbf{la hauteur $h$} mesurée sur le cercle verticale du corps céleste à partir de l'horizon suivant le segment d'arc le plus court. La hauteur varie de $\degprint{0}$ à $\degprint{+90}$ pour un astre au-dessus de l'horizon et de $\degprint{0}$ à $\degprint{-90}$ pour un astre sous l'horizon. \\
+	On peut remplacer la hauteur par \textbf{la distance zénithale $z$} comptée sur le cercle vertical de l'astre de $\degprint{0}$ à $\degprint{180}$ à partir du zénith. On a $z = \degprint{90} - h$.
+\end{compactenum}
+
+\subsection{L'indicatrice des coordonnées écliptiques}
+\label{sec:ecliptique}
+
+L'écliptique, l'intersection entre le plan orbital de la Terre autour du Soleil avec la sphère céleste, est beaucoup plus fixe par rapport aux étoiles que l'équateur. Elle est donc mieux adaptée à l'indication de directions vers les astres.
+
+Les composantes du système de référence des coordonnées écliptiques sont (figure~\ref{fig:ecliptischecoord})~:
+\begin{compactenum}
+	\item le centre $A$ est le géocentre $\oplus$~;
+	\item l'axe $a$ est la ligne des pôles écliptiques $\Pi\Pi'$, orientée positivement vers le pôle boréal $\Pi$~;
+	\item le plan de référence $\beta$ est le plan de l'écliptique~;
+	\item le demi-plan origine $\alpha$ est le plan passant par le point vernal $\gamma$ et qui contient l'axe des pôles écliptiques $\Pi\Pi'$~;
+	\item le sens de rotation est le sens direct.
+\end{compactenum}
+\begin{figure}
+	[ht]
+	\begin{center}
+		\scalebox{1.4}{
+		\input{./03-REFSYSTEMS/FIGS/ecliptischecoord.pdf_t}}
+		\caption{Les coordonnées écliptiques}
+		\label{fig:ecliptischecoord}
+	\end{center}
+\end{figure}
+
+Les coordonnées du système écliptique sont~:
+\begin{compactenum}
+	\item \textbf{la longitude écliptique $\Lambda$} mesurée sur l'écliptique à partir de l'équinoxe de printemps jusqu'au plan délimité par la ligne des pôles de l'écliptique $\Pi\Pi'$ et qui contient l'étoile. La longitude écliptique est comptée positivement dans le sens direct et varie de $\degprint{0}$ à $\degprint{360}$~;
+	\item \textbf{la latitude écliptique $\Phi$} mesurée sur le plan délimité par la ligne des pôles de l'écliptique $\Pi\Pi'$ à partir de l'écliptique suivant le segment d'arc le plus court. Elle varie de $\degprint{0}$ à $\degprint{+90}$ vers le pôle nord de l'écliptique $\Pi$ et de $\degprint{0}$ à $\degprint{-90}$ vers le pôle sud de l'écliptique $\Pi'$.
+\end{compactenum}
+
+\subsection{Considérations concernant les systèmes de références sphériques}
+\label{sec:Cons-conc-systm}
+
+Les \textbf{systèmes équatoriaux} sont des systèmes de coordonnées sphériques qui ont l'axe de rotation $PP'$ de la Terre comme axe du système et l'équateur comme plan de référence. \\
+Le \emph{système géographique} est fixe par rapport à la Terre et sert à repérer les directions des stations d'observation. Le \emph{système uranographique} est indépendant du mouvement diurne et indépendant du lieu de l'observateur. Ce système sert à l'établissement des catalogues d'étoiles. Le \emph{système horaire} fait intervenir le mouvement diurne qui permet de mesurer le temps.
+
+Le \textbf{système horizontal} a la verticale comme axe du système et l'horizon comme plan de référence. C'est le système qui est directement accessible à l'observateur, muni d'un instrument de mesure et se trouvant sur la Terre. La mise en station de cet instrument de mesure nécessite que son axe primaire soit dirigé suivant la verticale du lieu. Des formules de transformation sont nécessaires pour passer du système horizontal aux systèmes équatoriaux et horaires.
+
+Le \textbf{système écliptique} a la ligne des pôles $\Pi\Pi'$ de l'écliptique comme axe de système et l'écliptique comme son plan de référence. Il sert à établir des relations qui expriment les variations des coordonnées sphériques données dans le système uranographique.
+
+\subsection{Le triangle de position~: lien entre les coordonnées sphériques des différents systèmes}
+\label{sec:positiedriehoek}
+
+Le triangle de position est le triangle formé par le pôle nord $P$ (ou le pôle sud $P'$), le point zénithal $Z$ de l'observateur et l'étoile observée projetée sur la sphère céleste géocentrique (figure~\ref{fig:tripos}). Les éléments de ce triangle de position sont~: \\
+\begin{tabular}
+	[ht]{rcl} $\varphi'$ & $\ldots$ & la latitude astronomique de l'observateur \\
+	$z$ & $\ldots$ & la distance zénithale \\
+	$\delta$ & $\ldots$ & la déclinaison de l'étoile \\
+	$A'$ & $\ldots$ & l'azimut astronomique de l'étoile \\
+	$\mbox{LHA}$ & $\ldots$ & l'angle horaire local de l'étoile \\
+	$\omega$ & $\ldots$ & l'angle de parallaxe
+\end{tabular}
+\begin{figure}
+	[htbp]
+	\begin{center}
+		\input{./03-REFSYSTEMS/FIGS/positiedriehoek.pdf_t}
+		\caption{Le triangle de position}
+		\label{fig:tripos}
+	\end{center}
+\end{figure}
+
+Remarquons que la longitude astronomique $\lambda'$ est fonction de l'angle horaire local de l'étoile~:
+\begin{displaymath}
+	\mbox{LHA} + \alpha = \mbox{GST} + \lambda' \qquad \Rightarrow \qquad \lambda' = \alpha + \mbox{LHA} - \mbox{GST}
+\end{displaymath}
+
+L'angle horaire local $LHA$ est mesuré à partir du méridien supérieur local vers le cercle horaire de l'étoile. Sa valeur s'obtient en général par une mesure de temps. Suite à la rotation diurne de la Terre, les étoiles décrivent des orbites apparentes sur la sphère céleste qui correspondent aux cercles parallèles. La grandeur de ces cercles parallèles et la vitesse apparente de l'étoile sont fonction de la déclinaison de l'étoile. La vitesse vaut $15 \times \cos\delta~ "/\mbox{s}$.
+\begin{figure}
+	[htbp]
+	\begin{center}
+		\input{./03-REFSYSTEMS/FIGS/orbiteetoile.pdf_t}
+		\caption{La position d'une étoile}
+		\label{fig:positionetoile}
+	\end{center}
+\end{figure}
+
+En fonction de la position relative de l'étoile par rapport à l'observateur $(\lambda',\varphi')$, on distingue différentes catégories d'étoiles (figure~\ref{fig:positionetoile})~:
+\begin{compactitem}
+	\item $\star 1$~: une étoile nord est toujours visible vers le nord, c'est une étoile \textbf{circumpolaire} ($\delta \geq \varphi'$)~;
+	\item $\star 2$~: une étoile sud qui est toujours visible ($\varphi' > \delta \geq 90^\circ-\varphi'$)~;
+	\item $\star 3$~: une étoile sud qui est visible la plus grande partie du temps ($90^\circ-\varphi' > \delta \geq 0^\circ$)~;
+	\item $\star 4$~: une étoile sud qui se trouve la plus grande partie du temps en dessous de l'horizon ($0^\circ > \delta \geq -(90^\circ-\varphi')$)~;
+	\item $\star 5$~: une étoile sud qui n'est jamais visible ($ -(90^\circ-\varphi') > \delta$).
+\end{compactitem}
+
+En fonction de la position relative de l'étoile par rapport à l'observateur, le triangle de position prend une forme spécifique (figure~\ref{fig:etoilepassages}). On distingue les différentes positions caractéristiques d'une étoile~:
+\begin{compactitem}
+	\item le \textbf{passage dans le méridien} (sud ou nord)~:
+	\begin{compactenum}
+		\item la \textbf{culmination supérieure}~: $\mbox{LHA} = 0^h$, $A' = 0^\circ$ ou $A'=180^\circ$ et $\omega=180^\circ$ ou $\omega=0^\circ$~;
+		\item la \textbf{culmination inférieure}~: $\mbox{LHA} = 12^h$, $A' = 0^\circ$ et $\omega=0^\circ$~;
+	\end{compactenum}
+	\item le \textbf{passage dans le premier vertical} (est ou ouest)~: $A'=90^\circ$ ou $A'=270^\circ$. La condition est que $\varphi' > \delta$~;
+	\item l'\textbf{élongation (maximale)} (orientale ou occidentale)~: $\omega=90^\circ$ ou $\omega=270^\circ$. La condition est que $\delta > \varphi'$.
+\end{compactitem}
+\begin{figure}
+	[htbp]
+	\begin{center}
+		\scalebox{0.8}{
+		\input{./03-REFSYSTEMS/FIGS/sterposition.pdf_t}}
+		\caption{Les passages spécifiques d'une étoile}
+		\label{fig:etoilepassages}
+	\end{center}
+\end{figure}
+
+% WEGGECOMMENTARIEERD, IOM NL VERSIE VAN ALAIN :
+
+% \asssmw{ \clearpage
+
+% %\begin{oeffr}
+% \Opensolutionfile{./OEFENINGEN/oefrefsyst_fr}[./OEFENINGEN/oefrefsyst_fr]
+% \begin{exfr}
+% 	{\protect{Coordonn\'ees g\'eographiques}}
+
+% 	\textbf{Données~:} \\
+% 	\begin{tabular}
+% 		{l|rr} \hline &\multicolumn{1}{c}{$\varphi'$} &\multicolumn{1}{c}{$\lambda'$} \\
+% 		\hline \texttt{Bruxelles} &$\hdmprint{N}{50}{48}$ &$\hdmprint{E}{4}{22}$ \\
+% 		\texttt{Kinshasa} &$\hdmprint{S}{4}{30}$ &$\hdmprint{E}{15}{15}$ \\
+% 		\hline
+% 	\end{tabular}
+% 	\\[6mm]
+% 	hauteur de vol $H = \numprint[m]{10000}$, $R_03-REFSYSTEMS = \numprint[km]{6371}$
+
+% 	\textbf{Demandé~:} calculez la distance $D$ de \texttt{Bruxelles} à \texttt{Kinshasa}
+% 	\begin{solution6}
+% 		~\\
+% 		\rule{\linewidth}{.5pt}
+% 		\begin{center}
+% 			\input{./03-REFSYSTEMS/FIGS/RF_002_f1.pdf_t}
+% 		\end{center}
+% 		\begin{description}
+% 			\item[triangle sphérique] ~\\
+% 			\\
+% 			$b = \degprint{90} - \varphi_B = \dmprint{39}{12}$ \\
+% 			$c = \degprint{90} - \varphi_K = \dmprint{94}{30}$ \\
+% 			$A = \lambda_K - \lambda_B = \degprint{10}{53}$ \\[6mm]
+% 			$\rightarrow a = ?$
+% 			\item[calculs] ~\\
+% 			\begin{compactitem}
+% 				[(a)]
+% 				\item $\cos a = \cos b \cos c + \sin b \sin c \cos A \quad \Rightarrow \quad \mathbf{a = \dmprint{56}{05}}$
+% 				\item $D = a^{\mbox(rad)} \left( R_03-REFSYSTEMS + H \right) \quad \Rightarrow \quad D = \mathbf{\numprint[km]{6246}}$
+% 			\end{compactitem}
+% 		\end{description}
+
+% 		\clearpage
+% 	\end{solution6}
+% \end{exfr}
+% \Closesolutionfile{./OEFENINGEN/oefrefsyst_fr}
+
+% %\end{oeffr}
+% \normalfont
+
+% %\begin{oeffr}
+% \Opensolutionfile{./OEFENINGEN/oefrefsyst2_fr}[./OEFENINGEN/oefrefsyst2_fr]
+% \begin{exfr}
+% 	{Lever et coucher d'astre} Calculez le \texttt{Greenwich siderale time} GST du coucher de l'\'etoile \textsc{Vega} ($SHA=\hmsprint{5}{25}{13}, \delta=\hmsprint{38}{43}{00}$) en un endroit caract\'eris\'e par les coordonn\'ees : $\lambda' = \hmsprint{5}{43}{52}, \varphi' =\hmsprint{48}{35}{00}$.
+% 	\begin{solution7}
+% 		~\\
+% 		\rule{\linewidth}{.5pt} Coucher $\Rightarrow z=\degprint{90}$ et $\hrprint{0} < \mbox{LHA} < \hrprint{12}$
+% 		\begin{center}
+% 			\scalebox{0.8}{
+% 			\input{./03-REFSYSTEMS/FIGS/RF_004_f1.pdf_t}} \hspace{1cm} \scalebox{0.8}{
+% 			\input{./03-REFSYSTEMS/FIGS/RF_004_f2.pdf_t}} \hspace{1cm} \scalebox{0.8}{
+% 			\input{./03-REFSYSTEMS/FIGS/RF_004_f3.pdf_t}}
+% 		\end{center}
+% 		\begin{displaymath}
+% 			\left.
+% 			\begin{array}
+% 				[ht]{lll} \varphi' = \radprint{0.847939} &\Rightarrow& a = \radprint{0.722857} \\
+% 				\delta = \radprint{0.675733} &\Rightarrow& b = \radprint{0.895063} \\
+% 				&~& c = \frac{\pi}{2} \; \mbox{rad}
+% 			\end{array}
+% 			\right\} \quad \Rightarrow C ?
+% 		\end{displaymath}
+% 		3 côtés et 1 angle~:
+% 		\begin{displaymath}
+% 			\cos C = \frac{\cos c - \cos a \cos b}{\sin a \sin b}= -0,908736 \quad \Rightarrow \quad C = \radprint{2.711043} \\
+% 		\end{displaymath}
+% 		\begin{displaymath}
+% 			\Rightarrow LHA=\radprint{2.711043} = \hmsprint{10}{21}{19}
+% 		\end{displaymath}
+% 		\begin{displaymath}
+% 			\left.
+% 			\begin{array}
+% 				[ht]{lll} \alpha &=& 2.\pi-\mbox{SHA} \\
+% 				\alpha + \mbox{LHA} &=& \mbox{GST}+\lambda'
+% 			\end{array}
+% 			\right\} \quad \Rightarrow \quad \mbox{GST}=2.\pi-\mbox{SHA}+\mbox{LHA}-\lambda'
+% 		\end{displaymath}
+% 		\begin{displaymath}
+% 			\left.
+% 			\begin{array}
+% 				[ht]{lll} \mbox{SHA} &=& \radprint{1.419025} \\
+% 				\lambda' &=& \radprint{0.100027}
+% 			\end{array}
+% 			\right\} \quad \Rightarrow \quad \mbox{GST} = \radprint{7.475176} = \hmsprint{4}{33}{11}
+% 		\end{displaymath}
+% 		\begin{remfr}
+% 			Lors du lever de l'\'etoile, on a~:$z=\degprint{90}$ et $LHA>\hrprint{12}$
+% 		\end{remfr}
+% 		\begin{center}
+% 			\scalebox{0.9}{
+% 			\input{./03-REFSYSTEMS/FIGS/RF_004_f4.pdf_t}}
+% 		\end{center}
+% 		\clearpage
+% 	\end{solution7}
+% \end{exfr}
+% \Closesolutionfile{./OEFENINGEN/oefrefsyst2_fr}
+
+% %\end{oeffr}
+% \normalfont
+
+% %\begin{oeffr}
+% \Opensolutionfile{./OEFENINGEN/oefrefsyst3_fr}[./OEFENINGEN/oefrefsyst3_fr]
+% \begin{exfr}
+% 	{Coordonn\'ees uranographiques}
+
+% 	Une \'etoile a un angle horaire local $\mbox{LHA}_\star$ \`a l'instant $t$ pour un observateur ayant les coordonn\'ees ($\lambda$, $\varphi$).
+% 	\begin{displaymath}
+% 		\begin{array}
+% 			[ht]{rlllrll} \mbox{LHA}_{\star} &=& \hmsprint{5}{51}{44} & \qquad & \lambda &=& \hdegprint{O}{60} \\
+% 			t &=& \hmsprint{22}{04}{40} \quad \mbox{05 Avr 1980 (GST)} & \qquad & \varphi &=& \hdegprint{N}{51}
+% 		\end{array}
+% 	\end{displaymath}
+% 	Calculez les coordonn\'ees uranographiques de l'\'etoile.
+% 	\begin{solution8}
+% 		~\\
+% 		\rule{\linewidth}{.5pt}
+% 		\begin{minipage}
+% 			{.45\linewidth} En tenant compte des donn\'ees~:
+% 			\begin{center}
+% 				\input{./03-REFSYSTEMS/FIGS/RF_005_f1.pdf_t}
+% 			\end{center}
+% 			\begin{displaymath}
+% 				-\alpha + \mbox{GST} = -\lambda + \mbox{LHA}_{\star}
+% 			\end{displaymath}
+% 		\end{minipage}
+% 		\hfill
+% 		\begin{minipage}
+% 			{.45\linewidth} Uniquement avec les conventions de signes~:
+% 			\begin{center}
+% 				\input{./03-REFSYSTEMS/FIGS/RF_005_f2.pdf_t}
+% 			\end{center}
+% 			\begin{displaymath}
+% 				\mbox{GST} + \lambda = + \mbox{LHA}_{\star} \alpha
+% 			\end{displaymath}
+% 		\end{minipage}
+
+% 		\vspace{0.2cm}
+% 		\begin{displaymath}
+% 			\begin{array}{ll}
+% 				\Rightarrow \;\; \alpha &= \mbox{GST} + \lambda - \mbox{LHA}_{\star} \\
+% 				&= \hmsprint{18}{48}{21}
+% 			\end{array}
+% 		\end{displaymath}
+% 		Le calcul de $\delta$ est impossible.
+
+% 		\clearpage
+% 	\end{solution8}
+% \end{exfr}
+% \Closesolutionfile{./OEFENINGEN/oefrefsyst3_fr}
+
+% %\end{oeffr}
+% \normalfont }
+
+

@@ -1,0 +1,428 @@
+
+\section{Les Datums Géodésiques (\emph{Geodetic Datum})}
+\label{sec:geod-datums}
+
+\subsection{Introduction aux datums géodésiques}
+\label{sec:inleiding-geoddatum}
+
+Vu que l'attribution de coordonnées (planimétriques et/ou altimétriques) de points est toujours effectuée par rapport à une référence, qui est elle-même construite sur base d'observations réelles, on doit introduire le concept de \textbf{datum géodésique}.
+
+{
+\deffr{ Un \textbf{datum géodésique} \emph{(Geodetic Datum)} définit la \textbf{forme} et la \textbf{taille} de la terre et l'\textbf{origine} et l'\textbf{orientation} du système de coordonnées qui est utilisé pour décrire la terre dans sa totalité (global) ou pour une partie (régional).
+
+Un datum géodésique est la \textbf{matérialisation} d'un système de coordonnées qui résulte du choix des valeurs numériques pour les coordonnées de plusieurs points de datum.}}
+
+Les différents pays et régions et leur organisations géodésiques respectives s'appuient historiquement pour l'identification de points dans leur système d'information géographique, pour leur déterminaison précise de position et pour la navigation, sur des datums géodésiques différents. Cette diversité de datums géodésiques et l'avancée technologique, qui permet actuellement d'effectuer des mesures globales de distances ou des déterminaison de position avec une précision sub-métrique, requiert une grande prudence quant au choix de et lors de la transformation entre datums géodésiques. Le fait de référer des coordonnées sur base d'un datum géodésique érroné peut engendrer des erreurs de position de plusieurs \mrprint{100}. On parle d'un \textbf{datum global} quand la référence tente de former une référence pour la description de la terre entière. Un \textbf{datum régional} permet de décrire pour le mieux une région ou un territoire national.
+
+Dans le cas d'un \textbf{datum altimétrique}, il suffit de fixer un seul point~: le \textbf{point de référence altimétrique}, ce qui correspond typiquement à un niveau de marée (\emph{tidal gauge}) à la côte. Pour la Belgique, cette référence est située à \textsc{Ostende} et détermine la hauteur zéro ou le plan de référence pour le second XXXalgemene waterpassing (TAW)XXX comme la moyenne des marées basses.
+
+Dans le cas d'un \textbf{datum planimétrique} il faut typiquement matérialiser différents points. Pour un datum régional (par exemple le European Datum 1950 ou ED50) on peut se contenter de déterminer les coordonnées d'un point et de déterminer en ce point de base ou point de datum la hauteur géoidale et l'écart de la verticale.
+
+\subsection{Systèmes de référence liés à l'ellipsoide de rotation}
+\label{sec:ellips-refsyst}
+
+Le modèle mathématique de la terre définit un ellipsoïde de révolution qui est aplati aux pôles et qui est obtenu en tournant l'ellipse de méridien autour du petit axe. Le paramètres géométriques de l'ellipsoïde de révolution sont repris dans le Tableau~\vref{tab:geometrieOmwEll}.
+\begin{table}
+	[htbp]
+	\begin{center}
+		\begin{tabular}
+			[h]{ll} \hline \rowcolor{grijs} \textbf{Dénomination} & \textbf{Symbole} \\
+			\hline demi grand axe & $a$ \\
+			demi petit axe & $b = a \left( 1 - f \right)$ \\
+			aplatissement & $f=\frac{a-b}{a}$ \\
+			(première) excentricité (numérique) & $e=\sqrt{\frac{a^2-b^2}{a^2}} = \sqrt{2f - f^2}$ \\
+			deuxième excentricité & ${e'}^2 = \frac{a^2}{b^2} - 1 = f \frac{2 - f}{\left( 1 - f \right)^{2}}$ \\
+			\hline
+		\end{tabular}
+		\caption{Paramètres géométriques d'une ellipse}
+		\label{tab:geometrieOmwEll}
+	\end{center}
+\end{table}
+
+Les coordonnées d'un point $M$ sont données par (Figure~\vref{fig:refsystellips})~:
+\begin{compactitem}
+	\item la longitude géographique géodésique $\lambda$~;
+	\item la latitude géographique géodésique $\varphi$~;
+	\item la hauteur ellipsoïdale $h$.
+\end{compactitem}
+\begin{figure}
+	[h]
+	\begin{center}
+		\scalebox{0.8}{
+		\input{./03-REFSYSTEMS/FIGS/globaalellrefsyst.pdf_t}}
+		\caption{Un système de référence ellipsoïdal}
+		\label{fig:refsystellips}
+	\end{center}
+\end{figure}
+
+On lie un système d'axes cartésien $(X_e,Y_e,Z_e)$ à un ellipsoïde de révolution selon~:
+\begin{compactitem}
+	\item l'\textbf{origine} dans le milieu géométrique de l'ellipsoïde de révolution~;
+	\item l'axe $\mathbf{Z_e}$ pointé vers le pôle nord de l'ellipsoïde de révolution~;
+	\item l'axe $\mathbf{X_e}$ pointé vers le méridien origine de l'ellipsoïde de révolution~;
+	\item l'axe $\mathbf{Y_e}$ se trouve dans le plan équatorial et complète un système cartésien direct.
+\end{compactitem}
+La transition des coordonnées géographiques géodésiques vers ce système cartésien s'effectue selon~:
+\begin{equation}
+	\label{eq-rmtg:17} \vec{X_e} = \left[
+	\begin{array}
+		[h]{c} X_e \\
+		Y_e \\
+		Z_e
+	\end{array}
+	\right] = \left[
+	\begin{array}
+		[h]{c} (N+h) \cos\varphi \cos\lambda \\
+		(N+h) \cos\varphi \sin\lambda \\
+		((1-e^2)\overline{N}+h) \sin\varphi
+	\end{array}
+	\right]
+\end{equation}
+où $N$ est le rayon normal de courbure selon la première verticale~: $$N = \frac{a}{\sqrt{1-e^2\sin^2 \varphi}} = \frac{a}{\sqrt{1-f(2-f)\sin^2 \varphi}}$$
+
+La transformation inverse repose en général sur une technique itérative. Une transition possible est~:
+\begin{equation}
+	\label{eq-rmtg:18} \left\{
+	\begin{array}
+		[h]{ll} h =& \displaystyle\frac{\sqrt{X_e^2 + Y_e^2}}{\cos\varphi} - N\\
+		\varphi =& \arctan \left( \displaystyle\frac{Z_e}{\sqrt{X_e^2 + Y_e^2}} \left[ 1 - e^2 \frac{N}{N+h} \right]^{-1} \right) \\
+		\lambda =& \arctan \displaystyle\frac{Y_e}{X_e}
+	\end{array}
+	\right.
+\end{equation}
+
+\subsection{Datums géodétiques régionaux}
+\label{sec:regi-geod-datums}
+
+Le niveau régional ou national introduit un ellipsoïde de révolution qui donne une approche le mieux le \textbf{territoire régional ou national}. Cet \textbf{ellipsoïde régional} est lié à la normale $n$ dans le point fondamental régional ou national $M$ déterminé par les cosinus de direction~:
+\begin{equation}
+	\label{eq-rmtg:19} n = \left[
+	\begin{array}
+		[h]{c} \cos\varphi_M \cos\lambda_M \\
+		\cos\varphi_M \sin\lambda_M \\
+		\sin\varphi_M
+	\end{array}
+	\right]
+\end{equation}
+
+La géométrie d'un datum géodésique régional est représenté dans la figure~\vref{fig:regionaaldatum}.
+\begin{figure}
+	[!ht]
+	\centering \scalebox{.8}{
+	\input{./03-REFSYSTEMS/FIGS/regionaaldatum.pdf_t}}
+	\caption{Un datum géodésique régional}
+	\label{fig:regionaaldatum}
+\end{figure}
+
+Un système cartésien régional topocentrique $(E,N,U)$ (ou système ENU) est lié à cet ellipsoïde régionale dans le point fondamental $M$ caractérisé par~:
+\begin{compactitem}
+	\item l' \textbf{origine} coïncide avec le point fondamental $M$~;
+	\item l'axe $\mathbf{U}$ coïncide avec la normale $n$ et pointe vers l'extérieur~;
+	\item l'axe $\mathbf{N}$ est déterminé par la trace du méridien géodésique nordique dans le plan horizontal topocentrique (tangent au méridien géodésique et pointant vers le nord)~;
+	\item l'axe $\mathbf{E}$ pointe vers l'est et est situé dans le plan horizontal topocentrique.
+\end{compactitem}
+La position d'un point $\star$ est mesurée dans ce système cartésien topocentrique par~:
+\begin{compactitem}
+	\item la \textbf{distance} $s$~;
+	\item l'\textbf{azimut géodésique} $A$ mesuré dans le plan horizontal topocentrique du point fondamental~;
+	\item la \textbf{distance zénithale} $z$ mesurée selon la normale.
+\end{compactitem}
+La transformation entre les coordonnées ENU et $\left( s, A, z \right)$ est décrite par~:
+\begin{equation}
+	\label{eq-rmtg:20} \vec{x}_{\ENU} = \left[
+	\begin{array}
+		[h]{c} N \\
+		E \\
+		U
+	\end{array}
+	\right] = s \; \left[
+	\begin{array}
+		[h]{c} \cos A \sin z \\
+		\sin A \sin z \\
+		\cos z
+	\end{array}
+	\right]
+\end{equation}
+Remarquons que ce système\footnote{Malgré le fait que l'on dénote le système comme système ENU, l'axe $N$ constitue l'axe $x$ du système} est construit dans le sens indirect.
+
+Des différences de coordonnées mesurées dans le système ENU topocentrique peuvent être transformées de façon converties vers les différences de coordonnées correspondantes dans le système d'axes cartésien $\left( X_e, Y_e, Z_e \right)$ du datum géodésique régional selon~:
+\begin{displaymath}
+	\Delta \vec{X}_e = \textbf{R}_3(\degprint{180}-\lambda_M) \; \textbf{R}_2(\degprint{90}-\varphi_M) \; \mathbf{S}_2 \; \Delta\vec{x}_{\ENU} = \textbf{A} \Delta\vec{x}_{\ENU}
+\end{displaymath}
+Après élaboration, on obtient~:
+\begin{displaymath}
+	\textbf{A} = \left[
+	\begin{array}
+		[h]{ccc} -\sin\varphi_M \cos\lambda_M & -\sin\lambda_M & \cos\varphi_M \cos\lambda_M \\
+		-\sin\varphi_M \sin\lambda_M & \cos\lambda_M & \cos\varphi_M \sin\lambda_M \\
+		\cos\varphi_M & 0 & \sin\varphi_M
+	\end{array}
+	\right]
+\end{displaymath}
+La matrice miroir $\textbf{S}_2$ réalise la transition d'un système lévogyre vers un système dextrogyre.
+
+Quand des coordonnées absolues sont transformées entre les deux systèmes, on doit tenir compte de la translation pour les composantes de coordonnées (équ~\eqref{eq-rmtg:20}).
+
+Le datum géodésique régional décrit se prête à la déterminaison des \textbf{coordonnées planimétrique} de points appartenant à une région. Dû au manque d'une relation entre le modèle mathématique et le potentiel gravifique terrestre, l'ellipsoïde de révolution ne convient pas comme surface de référence pour la hauteur. Pour celle-ci on utilise en général le \textbf{géoïde} ou le \textbf{modèle physique} de la terre. Le géoïde correspond avec la surface équipotentielle qui à son tour correspond au niveau moyen des mers prolongé en dessous des continents.
+
+La différence entre le géoïde et l'ellipsoïde de révolution est appelée \textbf{ondulation du géoïde} $N$ et est en principe toujours inférieure à $\pm\mrprint{100}$. Entre la hauteur orthométrique nivellée $H$ (par rapport au géoïde), la hauteur ellipsoïdale $h$ et l'ondulation du géoïde il existe le rapport approximatif\footnote{Ce rapport est approximatif, vu que la hauteur orthométrique est mesurée le long de ligne de force courbe de la gravitation, tandis que la hauteur ellipsoïdale et l'ondulation du géoïde sont des distances rectilignes}~:
+\begin{equation}
+	\label{eq-rmtg:21} h = N + H
+\end{equation}
+Afin de pouvoir combiner des hauteurs ellipsoïdales $h$ dérivées des techniques de géodésie spatiale avec des hauteurs orthométriques $H$ par nivellement terrestre, on doit disposer de l'ondulation du géoïde $N$. La figure montre l'ondulation du géoïde pour la Belqique comme elle a été déterminée par l'Institut National Géographique (IGN) et permet de corriger la hauteur normale au dessus de l'ellipsoïde ETRS89 vers la hauteur orthométrique DNG (\emph{Deuxième Nivellement Générale}) utilisée en Belgique.
+\begin{figure}
+	[!ht]
+	\centering
+	\includegraphics[width=.6
+	\textwidth]{./03-REFSYSTEMS/FIGS/hBG03}
+	\caption{La grille de correction en hauteur hBG03 est dérivée de la combinaison du modèle de géoïde BG03 (force gravitationnelle) avec 3735 points déterminés par GPS et nivellement (points du réseau Beref netwerk)}
+	\label{fig:hBG03}
+\end{figure}
+
+La direction de la vertical astronomique $v'$ est déterminée dans le point fondamental $M$ par les coordonnées géographiques astronomiques $(\lambda',\varphi')$ de ce point. Cette verticale $v'$ forme avec la normale $n$ par le point $M$ un angle $\theta$ qui est appelé \textbf{déviation de la verticale}. Ces déviations sont causées par la présence de montagnes et d'irrégularités géologiques dans la densité massique interne de la terre. Elles vont de \secdegprint{10} en terrain plat jusqu'à \secdegprint{20}--\secdegprint{50} en terrain fort montagneux. La valeur est en général faible dans les vallées, tandis qu'elle devient plus importante sur des flancs de montagne à forte pente.
+
+Le fait de connaître la déviation de la verticale permet de calculer la transition entre les coordonnées géodésiques locales et les coordonnées astronomiques locales. La déviation de la verticale est subdivisée en deux composantes (selon respectivement le méridien $\epsilon$ et la verticale première $\eta$)~:
+\begin{equation}
+	\label{eq-rmtg:22} \left\{
+	\begin{array}
+		[h]{l} \epsilon = \varphi' - \varphi \\
+		\eta = (\lambda' - \lambda) \cos \varphi'
+	\end{array}
+	\right.
+\end{equation}
+
+Quelques exemples de datum géodésiques régionaux sont mis en synthèse dans le tableau~\vref{tab:regionaledatums}.
+\begin{table}
+	[!ht]
+	\centering {\footnotesize{
+	\begin{tabular}
+		[h]{|l|cc|l|} \hline \rowcolor{grijs} \textbf{Dénomination Datum} & \multicolumn{2}{>{\columncolor{grijs}}c|}{\textbf{Ellipsoïde}} & \textbf{Point fondamental} \\
+		\rowcolor{grijs} \textbf{Abbréviation} & $\mathbf{a}$ & $\mathbf{\frac{1}{f}}$ & \\
+		\hline European Datum 1950 & \multicolumn{2}{c|}{International 1927} & Potsdam \\
+		ED50 & \numprint[\meter{}]{6378388} & \numprint{297} & \hdmsprint{N}{52}{22}{53.954}--\hdmsprint{E}{013}{04}{01.153} \\
+		\hline European TRS 1989 & \multicolumn{2}{c|}{WGS84} & Géocentre \\
+		ETRS89& \numprint[\meter{}]{6378137} & \numprint{298.257223563} & \\
+		\hline North American Datum 1927 & \multicolumn{2}{c|}{Clarke 1866} & Meade's Ranch \\
+		NAD27& \numprint[\meter{}]{6378206.4} & \numprint{294.978698214} & \hdmsprint{N}{39}{13}{26.686}--\hdmsprint{W}{098}{32}{30.506} \\
+		\hline North American Datum 1983 & \multicolumn{2}{c|}{GRS 1980 (GRS80)} & Géocentre \\
+		NAD83& \numprint[\meter{}]{6378137} & \numprint{298.257223563} & \\
+		\hline Belgian datum 1972 & \multicolumn{2}{c|}{International 1927} & KSB-ORB \\
+		BD72 & \numprint[\meter{}]{6378388} & \numprint{297} & \hdmsprint{N}{50}{47}{52.134}--\hdmsprint{E}{4}{21}{24.983} \\
+		\hline
+	\end{tabular}
+	}}
+	\caption{Quelques exemples de datum géodésiques régionaux}
+	\label{tab:regionaledatums}
+\end{table}
+
+\subsection{Datums géodésiques globaux}
+\label{sec:glob-geod-datums}
+
+Un datum géodésique global (unique) devient essentiel depuis les années 1950 pour différentes raisons~:
+\begin{inparaenum}
+	[(a)]
+	\item la venue et la croissance de projets internationaux dans les sciences spatiales,
+	\item le manque en information géodésique intercontinentale, ce qui rend impossible de connecter les systèmes géodésiques d'Europe, d'Amérique du Nord et du Japon,
+	\item et la nécessité pour des cartes globales pour l'utilisation en navigation, l'aéronautique et la géographie.
+\end{inparaenum}
+Sous l'impulsion du Department of Defense (DoD) américain et de scientifiques et institutions d'autres pays, le coup d'envoi fût donné pour développer un datum géodésique global, qui permet de connecter de l'information géodésique à grande distance. Ces efforts ont mené à la définition du \textbf{World Geodetic System 1960} (WGS60). Le WGS60 s'appuyait surtout sur une combinaison de données gravitationnelles, des mesures astro-géodésiques et de mesures effectuées avec HIRAN et le système canadien SHORAN. La seule contribution de mesures satellitaires était la valeur de l'aplatissement $f$ de l'ellipsoïde.
+
+Des données supplémentaires venant de triangulation terrestre et réseaux de trilatération et une grande quantité de données venant de mesures Doppler et optiques vers des satellites, ont mené vers le système WGS66. L'inverse de l'aplatissement $f$ était de \numprint{298.25} et le demi grand axe $a$ fût déterminé à \mrprint{6378145.0}. Le géoïde WGS66 reposait sur une grille de $\degprint{5} \times \degprint{5}$. A la conclusion d'une campagne de mesure très fastidieuse sur 3 ans, le \textbf{World Geodetic System 1972} (WGS72) fût complété. Basé sur une égalisation globale des données disponibles, les paramètres furent revus~: $a = \mrprint{6378135}$ en $f = \frac{1}{198.26}$.
+
+Au début des années 1980, le système WGS72 ne semblait plus capable d'intégrer l'information géographique disponible de façon correcte avec une précision suffisante. La qualité améliorée des mesures, la densité et distribution acrue de station de mesures sur la terre, des nouvelles techniques et valeurs de mesures, des données de mesures VLBI (\emph{Very Long Baseline Interferometry}) et la progression dans l'application de mesures satellitaies, formaient la base pour le développement d'un nouveau datum géodésique global.
+
+Le nouveau World Geodetic System fût appelé le système \textbf{WGS84} et est actuellement le système de référence utilisé par le Global Positioning System GPS. Le WGS84 est \textbf{géocentrique} et globalement consistent jusqu'à $\pm\mrprint{1}$. Le systèmpe ITRS (Section~\vref{sec:itrs-systeem}) est également géocentrique et a une meilleure consistence de quelques \centi\meter{}. Le WGS84 est identique au système ITRS au niveau du \meter{}. A l'origine, le système WGS84 utilisait l'ellipsoïde GRS80, mais quelques raffinements sur le calcul des éléments orbitaux des satellietes, rendaient nécessaire un changement mineur qui n'a aucune influence sur l'utilisation topographique typique. La tableau~\vref{tab:globaldatums} présente un aperçu des paramètres ellipsoïdaux.
+\begin{table}
+	[!ht]
+	\centering
+	\begin{tabular}
+		[h]{lccc} \hline \rowcolor{grijs} \textbf{Ellipsoïde} & $\mathbf{a}$ & $\mathbf{b}$ & $\mathbf{\frac{1}{f}}$ \\\hline GRS80 & \mrprint{6378137.0} & $\approx\mrprint{6356752.314140}$ & \numprint{298.257222101} \\\hline WGS80 & \mrprint{6378137.0} & $\approx\mrprint{6356752.314245}$ & \numprint{298.257223563} \\\hline WGRS80/84 & \mrprint{6378137.0} & $\approx\mrprint{6356752.3}$ & \numprint{298.257} \\\hline
+	\end{tabular}
+	\caption{Les paramètres ellipsoïdaux pour des datums géodésiques globaux}
+	\label{tab:globaldatums}
+\end{table}
+
+La dernière révision du système WGS84 contient également un géoïde ou \emph{Earth Gravity Model} dont la résolution est d'environ \numprint[\kilo\meter]{100}. L'ondulation du géoïde $N$ pour un géoïde de révolution globale est d'au maximum \numprint{100} (Figure~\vref{fig:geoidewgs84}).
+\begin{figure}
+	[!ht]
+	\begin{center}
+		\includegraphics[width=.85
+		\textwidth]{./03-REFSYSTEMS/FIGS/egm96} \\[3mm]
+		\includegraphics[width=.85
+		\textwidth]{./03-REFSYSTEMS/FIGS/geoid_egm}
+		\caption{Ondulation de géoïde globale par rapport de l'ellipsoïde WGS84}
+		\label{fig:geoidewgs84}
+	\end{center}
+\end{figure}
+\clearpage{}
+
+\subsection{Transformation entre datums géodésiques}
+\label{sec:datum-transf}
+
+\subsubsection{Introduction}
+\label{sec:inlgeodtransf}
+
+L'existence de différents datum globaux et régionaux nécessite l'existence de transformations où les coordonnées de points appartenant à un datum géodésique (le \emph{source datum $s$}) est transformé vers les coordonnées exprimées dans un autre datum géodésique (le \emph{target datum $t$}).
+
+La transformation des coordonnées ou \textbf{transformation de datum} consiste de façon implicite en une concaténation de plusieurs étapes consécutives (Figure~\vref{fig:transfgeoddatum}).
+\begin{sidewaysfigure}
+	{!ht}
+	\centering \scalebox{.8}{
+	\input{./03-REFSYSTEMS/FIGS/coordtransf.pdf_t}}
+	\caption{Etapes successives dans une transformation entre datums géodésiques}
+	\label{fig:transfgeoddatum}
+\end{sidewaysfigure}
+Pour illustrer ces étapes, on choisit l'exemple de la transformation du datum géodésique belge BD72 (Tableau~\vref{tab:regionaledatums}) vers le datum global WGS84. Les coordonnées de points peuvent être représentées de différentes façons~:
+\begin{compactitem}
+	\item les représentations possibles des coordonnées de points en BD72 sont~:
+	\begin{compactitem}
+		\item la projection Lambert $\left( E, N \right)$ de 1972 (Section~\vref{sec:kartografie}) pour la composante planimétrique et altimétrique selon la hauteur DNG (\emph{Deuxième Nivellement Général}) $H$~;
+		\item les coordonnées géographiques géodésiques $\left( \varphi, \lambda, h \right)$ sur l'ellipsoïde internationale 1927~;
+		\item le coordonnées cartésiennes géocentriques $\left( X, Y, Z \right)$ sur l'ellipsoïde internationale 1927.
+	\end{compactitem}
+	\item les représentations possibles des coordonnées de points sur l'ellipsoïde WGS84 sont~:
+	\begin{compactitem}
+		\item la projection UTM (\emph{Universal Transverse Mercator}) $\left( E, N \right)$ et la hauteur orthométrique $H$ au dessus du géoïde EGM96~;
+		\item les coordonnées géographiques géodésiques $\left( \varphi, \lambda, h \right)$ sur l'ellipsoïde WGS84~;
+		\item les coordonnées cartésiennes géocentriques $\left( X, Y, Z \right)$ sur l'ellipsoïde WGS84.
+	\end{compactitem}
+\end{compactitem}
+
+La transformation entre les coordonnées de la projection $\left( E, N \right)$ et les coordonnées géographiques géodésiques $\left( \varphi, \lambda \right)$ sur l'ellipsoïde est traitée dans la Section~\vref{sec:kartografie} (application des équations de projection \emph{directes} et \emph{inverses}). La hauteur orhtométrique $H$ est transformée à l'aide du géoïde vers une hauteur ellipsoïdale $h$.
+
+La transformation entre coordonnées géographiques géodésiques $\left( \varphi, \lambda, h \right)$ et cartésiennes géocentriques $\left( X, Y, Z \right)$ s'effectue selon les équations~\eqref{eq-rmtg:17} et~\eqref{eq-rmtg:18}.
+
+La transition entre les deux datums géodésiques se fait par l'application d'une \textbf{transformation 3D similaire} entre les coordonnées cartésiennes. La transition peut également se faire entre les coordonnées géographiques géodésiques est réalisée par la \textbf{transformation de Molodensky}.
+
+\subsubsection{Transformation de Helmert entre datums géodésiques}
+\label{sec:helmert-transf}
+
+La transformation de \textbf{Helmert} est une transformation 3D similaire entre deux datums géodésiques qui est appliquée sur les coordonnées cartésiennes géocentriques $\left( X, Y, Z \right)_S \rightarrow \left( X, Y, Z \right)_T$ (Figure~\vref{fig:datumovergang}). La transformation de Helmert est aussi appelée la \textbf{transformation des 7 paramètres}.
+\begin{figure}
+	[htbp]
+	\begin{center}
+		\scalebox{0.8}{
+		\input{./03-REFSYSTEMS/FIGS/lokaal2globaalell.pdf_t}}
+		\caption{Transformation de datums entre 2 systèmes cartésiens}
+		\label{fig:datumovergang}
+	\end{center}
+\end{figure}
+
+La transformation se fait selon~:
+\begin{equation}
+	\label{eq-rmtg:23} \left[
+	\begin{array}
+		[h]{c} X \\
+		Y \\
+		Z
+	\end{array}
+	\right]_T = \left[
+	\begin{array}
+		[h]{c} \Delta X \\
+		\Delta Y \\
+		\Delta Z
+	\end{array}
+	\right]_{S \rightarrow T} + (1+m \numprint{e-6}) \left[
+	\begin{array}
+		[h]{ccc} 1 & \epsilon_z & -\epsilon_y \\
+		-\epsilon_z & 1 & \epsilon_x \\
+		\epsilon_y & -\epsilon_x & 1
+	\end{array}
+	\right] \; \left[
+	\begin{array}
+		[h]{c} X \\
+		Y \\
+		Z
+	\end{array}
+	\right]_S
+\end{equation}
+\begin{tabularx}
+	{
+	\textwidth{}}{lllX} met~: & $\left( \Delta X, \Delta Y, \Delta Z \right)_{S \rightarrow T}$ & \ldots{} & le \textbf{vecteur de translation} qui fait coïncider l'origine du datum $S$ avec celle du datum $T$. \\
+	& $\left( \epsilon_x, \epsilon_y, \epsilon_z \right)$ & \ldots{} & \textbf{rotations} appliquées sur le vecteur de position de $M$. La convention des signes est telle qu'une rotation est positive quand le vecteur de rotation de $M$ décrit un mouvement dans le sens horlogique vu à partir de l'origine du système de coordonnées. Vu que les axes de datums géodésiques sont à peu près allignés entre eux, les angles de rotations sont faibles, de sorte que $\cos\epsilon_i \approx 1$ et $\sin\epsilon_i \approx \epsilon_i$. \\
+	& $m$ & \ldots{} & une \textbf{correction d'échelle} appliquée sur le vecteur de position de $M$. L'échelle appliquée est de $S = 1+ m \numprint{e-6}$, de sorte que $m$ soit la correction d'échelle exprimée en ppm (\emph{part per million}).\\
+\end{tabularx}
+
+L'équation~\eqref{eq-rmtg:23}, où les rotations sont appliquées sur le vecteur de position de $M$, est appelé la \textbf{transformation du vecteur de position} et est généralement appliqué en Europe. Aux E.-U. on utilise la plupart du temps une transformation analogue qui est indiquée par le terme \textbf{Coordinate Frame Rotation}. La formule est~:
+\begin{equation}
+	\label{eq:6} \left[
+	\begin{array}
+		[h]{c} X \\
+		Y \\
+		Z
+	\end{array}
+	\right]_T = \left[
+	\begin{array}
+		[h]{c} \Delta X \\
+		\Delta Y \\
+		\Delta Z
+	\end{array}
+	\right]_{S \rightarrow T} + (1+m \numprint{e-6}) \left[
+	\begin{array}
+		[h]{ccc} 1 & -\epsilon_z & \epsilon_y \\
+		\epsilon_z & 1 & -\epsilon_x \\
+		-\epsilon_y & \epsilon_x & 1
+	\end{array}
+	\right] \; \left[
+	\begin{array}
+		[h]{c} X \\
+		Y \\
+		Z
+	\end{array}
+	\right]_S
+\end{equation}
+où le signification des paramètres de translation $\left( \Delta X, \Delta Y, \Delta Z \right)_{S \rightarrow T}$ et la correction d'échelle $m$ sont identiques. Les paramètres de rotation $\left( \epsilon_x, \epsilon_y, \epsilon_z \right)$ représentent cette fois-ci toutefois les rotations qui sont appliquées aux axes du système de coordonnées. La convention est qu'une rotation est positive quand un système de coordonnées tourne en sens horlogique autour de l'axe vu à partir du centre de ce système. Ce choix différent de sens de rotation a pour conséquence qu'une rotation positive selon l'une des définitions devient négative selon l'autre définition.
+
+\subsubsection{La transformation de Molodensky}
+\label{sec:molodensky-transf}
+
+La base pour la \textbf{transformation de Molodensky} (entre les coordonnées géographiques géodésiques de deux datums géodésiques) repose sur l'acceptation que toutes les différences (de coordonnées) sont dues à~:
+\begin{inparaenum}
+	[(a)]
+	\item une \textbf{translation} de l'origine $\vec\Delta = \left( \Delta X, \Delta Y, \Delta Z \right)$,
+	\item une \textbf{différence} dans les dimensions des ellipsoïdes, $\Delta a$ en $\Delta f$, en
+	\item toutes les différences sont décrites de façon limitée par des développements en série de Taylor par le terme linéaire.
+\end{inparaenum}
+La transformation de Molodensky devient en suite plus compliquée à cause de deux éléments. En un premier lieu, les différences (de coordonnées) sont données par composante et ne sont pas rédigées en notation vectorielle. En second lieu, les différences sont initialement exprimées selon les directions $\left( E, N, U \right)$. Les composante $E$ et $N$ sont en suite converties vers des différences angulaires en longitude et latitude. Cette conversion fait un appel aux \textbf{rayons de courbure} selon le méridien et selon la première verticale.
+
+Les vecteurs unitaires $\left( \vec e_E, \vec e_N, \vec e_U \right)$ selon les trois directions sont~:
+\begin{equation}
+	\label{eq:13}
+	\begin{array}
+		[h]{lccccccc} \vec e_E = & \left( \right. & -\sin\lambda & , & \cos\lambda & , & 0 & \left. \right) \\
+		\vec e_N = & \left( \right.& -\sin\varphi\cos\lambda & , & -\sin\varphi\sin\lambda & , & \cos\varphi & \left. \right) \\
+		\vec e_U = & \left( \right. & \cos\varphi\cos\lambda & , & \cos\varphi\sin\lambda & , & \sin\varphi & \left.\right) \\
+	\end{array}
+\end{equation}
+Les différences dû à la translation de l'origine sont obtenues en formant le produit vectoriel avec ces vecteurs de direction. La différence en dimensions des ellipsoïdes est obtenue à l'aide de quelques dérivations. Ceci résulte en, en unités de distance pour les déplacements selon les directions $\left( E, N, U \right)$~:
+\begin{equation}
+	\label{eq:15}
+	\begin{array}
+		[h]{l} \Delta E = \vec e_E . \vec\Delta \\
+		\Delta N = \vec e_N . \vec\Delta + \displaystyle \frac{\Delta a}{a} e^2 R_N \cos\varphi \sin\varphi + \Delta f \left[ \displaystyle \frac{a}{b} R_M + \frac{b}{a} R_N \right] \cos\varphi \sin\varphi \\
+		\Delta U = \vec e_U . \vec\Delta - \Delta a \displaystyle \frac{a}{R_N} + \Delta f \displaystyle \frac{b}{a} R_N \sin^2 \varphi
+	\end{array}
+\end{equation}
+En suite, les différences en composante $E$ et $N$ sont converties en différences en $\lambda$ et $\varphi$ où on utilise l'unité de l'arcseconde. Les grandeurs d'échelle sont~:
+\begin{displaymath}
+	\begin{array}
+		[h]{l} L_E = \left( R_N + U \right) \cos\varphi \sin\secdegprint{1} \\
+		L_N = \left( R_M + U \right) \sin\secdegprint{1}
+	\end{array}
+\end{displaymath}
+de sorte que les différences (de coordonnées) soient données en longitude et latitude par~:
+\begin{equation}
+	\label{eq:16}
+	\begin{array}
+		[h]{l} \Delta\lambda'' = \displaystyle \frac{\Delta E}{L_E} \\
+		\Delta\varphi'' = \displaystyle \frac{\Delta N}{L_N}
+	\end{array}
+\end{equation}
+Le problème de la transformation de Molodensky est que seulement 5 paramètres $\left( \Delta X, \Delta Y, \Delta Z, \Delta a, \Delta f \right)$ sont utilisés. Ces paramètres peuvent être utilisés pour des zones suffisament réduites, mais résultent dans des erreurs de \mrprint{10} ou plus sur des plus grandes surfaces comme NAD83 et ED50.
+
+%%% Local Variables:
+%%% mode: latex
+%%% TeX-master: "../as005master.fr"
+%%% eval: (ispell-change-dictionary "francais")
+%%% eval: (flyspell-mode 1)
+%%% End:

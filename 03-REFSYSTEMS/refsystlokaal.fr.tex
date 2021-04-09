@@ -1,0 +1,395 @@
+
+\section{Les systèmes de référence dans le champ de gravité de la Terre}
+\label{sec:topo-coordsyst}
+
+Les mesures terrestres sont effectuées sur la surface topographique et ne se prêtent pas à être directement décrites dans un système d'axes géocentrique. Les mesures classiques de topographie sont liées à la verticale locale $v''$ et, après transfert, à la verticale $v'$ liée au géoïde. Par contre, les instruments de mesures en géodésie spatiale sont installés suivant cette verticale $v''$ mais sont décrits par rapport au modèle mathématique de la Terre qui défini la normale $n$ comme direction principale. Ces mesures sont donc le mieux décrites dans un système de coordonnées qui est lié au point d'observation $M$ avec la verticale $v'$.
+
+La verticale $v'$ est obtenue en général par l'astronomie géodésique qui détermine la latitude géographique astronomique $\varphi'$ et la longitude géographique astronomique $\lambda'$. Les cosinus directeurs de la verticale $v'$ sont~:
+\begin{equation}
+	\label{eq-rmtg:14} v' = \left[
+	\begin{array}
+		[h]{c} \cos\varphi' \cos\lambda' \\
+		\cos\varphi' \sin\lambda' \\
+		\sin\lambda'
+	\end{array}
+	\right]
+\end{equation}
+
+La connexion entre le \textbf{système astronomique local}\footnote{Remarquez que le système astronomique local est un système indirect.} défini par~:
+\begin{compactitem}
+	\item origine à la station d'observation $M$~;
+	\item axe $z'$ dirigé suivant le zénith astronomique $Z$ et correspondant à la verticale locale $v'$~;
+	\item axe $x'$ formé par la trace du méridien astronomique nord et dirigé vers le nord $\mbox{N}$~;
+	\item axe $y'$ situé dans le plan horizontal local et dirigé vers l'est $\mbox{E}$
+\end{compactitem}
+et le système terrestre global CTS est reprise à la figure~\vref{fig:lokaal2CTS}.
+\begin{figure}
+	[htbp]
+	\begin{center}
+		\scalebox{0.8}{
+		\input{./03-REFSYSTEMS/FIGS/refsystlokaal.pdf_t}}
+		\caption{Le système astronomique local et le système terrestre global CTS}
+		\label{fig:lokaal2CTS}
+	\end{center}
+\end{figure}
+
+La position d'un point $M_i$ dans le système astronomique local est obtenue à l'aide des grandeurs d'observation~:
+\begin{compactitem}
+	\item l'azimut astronomique $A'$ ou des directions mesurées dans le plan horizontal (différences d'azimut)~;
+	\item la distance topocentrique $s$~;
+	\item l'angle de hauteur $h$ ou la distance zénithale $z=90^\circ-h$.
+\end{compactitem}
+par un calcul simple~:
+\begin{equation}
+	\label{eq-rmtg:15} \vec{x'}_{M_i} = \left[
+	\begin{array}
+		[h]{c} x'_{M_i} \\
+		y'_{M_i} \\
+		z'_{M_i}
+	\end{array}
+	\right] = s \; \left[
+	\begin{array}
+		[h]{c} \cos A' \sin z \\
+		\sin A' \sin z \\
+		\cos z
+	\end{array}
+	\right]
+\end{equation}
+
+La transformation de différences de coordonnées observées (dans le système terrestre local) en différences de coordonnées dans le CTS se déroule comme suit~:
+\begin{displaymath}
+	\Delta \vec{X} = \textbf{A} \Delta\vec{x'}
+\end{displaymath}
+où~:
+\begin{displaymath}
+	\textbf{A} = \textbf{R}_3(180^\circ-\lambda') \textbf{R}_2(90^\circ-\varphi') \textbf{S}_2
+\end{displaymath}
+Par application de la matrice miroir $\textbf{S}_2$, on réalise le passage d'un système indirect vers un système direct. Après traitement on obtient~:
+\begin{equation}
+	\label{eq-rmtg:16} \textbf{A} = \left[
+	\begin{array}
+		[h]{ccc} -\sin\varphi' \cos\lambda' & -\sin\lambda' & \cos\varphi' \cos\lambda' \\
+		-\sin\varphi' \sin\lambda' & \cos\lambda' & \cos\varphi' \sin\lambda' \\
+		\cos\varphi' & 0 & \sin\varphi'
+	\end{array}
+	\right]
+\end{equation}
+Par application de cette transformation, les résultats de mesures locales peuvent être combinés avec les résultats des techniques de géodésie spatiale.
+
+\section{Les systèmes de référence ellispoïdaux}
+\label{sec:ellipsoidale-refsyst}
+
+Le modèle mathématique de la Terre définit une ellipsoïde de révolution aplatie aux pôles et qui est obtenue en tournant l'ellipse d'un méridien autour du petit axe. Les paramètres géométriques de l'ellipsoïde de révolution sont repris dans la table~\vref{tab:geometrieOmwEll}.
+\begin{table}
+	[htbp]
+	\begin{center}
+		\begin{tabular}
+			[h]{>{\columncolor{grijs}}ll} \hline demi grand axe & $a$ \\
+			demi petit axe & $b$ \\
+			aplatissement & $f=\frac{a-b}{a}$ \\
+			(première) excentricité (numérique) & $e=\sqrt{\frac{a^2-b^2}{a^2}}$ \\
+			\hline
+		\end{tabular}
+		\caption{Paramètres géométriques d'une ellipsoïde de révolution}
+		\label{tab:geometrieOmwEll}
+	\end{center}
+\end{table}
+
+Lorsque que l'on aspire à approcher la forme de la Terre entière le mieux possible par la définition d'une ellipsoïde de révolution, on parle d'un \textbf{système global ellipsoïdal} dans lequel les coordonnées d'un point $M$ sont données par (figure~\vref{fig:refsystellips})~:
+\begin{compactitem}
+	\item la longitude géodésique géographique $\lambda$~;
+	\item la latitude géodésique géographique $\varphi$~;
+	\item la hauteur ellipsoïdale $h$.
+\end{compactitem}
+\begin{figure}
+	[h]
+	\begin{center}
+		\scalebox{0.8}{
+		\input{./03-REFSYSTEMS/FIGS/refsystlokell.pdf_t}}
+		\caption{Systèmes ellipsoïdaux locaux et globaux}
+		\label{fig:refsystellips}
+	\end{center}
+\end{figure}
+
+On peut joindre un système d'axes cartésiens directs $(\overline{X},\overline{Y},\overline{Z})$ à l'ellipsoïde globale de révolution avec~:
+\begin{compactitem}
+	\item l'origine au centre géométrique de l'ellipsoïde de révolution~;
+	\item l'axe $\overline{Z}$ dirigé vers le pôle nord de l'ellipsoïde de révolution~;
+	\item l'axe $\overline{X}$ dirigé vers le méridien origine de l'ellipsoïde de révolution.
+\end{compactitem}
+Le passage de ce système cartésien vers les coordonnées géodésiques astronomiques se déroule comme suit~:
+\begin{equation}
+	\label{eq-rmtg:17} \vec{\overline{X}} = \left[
+	\begin{array}
+		[h]{c} \overline{X} \\
+		\overline{Y} \\
+		\overline{Z}
+	\end{array}
+	\right] = \left[
+	\begin{array}
+		[h]{c} (\overline{N}+h) \cos\varphi \cos\lambda \\
+		(\overline{N}+h) \cos\varphi \sin\lambda \\
+		((1-e^2)\overline{N}+h) \sin\varphi
+	\end{array}
+	\right]
+\end{equation}
+avec le rayon de courbure normal~: $$\overline{N} = \frac{a}{\sqrt{1-e^2\sin^2 \varphi}} = \frac{a}{\sqrt{1-f(2-f)\sin^2 \varphi}}$$
+
+La transformation inverse repose le plus souvent sur une technique itérative. Un passage possible est~:
+\begin{equation}
+	\label{eq-rmtg:18} \left\{
+	\begin{array}
+		[h]{ll} h =& \frac{\sqrt{\overline{X}^2 + \overline{Y}^2}}{\cos\varphi} - \overline{N}\\
+		\varphi =& \arctan \frac{\overline{Z}}{\sqrt{\overline{X}^2 + \overline{Y}^2}} \left( 1 - e^2 \frac{\overline{N}}{\overline{N}+h} \right)^{-1} \\
+		\lambda =& \arctan \frac{\overline{Y}}{\overline{X}}
+	\end{array}
+	\right.
+\end{equation}
+
+A un niveau local ou national, on peut également introduire une ellipsoïde de révolution qui vise à approcher le mieux possible le territoire national. Cette ellipsoïde locale est reliée à la normale $n$ au point d'observation (ou point fondamental) qui est déterminée par les cosinus directeurs~:
+\begin{equation}
+	\label{eq-rmtg:19} n = \left[
+	\begin{array}
+		[h]{c} \cos\varphi \cos\lambda \\
+		\cos\varphi \sin\lambda \\
+		\sin\varphi
+	\end{array}
+	\right]
+\end{equation}
+Un système local cartésien indirect $(x_e,y_e,z_e)$ relié à cette ellipsoïde locale est caractérisé par (figure~\vref{fig:refsystellips})~:
+\begin{compactitem}
+	\item l'origine correspond au point fondamental d'observation $M$~;
+	\item l'axe $z_e$ correspond avec la normale $n$ et est dirigé vers l'extérieur~;
+	\item l'axe $x_e$ est tangent au méridien géodésique local et est dirigé vers le nord~;
+	\item l'axe $y_e$ est dirigé vers l'est.
+\end{compactitem}
+La position d'un point $M_i$ est décrite dans ce système cartésien local ellipsoïdal par~:
+\begin{compactitem}
+	\item la distance $s$~;
+	\item l'azimut géodésique $A$ ou des directions -ou distances- ellipsoïdales~;
+	\item la distance zénithale ellipsoïdale $z$.
+\end{compactitem}
+La transformation entre les coordonnées polaires locales ellipsoïdales et le système cartésien local ellipsoïdal est décrite par~:
+\begin{equation}
+	\label{eq-rmtg:20} \vec{x}_e = \left[
+	\begin{array}
+		[h]{c} x_e \\
+		y_e \\
+		z_e
+	\end{array}
+	\right] = s \; \left[
+	\begin{array}
+		[h]{c} \cos A \sin z \\
+		\sin A \sin z \\
+		\cos z
+	\end{array}
+	\right]
+\end{equation}
+
+Le passage entre le système cartésien ellipsoïdal local et global s'appuie sur la transformation de différences de coordonnées~:
+\begin{displaymath}
+	\Delta \vec{\overline{X}} = \textbf{R}_3(180^\circ-\lambda) \textbf{R}_2(90^\circ-\varphi) \textbf{S}_2 \Delta\vec{x_e} = \textbf{A} \Delta\vec{x_e}
+\end{displaymath}
+Après traitement, on obtient~:
+\begin{displaymath}
+	\textbf{A} = \left[
+	\begin{array}
+		[h]{ccc} -\sin\varphi \cos\lambda & -\sin\lambda & \cos\varphi \cos\lambda \\
+		-\sin\varphi \sin\lambda & \cos\lambda & \cos\varphi \sin\lambda \\
+		\cos\varphi & 0 & \sin\varphi
+	\end{array}
+	\right]
+\end{displaymath}
+
+\section{L'ellipsoïde, le géoïde et les dates géodésiques}
+\label{sec:geodetische-datum}
+
+L'ellipsoïde globale de révolution est le modèle mathématique qui approche le mieux la forme globale de la Terre et qui permet de rédiger des relations mathématiques relativement simples entre les points sur sa surface. Ce modèle se prête à la détermination de la \textbf{position planimétrique} de ces points.
+
+A cause de l'absence d'un rapport entre ce modèle mathématique et le potentiel gravifique terrestre, l'ellipsoïde de révolution ne se prête pas comme surface de référence pour les hauteurs. Ici, on choisi en général le géoïde ou le modèle physique de la Terre. Le géoïde correspond avec le niveau moyen des mers prolongé sous les continents.
+
+La différence entre le géoïde et l'ellipsoïde de révolution est appelée ondulation du géoïde $N$ et peut atteindre une valeur maximale de \numprint{100} pour une ellipsoïde révolution globale (figure~\vref{fig:geoidewgs84}).
+\begin{figure}
+	[htbp]
+	\begin{center}
+		\includegraphics[width=.8
+		\textwidth{}]{./03-REFSYSTEMS/FIGS/worldmac}
+
+		% \scalebox{0.8}{\epsfbox{./03-REFSYSTEMS/FIGS/worldmaci}}
+
+		\caption{Ondulation globale du géoïde par rapport à l'ellipsoïde WGS84}
+		\label{fig:geoidewgs84}
+	\end{center}
+\end{figure}
+
+Entre la hauteur orthométrique nivelée $H$ (par rapport au géoïde), la hauteur de ellipsoïdale $h$ et l'ondulation du géoïde, il existe une relation (approchée\footnote{Cette relation est approchée parce que hauteur orthométrique est mesurée le long de la ligne de force curviligne de la force de gravité, tandis que la hauteur ellipsoïdale et l'ondulation du géoïde sont des distances rectilignes})~:
+\begin{equation}
+	\label{eq-rmtg:21} h = N + H
+\end{equation}
+Pour pouvoir combiner les hauteurs ellipsoïdales $h$ déduites de techniques de géodésie spatiale avec des hauteurs orthométriques terrestres nivelées $H$, on doit disposer de l'ondulation du géoïde $N$.
+
+La direction de la verticale astronomique $v'$ est déterminée au point d'observation $M$ par les coordonnées astronomiques géographiques $(\lambda',\varphi')$ de ce point (équation~\vref{eq-rmtg:14}). Cette verticale $v'$ forme au point $M$ avec la normale $n$ un angle $\theta$ qui est appelé la \textbf{déviation de la verticale}. La connaissance de cette déviation permet de calculer le passage entre les coordonnées locales géodésiques et astronomiques. La déviation de la verticale est scindée en deux composants~:
+\begin{equation}
+	\label{eq-rmtg:22} \left\{
+	\begin{array}
+		[h]{rcl} \epsilon & = & \varphi' - \varphi \\
+		\eta & = & (\lambda' - \lambda) \cos \varphi'
+	\end{array}
+	\right.
+\end{equation}
+
+Dans les systèmes de référence ellipsoïdaux globaux, les paramètres de l'ellipsoïde sont choisis de sorte que l'ellipsoïde de révolution épouse le mieux possible la forme générale de la Terre entière. De plus, on fait correspondre le point central $O$ de l'ellipsoïde avec le centre de gravitation de la Terre et on suppose que les axes ellipsoïdaux sont parallèles aux axes du système terrestre conventionnel cartésien.
+
+Le choix des paramètres d'une ellipsoïde de révolution locale ou nationale vise à ce que l'ellipsoïde définie épouse le mieux possible le territoire local ou national. Le rapport entre une ellipsoïde locale et un système géodésique global (lié à une ellipsoïde de révolution globale) est exprimé par une \textbf{date géodésique}.
+
+Une date géodésique contient au minimum 5 paramètres (table~\vref{tab:geod-datum}).
+\begin{table}
+	[hbtp]
+	\begin{center}
+		\begin{tabularx}
+			{\linewidth}{>{\columncolor{grijs}}lX} \hline $a$ & demi grand axe de l'ellipsoïde \\
+			$f$ & aplatissement de l'ellipsoïde \\
+			$\Delta X,\Delta Y,\Delta Z$ & coordonnées du centre $O$ de l'ellipsoïde par rapport au géocentre $G$ (constante de shift de date) \\
+			\hline
+		\end{tabularx}
+		\caption{Set minimum de paramètres pour une date géodésique}
+		\label{tab:geod-datum}
+	\end{center}
+\end{table}
+
+Lorsque la parallélité\footnote{Le plus souvent, les axes sont suffisamment parallèles de sorte que les rotations à introduire sont petites.} de ces axes ne peut pas être garantie pour une date géodésique, on introduit lors du passage 3 paramètres additionnels de rotation $\epsilon_x,\epsilon_y,\epsilon_z$ et 1 facteur d'échelle $m$. La transformation se déroule via les systèmes cartésiens liés aux deux systèmes ellipsoïdaux (figure~\vref{fig:datumovergang}).
+\begin{figure}
+	[htbp]
+	\begin{center}
+		\scalebox{0.8}{
+		\input{./03-REFSYSTEMS/FIGS/lokaal2globaalell.pdf_t}}
+		\caption{Transformation de date entre 2 systèmes cartésiens}
+		\label{fig:datumovergang}
+	\end{center}
+\end{figure}
+\begin{equation}
+	\label{eq-rmtg:23} \left[
+	\begin{array}
+		[h]{c} X \\
+		Y \\
+		Z
+	\end{array}
+	\right]_2 = \left[
+	\begin{array}
+		[h]{c} \Delta X \\
+		\Delta Y \\
+		\Delta Z
+	\end{array}
+	\right]_{1 \rightarrow 2} + (1+m) \left[
+	\begin{array}
+		[h]{ccc} 1 & \epsilon_z & -\epsilon_y \\
+		-\epsilon_z & 1 & \epsilon_x \\
+		\epsilon_y & -\epsilon_x & 1
+	\end{array}
+	\right] \; \left[
+	\begin{array}
+		[h]{c} X \\
+		Y \\
+		Z
+	\end{array}
+	\right]_1
+\end{equation}
+
+Quand les informations concernant la Date sont dérivées d'orbites satellitaires, les paramètres provenant du champs de gravité de la Terre et quelques constantes fondamentales comme la vitesse de rotation de la Terre $\omega$, la vitesse de la lumière $c$, la constante de gravité géocentrique $GM_{\earth}$ appartiennent à la définition de la Date. Un exemple de cela est le ``\textbf{\emph{World Geodetic System 1984}}'' (WGS84) dont les paramètres importants sont repris à la table~\vref{tab:WGS84-datum}.
+\begin{table}
+	[htbp]
+	\begin{center}
+		\begin{tabularx}
+			{\linewidth}{Xcll} \hline \rowcolor{grijs} \textbf{Paramètre} & \textbf{Symbole} & \textbf{WGS72} & \textbf{WGS84} \\
+			\hline demi grand axe & $a$ & \numprint[m]{6378135} & \numprint[m]{6378137} \\
+			aplatissement & $f$ & 1/\numprint{298.26} & 1/\numprint{298.257223563} \\
+			vitesse de rotation de la terre & $\omega$ & \numprint[rad/s]{7.292115147e-5} & \numprint[rad/s]{7.292115e-5} \\
+			constante de gravité géocentrique (atmosphère inclus) & $GM_{\earth}$ & \numprint[\ensuremath{\mbox{km}^3/\mbox{s}^2}]{398600.8} & \numprint[\ensuremath{\mbox{km}^3/\mbox{s}^2}]{398600.5} \\
+			$2^\circ$ coefficient harmonique zonal & $\overline{C}_{2,0}$ & \numprint{-484160.5E-6} & \numprint{-484160.5e-6} \\
+			\hline
+		\end{tabularx}
+		\caption{Paramètres importants des Datums WGS84 et WGS72}
+		\label{tab:WGS84-datum}
+	\end{center}
+\end{table}
+
+Le système WGS84 comprend le champs de gravité de la Terre qui est connu jusqu'au rang $n$ et à l' ordre $k$ avec $n=k=180$. On en donne librement les coefficients jusqu'à $n=k=12$. La transformation entre WGS84 et WGS72 s'effectue avec~:
+\begin{equation}
+	\label{eq-rmtg:24} \left[
+	\begin{array}
+		[h]{c} \varphi \\
+		\lambda \\
+		h
+	\end{array}
+	\right]_{\mbox{WGS84}} = \left[
+	\begin{array}
+		[h]{c} \varphi \\
+		\lambda \\
+		h
+	\end{array}
+	\right]_{\mbox{WGS72}} + \left[
+	\begin{array}
+		[h]{c} \Delta\varphi \\
+		\Delta\lambda \\
+		\Delta h
+	\end{array}
+	\right]
+\end{equation}
+\begin{tabularx}
+	{\linewidth}{lrlX} avec~: & $\Delta\varphi^{\mbox{['']}}$ & = & $ \frac{\secdegprint{4.5} \cos\varphi}{a \sin \secdegprint{1}} + \Delta f \sin \secdegprint{1} + \frac{\Delta f \sin 2 \varphi}{\sin \secdegprint{1}}$ \\
+	& $\Delta\lambda^{\mbox{['']}}$ & = & $ \secdegprint{0.554}$ \\
+	& $\Delta h^{\mbox{[m]}}$ & = & $ \numprint{4.5} \sin\varphi + a \Delta f \sin^2 \varphi - \Delta a + \Delta r$ \\
+	& $\Delta f^{\mbox{[-]}}$ & = & $ \numprint{0.3141057e-7}$ \\
+	& $a^{\mbox{[m]}}$ & = & $ \numprint[m]{6378135}$ \\
+	& $\Delta a^{\mbox{[m]}}$ & = & $ \numprint[m]{2.0}$ \\
+	& $\Delta r^{\mbox{[m]}}$ & = & $ \numprint[m]{1.4}$
+\end{tabularx}
+
+\subsection{L'installation excentrique}
+\label{sec:eccen-opstelling}
+
+En pratique, dans la géodésie par satellites, on fait souvent usage d'installations excentriques. Cela peut par exemple survenir lors de techniques de colocation pour lesquelles deux (ou plus) )instruments d'observation sont utilisés ou lorsque le point à relever n'est pas directement stationnable. Le relevé est alors exécuté en un point dans les environs immédiats du point effectif à relever. On parle d'une ``\emph{installation excentrique}''. Les éléments de centrage relevés $(\Delta\varphi, \Delta\lambda, \Delta h)$ peuvent être convertis vers des éléments de centrage cartésiens $(\Delta X, \Delta Y, \Delta Z)$ à l'aide des formules suivantes obtenues par dérivation de~(\vref{eq-rmtg:17})~:
+\begin{equation}
+	\label{eq-rmtg:25} \left\{
+	\begin{array}
+		[h]{lll} dX &=& -(\overline{M}+h) \sin\varphi \cos\lambda \; d\varphi - (\overline{N}+h) \cos\varphi \sin\lambda \; d\lambda + \cos\varphi \cos\lambda \; dh \\
+		dY &=& -(\overline{M}+h) \sin\varphi \sin\lambda \; d\varphi + (\overline{N}+h) \cos\varphi \cos\lambda \; d\lambda + \cos\varphi \sin\lambda \; dh \\
+		dZ &=& (\overline{M}+h) \cos\varphi \; d\varphi + \sin\varphi \; dh
+	\end{array}
+	\right.
+\end{equation}
+\begin{tabularx}
+	{\linewidth}{llX} met ~: & $\overline{M} = \frac{a(a-e^2)}{(1-e^2 \sin^2 \varphi)^{3/2}}$ & le rayon de courbure du méridien \\
+	& $\overline{N} = \frac{a}{\sqrt{1-e^2 \sin^2 \varphi}}$ & le rayon de courbure normal \\
+\end{tabularx}
+Pour les calculs pratiques, les grandeurs différentielles sont remplacées par des valeurs finies. L'algorithme est uniquement valable pour des excentricités suffisamment faibles.
+
+La transformation inverse est~:
+\begin{equation}
+	\label{eq-rmtg:26} \left[
+	\begin{array}
+		[h]{c} d\varphi \\
+		d\lambda \\
+		dh
+	\end{array}
+	\right] = \left[
+	\begin{array}
+		[h]{ccc} \frac{-\sin\varphi \cos\lambda}{\overline{M}+h} & \frac{-\sin\varphi \cos\lambda}{\overline{M}+h} & \frac{\cos\varphi}{\overline{M}+h} \\
+		\frac{-\sin\lambda}{(\overline{N}+h)\cos\varphi} & \frac{\cos\lambda}{(\overline{N}+h)\cos\varphi} & 0 \\
+		\cos\varphi \cos\lambda & \cos\varphi \sin\lambda & \sin\varphi
+	\end{array}
+	\right] \; \left[
+	\begin{array}
+		[h]{c} dX \\
+		dY \\
+		dZ
+	\end{array}
+	\right]
+\end{equation}
+
+%%% Local Variables:
+%%% mode: latex
+%%% TeX-master: "../as005master.fr"
+%%% eval: (ispell-change-dictionary "francais")
+%%% eval: (flyspell-mode 1)
+%%% End:

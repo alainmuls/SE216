@@ -1,0 +1,423 @@
+
+
+% -*- root: ../SE115master.nl.tex -*-
+\section{De Geodetische Datums (\emph{Geodetic Datum})}
+\label{sec:geod-datums}
+
+\subsection{Inleiding tot de geodetische datums}
+\label{sec:inleiding-geoddatum}
+
+Aangezien het vastleggen van de coördinaten (planimetrisch en/of altimetrisch) van punten steeds gebeurt ten opzichte van een referentie, die zelf opgebouwd werd door te steunen op reële waaremingen, dient men het concept van een \textbf{geodetisch datum} te introduceren.
+
+{
+\defnl{ Een \textbf{geodetisch datum} \emph{(Geodetic Datum)} definieert de \textbf{vorm} en \textbf{grootte} van de aarde en de \textbf{oorsprong} en \textbf{oriëntatie} van het coördinatensysteem dat gebruikt wordt om de aarde, in haar geheel (globaal) of een gedeelte van de aarde (regionaal) te beschrijven.
+
+Een geodetisch datum is de \textbf{materialisatie} van een coördinatensysteem dat resulteert uit de keuze van de numerieke waarden voor de coördinaten van meerdere datum-punten.}}
+
+De verschillende landen en regio's en hun respectieve geodetische organisaties steunen voor de identificatie van punten in hun geografische informatiesysteem, voor hun precieze plaatsbepaling en voor de navigatie, historisch op verschillende geodetische datums. Deze verscheidenheid aan geodetische datums en de vooruitgang van de technologie, die het vandaag mogelijk maakt globale afstandsmetingen of positiebepalingen uit te voeren met sub-meter nauwkeurigheden, vereisen daarom een grote voorzichtigheid bij de keuze van en de transformatie tussen geodetische datums. Het refereren van coördinaten naar een verkeerd geodetisch datum kan resulteren in positiefouten van meerdere \mrprint{100}. Men spreekt van een \textbf{globaal datum} wanneer de referentie tracht een referentie te vormen voor het beschrijven van de ganse aarde. Een \textbf{regionaal datum} laat toe om een regio of nationaal territorium zo goed mogelijk te beschrijven.
+
+In het geval van een \textbf{altimetrisch datum} is het voldoende één enkel punt vast te leggen~: het \textbf{altimetrisch referentiepunt} wat typisch een getijdenpeil (\emph{tidal gauge}) aan de kust is. Voor België ligt deze referentie in \textsc{Oostende} en bepaalt de nul-hoogte of referentievlak voor de tweede algemene waterpassing (TAW) als het gemiddelde van de lage getijden.
+
+In het geval van een \textbf{planimetrisch datum} zijn typisch meerdere punten te materialiseren. Men kan echter voor een regionaal datum (bvb het European Datum 1950 of ED50) voldoening nemen met het bepalen van de coördinaten van één punt en in dit basispunt of datum-punt de geoïdale hoogte en de afwijking van de verticaal te bepalen.
+
+\subsection{Referentiesystemen verbonden aan een omwentelingsellipsoïde}
+\label{sec:ellips-refsyst}
+
+Het mathematische model van de aarde definieert een omwentelingsellipsoïde afgeplat aan de polen en die bekomen wordt door de meridiaanellips om de kleine as te draaien. De geometrische parameters van de omwentelingsellipsoïde worden in Tabel~\ref{tab:geometrieOmwEll} hernomen.
+\begin{table}
+	[!ht]
+	\begin{center}
+		\begin{tabular}
+			[h]{ll} \hline \rowcolor{grijs} \textbf{Benaming} & \textbf{Symbool} \\
+			\hline halve grote as & $a$ \\
+			halve kleine as & $b = a \left( 1 - f \right)$ \\
+			afplatting & $f=\frac{a-b}{a}$ \\
+			(eerste numerieke) excentriciteit & $e=\sqrt{\frac{a^2-b^2}{a^2}} = \sqrt{2f - f^2}$ \\
+			tweede excentriciteit & ${e'}^2 = \frac{a^2}{b^2} - 1 = f \frac{2 - f}{\left( 1 - f \right)^{2}}$ \\
+			\hline
+		\end{tabular}
+		\caption{Geometrische parameters van een ellips}
+		\label{tab:geometrieOmwEll}
+	\end{center}
+\end{table}
+
+De coördinaten van een punt $M$ worden gegeven door (Figuur~\ref{fig:refsystellips})~:
+\begin{compactitem}
+	\item de geodetische geografische lengte $\lambda$~;
+	\item de geodetische geografische breedte $\varphi$~;
+	\item de ellipsoïdale hoogte $h$.
+\end{compactitem}
+\begin{figure}
+	[h]
+	\begin{center}
+		\scalebox{0.8}{
+		\input{./03-REFSYSTEMS/FIGS/globaalellrefsyst.pdf_t}}
+		\caption{Een ellipsoïdaal referentiesysteem}
+		\label{fig:refsystellips}
+	\end{center}
+\end{figure}
+
+Aan een omwentelingsellipsoïde wordt een rechtstreeks cartesisch assenstelsel $(X_e,Y_e,Z_e)$ verbonden volgens~:
+\begin{compactitem}
+	\item de \textbf{oorsprong} in het geometrische middelpunt van de omwentelingsellipsoïde~;
+	\item de $\mathbf{Z_e}$-as gericht naar de noordpool van de omwentelingsellipsoïde~;
+	\item de $\mathbf{X_e}$-as gericht naar de oorsprongsmeridiaan van de omwentelingsellipsoïde~;
+	\item de $\mathbf{Y_e}$-as is gelegen in het evenaarsvlak en vervolledigt een rechtstreeks cartesisch systeem.
+\end{compactitem}
+De overgang van de geodetisch geografische coördinaten naar dit cartesische systeem verloopt volgens~:
+\begin{equation}
+	\label{eq-rmtg:17} \vec{X_e} = \left[
+	\begin{array}
+		[h]{c} X_e \\
+		Y_e \\
+		Z_e
+	\end{array}
+	\right] = \left[
+	\begin{array}
+		[h]{c} (N+h) \cos\varphi \cos\lambda \\
+		(N+h) \cos\varphi \sin\lambda \\
+		((1-e^2)\overline{N}+h) \sin\varphi
+	\end{array}
+	\right]
+\end{equation}
+met $N$ de normaalkromtestraal volgens de eerste verticaal~: $$N = \frac{a}{\sqrt{1-e^2\sin^2 \varphi}} = \frac{a}{\sqrt{1-f(2-f)\sin^2 \varphi}}$$
+
+De inverse tranformatie berust meestal op een iteratieve techniek. Een mogelijke overgang is~:
+\begin{equation}
+	\label{eq-rmtg:18} \left\{
+	\begin{array}
+		[h]{ll} h =& \displaystyle\frac{\sqrt{X_e^2 + Y_e^2}}{\cos\varphi} - N\\
+		\varphi =& \arctan \left( \displaystyle\frac{Z_e}{\sqrt{X_e^2 + Y_e^2}} \left[ 1 - e^2 \frac{N}{N+h} \right]^{-1} \right) \\
+		\lambda =& \arctan \displaystyle\frac{Y_e}{X_e}
+	\end{array}
+	\right.
+\end{equation}
+
+\subsection{Regionale geodetische datums}
+\label{sec:regi-geod-datums}
+
+Het regionale of nationale niveau voert een omwentelingsellipsoïde in die het \textbf{regionale of nationale grondgebied} zo goed mogelijk benadert. Deze \textbf{regionale ellipsoïde} is verbonden met de normaal $n$ in het regionale of nationale fundamentele punt $M$ bepaald door de richtingscosinussen~:
+\begin{equation}
+	\label{eq-rmtg:19} n = \left[
+	\begin{array}
+		[h]{c} \cos\varphi_M \cos\lambda_M \\
+		\cos\varphi_M \sin\lambda_M \\
+		\sin\varphi_M
+	\end{array}
+	\right]
+\end{equation}
+
+De geometrie van een regionaal geodetisch datum wordt in figuur~\ref{fig:regionaaldatum} voorgesteld.
+\begin{figure}
+	[!ht]
+	\centering \scalebox{.8}{
+	\input{./03-REFSYSTEMS/FIGS/regionaaldatum.pdf_t}}
+	\caption{Een regionaal geodetische datum}
+	\label{fig:regionaaldatum}
+\end{figure}
+
+Een topocentrisch regionaal cartesisch systeem $(E,N,U)$ (of ENU-systeem) wordt verbonden aan deze regionale ellipsoïde in het fundamentele punt $M$ gekenmerkt door~:
+\begin{compactitem}
+	\item de \textbf{oorsprong} valt samen met het fundamentele punt $M$~;
+	\item de $\mathbf{U}$-as valt samen met de normaal $n$ en is naar buiten gericht~;
+	\item de $\mathbf{N}$-as wordt bepaald door het spoor van de noordelijke geodetische meridiaan in het lokaal topocentrisch horizonvlak (rakend aan de geodetische meridiaan en gericht naar het noorden)~;
+	\item de $\mathbf{E}$-as is gericht naar het oosten en gelegen in het topocentrisch horizonvlak.
+\end{compactitem}
+De ligging van een punt $\star$ wordt in dit topocentrisch cartesisch systeem gemeten door~:
+\begin{compactitem}
+	\item de \textbf{afstand} $s$~;
+	\item het \textbf{geodetisch azimut} $A$ gemeten in het topocentrisch horizonvlak van het fundamentele punt~;
+	\item de \textbf{zenitale afstand} $z$ gemeten volgens de normaal.
+\end{compactitem}
+De transformatie tussen de ENU en $\left( s, A, z \right)$-coördinaten wordt beschreven door~:
+\begin{equation}
+	\label{eq-rmtg:20} \vec{x}_{\ENU} = \left[
+	\begin{array}
+		[h]{c} N \\
+		E \\
+		U
+	\end{array}
+	\right] = s \; \left[
+	\begin{array}
+		[h]{c} \cos A \sin z \\
+		\sin A \sin z \\
+		\cos z
+	\end{array}
+	\right]
+\end{equation}
+Merken we op dat dit systeem\footnote{Hoewel het systeem als ENU-systeem wordt aangeduid, vormt de $N$-as de $x$-as van het systeem.} onrechtstreeks draaiend is.
+
+Coördinaatverschillen opgemeten in het topocentrische ENU-systeem kunnen geconverteerd worden getransformeerd naar de overeenstemmende coördinaatverschillen in het cartesische assenstelsel $\left( X_e, Y_e, Z_e \right)$ van het regionale geodetische datum volgens~:
+\begin{displaymath}
+	\Delta \vec{X}_e = \textbf{R}_3(\degprint{180}-\lambda_M) \; \textbf{R}_2(\degprint{90}-\varphi_M) \; \mathbf{S}_2 \; \Delta\vec{x}_{\ENU} = \textbf{A} \Delta\vec{x}_{\ENU}
+\end{displaymath}
+Na uitwerking bekomt men~:
+\begin{displaymath}
+	\textbf{A} = \left[
+	\begin{array}
+		[h]{ccc} -\sin\varphi_M \cos\lambda_M & -\sin\lambda_M & \cos\varphi_M \cos\lambda_M \\
+		-\sin\varphi_M \sin\lambda_M & \cos\lambda_M & \cos\varphi_M \sin\lambda_M \\
+		\cos\varphi_M & 0 & \sin\varphi_M
+	\end{array}
+	\right]
+\end{displaymath}
+De spiegelmatrix $\textbf{S}_2$ realiseert de overgang van een linksdraaiend systeem naar een rechtstreeks systeem.
+
+Wanneer absolute coördinaten worden getransformeerd tussen beide systemen, dan dient men de translatie voor de coördinaatcomponenten (vgl~\eqref{eq-rmtg:20}) in rekening te brengen.
+
+Het beschreven regionale geodetisch datum leent zich tot de bepaling van de \textbf{planimetrische coördinaten} van punten behorende tot de regio. Door het ontbreken van een verband tussen het mathematisch model en de aardse graviteitspotentiaal leent de omwentelingsellipsoïde zich niet als referentieoppervlak voor de hoogte. Hiervoor wordt in het algemeen de \textbf{geoïde} of het \textbf{fysische model} van de aarde gekozen. De geoïde stemt overeen met het equipotentiaaloppervlak samenvallend met het gemiddelde zeeniveau en verlengd onder de continenten.
+
+Het verschil tussen de geoïde en de omwentelingsellipsoïde wordt de \textbf{geoïdeondulatie} $N$ genoemd en bedraagt normaal nooit meer dan $\pm\mrprint{100}$. Tussen de genivelleerde ortometrische hoogte $H$ (ten opzichte van de geoïde), de ellipsoïdale hoogte $h$ en de geoïdeondulatie bestaat benaderd\footnote{Dit verband is benaderd vermits de ortometrische hoogte gemeten wordt volgens de kromlijnige krachtlijn van de zwaartekracht, terwijl de ellipsoïdale hoogte en de geoïdeondulatie rechtlijnige afstanden zijn} het verband~:
+\begin{equation}
+	\label{eq-rmtg:21} h = N + H
+\end{equation}
+Om ellipsoïdale hoogten $h$ afgeleid uit de ruimtegeodetische technieken te kunnen combineren met de terrestrische genivelleerde ortometrische hoogten $H$ dient men te beschikken over de geoïdeondulatie $N$. De figuur toont de geoïdeondulatie voor België zoals bepaald door het Nationaal Geografisch Instituut (NGI) en laat toe de normale hoogte boven de ETRS89 ellipsoïde te corrigeren naar de ortometrisch TAW (\emph{Tweede Algemene Waterpassing}) hoogte gebruikt in België.
+\begin{figure}
+	[!ht]
+	\centering
+	\includegraphics[width=.6
+	\textwidth]{./03-REFSYSTEMS/FIGS/hBG03}
+	\caption{Het hoogte-correctierooster hBG03 is afgeleid uit de combinatie van het geoïdemodel BG03 (zwaartekracht) met 3735 punten bepaald via GPS en waterpassing (punten van het Beref netwerk)}
+	\label{fig:hBG03}
+\end{figure}
+
+De richting van de astronomische verticaal $v'$ wordt in het fundamentele punt $M$ bepaald door de astronomisch geografische coördinaten $(\lambda',\varphi')$ van dit punt. Deze verticaal $v'$ sluit met de normaal $n$ doorheen het punt $M$ een hoek $\theta$ in die de \textbf{afwijking van de verticaal} wordt genoemd. Deze afwijkingen worden veroorzaakt door de aanwezigheid van bergen en geologische onregelmatigheden in de interne massadensiteit van de aarde. Zij bedragen tussen \secdegprint{10} in vlak terrein tot \secdegprint{20}--\secdegprint{50} in sterk bergachtig terrein. In de valleien is de waarde meestal klein, terwijl ze groter wordt op sterk hellende bergflanken.
+
+De kennis van de afwijking van de verticaal laat toe de overgang te berekenen tussen de lokale geodetische en lokale astronomische coördinaten. De afwijking van de verticaal wordt in twee componenten (volgens de meridiaan $\epsilon$ en de eerste verticaal $\eta$ respectievelijk) opgedeeld~:
+\begin{equation}
+	\label{eq-rmtg:22} \left\{
+	\begin{array}
+		[h]{l} \epsilon = \varphi' - \varphi \\
+		\eta = (\lambda' - \lambda) \cos \varphi'
+	\end{array}
+	\right.
+\end{equation}
+
+Enkele voorbeelden van regionale geodetische datums worden in tabel~\ref{tab:regionaledatums} samengevat.
+\begin{table}
+	[!ht]
+	\centering {\footnotesize{
+	\begin{tabular}
+		[h]{|l|cc|l|} \hline \rowcolor{grijs} \textbf{Benaming Datum} & \multicolumn{2}{>{\columncolor{grijs}}c|}{\textbf{Ellipsoïde}} & \textbf{Fundamenteel punt} \\
+		\rowcolor{grijs} \textbf{Afkorting} & $\mathbf{a}$ & $\mathbf{\frac{1}{f}}$ & \\
+		\hline European Datum 1950 & \multicolumn{2}{c|}{International 1927} & Potsdam \\
+		ED50 & \numprint[\meter{}]{6378388} & \numprint{297} & \hdmsprint{N}{52}{22}{53.954}--\hdmsprint{E}{013}{04}{01.153} \\
+		\hline European TRS 1989 & \multicolumn{2}{c|}{WGS84} & Geocentrum \\
+		ETRS89& \numprint[\meter{}]{6378137} & \numprint{298.257223563} & \\
+		\hline North American Datum 1927 & \multicolumn{2}{c|}{Clarke 1866} & Meade's Ranch \\
+		NAD27& \numprint[\meter{}]{6378206.4} & \numprint{294.978698214} & \hdmsprint{N}{39}{13}{26.686}--\hdmsprint{W}{098}{32}{30.506} \\
+		\hline North American Datum 1983 & \multicolumn{2}{c|}{GRS 1980 (GRS80)} & Geocentrum \\
+		NAD83& \numprint[\meter{}]{6378137} & \numprint{298.257223563} & \\
+		\hline Belgian datum 1972 & \multicolumn{2}{c|}{International 1927} & KSB-ORB \\
+		BD72 & \numprint[\meter{}]{6378388} & \numprint{297} & \hdmsprint{N}{50}{47}{52.134}--\hdmsprint{E}{4}{21}{24.983} \\
+		\hline
+	\end{tabular}
+	}}
+	\caption{Enkele voorbeelden van regionale geodetische datums}
+	\label{tab:regionaledatums}
+\end{table}
+
+\subsection{Globale geodetische datums}
+\label{sec:glob-geod-datums}
+
+Een (enig) globaal geodetisch datum wordt essentieel sinds de jaren 1950 omwille van diverse redenen~:
+\begin{inparaenum}
+	[(a)]
+	\item de opkomst en groei van internationale projecten in de ruimtewetenschappen,
+	\item het gebrek aan intercontinentale geodetische informatie, wat tot gevolg heeft dat het onmogelijk is de geodetische systemen van Europa, Noord-Amerika en Japan te verbinden,
+	\item en de nood om globale kaarten voor gebruik in de navigatie, luchtvaart en geografie.
+\end{inparaenum}
+Onder impuls van het Amerikaanse Department of Defense (DoD) tezamen met wetenschappers en instellingen uit andere landen, werd de aanzet gegeven om een globaal geodetisch datum te ontwikkelen, dat toelaat om ver verwijderde geodetische informatie te verbinden. Deze inspanningen leidden tot de definitie van het \textbf{World Geodetic System 1960} (WGS60). WGS60 steunde hoofdzakelijk op een combinatie van gravitatiedata, astro-geodetische opmetingen en metingen uitgevoerd met HIRAN en het Canadese SHORAN systeem. De enige bijdrage van metingen naar satellieten was de waarde van de afplatting $f$ van de ellipsoïde.
+
+Bijkomende data uit terrestrische triangulatie en trilateratie netwerken en grote hoeveelheid gegevens komende van Doppler en optische metingen naar satellieten leidden tot het WGS66 systeem. De inverse van de afplatting $f$ bedroeg \numprint{298.25} en de halve grote as $a$ werd bepaald op \mrprint{6378145.0}. De WGS66 geoïde steunde op een grid van $\degprint{5} \times \degprint{5}$. Na een zeer uitgebreide meetcampagne gespreid over 3 jaren werd het \textbf{World Geodetic System 1972} (WGS72) voltooid. Gebaseerd op een globale vereffening van de beschikbare data werden de parameters herzien~: $a = \mrprint{6378135}$ en $f = \frac{1}{198.26}$.
+
+In het begin van de jaren 1980 bleek het WGS72 systeem niet meer geschikt om de beschikbare geografische informatie op correcte wijze te integreren met voldoende hoge nauwkeurigheid. De verbeterde kwaliteit van de metingen, de toegenomen dichtheid en spreiding van meetstations over de aarde, nieuwe meettechnieken en meetwaarden, VLBI (\emph{Very Long Baseline Interferometry}) meetdata en de vooruitgang in de toepassing van satellietmetingen vormden de basis voor de ontwikkeling van een nieuw globaal geodetisch datum.
+
+Het nieuwe World Geodetic System werd het \textbf{WGS84} systeem genoemd en is actueel het referentiesysteem in gebruik door het Global Positioning System GPS. WGS84 is \textbf{geocentrisch} en globaal consistent tot op $\pm\mrprint{1}$. Het ITRS systeem (Sectie~\ref{sec:itrs-systeem}) is eveneens geocentrisch en heeft een betere consistentie van enkele \centi\meter{}. WGS84 is op het \meter{}-niveau identiek aan het ITRS-systeem. Oorspronkelijk gebruikte het WGS84 systeem de GRS80 ellipsoïde, maar enkele verfijningen gericht op de berekening van de orbitale elementen van satellieten, noopten een minieme wijziging die geen invloed heeft op typisch topografisch gebruik. De tabel~\ref{tab:globaldatums} geeft een overzicht van de ellipsoïdale parameters.
+\begin{table}
+	[!ht]
+	\centering
+	\begin{tabular}
+		[h]{lccc} \hline \rowcolor{grijs} \textbf{Ellipsoïde} & $\mathbf{a}$ & $\mathbf{b}$ & $\mathbf{\frac{1}{f}}$ \\\hline GRS80 & \mrprint{6378137.0} & $\approx\mrprint{6356752.314140}$ & \numprint{298.257222101} \\\hline WGS80 & \mrprint{6378137.0} & $\approx\mrprint{6356752.314245}$ & \numprint{298.257223563} \\\hline WGRS80/84 & \mrprint{6378137.0} & $\approx\mrprint{6356752.3}$ & \numprint{298.257} \\\hline
+	\end{tabular}
+	\caption{De belangrijkste ellipsoïdale parameters voor globale geodetische datums}
+	\label{tab:globaldatums}
+\end{table}
+
+De laatste revisie van het WGS84 systeem bevat eveneens een geoïde of \emph{Earth Gravity Model} waarvan de resolutie ongeveer \numprint[\kilo\meter]{100} bedraagt. De geoïdeondulatie $N$ bedraagt voor een globale omwentelingsellipsoïde maximaal \numprint{100} (Figuur~\ref{fig:geoidewgs84}).
+\begin{figure}
+	[!ht]
+	\begin{center}
+		\includegraphics[width=.85
+		\textwidth]{./03-REFSYSTEMS/FIGS/egm96} \\[3mm]
+		\includegraphics[width=.85
+		\textwidth]{./03-REFSYSTEMS/FIGS/geoid_egm}
+		\caption{Globale geoïde ondulatie ten opzichte van de WGS84 ellipsoïde}
+		\label{fig:geoidewgs84}
+	\end{center}
+\end{figure}
+\clearpage{}
+
+\subsection{Transformatie tussen geodetische datums}
+\label{sec:datum-transf}
+
+\subsubsection{Inleiding}
+\label{sec:inlgeodtransf}
+
+Het bestaan van verschillende globale en regionale geodetische datums noodzaakt het bestaan van transformaties waarbij de coördinaten van punten behorende tot één geodetisch datum (het \emph{source datum $s$}) getransformeerd kunnen worden naar de coördinaten uitgedrukt in een ander geodetisch datum (het \emph{target datum $t$}).
+
+De transformatie van coördinaten of \textbf{datum transformatie} is impliciet een concatenatie van meerdere opeenvolgende stappen (Figuur~\ref{fig:transfgeoddatum}).
+\begin{sidewaysfigure}
+	{!ht}
+	\centering \scalebox{.8}{
+	\input{./03-REFSYSTEMS/FIGS/coordtransf.pdf_t}}
+	\caption{Opeenvolgende stappen in een transformatie tussen geodetische datums}
+	\label{fig:transfgeoddatum}
+\end{sidewaysfigure}
+Om deze stappen te illustreren nemen we als voorbeeld de transformatie van het Belgische geodetisch datum BD72 (Tabel~\ref{tab:regionaledatums}) naar het globaal WGS84 datum. De coördinaten van de punten kunnen op verschillende wijze voorgesteld worden~:
+\begin{compactitem}
+	\item de mogelijke voorstellingen van de coördinaten van punten in het BD72 zijn~:
+	\begin{compactitem}
+		\item de Lambert projectie $\left( E, N \right)$ van 1972 (Sectie~\ref{sec:kartografie}) voor de planimetrisch component en altimetrisch volgens de TAW (\emph{Tweede Algemene Waterpassing}) hoogte $H$~;
+		\item de geodetisch geografische coördinaten $\left( \varphi, \lambda, h \right)$ op de internationale ellipsoïde 1927~;
+		\item de geocentrische cartesische coördinaten $\left( X, Y, Z \right)$ op de internationale ellipsoïde 1927.
+	\end{compactitem}
+	\item de mogelijke voorstellingen van de coördinaten van punten op de WGS84 ellipsoïde zijn~:
+	\begin{compactitem}
+		\item de UTM (\emph{Universal Transverse Mercator}) projectie $\left( E, N \right)$ en de ortometrische hoogte $H$ boven de EGM96 geoïde~;
+		\item de geodetisch geografische coördinaten $\left( \varphi, \lambda, h \right)$ op de WGS84 ellipsoïde~;
+		\item de geocentrische cartesische coördinaten $\left( X, Y, Z \right)$ op de WGS84 ellipsoïde.
+	\end{compactitem}
+\end{compactitem}
+
+De transformatie tussen de coördinaten van de projectie $\left( E, N \right)$ en de geodetisch geografische coördinaten $\left( \varphi, \lambda \right)$ op de ellipsoïde wordt behandeld in Sectie~\ref{sec:kartografie} (toepassing van de \emph{directe} en \emph{inverse} projectievergelijkingen). De ortometrische hoogte $H$ wordt aan de hand van de geoïde omgevormd tot een ellipsoïdale hoogte $h$.
+
+De transformatie tussen de geodetisch geografische $\left( \varphi, \lambda, h \right)$ en geocentrisch cartesische $\left( X, Y, Z \right)$ coördinaten verloopt volgens vergelijkingen~\eqref{eq-rmtg:17} en~\eqref{eq-rmtg:18}.
+
+De overgang tussen de beide geodetische datums gebeurt door toepassing van een \textbf{3D similaire transformatie} tussen de cartesische coördinaten. De overgang kan eveneens tussen de geodetische geografische coördinaten verlopen via de \textbf{Molodensky transformatie}.
+
+\subsubsection{Helmert transformatie tussen geodetische datums}
+\label{sec:helmert-transf}
+
+De \textbf{Helmert} transformatie is een similaire 3D transformatie tussen twee geodetische datums die toegepast wordt op de geocentrische cartesische coördinaten $\left( X, Y, Z \right)_S \rightarrow \left( X, Y, Z \right)_T$ (Figuur~\ref{fig:datumovergang}). De Helmert transformatie wordt ook de \textbf{7 parameters transformatie} genoemd.
+\begin{figure}
+	[!ht]
+	\begin{center}
+		\scalebox{0.8}{
+		\input{./03-REFSYSTEMS/FIGS/lokaal2globaalell.pdf_t}}
+		\caption{Datumtransformatie tussen 2 cartesische systemen}
+		\label{fig:datumovergang}
+	\end{center}
+\end{figure}
+
+De transformatie verloopt volgens~:
+\begin{equation}
+	\label{eq-rmtg:23} \left[
+	\begin{array}
+		[h]{c} X \\
+		Y \\
+		Z
+	\end{array}
+	\right]_T = \left[
+	\begin{array}
+		[h]{c} \Delta X \\
+		\Delta Y \\
+		\Delta Z
+	\end{array}
+	\right]_{S \rightarrow T} + (1+m \numprint{e-6}) \left[
+	\begin{array}
+		[h]{ccc} 1 & \epsilon_z & -\epsilon_y \\
+		-\epsilon_z & 1 & \epsilon_x \\
+		\epsilon_y & -\epsilon_x & 1
+	\end{array}
+	\right] \; \left[
+	\begin{array}
+		[h]{c} X \\
+		Y \\
+		Z
+	\end{array}
+	\right]_S
+\end{equation}
+\begin{tabularx}
+	{
+	\textwidth{}}{lllX} met~: & $\left( \Delta X, \Delta Y, \Delta Z \right)_{S \rightarrow T}$ & \ldots{} & de \textbf{translatievector} die de oorsprong van het datum $S$ laat samenvallen met de oorsprong van het datum $T$. \\
+	& $\left( \epsilon_x, \epsilon_y, \epsilon_z \right)$ & \ldots{} & \textbf{rotaties} toegepast op de positievector van $M$. De tekenconventie is zo dat een rotatie positief is wanneer de rotatievector van $M$ een beweging in uurwijzerzin beschrijft gezien vanaf de oorsprong van het coördinatenstelsel. Aangezien de assen van geodetische datums nagenoeg opgelijnd met elkaar liggen, zijn de rotatiehoeken klein zodat $\cos\epsilon_i \approx 1$ en $\sin\epsilon_i \approx \epsilon_i$. \\
+	& $m$ & \ldots{} & een \textbf{schaalcorrectie} toegepast op de positievector van $M$. De toegepaste schaal bedraagt $S = 1+ m \numprint{e-6}$, zodat $m$ de schaalcorrectie is uitgedrukt in ppm (\emph{part per million}).\\
+\end{tabularx}
+
+De vergelijking~\eqref{eq-rmtg:23}, waarbij de rotaties worden toegepast op de positievector van $M$, wordt de \textbf{positievector transformatie} genoemd en wordt meestal in Europa toegepast. In de VSA maakt men meestal gebruik van een analoge transformatie die aangeduid wordt door de term \textbf{Coordinate Frame Rotation}. De formule is~:
+\begin{equation}
+	\label{eq:6} \left[
+	\begin{array}
+		[h]{c} X \\
+		Y \\
+		Z
+	\end{array}
+	\right]_T = \left[
+	\begin{array}
+		[h]{c} \Delta X \\
+		\Delta Y \\
+		\Delta Z
+	\end{array}
+	\right]_{S \rightarrow T} + (1+m \numprint{e-6}) \left[
+	\begin{array}
+		[h]{ccc} 1 & -\epsilon_z & \epsilon_y \\
+		\epsilon_z & 1 & -\epsilon_x \\
+		-\epsilon_y & \epsilon_x & 1
+	\end{array}
+	\right] \; \left[
+	\begin{array}
+		[h]{c} X \\
+		Y \\
+		Z
+	\end{array}
+	\right]_S
+\end{equation}
+waarbij de betekenis van de translatieparameters $\left( \Delta X, \Delta Y, \Delta Z \right)_{S \rightarrow T}$ en de schaalcorrectie $m$ identiek zijn. De rotatieparameters $\left( \epsilon_x, \epsilon_y, \epsilon_z \right)$ stellen nu echter de rotaties voor die aan de assen van het coördinatenstelsel worden toegepast. De conventie is dat een rotatie positief is in uurwijzerzin wanneer het coördinatenstelsel in uurwijzerzin rond de as draait gezien vanuit het centrum van dit systeem. Deze verschillende keuze van rotatiezin heeft tot gevolg dat een positieve rotatie volgens ene definitie negatief is volgens de andere definitie.
+
+\subsubsection{De Molodensky transformatie}
+\label{sec:molodensky-transf}
+
+De basis voor de \textbf{Molodensky transformatie} (tussen de geodetisch geografische coördinaten van twee geodetische datums) is de aanname dat alle (coördinaat)verschillen te wijten zijn aan~:
+\begin{inparaenum}
+	[(a)]
+	\item een \textbf{translatie} van de oorsprong $\vec\Delta = \left( \Delta X, \Delta Y, \Delta Z \right)$,
+	\item een \textbf{verschil} in de dimensies van de ellipsoïden, $\Delta a$ en $\Delta f$, en
+	\item alle verschillen worden door Taylor reeksontwikkelingen beperkt tot de lineaire term beschreven.
+\end{inparaenum}
+De Molodensky transformatie wordt verder gecompliceerd door twee elementen. Ten eerste zijn de (coördinaat)verschillen uitgeschreven per component en worden ze niet in vectoriële notatie opgesteld. Ten tweede zijn de verschillen initieel uitgedrukt volgens de $\left( E, N, U \right)$ richtingen. De $E$ en $N$ componenten worden vervolgens geconverteerd naar hoekverschillen voor de lengte en de breedte. Deze conversie doet een beroep op de \textbf{krommingstralen} volgens de meridiaan en volgens de eerste verticaal.
+
+De eenheidsvectoren $\left( \vec e_E, \vec e_N, \vec e_U \right)$ volgens de drie richtingen bedragen~:
+\begin{equation}
+	\label{eq:13}
+	\begin{array}
+		[h]{lccccccc} \vec e_E = & \left( \right. & -\sin\lambda & , & \cos\lambda & , & 0 & \left. \right) \\
+		\vec e_N = & \left( \right.& -\sin\varphi\cos\lambda & , & -\sin\varphi\sin\lambda & , & \cos\varphi & \left. \right) \\
+		\vec e_U = & \left( \right. & \cos\varphi\cos\lambda & , & \cos\varphi\sin\lambda & , & \sin\varphi & \left.\right) \\
+	\end{array}
+\end{equation}
+De verschillen te wijten aan de translatie van de oorsprong worden bekomen door het vormen van het vectorieel product met deze richtingsvectoren. Het verschil in dimensie van de ellipsoïden wordt bekomen door enkele afleidingen. Dit geeft, in eenheden van afstand voor de verschuivingen volgens de $\left( E, N, U \right)$ richtingen~:
+\begin{equation}
+	\label{eq:15}
+	\begin{array}
+		[h]{l} \Delta E = \vec e_E . \vec\Delta \\
+		\Delta N = \vec e_N . \vec\Delta + \displaystyle \frac{\Delta a}{a} e^2 R_N \cos\varphi \sin\varphi + \Delta f \left[ \displaystyle \frac{a}{b} R_M + \frac{b}{a} R_N \right] \cos\varphi \sin\varphi \\
+		\Delta U = \vec e_U . \vec\Delta - \Delta a \displaystyle \frac{a}{R_N} + \Delta f \displaystyle \frac{b}{a} R_N \sin^2 \varphi
+	\end{array}
+\end{equation}
+Vervolgens worden de verschillen in $E$ en $N$ component omgerekend naar verschillen in $\lambda$ en $\varphi$ waarbij als eenheid de boogseconde wordt gebruikt. De schaalgrootheden zijn~:
+\begin{displaymath}
+	\begin{array}
+		[h]{l} L_E = \left( R_N + U \right) \cos\varphi \sin\secdegprint{1} \\
+		L_N = \left( R_M + U \right) \sin\secdegprint{1}
+	\end{array}
+\end{displaymath}
+zodat de (coördinaat)verschillen in lengte en breedte gegeven worden door~:
+\begin{equation}
+	\label{eq:16}
+	\begin{array}
+		[h]{l} \Delta\lambda'' = \displaystyle \frac{\Delta E}{L_E} \\
+		\Delta\varphi'' = \displaystyle \frac{\Delta N}{L_N}
+	\end{array}
+\end{equation}
+Het probleem van de Molodensky transformatie is dat slechts 5 parameters $\left( \Delta X, \Delta Y, \Delta Z, \Delta a, \Delta f \right)$ worden gebruikt. Deze parameters kunnen voor voldoende kleine zones worden gebruikt, maar resulteren in fouten van \mrprint{10} of meer over grote gebieden zoals NAD83 en ED50.

@@ -1,0 +1,453 @@
+
+
+% -*- root: ../SE115master.nl.tex -*-
+%  OPGELET : verandering niveau SECTIES vanaf hier -- deze zin daarna weg doen
+\section{Algemene beschrijving van de bewegingen van de aarde}
+\label{sec:mouv-terre}
+
+\subsection{Algemeenheden}
+\label{sec:bewegingalgemeen}
+
+Waarnemingen tonen aan dat de fundamentele referentievlakken en richtingen veranderen in functie van de tijd~: beide vormen de basis voor de definitie van referentiesystemen (Sectie~\ref{sec:CRFrame} en Sectie~\ref{sec:hemelsfeer} voor de 2D-richtingsindicatoren) zodat hun bewegingen ertoe leiden dat de materialisatie of \emph{frame} van een referentiesysteem enkel gedefinieerd is wanneer een \textbf{datering} (zoals \acs{ITRF}89) dit systeem vergezelt. Onder de diverse bewegingen onderscheidt men~:
+\begin{compactitem}
+	\item de beweging van het centrum van de aarde rond de zon. Deze beweging wordt dikwijls aangeduid door de term \textbf{translatie(beweging)}~;
+	\item de beweging van de aarde rond haar massacentrum waarvan de belangrijkste beweging overeenstemt met de \textbf{dagelijkse rotatie} van de aarde om haar rotatieas. Men onderscheidt verder de \textbf{precessie(beweging)} en de \textbf{nutatie(beweging)}, dit zijn variaties van de rotatieas tenopzichte van de hemelsfeer, en de \textbf{polhodie} of \textbf{poolbeweging}, gekenmerkt door de variatie van deze as tenopzichte van de aardkorst.
+\end{compactitem}
+
+De \textbf{precessie} en de \textbf{nutatie} vinden hun oorsprong in de \textbf{differentiële gravitationele krachten} uitgeoefend op de aarde door de hemellichamen van het Zonnestelsel. Men onderscheidt de volgende invloeden~:
+\begin{compactenum}
+	\item de planeten en hune manen beïnvloeden de oriëntatie van de poolas $PP'$ en bijgevolg van het evenaarsvlak~: dit is de \textbf{planetaire precessie}~;
+	\item de maan en de zon veroorzaken hetzelfde fenomeen, maar met een hogere intensiteit~: men spreekt van de \textbf{luni-solaire precessie}~;
+\end{compactenum}
+De combinatie van beide invloeden verandert de ruimtelijke oriëntatie van de poolas $PP'$ en wordt aangeduid door de \textbf{algemene precessie}. De algemene precessie wordt gekenmerkt door een \textbf{seculaire beweging}, aangeduid door de term \textbf{precessie}, en een \textbf{periodiek fenomeen} met korte periode, \textbf{nutatie} genoemd. Aangezien de precessie en de nutatie de ruimtelijke oriëntatie van de poolas $PP'$ van de aarde beïnvloeden, veranderen zij ook de positie van het lente-equinox $\gamma$, de oriëntatie van het evenaarsvlak en de schuinheid van de ecliptica $\epsilon$.
+
+De \textbf{poolbeweging} of \textbf{polhodie} vindt haar oorsprong in de veranderlijke verdeling van de massa intern in de aarde. Hierdoor zal de oriëntatie van de poolas $PP'$ veranderen ten opzichte van de aardkorst.
+
+Hieruit volgt dat de invloed van het verschil tussen de \textbf{precessie-nutatie} en de \textbf{poolbeweging} is~:
+\begin{compactitem}
+	\item de precessie en de nutatie veranderen de coördinaten van de sterren $(\alpha,\delta)$~;
+	\item de poolbeweging beïnvloedt de coördinaten van een waarnemer $(\lambda,\varphi)$.
+\end{compactitem}
+
+\subsection{Verband tussen het \acs{ICRS} en het \acs{ITRS}}
+\label{sec:verband-icrs-itrs}
+
+De transformatie van het \ac{ICRS}-systeem naar het aardvaste \ac{ITRS}-systeem wordt gerealiseerd door een opeenvolging van rotaties die de effecten van de \textbf{precessie}, \textbf{nutatie}, \textbf{aardrotatie} en de \textbf{poolbeweging} beschrijven~\cite{seeber2003satellite}~\cite{bourda2004precession}. Voor een ruimtelijk richting, voorgesteld door een punt $M$ op de hemelsfeer, geldt dat~:
+\begin{equation}
+	\label{eq-rmtg:5} \vec{r}_{\ITRS} = \mathbf{S} \mathbf{N} \mathbf{P} \; \vec{r}_{\ICRS}
+\end{equation}
+\begin{tabularx}
+	{\linewidth{}}{lllX} met~: & $\mathbf{S}$ & \ldots{} & rotatiematrix die de dagelijkse beweging en de poolbeweging van de aarde modelleert \\
+	& $\mathbf{N}$ & \ldots{} & modelleert de nutatie beweging \\
+	& $\mathbf{P}$ & \ldots{} & modelleert de precessie beweging \\
+\end{tabularx}
+De elementen van de rotatiematrices dienen met een voldoende hoge nauwkeurigheid berekend te worden.
+
+De volgende paragrafen beschrijven gedetailleerd deze verschillende bewegingen.
+
+\subsection{Precessie en nutatie van de aarde}
+\label{sec:precessie-en-nutatie}
+
+\begin{compactdesc}
+	\item [Historiek] ~\\
+	De rotatieas $PP'$ van de aarde, en het daarbij verbonden evenaarsvlak, zijn geen hemelvaste elementen maar veranderen hun ruimtelijke oriëntatie onder invloed van het draaimoment dat ontstaat door de gravitationele werking van de zon en de maan (en in mindere mate van de planeten) op de aardse equatoriale uitstulpingen. Deze beweging wordt opgesplitst in een gemiddelde seculaire beweging, de \textbf{precessie}, en een periodiek aandeel, de \textbf{nutatie}.
+
+	De precessiebeweging van de aarde werd ontdekt door \textsc{Hypparcus} door de ecliptische lengte en breedte $(\Lambda,\Phi)$ van een reeks sterren op te meten en deze resultaten te vergelijken met 150 jaar oude waarnemingen. Hij stelde vast dat de ecliptische lengte toenam met eenzelfde bedrag terwijl de ecliptische breedte onveranderd bleef. \textsc{Hypparcus} berekende ook de lengte van het siderale en het tropische jaar en stelde vast dat beide waarden verschilden. \textsc{Hypparcus} verbond aan deze bevindingen de conclusie dat het lenteequinox $\gamma$ zich verplaatst in het vlak van de ecliptica in onrechtstreekse zin. De verplaatsingssnelheid bedraagt \secdegprint{50.2} per jaar zodat het lenteequinox $\gamma$ de volledige ecliptica doorloopt in een periode van \numprint{25800} jaren.
+
+	Het is slechts veel later dat \textsc{Bradley} (1693--1762) vaststelde dat de verplaatsing van het lenteequinox niet zo gelijkmatig verloopt als tot dan toe verondersteld werd~: bovenop de precessiebeweging stelde hij vast dat de declinatie van de hemellichamen fluctueerde wat hij toeschreef aan een periodieke variatie van het evenaarsvlak ten opzichte van het eclipticavlak~: deze periodieke variatie van de schuinheid $\epsilon$ van de ecliptica wordt door de term nutatie aangeduid.
+
+	De precessie en nutatie vinden beiden hun oorsprong in de gravitationele werking van de hemellichamen behorende tot het zonnestelsel. De \textbf{planetaire precessie} is klein vergeleken met de \textbf{luni-solaire component}. In de volgende redenering zullen we de gecombineerde invloed van de zon en de maan onderzoeken.
+	\item[De getijdenwerking] ~\\
+	Onder invloed van de zon en de planeten ondergaat de aarde een getijdenwerking. Deze getijdenwerking vindt haar oorsprong in de differentiële gravitationele krachten die de hemellichamen op de niet sferische aarde uitoefenen. De universele gravitatiewet van \textsc{Newton} (Sectie~\ref{sec:Form-univ-grav}) bepaalt de grootte en zin van deze krachten~:
+	\begin{equation}
+		\label{eq:beweging-5} \vec F = -\vec u_r G \frac{Mm}{r^2}
+	\end{equation}
+	\begin{tabularx}
+		{\linewidth{}}{lllX} met~: & $M,m$ & \ldots{} & respectievelijk de aantrekkende en aangetrokken puntmassa \\
+		& $\vec u_r$ & \ldots{} & een eenheidsvector vanaf de aantrekkende puntmassa tot de aangetrokken puntmassa \\
+		& $r$ & \ldots{} & de afstand tussen beide puntmassa's \\
+		& $G$ & \ldots{} & de universele graviteitsconstante \\
+	\end{tabularx}
+	Het niet bolvormig zijn van de aarde veroorzaakt een getijdenwerking op de aarde (Figuur~\ref{fig:getijdenprecessie}).
+	\begin{figure}
+		[!ht]
+		\centering \scalebox{.8}{
+		\input{./03-REFSYSTEMS/FIGS/getijdenwerking.pdf_t}}
+		\caption{De getijdenwerking onder invloed van de differentiële gravitationele werking van de zon}
+		\label{fig:getijdenprecessie}
+	\end{figure}
+	We kunnen de universele gravitatiewet toepassen op de puntmassa's $m$, $m_1$ en $m_2$ (met gelijke massa $m$) gelegen in het eclipticavlak (Figuur~\ref{fig:getijdenprecessie}). De respectievelijke afstanden van deze puntmassa's tot de aantrekkende massa $M$ zijn $r$, $r_1 = r - \Delta r$ en $r_2 = r + \Delta r$, zodat de gravitatiekrachten gegeven worden door~:
+	\begin{equation}
+		\label{eq:7} \left\{
+		\begin{array}
+			[H]{l} \vec F = -\vec u_r G \frac{Mm}{r^2} \\
+			\vec F_1 = -\vec u_r G \frac{Mm_1}{{r_1}^2} = -\vec u_r G \frac{Mm}{\left( r - \Delta r \right)^2} \\
+			\vec F_2 = -\vec u_r G \frac{Mm_2}{{r_2}^2} = -\vec u_r G \frac{Mm}{\left( r + \Delta r \right) ^2}
+		\end{array}
+		\right.
+	\end{equation}
+	In vergelijking~\eqref{eq:7} expliciteren we de afstand $r$~:
+	\begin{equation}
+		\label{eq:8} \left\{
+		\begin{array}
+			[H]{l} \vec F = -\vec u_r G \frac{Mm}{r^2} \\
+			\vec F_1 = -\vec u_r G \frac{Mm}{r^2} \times \frac{1}{\left( 1 - \frac{\Delta r}{r} \right)^2} \\
+			\vec F_2 = -\vec u_r G \frac{Mm}{r^2} \times \frac{1}{\left( 1 + \frac{\Delta r}{r} \right)^2}
+		\end{array}
+		\right.
+	\end{equation}
+	Toepassing van~:
+	\begin{displaymath}
+		\frac{1}{\left( 1 + x \right)^2} = 1 - 2 x + 3 x^2 - \ldots
+	\end{displaymath}
+	leidt tot~:
+	\begin{equation}
+		\label{eq:9} \left\{
+		\begin{array}
+			[H]{l} \vec F = -\vec u_r G \frac{Mm}{r^2} \\
+			\vec F_1 = -\vec u_r \left( G \frac{Mm}{r^2} + G \frac{2 M m}{r^2} \frac{\Delta r}{r} + \ldots \right) \\
+			\vec F_2 = -\vec u_r \left( G \frac{Mm}{r^2} - G \frac{2 M m}{r^2} \frac{\Delta r}{r} - \ldots \right) \\
+		\end{array}
+		\right.
+	\end{equation}
+	In de uitdrukkingen voor de krachten $F_1$ en $F_2$ stelt de eerste term de gravitationele kracht voor wanneer de puntmassa gelegen is in het gravitatiecentrum van de aangetrokken massa. De lineaire termen in de reeksontwikkeling zijn overwegend ($\frac{\Delta r}{r} \ll 1$) en stellen de getijdenkracht $F_{t,1}$ en $F_{t,2}$ in de puntmassa's $m_1$ en $m_2$ voor~:
+	\begin{equation}
+		\label{eq:10} \left\{
+		\begin{array}
+			[H]{l} \vec F_{t,1} \approx -\vec u_r G \frac{2 M m}{r^2} \frac{\Delta r}{r} \\
+			\vec F_{t,2} \approx +\vec u_r G \frac{2 M m}{r^2} \frac{\Delta r}{r} \\
+		\end{array}
+		\right.
+	\end{equation}
+	De getijdenkracht in de puntmassa $m_1$ is gericht naar het aantrekkende lichaam $M$ terwijl ze in de puntmassa $m_2$ in tegengestelde zin gericht is.
+
+	De getijdenkrachten kunnen ook berekend worden in de punten die niet in het eclipticavlak gelegen zijn, bijvoorbeeld in de ecliptische polen $\Pi$ en $\Pi'$. In deze beide punten zijn de getijdenkrachten naar binnen toe gericht en is hun amplitude in eerste benadering de helft van $\left| F_{t,1} \right|$. De getijdenkrachten die inwerken op de aarde worden in figuur~\ref{fig:getijdenkrachten} voorgesteld (voorstelling geldig wanneer het eclipticavlak samenvalt met het evenaarsvlak).
+	\begin{figure}
+		[!ht]
+		\centering \scalebox{.7}{
+		\input{./03-REFSYSTEMS/FIGS/getijdenkrachten.pdf_t}}
+		\caption{De getijdenkrachten op het oppervlak van de aarde}
+		\label{fig:getijdenkrachten}
+	\end{figure}
+	\item[Precessiebeweging te wijten aan de invloed van de zon op de aarde] ~\\
+	Wanneer de bovenstaande redenering wordt uitgebreid tot massa's met een eindige dimensie, kunnen we ze toepassen op de 3 onderscheiden onderverdelingen (Figuur~\ref{fig:precessie}) van de aarde, namelijk de centrale bol, de equatoriale uitstulping in de richting van de zon en de equatoriale uitstulping verwijderd van de zon. De respectievelijke massacentra zijn $O$, $C_1$ en $C_2$. Figuur~\ref{fig:precessie} schematiseert het gravitationele krachtenstelsel dat door de zon op de aarde wordt uitgeoefend. Voor de eenvoud van de redenering steunen we op het mathematische model van de aarde en nemen we aan dat de massaverdeling homogeen is.
+	\begin{figure}
+		[!ht]
+		\begin{center}
+			\scalebox{0.8}{
+			\input{./03-REFSYSTEMS/FIGS/precessie.pdf_t}}
+			\caption{De gravitationele werking van de zon op de aarde}
+			\label{fig:precessie}
+		\end{center}
+	\end{figure}
+	De gravitationele kracht door de zon uitgeoefend op de bol ingeschreven in het ellipsoïdale model van de aarde wordt voorgesteld door de kracht $\vec{F}$ terwijl de krachten $\vec{F}_1$ en $\vec{F}_2$ de gravitationele werking voorstellen van de zon op beide equatoriele uitstulpingen.
+
+	Aangezien de afstand van beide equatoriele uitstulpingen tot de zon verschillend is, zal de kracht $F_1$ groter zijn dan de kracht $F_2$ waardoor de resultante $\vec{R}$ van deze beide krachten niet aangrijpt in het massacentrum $O$ van de aarde. Aan het krachtenstelsel $\left\{ \vec{F}, \vec{R} \right\}$ voegen we de krachten $\vec{R}_1$ en $\vec{R}_2$ toe gekenmerkt door~:
+	\begin{compactitem}
+		\item de grootte $R_1$ en $R_2$ van beide krachten zijn gelijk aan de magnitude van de kracht $R$~;
+		\item beide krachten grijpen aan in het massacentrum $O$ van de aarde~;
+		\item de krachten $\vec{R}_1$ en $\vec{R}_2$ zijn tegengesteld gericht.
+	\end{compactitem}
+	Door deze toevoeging verandert er niets aan het uitgeoefende krachtenstelsel~:
+	\begin{displaymath}
+		\left\{ \vec{F}, \vec{R} \right\} \equiv \left\{ \vec{F}, \vec{R}, \vec{R}_1, \vec{R}_2 \right\}
+	\end{displaymath}
+	Dit laatste krachtenstelsel leidt tot de volgende interpretatie~:
+	\begin{compactitem}
+		\item het krachtenstelsel $\left\{ \vec{F}, \vec{R}_1 \right\}$ grijpt aan in het massacentrum $O$ van de aarde en is gelegen in het eclipticavlak. Deze krachten resulteren in de translatiebeweging van de aarde om de zon~;
+		\item het krachtenstelsel $\left\{ \vec{R}, \vec{R}_2 \right\}$ bepaalt een koppel $\vec{C}$ gelegen in een vlak evenwijdig aan het eclipticavlak.
+	\end{compactitem}
+
+	De aarde draait rond de poolas $PP'$ en reageert op dit koppel zoals een gyroscoop.
+
+	Het gedrag van een gyroscoop wordt beschreven door~:
+	\begin{equation}
+		\label{eq:11} \vec C = \frac{d\vec L}{dt} = \frac{d \left( I \vec \omega \right)}{dt} = I \vec{\dot\omega}
+	\end{equation}
+	\begin{tabularx}
+		{\linewidth{}}{lllX} met~: & $\vec C$ & \ldots{} & het koppel uitgeoefend op de gyroscoop~; \\
+		& $\vec L$ & \ldots{} & het hoekmoment van de gyroscoop rond zijn rotatieas~; \\
+		& $I$ & \ldots{} & het inertiemoment van de gyroscoop rond zijn rotatieas~; \\
+		& $\omega$ & \ldots{} & de hoeksnelheid rond de rotatieas.
+	\end{tabularx}
+
+	Het hoekmoment $\vec L$ van een puntmassa rond de oorsprong (Figuur~\ref{fig:hoekmoment}) wordt gedefinieerd door~:
+	\begin{figure}
+		[!ht]
+		\centering \scalebox{.8}{
+		\input{./03-REFSYSTEMS/FIGS/hoekmoment.pdf_t}}
+		\caption{Definitie van het hoekmoment van een puntmassa}
+		\label{fig:hoekmoment}
+	\end{figure}
+	\begin{displaymath}
+		\vec L \doteq \vec r \times \vec p
+	\end{displaymath}
+	\begin{tabularx}
+		{\linewidth{}}{lllX} met~: & $\vec r$ & \ldots{} & de liggingsvector van de puntmassa $m$~; \\
+		& $\vec p = m \vec v$ & \ldots{} & de hoeveelheid beweging van de puntmassa $m$.
+	\end{tabularx}
+	Wanneer de puntmassa een rotatie met snelheid $\omega$ rond de oorsprong $O$ uitvoert op een afstand $r$ dan bedraagt de hoeveelheid beweging $\vec p = m \omega r \vec u_t$. Het hoekmoment voor de puntmassa wordt $\vec L = r \vec u_r \times m \omega r \vec u_t = m \omega r^2 \vec u_r \times \vec u_t$ en is gericht volgens de richtingsvector loodrecht op het vlak gevormd door de vectoren $\left( \vec u_r, \vec u_t \right)$.
+
+	Het inertiemoment van een puntmassa $m$ rond een punt $O$ of rond een as $a$, loodrecht op het vlak $\left( \vec u_r, \vec u_t \right)$, wordt gedefinieerd door~:
+	\begin{equation}
+		\label{eq:12} I \doteq m r^2
+	\end{equation}
+	zodat het hoekmoment herschreven kan worden als $\vec L = I \omega \vec u_{\perp}$ met $\vec u_{\perp} = \vec u_r \times \vec u_t$.
+
+	Het inertiemoment van een vast lichaam wordt bepaald door de integratie uit te voeren over haar volume~:
+	\begin{displaymath}
+		I = \int\!\!\!\!\int\!\!\!\!\int_V \, r^2 \rho \left( x,y,z \right) dx dy dz
+	\end{displaymath}
+	\begin{tabularx}
+		{\linewidth{}}{llX} met~: & $V$ & \ldots{} het volume van het vaste lichaam~; \\
+		& $\rho$ & \ldots{} de massadichtheidsfunctie~; \\
+		& $x,y,z$ & \ldots{} de cartesische coördinaten van een punt behorende tot het lichaam.
+	\end{tabularx}
+	Voor een bolvormig lichaam met constante massadensiteit leidt de integraal tot $I = \frac{2 m r^2}{5}$. De aarde kan in eerste instantie geassimileerd worden met een bol met constante massadensiteit die draait rond haar hoofdinertieas $PP'$.
+
+	Uit de bovenstaande redenering volgt dat wanneer het koppel $\vec C$ loodrecht ten opzichte van de rotatieas wordt toegepast, de gyroscoop onderhevig zal zijn aan een beweging die verloopt volgens de richting loodrecht op het vlak gevormd door het koppel $\vec C$ en het hoekmoment $\vec L$. Deze beweging wordt de \textbf{precessie} genoemd. De hoeksnelheid van de precessie $\vec \omega_P$ wordt bepaald door het volgende kruisprodukt~:
+	\begin{equation}
+		\label{eq:beweging-14} \vec C = \vec\omega_P \times \vec L
+	\end{equation}
+
+	De grootte van de precessiehoeksnelheid wordt gegeven door~:
+	\begin{displaymath}
+		\omega_P = \frac{C}{I \omega}
+	\end{displaymath}
+	waarin het inertiemoment $I$ en de hoeksnelheid $\omega$ rond de rotatieas ($PP'$ in het geval van de aarde) van het lichaam gemeten worden. De periode $T_P$ van de precessie wordt bepaald uit~:
+	\begin{displaymath}
+		\omega_P = \frac{2 \pi}{T_P} \quad \rightarrowtail T_P = \frac{4 \pi^2 I}{C T}
+	\end{displaymath}
+	waarbij $T$ de periode van rotatie van het lichaam rond zijn rotatieas is.
+
+	Door de grote massa $m_03-REFSYSTEMS$ bezit de aarde een groot inertiemoment rond haar rotatieas $PP'$ en reageert ze op de aanwezigheid van het storende koppel $\vec{C}$, uitgeoefend door de differentiële gravitationele krachten van de zon, door haar rotatieas $PP'$ te bewegen rond de as $\Pi\Pi'$ (de precessieas). De rotatieas $PP'$ beschrijft een kegelvormig oppervlak beschrijft rond deze precessieas met periode $T_P$ (Figuur~\ref{fig:precessietol}).
+	\begin{figure}
+		[!ht]
+		\centering
+		\includegraphics[height=.2
+		\textheight]{./03-REFSYSTEMS/FIGS/precessiontoupie}
+		\caption{Precessie van een tol}
+		\label{fig:precessietol}
+	\end{figure}
+	\item[Precessiebeweging te wijten aan de gecombineerde invloed van de zon en de maan] ~\\
+	Een analoge redenering toegepast op de gravitationele werking van de maan toont dat de rotatieas $PP'$ van de aarde eveneens een kegelvormig oppervlak beschrijft rond de poolas $LL'$ van het maanorbiet.
+
+	Onderzoeken we de combinatie van beide individuele bewegingen. De helling van het maanorbiet (Figuur~\ref{fig:maanorbiet}) ten opzichte van het eclipticavlak bedraagt gemiddeld \dmprint{5}{09} en varieert ten gevolge van stoorkrachten tussen de extreme waarden \dmprint{4}{58} en \dmprint{5}{20} gedurende een periode van nagenoeg 6 maanden.
+	\begin{figure}
+		[!ht]
+		\begin{center}
+			\scalebox{0.8}{
+			\input{./03-REFSYSTEMS/FIGS/maanorbiet.pdf_t}}
+			\caption{Oriëntatie van het maanorbiet ten opzichte van de ecliptica}
+			\label{fig:maanorbiet}
+		\end{center}
+	\end{figure}
+	Na ieder maanorbiet (om de aarde) van \numprint{27.32} dagen verplaatst de snijlijn van het maanorbiet zich op de ecliptica over ongeveer \dmprint{1}{30}. Aangezien de maan ongeveer 13 orbieten beschrijft gedurende 1 jaar bedraagt de periode van de verplaatsing van deze snijlijn 18,6 jaren. Ten gevolge van de verplaatsing van deze snijlijn varieert de declinatie $\delta_L$ van het maanorbiet tussen de extreme waarden $\dmprint{-28}{36} \rightarrow \dmprint{+28}{36}$ en $\dmprint{-18}{18} \rightarrow \dmprint{+18}{18}$ naargelang dat de stijgende knoop van het maanorbiet samenvalt met het lenteequinox $\gamma$ of het herfstequinox $\gamma'$. Deze continue variatie van de oriëntatie van het maanvlak houdt in dat de poollijn $LL'$ van het maanvlak eveneens continu haar oriëntatie in de ruimte verandert. De gecombineerde beweging van de poollijn $PP'$ ten gevolge van de gravitationele werking van de zon en de maan wordt geïllustreerd op de Figuur~\ref{fig:lunsolprecessie} voor twee waarnemingstijdstippen $t0$ en $t1$.
+	\begin{figure}
+		[!ht]
+		\begin{center}
+			\scalebox{0.8}{
+			\input{./03-REFSYSTEMS/FIGS/lunisolprecessie.pdf_t}}
+			\caption{de luni-solaire precessie van de poolas}
+			\label{fig:lunsolprecessie}
+		\end{center}
+	\end{figure}
+	Onder invloed van de zon verplaatst de poolas $PP'$ zich volgens de richting $P_{t0} \rightarrow \odot$ op beide tijdstippen. De invloed van de maan vertaalt zich in de verplaatsing $P_{t1} \rightarrow \star$. De gecombineerde verplaatsing gebeurt volgens de resultante waarvan de oriëntatie functie is van de onderlinge liggingen van $\Pi$, $P$ en $L$ op de tijdstippen $t0$ en $t1$.
+
+	Deze resulterende vectoren kunnen ontbonden worden in twee componenten (Figuur~\ref{fig:precessie-nutatie})~:
+	\begin{figure}
+		[!ht]
+		\begin{center}
+			\scalebox{0.8}{
+			\input{./03-REFSYSTEMS/FIGS/precessienutatie.pdf_t}}
+			\caption{De aardse precessie en nutatie}
+			\label{fig:precessie-nutatie}
+		\end{center}
+	\end{figure}
+	\begin{compactenum}
+		\item \textbf{een component volgens de richting van de precessie} veroorzaakt door de zon (richting $P_t \rightarrow \odot$). Deze component bepaalt de luni-solaire precessie~;
+		\item \textbf{een component loodrecht op de luni-solaire precessie} die de luni-solaire precessie verstoort. Deze term veroorzaakt schommelingen in de positie van de poollijn $PP'$ (en bijgevolg van het evenaarsvlak) rondom de gemiddelde positie van de poolas $PP'$. Deze stoorterm bepaalt de nutatie en kan voorgesteld worden door de nutatieellips.
+	\end{compactenum}
+	De \textbf{nutatieellips} wordt beschreven in \numprint[jaar]{18.6}. De halve grote as van deze nutatieellips bedraagt \secdegprint{9.21} en is georiënteerd volgens een ecliptische meridiaan. Deze component veroorzaakt een verandering in de schuinheid $\Delta\epsilon$ van de ecliptica ten opzichte van het evenaarsvlak. De halve kleine as bedraagt \secdegprint{6.86} en ligt volgens een ecliptische parallel en veroorzaakt een verandering in ecliptische lengte $\Lambda$ en in rechte klimming $\alpha$ die gemeten worden vanaf het lenteequinox $\gamma$ en wordt voorgesteld door $\Delta\Lambda$.
+	\item[De gemiddelde positie van ruimtelijke posities en oriëntaties] ~\\
+	De positie van het evenaarsvlak en het lenteequinox op basis van de inwerking van de precessie alleen wordt aangeduid door de termen \textbf{gemiddeld evenaarsvlak} en het \textbf{gemiddeld lenteequinox punt $\bar\gamma$}. Wanneer men eveneens de nutatie beschouwt, spreekt men van het \textbf{ware evenaarsvlak} en het \textbf{ware lenteequinox punt $\gamma$}. De overeenstemmende universele equatoriale coördinaten worden door de gemiddelde of ware coördinaten aangeduid. Deze posities zijn functie van het waarnemingstijdstip.
+	\item[De precessie- en nutatiematrix] ~\\
+	De transformatie van de gemiddelde positie op het referentietijdstip $t_0=\mbox{J2000}$ naar de gemiddelde positie op het waarnemingstijdstip $t$ wordt bekomen door toepassing van de precessiematrix $\mathbf{P}$~:
+	\begin{equation}
+		\label{eq-rmtg:6} \mathbf{P} = \mathbf{R}_3(-z) \mathbf{R}_2(\theta) \mathbf{R}_3(-\zeta)
+	\end{equation}
+	De precessiematrix bestaat uit een opeenvolging van 3 elementaire rotaties over de hoeken $-z$, $\theta$ en $-\zeta$ berekend volgens~:
+	\begin{equation}
+		\label{eq-rmtg:9} \left\{
+		\begin{array}
+			[h]{rl} \zeta =& \degprint{0.6406161} \; T + \degprint{0.0000839} \; T^2 + \degprint{0.0000050} \; T^3 \\
+			\theta =& \degprint{0.6406161} \; T + \degprint{0.0003041} \; T^2 + \degprint{0.0000051} \; T^3 \\
+			z =& \degprint{0.5567530} \; T + \degprint{0.0001185} \; T^2 + \degprint{0.0000116} \; T^3
+		\end{array}
+		\right.
+	\end{equation}
+	waarbij $T=t-t_0$ uitgedrukt wordt in juliaanse eeuwen van \numprint[dagen]{36525}.
+
+	De overgang van het gemiddelde evenaarsvlak en het gemiddelde lenteequinox punt naar het ware evenaarsvlak en het ware lenteequinox punt op het waarnemingstijdstip $t$ gebeurt door tussenkomst van de nutatiematrix $\mathbf{N}$~:
+	\begin{equation}
+		\label{eq-rmtg:10} \mathbf{N} = \mathbf{R}_1(-\epsilon-\Delta\epsilon) \mathbf{R}_3(-\Delta\Lambda) \mathbf{R}_1(\epsilon)
+	\end{equation}
+	\begin{tabular}
+		[h]{lrcl} met~: & $\epsilon$ & $\ldots$ & de schuinheid van de ecliptica \\
+		& $\Delta\epsilon$ & $\ldots$ & de nutatie in breedte \\
+		& $\Delta\Lambda$ & $\ldots$ & de nutatie in lengte \\
+	\end{tabular}
+
+	Voor de schuinheid van de ecliptica geldt~:
+	\begin{displaymath}
+		\epsilon = \dmsprint{23}{26}{21.448} - \secdegprint{46.815} \; T - \secdegprint{0.00059} \; T^2 + \secdegprint{0.001813} \; T^3
+	\end{displaymath}
+	Na de aanvaarding in 1980 door de \textbf{International Astronomical Union} (IAU) van de nutatietheorie gebaseerd op een elastisch model van de aarde wordt $\Delta\Lambda$ berekend aan de hand van een reeksontwikkeling met 106 coëfficiënten en $\Delta\epsilon$ door een ontwikkeling met 64 coëfficiënten. De belangrijkste termen zijn~:
+	\begin{eqnarray}
+		\label{eq-rmtg:11} \Delta\Lambda &=& -\secdegprint{17.1996} \; \sin\Omega - \secdegprint{1.3187} \; \sin(2F-2D-2\Omega) - \secdegprint{0.2274} \; \sin(2F-2\Omega) \qquad \\
+		\label{eq-rmtg:12} \Delta\epsilon &=& \secdegprint{9.2024} \; \cos\Omega + \secdegprint{0.5736} \; \cos(2F-2D-2\Omega) + \secdegprint{0.0927} \; \sin(2F-2\Omega)
+	\end{eqnarray}
+	\begin{tabularx}
+		{\linewidth}{lllX} met~: & $\Omega$ & \ldots & de gemiddelde lengte van de stijgende knoop van de maan \\
+		& $D$ & \ldots& de gemiddelde elongatiehoek van de maan \\
+		& $F=\lambda_M-\Omega$ & \ldots& met $\lambda_M$ de geografische lente van de maan \\
+	\end{tabularx}
+
+	De toepassing van de rotatiematrices voor de precessie en voor de nutatie leidt tot de bepaling van de ogenblikkelijke of ware universele equatoriale coördinaten $(X,Y,Z)_T$.
+
+	\item[Gevolgen van de precessiebeweging van de aarde] ~\\
+	Een gevolg van de precessie is een continu veranderen van de poolster. Actueel is de ster \textbf{\textsc{Polaris}} erg geschikt om de richting van het geografische noorden aan te duiden. In \numprint[BC]{3000} was de ster \textsc{Thuban} de poolster. Tengevolge van de precessie verandert eveneens de oriëntatie van de pool, de evenaar en het equinox.
+	\begin{figure}
+		[!ht]
+		\centering
+		\includegraphics[height=.3
+		\textheight]{./03-REFSYSTEMS/FIGS/outside_view_of_precession}
+
+		%
+		\hspace*{1cm}
+
+		%
+
+		\includegraphics[height=.3
+		\textheight]{./03-REFSYSTEMS/FIGS/precession_northern_hemisphere}
+
+		%
+
+		\caption{Illustratie van de precessie van de aarde}
+		\label{fig:illustratieprecessie}
+	\end{figure}
+\end{compactdesc}
+
+%\clearpage{}
+\subsection{De oriëntatieparameters voor de aarde}
+\label{sec:eop}
+
+De \textbf{\ac{EOP}} beschrijven de onregelmatige bewegingen van de aarde. Hieronder verstaat men
+\begin{inparaenum}
+	[(a)]
+	\item de \textbf{poolbeweging} of \textbf{polhodie} en
+	\item de dagelijkse \textbf{rotatiebeweging} van de aarde om haar rotatieas $PP'$.
+\end{inparaenum}
+\begin{compactdesc}
+	\item [De poolbeweging of polhodie van de rotatieas van de aarde] ~\\
+	De \textbf{poolbeweging} manifesteert zich door een beweging van de rotatieas $PP'$ van de aarde ten opzichte van de aardkorst. In tegenstelling tot de precessie en de nutatiebeweging van de aarde, kunnen de parameters met betrekking tot de oriëntatie van de rotatieas niet afgeleid worden uit een theoretisch model, maar steunen ze op waarnemingen die uitgevoerd worden binnen het kader van een internationale samenwerking. Voor de opkomst van de ruimtegeodestische technieken steunden deze metingen zich hoofdzakelijk op astronomische waarnemingen naar sterren. Sinds 1988 worden nieuwe technieken aangewend en is de \ac{IERS} het coördinerend organisme. Actueel worden hoofdzakelijk laser afstandsmetingen naar satellieten en de maan alsook \ac{VLBI} technieken toegepast bij de bepaling van deze parameters.
+
+	De poolbeweging bestaat uit
+	\begin{inparaenum}
+		[(a)]
+		\item een quasi-periodieke component, aangeduid door de term \textbf{Chandler wobble} met periode van \numprint[dagen]{435} en amplitude van ongeveer \secdegprint{0.7}, die zich op
+		\item een erg geleidelijke translatiebeweging, hoofdzakelijk in westelijke richting,
+	\end{inparaenum}
+	superponeert.
+
+	De positie van de ogenblikkelijke of ware rotatieas van de aarde wordt uitgedrukt ten opzichte van de conventioneel gedefinieerde \ac{CIO}. De ligging van de ware of ogenblikkelijke pool ten opzichte van de \ac{CIO} wordt bepaald door de coördinaten $x_P,y_P$ in het vlak rakend aan de aarde in de \ac{CIO}-pool (Figuur~\ref{fig:poolbewassen}).
+	\begin{figure}
+		[!ht]
+		\centering \scalebox{.8}{
+		\input{./03-REFSYSTEMS/FIGS/poolbewegingassen.pdf_t}}
+		\caption{Referentiesysteem voor het meten van de poolbeweging}
+		\label{fig:poolbewassen}
+	\end{figure}
+	Beide assen worden rakend aan de hemelsfeer verondersteld ter hoogte van de \ac{CIO}. De $x_P$ as is rakend aan de meridiaan van Greenwich en gericht naar Greenwich, terwijl de $y_P$-as positief naar het westen verondersteld wordt (Figuur~\ref{fig:polhodiebeweging}).
+	\begin{figure}
+		[!ht]
+		\begin{center}
+			\includegraphics[width=.8\linewidth]{./03-REFSYSTEMS/FIGS/polhodygray}
+			\caption{De poolbeweging of polhodie (detail 2000--2006; gemiddelde posities 1900--2000)}
+			\label{fig:polhodiebeweging}
+		\end{center}
+	\end{figure}
+	De poolbeweging is te wijten
+	\begin{inparaenum}
+		[(a)]
+		\item aan de bewegingen van de kern en de mantel van de aarde,
+		\item aan de herverdeling van de watermassa door het smelten van de ijskappen in Groenland en
+		\item aan het isostatische opveren, dit is het langzaam oprichten, van de landdelen die vroeger door gletsjers ingedrukt waren.
+	\end{inparaenum}
+	\item[De dagelijkse rotatiebeweging van de aarde] ~\\
+	Onder de \textbf{dagelijkse rotatiebeweging} van de aarde verstaat men de rotatiebeweging van de vast veronderstelde aarde rond haar rotatieas $PP'$. De aarde draait naar het oosten. Gezien vanaf \textsc{Polaris} draait de aarde in tegenwijzerzin. Het aardvaste \ac{ITRS} draait ten opzichte van het \ac{ICRS}. Op ieder ogenblik kan de hoek tussen de beide $X$-assen in het evenaarsvlak gemeten worden door \textbf{\ac{GAST}} en door $\UT{1}$.
+\end{compactdesc}
+De geometrie van de transformatie tussen het ware of ogenblikkelijke \ac{ITRS} en \ac{ICRS} wordt geïllustreerd in figuur~\ref{fig:eopparameters}.
+\begin{figure}
+	[!ht]
+	\begin{center}
+		\scalebox{0.8}{
+		\input{./03-REFSYSTEMS/FIGS/EOPparameters.pdf_t}}
+		\caption{Transformatie tussen het ware \acs{ITRS} en \acs{ICRS}}
+		\label{fig:eopparameters}
+	\end{center}
+\end{figure}
+De transformatie van het ogenblikkelijke of ware \ac{ITRS} naar het ware of ogenblikkelijke \ac{ICRS} gebeurt door 3 opeenvolgende rotaties. De parameters van deze rotaties zijn~:
+\begin{compactitem}
+	\item de ware Greenwich siderale tijd (of sterretijd), \ac{GAST}~;
+	\item de poolcoördinaten $(x_P, y_P)$.
+\end{compactitem}
+
+De transformatiematrix voor de overgang tussen de ogenblikkelijke systemen luidt~:
+\begin{equation}
+	\label{eq-rmtg:13} \mathbf{S} = \mathbf{R}_3(-\GAST) \mathbf{R}_1(y_P) \mathbf{R}_2(x_P)
+\end{equation}
+Door de kleine grootte van de coördinaten $(x_P;y_P)$ van de ware pool ten opzichte van de CTP geldt dat~:
+\begin{displaymath}
+	\mathbf{R}_1(y_P) \mathbf{R}_2(x_P) = \left[
+	\begin{array}
+		[h]{ccc} 1 & 0 & 0 \\
+		0 & 1 & y_P \\
+		0 & -y_P & 1
+	\end{array}
+	\right] \; \left[
+	\begin{array}
+		[h]{ccc} 1 & 0 & -x_P \\
+		0 & 1 & 0 \\
+		x_P & 0 & 1
+	\end{array}
+	\right] \; = \; \left[
+	\begin{array}
+		[h]{ccc} 1 & 0 & -x_P \\
+		x_p y_p & 1 & y_P \\
+		x_P & -y_P & 1
+	\end{array}
+	\right]
+\end{displaymath}
+
+\subsection{De rol van het \acl{IERS}}
+\label{sec:iers}
+
+Actueel is de \ac{IERS} verantwoordelijk voor de bepaling van deze referenties. Naar de toekomst toe zal het \ac{CTS} bepaald worden aan de hand van een globaal net van fundamentele waarnemingsstations, waarvan de coördinaten met de meest nauwkeurige technieken opgemeten zullen worden.
+
+In de berekening van de $S$ matrix hebben we te maken met de variabelen $(x_P, y_P, \mbox{GAST})$ die tot nu toe onbekend zijn. Deze variabelen zijn niet met een eenvoudige formule te berekenen en kunnen significant verschillen binnen een periode van enkele weken. De \ac{IERS} is er voor opgericht om de waarden van deze variabelen te verspreiden. De \ac{IERS} verzamelt daartoe verschillende schattingen van $x_P$; $y_P$ en $\mbox{UT1}-\mbox{UTC}$ en heeft als taak om de schrikkelseconden (Figuur~\ref{fig:leapsecond}) in \ac{UTC} te introduceren.
+\begin{figure}
+	[!ht]
+	\begin{center}
+		\scalebox{0.8}{
+		\input{./03-REFSYSTEMS/FIGS/leapsecond.pdf_t}}
+		\caption{Datering van een gebeurtenis tijdens een schrikkelseconde}
+		\label{fig:leapsecond}
+	\end{center}
+\end{figure}
+Deze waarden komen van verschillende internationale instituten\footnote{De Sectie \textbf{Tijd \& Meridiaan} van de \ac{KSB} is één van de deelnemende instituten} en worden zodanig bewerkt dat er samenvattingen van de afgelopen maand en tevens voorspellingen voor de komende maanden uit volgen. Voor nauwkeurige baanberekeningen zijn de voorspelde waarden in de samenvattingen niet voldoende en worden vaak de uiteindelijke waarden in de samenvatting van het \ac{IERS} Bulletin B gebruikt.
+
+\subsection{True of Date systemen}
+\label{sec:true-date-syst}
+
+Vaak worden referentiesystemen gekwalificeerd als \textbf{True Of Date} systemen. De betekenis hiervan is dat er een tijdelijke keuze gemaakt wordt voor een quasi-inertieel coördinatensysteem dat afwijkt van de J2000 definitie. De keuze houdt in dat de $P$ en $N$ matrix in vergelijking~\ref{eq-rmtg:5} gelijk gesteld worden aan de eenheidsmatrix. Precessie- en nutatie-effecten worden in dit geval niet uitgerekend ten opzichte van een referentietijd (bvb J2000) maar op een willekeurig gekozen tijdstip. Deze \textbf{True Of Date} systemen zijn geldig op een bepaald tijdstip en bij benadering toepasbaar voor de tijdstippen in de buurt van het gekozen referentietijdstip. Het voordeel van deze benadering is dat de $P$ en $N$ matrix niet meer uitgerekend hoeven te worden hetgeen de transformaties aanzienlijk vereenvoudigt. De $S$ matrix moet echter nog wel uitgerekend worden omdat de \acs{GAST}, $x_P$ en $y_P$ hoeken wel binnen een kort tijdsbestek veranderen. Een baanberekeningsprogramma voor aardse satellieten dat niet langer duurt dan enkele dagen blijkt van deze benadering geen of weinig hinder te ondervinden. De aldus verkregen positie en snelheid van de satelliet kunnen na afloop eenvoudig omgerekend worden naar het J2000 stelsel.

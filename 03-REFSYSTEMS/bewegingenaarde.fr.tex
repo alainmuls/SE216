@@ -1,0 +1,450 @@
+
+% -*- root: ../SE115master.fr.tex -*-
+\section{Description générale des mouvements de la terre}
+\label{sec:mouv-terre}
+
+\subsection{Généralités}
+\label{sec:bewegingalgemeen}
+
+Des observations démontrent que les plans et directions fondamentaux de référence varient en fonction du temps~: ces deux-ci constituent la base pour le définition de systèmes de référence (Section~\ref{sec:CRFrame} et Section~\ref{sec:hemelsfeer} pour les indicateur de direction 2D) de sorte à ce que leur mouvements mènent au fait qu'une matérialisation ou \emph{frame} est uniquement défini quand une \textbf{datation} (comme J2000.0) est associée à ce système. Parmis les divers mouvements, on distingue~:
+\begin{compactitem}
+	\item le mouvement du centre de la terre autour du soleil. Ce mouvement est souvent indiqué par le terme \textbf{(mouvement de) translation}~;
+	\item le mouvement de la terre autour de son centre de masse, dont le mouvement prépondérant correspond à la \textbf{rotation journalière} de la terre autour de son axe de rotation. En plus de ce mouvement, on distingue \textbf{(le mouvement de) précession} et \textbf{(le mouvement de) nutation}, qui représentent des variations de l'axe de rotation par rapport à la sphère céleste, en la \textbf{polhodie} ou \textbf{mouvement polaire}, caractérisé par la variation de cet axe par rapport à la croûte terrestre.
+\end{compactitem}
+
+La \textbf{précession} et la \textbf{nutation} trouvent leur origine dans les \textbf{forces gravitationelles différentielles} exercées sur la terre par les corps célestes du système solaire. On distingue les influences suivantes~:
+\begin{compactenum}
+	\item les planètes influencent l'orientation de l'axe polaire $PP'$ et donc du plan équatorial~: ceci constitue la \textbf{précession planétaire}~;
+	\item la lune et le soleil donnent lieu au même phénomène, mais ceci avec une intensité plus importante~: on parle de la \textbf{précession luni-solaire}~;
+\end{compactenum}
+La combinaison des deux influences change l'orientation spatiale de l'axe polaire $PP'$ et est indiquée par la \textbf{précession générale}. La précession générale est caractérisée par un \textbf{mouvement séculaire}, indiqué par le terme \textbf{précession}, et par un \textbf{phénomène périodique} de courte période, appelé \textbf{nutation}. Vu que la précession et la nutation inluencent l'orientation spatiale de l'axe polaire $PP'$ de la terre, elles font aussi varier la position de l'équinoxe de printemps $\gamma$, celle du plan équatorial et l'inclinaison de l'ecliptique $\epsilon$.
+
+Le \textbf{mouvement polaire} ou \textbf{polhodie} trouve son origine dans la répartition variable de la masse se trouvant dans la terre. Ceci engendre un changement d'orientation de l'axe polaire $PP'$ par rapport à la croûte terrestre.
+
+Ceci fait que l'influence de la différence entre la \textbf{précession-nutation} et le \textbf{mouvement polaire} est~:
+\begin{compactitem}
+	\item la précession et la nutation changent les coordonnées des étoiles $(\alpha,\delta)$~;
+	\item le mouvement polaire influence les coordonnées d'un observateur $(\lambda,\varphi)$.
+\end{compactitem}
+
+\subsection{Lien entre l'ICRS et l'ICTS}
+\label{sec:verband-icrs-itrs}
+
+La transformation du système ICRS vers un système ITRS fixé à la terre est réalisé à l'aide d'une succession de rotations qui décrivent les effets de la \textbf{précession}, de la \textbf{nutation}, de la \textbf{rotation terrestre} et du \textbf{mouvement polaire}. Pour une direction spatiale, représentée par un point $M$ sur la sphère céleste, on peut affirmer que~:
+\begin{equation}
+	\label{eq-rmtg:5} \vec{r}_{\ITRS} = \mathbf{S} \mathbf{N} \mathbf{P} \; \vec{r}_{\ICRS}
+\end{equation}
+\begin{tabularx}
+	{\linewidth{}}{lllX} avec~: & $\mathbf{S}$ & \ldots{} & matrice de rotation qui modélise le mouvement journalier et polaire de la terre \\
+	& $\mathbf{N}$ & \ldots{} & modélise le mouvement de nutation \\
+	& $\mathbf{P}$ & \ldots{} & modélise le mouvement de précession \\
+\end{tabularx}
+Les éléments de la matrice de rotations doivent être calculés avec une précision suffisament haute.
+
+Les paragraphes suivants décrivent de façon détaillée ces différents mouvements.
+
+\subsection{Précession et nutation de la terre}
+\label{sec:precessie-en-nutatie}
+\begin{compactdesc}
+	\item [Historique] ~\\
+	L'axe de rotation $PP'$ de la terre, et le plan équatorial y étant lié, ne sont pas des éléments fixes par rapport au ciel mais ont une orientation spatiale variable sous l'influence du moment angulaire qui est engendré par l'action gravitationnelle du soleil et de la lune (et en plus failbe mesure l'action de planètes) sur les renflements équatoriaux de la terre. Ce mouvement est scindé en un mouvement séculaire moyen, la \textbf{précession}, et en un apport périodique, la \textbf{nutation}.
+
+	Le mouvement de précession de la terre fût découvert par \textsc{Hypparcus} en mesurant les longitudes et latitudes écliptiques $(\Lambda,\Phi)$ d'une série d'astres et en comparants ces résultats avec des observations datants de 150 ans. Il a constaté que la longitude écliptique augmente de façon uniforme, tandis que la latitude écliptique restait invariable. \textsc{Hypparcus} a aussi calculé la longueur de l'année sidérale et tropicale (Section~\ref{sec:Kalender}) et a constaté que ces deux valeurs étaint différentes. \textsc{Hypparcus} associait à ces constations que l'équinoxe de printemps $\gamma$ se déplaçait dans le plan de l'écliptique dans le sens indirect. La vitesse de déplacement est de \secdegprint{50.2} par an, pour que l'équinoxe de printemps $\gamma$ parcoure l'écliptique complèt en une période de \numprint{25800} années.
+
+	Ce n'est que beaucoup plus tard que \textsc{Bradley} (1693--1762) constatait que le deplacement de l'équinoxe de printemps ne se manifestait pas de façon aussi uniforme que se ne fût supposé jusqu'à ce moment-là~: en plus du mouvement de précession, il constatait que la déclinaison des corps célestes fluctuaient, ce qu'il attribuait à une variation périodique du plan équatorial par rapport au plan écliptique~: cette variation périodique de l'inclinaison $\epsilon$ de l'ecliptique est indiqué par le terme de nutation.
+
+	La précession et la nutation trouvent leur origine dans l'action gravitationnelle des corps célestes appartenants au système solaire. La \textbf{précession planétaire} est faible comparée à la composante \textbf{luni-solaire}. Dans le raisonnement suivant, on investiguera l'influence combinée du soleil et de la lune.
+	\item[L'action des marées] ~\\
+	Sous l'influence du soleil et de planètes, la terre subit une action sur les marées. Cette action des marées trouve son origine dans les forces gravitationnelles différentielles que les corps célestes exercent sur la terre non-sphérique. La loi de gravitation universelle de \textsc{Newton} (Section~\ref{sec:Form-univ-grav}) détermine la magnitude et le sens de ces forces~:
+	\begin{equation}
+		\label{eq:5} \vec F = -\vec u_r G \frac{Mm}{r^2}
+	\end{equation}
+	\begin{tabularx}
+		{\linewidth{}}{lllX} où~: & $M,m$ & \ldots{} & de façon respective, la masse ponctuelle attirante et attirée \\
+		& $\vec u_r$ & \ldots{} & un vecteur unitaire partant de la masse ponctuelle attirante vers la masse ponctuelle attirée \\
+		& $r$ & \ldots{} & la distance entre les deux masses ponctuelles \\
+		& $G$ & \ldots{} & la constante de gravitation universelle \\
+	\end{tabularx}
+	Le fait que la terre n'est pas sphérique, fait qu'il existe une action de marées sur la terre (Figure~\ref{fig:getijdenprecessie}).
+	\begin{figure}
+		[!ht]
+		\centering \scalebox{.8}{
+		\input{./03-REFSYSTEMS/FIGS/getijdenwerking.pdf_t}}
+		\caption{L'action des marées sous l'influence de l'action gravitationnelle différentielle du soleil}
+		\label{fig:getijdenprecessie}
+	\end{figure}
+	On peut appliquer la loi de gravitation universelle aux masses ponctuelles $m$, $m_1$ et $m_2$ (avec une masse égale $m$) situées dans le plan écliptique (Figure~\ref{fig:getijdenprecessie}). Les distances respectives de ces masses ponctuelles à la masse attirante $M$ sont de $r$, $r_1 = r - \Delta r$ et $r_2 = r + \Delta r$, donnant des forces gravitationnelles~:
+	\begin{equation}
+		\label{eq:earth-7} \left\{
+		\begin{array}
+			[H]{l} \vec F = -\vec u_r G \frac{Mm}{r^2} \\
+			\vec F_1 = -\vec u_r G \frac{Mm_1}{{r_1}^2} = -\vec u_r G \frac{Mm}{\left( r - \Delta r \right)^2} \\
+			\vec F_2 = -\vec u_r G \frac{Mm_2}{{r_2}^2} = -\vec u_r G \frac{Mm}{\left( r + \Delta r \right) ^2}
+		\end{array}
+		\right.
+	\end{equation}
+	Nous explicitons la distance $r$ dans l'équation~\eqref{eq:earth-7}~:
+	\begin{equation}
+		\label{eq:8} \left\{
+		\begin{array}
+			[H]{l} \vec F = -\vec u_r G \frac{Mm}{r^2} \\
+			\vec F_1 = -\vec u_r G \frac{Mm}{r^2} \times \frac{1}{\left( 1 - \frac{\Delta r}{r} \right)^2} \\
+			\vec F_2 = -\vec u_r G \frac{Mm}{r^2} \times \frac{1}{\left( 1 + \frac{\Delta r}{r} \right)^2}
+		\end{array}
+		\right.
+	\end{equation}
+	L'application de~:
+	\begin{displaymath}
+		\frac{1}{\left( 1 + x \right)^2} = 1 - 2 x + 3 x^2 - \ldots
+	\end{displaymath}
+	mène à~:
+	\begin{equation}
+		\label{eq:9} \left\{
+		\begin{array}
+			[H]{l} \vec F = -\vec u_r G \frac{Mm}{r^2} \\
+			\vec F_1 = -\vec u_r \left( G \frac{Mm}{r^2} + G \frac{2 M m}{r^2} \frac{\Delta r}{r} + \ldots \right) \\
+			\vec F_2 = -\vec u_r \left( G \frac{Mm}{r^2} - G \frac{2 M m}{r^2} \frac{\Delta r}{r} - \ldots \right) \\
+		\end{array}
+		\right.
+	\end{equation}
+	Dans les expressions pour les forces $F_1$ et $F_2$, le premier terme représente la force gravitationnelle dans le cas où la masse ponctuelle est située dans le centre gravitationnel de la masse attirée. Les termes linéaires dans le développement en série sont prépondérants ($\frac{\Delta r}{r} \ll 1$) et représentent les forces de marées $F_{t,1}$ et $F_{t,2}$ dans les masses ponctuelles $m_1$ et $m_2$~:
+	\begin{equation}
+		\label{eq:10} \left\{
+		\begin{array}
+			[H]{l} \vec F_{t,1} \approx -\vec u_r G \frac{2 M m}{r^2} \frac{\Delta r}{r} \\
+			\vec F_{t,2} \approx +\vec u_r G \frac{2 M m}{r^2} \frac{\Delta r}{r} \\
+		\end{array}
+		\right.
+	\end{equation}
+	La force de marée dans la masse ponctuelle $m_1$ pointe vers le corps attirant $M$ tandis que la masse ponctuelle $m_2$ pointe en direction contraire.
+
+	Les forces gravitationnelles peuvent aussi être calculées dans les points qui ne sont pas situés dans le plan écliptique, par exemple les points situés dans les pôles écliptiques $\Pi$ et $\Pi'$. Dans ces deux points, les forces de marées pointent vers l'intérieur et leur amplitude est en première approximation la moitié de $\left| F_{t,1} \right|$. Les forces de marées qui agissent sur la terre sont représentées sur la figure~\ref{fig:getijdenkrachten} (représentation valable quand les plans écliptiques et équatoriaux coïncident).
+	\begin{figure}
+		[!ht]
+		\centering \scalebox{.7}{
+		\input{./03-REFSYSTEMS/FIGS/getijdenkrachten.pdf_t}}
+		\caption{Les forces de marées sur la surface de la terre}
+		\label{fig:getijdenkrachten}
+	\end{figure}
+	\item[Mouvement de précession dû à l'influence de soleil sur la terre] ~\\
+	Quand on étend le raisonnement précédent aux masses à dimension finie, on peut l'appliquer sur les 3 subdivisions diversifiées (Figure~\ref{fig:precessie}) de la terre, notamment la sphère centrale, le renflement équatorial qui pointe vers le soleil et le renflement équatorial qui s'éloigne du soleil. Le centres de masse respectifs sont $O$, $C_1$ et $C_2$. La figure~\ref{fig:precessie} schématise le système de forces gravitationnelles qui est exercé par le soleil sur la terre. Pour la simplicité du développement, nous nous appuions sur le modèle mathématique de la terre et on suppose que la repartition de masse est homogène.
+	\begin{figure}
+		[!ht]
+		\begin{center}
+			\scalebox{0.8}{
+			\input{./03-REFSYSTEMS/FIGS/precessie.pdf_t}}
+			\caption{L'action gravitationnelle du soleil sur la terre}
+			\label{fig:precessie}
+		\end{center}
+	\end{figure}
+	La force gravitationnelle exercée par le soleil sur la sphère inscrite dans le modèle ellipsoidale de la terre est représentée par la force $\vec{F}$ tandis que les forces $\vec{F}_1$ et $\vec{F}_2$ représentent l'action gravitationnelle du soleil sur les deux renflements équatoriaux.
+
+	Vu que les distances des deux renflements équatoriaux par rapport au soleil sont différentes, la force $F_1$ sera supérieure à la force $F_2$, ce qui a comme conséquence que la résultante $\vec{R}$ de ces deux forces ne s'applique pas dans le centre de masse $O$ de la terre. Au système de forces $\left\{ \vec{F}, \vec{R} \right\}$ on ajoute les forces $\vec{R}_1$ et $\vec{R}_2$, avec les caractéristiques suivantes~:
+	\begin{compactitem}
+		\item les magnitudes $R_1$ et $R_2$ des deux forces sont égales à celle de la force $R$~;
+		\item les deux forces s'appliquent au centre de masse $O$ de la terre~;
+		\item les forces $\vec{R}_1$ et $\vec{R}_2$ pointent dans des directions opposées.
+	\end{compactitem}
+	Avec l'ajoute suivante, rien ne change dans le système de forces~:
+	\begin{displaymath}
+		\left\{ \vec{F}, \vec{R} \right\} \equiv \left\{ \vec{F}, \vec{R}, \vec{R}_1, \vec{R}_2 \right\}
+	\end{displaymath}
+	Ce dernier système de forces mène à l'interprétation suivante~:
+	\begin{compactitem}
+		\item le système de forces $\left\{ \vec{F}, \vec{R}_1 \right\}$ s'applique au centre de masse $O$ de la terre et est situé dans le plan écliptique. Ces forces résultent en un mouvement de translation de la terre autour du soleil~;
+		\item le système de forces $\left\{ \vec{R}, \vec{R}_2 \right\}$ détermine un couple $\vec{C}$ situé dans un plan parallèle au plan écliptique.
+	\end{compactitem}
+
+	La terre tourne autour de l'axe polaire $PP'$ et réagit à ce couple comme un gyroscope.
+
+	Le comportement d'un gyroscope est décrit par~:
+	\begin{equation}
+		\label{eq:11} \vec C = \frac{d\vec L}{dt} = \frac{d \left( I \vec \omega \right)}{dt} = I \vec{\dot\omega}
+	\end{equation}
+	\begin{tabularx}
+		{\linewidth{}}{lllX} met~: & $\vec C$ & \ldots{} & le couple exercé sur le gyroscope~; \\
+		& $\vec L$ & \ldots{} & le moment angulaire du gyroscope autour de son axe de rotation~; \\
+		& $I$ & \ldots{} & le moment d'inertion du gyroscope autour de son axe de rotation~; \\
+		& $\omega$ & \ldots{} & la vitesse angulaire autour de l'axe de rotation.
+	\end{tabularx}
+
+	Le moment angulaire $\vec L$ d'une masse ponctuelle autour de l'origine (Figure~\ref{fig:hoekmoment}) est défini par~:
+	\begin{figure}
+		[!ht]
+		\centering \scalebox{.8}{
+		\input{./03-REFSYSTEMS/FIGS/hoekmoment.pdf_t}}
+		\caption{Définition du moment angulaire d'une masse ponctuelle}
+		\label{fig:hoekmoment}
+	\end{figure}
+	\begin{displaymath}
+		\vec L \doteq \vec r \times \vec p
+	\end{displaymath}
+	\begin{tabularx}
+		{\linewidth{}}{lllX} avec~: & $\vec r$ & \ldots{} & le vecteur de position de la masse ponctuelle $m$~; \\
+		& $\vec p = m \vec v$ & \ldots{} & la quantité de mouvement de la masse ponctuelle $m$.
+	\end{tabularx}
+	Quand la masse ponctuelle effectue une rotation à une vitesse $\omega$ autour de l'origine $O$ à une distance $r$, la quantité de mouvement est $\vec p = m \omega r \vec u_t$. Le moment angulaire pour la masse ponctuelle devient $\vec L = r \vec u_r \times m \omega r \vec u_t = m \omega r^2 \vec u_r \times \vec u_t$ et est orienté selon le vector de direction perpendiculaire au plan formé par les vecteurs $\left( \vec u_r, \vec u_t \right)$.
+
+	Le moment d'inertie d'une masse ponctuelle $m$ autour d'un point $O$ ou autour d'un exe $a$, perpendiculaire au plan $\left( \vec u_r, \vec u_t \right)$, est défini par~:
+	\begin{equation}
+		\label{eq:12} I \doteq m r^2
+	\end{equation}
+	de sorte que le moment angulaire puisse être réécrit comme $\vec L = I \omega \vec u_{\perp}$ où $\vec u_{\perp} = \vec u_r \times \vec u_t$.
+
+	Le moment d'inertie d'un corps solide est déterminé en effectuant l'intégration sur son volume~:
+	\begin{displaymath}
+		I = \int\!\!\!\!\int\!\!\!\!\int_V \, r^2 \rho \left( x,y,z \right) dx dy dz
+	\end{displaymath}
+	\begin{tabularx}
+		{\linewidth{}}{llX} avec~: & $V$ & \ldots{} le volume du corps solide~; \\
+		& $\rho$ & \ldots{} la fonction de densité massique~; \\
+		& $x,y,z$ & \ldots{} les coordonnées cartésiennes d'un point appartenant au corps.
+	\end{tabularx}
+	Pour un corps sphérique à densité massique constante, cette intégrale mène à $I = \frac{2 m r^2}{5}$. La terre peut en première approximation être assimilée à une sphère à densité massique constante, tournant autour de son axe principal d'inertie $PP'$.
+
+	Le raisonnement précédent implique que quand le couple $\vec C$ est appliqué de façon perpendiculaire par rapport à l'axe de rotation, le gyroscope subira un mouvement qui suit la direction perpendiculaire au plan formé par le couple $\vec C$ et le moment angulaire $\vec L$. Ce mouvement est appelé la \textbf{précession}. La vitesse angulaire de la précession $\vec \omega_P$ est determinée par le produit vectoriel suivant~:
+	\begin{equation}
+		\label{eq:14} \vec C = \vec\omega_P \times \vec L
+	\end{equation}
+
+	La magnitude de la vitesse angulaire de précession est donnée par~:
+	\begin{displaymath}
+		\omega_P = \frac{C}{I \omega}
+	\end{displaymath}
+	où le moment d'inertie $I$ et la vitesse angulaire $\omega$ autour de l'axe de rotation ($PP'$ dans le cas de la terre) du corps sont mesurés. La période $T_P$ de la précession est déterminée à partir de~:
+	\begin{displaymath}
+		\omega_P = \frac{2 \pi}{T_P} \quad \rightarrowtail T_P = \frac{4 \pi^2 I}{C T}
+	\end{displaymath}
+	où $T$ est la période de rotation du corps autour de son axe de rotation.
+
+	De par son importante masse $m_{\earth}$, la terre possède un grand moment d'inertie autour de son axe de rotation $PP'$ et elle réagit à la présence du couple perturbateur $\vec{C}$, exercé par les forces gravitationnelles différentielles du soleil, en bougeant son axe de rotation $PP'$ autour de l'axe $\Pi\Pi'$ (l'axe de précession). L'axe de rotation $PP'$ décrit une surface conique autour de cet axe de précession avec une période $T_P$ (Figure~\ref{fig:precessietol}).
+	\begin{figure}
+		[!ht]
+		\centering
+		\includegraphics[height=.2
+		\textheight]{./03-REFSYSTEMS/FIGS/precessiontoupie}
+		\caption{Précession d'une toupie}
+		\label{fig:precessietol}
+	\end{figure}
+	\item[Mouvement de précession dû à l'influence combinée du soleil et de la lune] ~\\
+	L'application d'un raisonnement analogue sur l'action gravitationnelle de la lune, montre que l'axe de rotation $PP'$ de la terre décrit également une surface conique autour de l'axe polaire $LL'$ de l'orbite lunaire.
+
+	Etudions la combinaison des deux mouvements individuels. L'inclinaison de l'orbite lunaire (Figure~\ref{fig:maanorbiet}) par rapport au plan écliptique est d'une moyenne de \dmprint{5}{09} et varie à cause de la présence de forces perturbatrices se situants entre les valeurs extrêmes \dmprint{4}{58} et \dmprint{5}{20} durant une période de à peu près 6 mois.
+	\begin{figure}
+		[!ht]
+		\begin{center}
+			\scalebox{0.8}{
+			\input{./03-REFSYSTEMS/FIGS/maanorbiet.pdf_t}}
+			\caption{Orientation de l'orbite lunaire par rapport de l'écliptique}
+			\label{fig:maanorbiet}
+		\end{center}
+	\end{figure}
+	Après chaque orbite lunaire (autour de la terre) de \numprint{27.32} jours, la ligne d'intersection de l'orbite lunaire se déplace sur l'écliptique d'environ \dmprint{1}{30}. Vu que la lune décrit environ 13 orbites durant 1 an, la période du déplacement de cette ligne d'intersection est de 18,6 ans. A cause du déplacement de cette ligne d'intersection, la declinaison $\delta_L$ de l'orbite lunaire varie entre les valeurs extrêmes $\dmprint{-28}{36} \rightarrow \dmprint{+28}{36}$ et $\dmprint{-18}{18} \rightarrow \dmprint{+18}{18}$ selon que le noeud ascendant de l'orbite lunaire coïncide avec l'équinoxe de printemps $\gamma$ ou avec l'équinoxe d'automne $\gamma'$. Cette variation continue de l'orientation du plan lunaire fait que la ligne des pôles $LL'$ du plan lunaire subit également une variation d'orientation spatiale. Le mouvement combiné de la ligne des pôles $PP'$ causé par l'action gravitationnelle du soleil et de la lune est illustré dans la Figure~\ref{fig:lunsolprecessie} pour deux instants d'observation $t0$ en $t1$.
+	\begin{figure}
+		[!ht]
+		\begin{center}
+			\scalebox{0.8}{
+			\input{./03-REFSYSTEMS/FIGS/lunisolprecessie.pdf_t}}
+			\caption{la précession luni-solaire de l'axe des pôles}
+			\label{fig:lunsolprecessie}
+		\end{center}
+	\end{figure}
+	L'axe des pôles $PP'$ se déplace sous l'influence du soleil selon la direction $P_{t0} \rightarrow \odot$ aux deux instants. L'influence de la lune se traduit par le déplacement $P_{t1} \rightarrow \star$. Le déplacement combiné se déroule selon la résultante dont l'orientation est fonction de la disposition réciproque de $\Pi$, $P$ et $L$ aux instants $t0$ et $t1$.
+
+	Ces vecteurs résultants peuvent être décomposés en deux composantes (Figure~\ref{fig:precessie-nutatie})~:
+	\begin{figure}
+		[!ht]
+		\begin{center}
+			\scalebox{0.8}{
+			\input{./03-REFSYSTEMS/FIGS/precessienutatie.pdf_t}}
+			\caption{La précession et nutation terrestre}
+			\label{fig:precessie-nutatie}
+		\end{center}
+	\end{figure}
+	\begin{compactenum}
+		\item \textbf{une composante selon la direction de la précession} causée par le soleil (direction $P_t \rightarrow \odot$). Cette composante détermine la précession luni-solaire~;
+		\item \textbf{une composante perpendiculaire sur la précession luni-solaire} qui perturbe la précession luni-solaire. Ce terme cause des oscillations dans la position de la ligne des pôles $PP'$ (et par conséquence du plan équatorial) autour de la position moyenne de l'axe polaire $PP'$. Ce terme perturbateur détermine la nutation et peut être représenté par l'ellipse de nutation.
+	\end{compactenum}
+	L'\textbf{ellipse de nutation} est décrite en \numprint[ans]{18.6}. Le demi grand axe de cette ellipse de nutation est de \secdegprint{9.21} et est orienté selon un méridien écliptique. Cette composante cause un changement d'inclinaison $\Delta\epsilon$ de l'écliptique par rapport du plan équatorial. Le demi petit axe est de \secdegprint{6.86} et est orienté selon un parallèle ecliptique et cause un changement en longitude ecliptique $\Lambda$ et en ascension droite $\alpha$ qui est mesuré à partir de l'équinoxe de printemps $\gamma$ et qui est représenté par $\Delta\Lambda$.
+	\item[La position moyenne des positions et orientations spatiales] ~\\
+	La position du plan équatorial et de l'équinoxe de printemps à base de l'action de seulement la précession, est dénotée par les termes \textbf{plan équatorial moyen} et le \textbf{point d'équinoxe de printemps moyen $\bar\gamma$}. Quand on tient également en compte la nutation, on parle du \textbf{plan équatorial vrai} et du \textbf{point d'équinoxe de printemps vrai $\gamma$}. Les coordonnées universelles équatoriales correspondantes sont dénotées par mes coordonnées moyennes ou vraies. Ces positions sont fonction de l'instant d'observation.
+	\item[La matrice de précession et de nutation] ~\\
+	La transformation de la position moyenne à l'instant de référence $t_0=\mbox{J2000}$ vers la position moyenne à l'instant d'observation $t$ est obtenue par l'application de la matrice de précession $\mathbf{P}$~:
+	\begin{equation}
+		\label{eq-rmtg:6} \mathbf{P} = \mathbf{R}_3(-z) \mathbf{R}_2(\theta) \mathbf{R}_3(-\zeta)
+	\end{equation}
+	La matrice de précession est composée d'une succession de 3 rotations élémentaires sur des angles $-z$, $\theta$ et $-\zeta$, calculés selon~:
+	\begin{equation}
+		\label{eq-rmtg:9} \left\{
+		\begin{array}
+			[h]{rl} \zeta =& \degprint{0.6406161} \; T + \degprint{0.0000839} \; T^2 + \degprint{0.0000050} \; T^3 \\
+			\theta =& \degprint{0.6406161} \; T + \degprint{0.0003041} \; T^2 + \degprint{0.0000051} \; T^3 \\
+			z =& \degprint{0.5567530} \; T + \degprint{0.0001185} \; T^2 + \degprint{0.0000116} \; T^3
+		\end{array}
+		\right.
+	\end{equation}
+	où $T=t-t_0$ est exprimé en siècles juliens de \numprint[jours]{36525}.
+
+	La transition du plan équatorial moyen et du point d'équinoxe de printemps moyen vers le plan équatorial vrai et le point d'équinoxe de printemps vrai à l'instant d'observation $t$ est réalisé par l'intervention de la matrice de nutation. $\mathbf{N}$~:
+	\begin{equation}
+		\label{eq-rmtg:10} \mathbf{N} = \mathbf{R}_1(-\epsilon-\Delta\epsilon) \mathbf{R}_3(-\Delta\Lambda) \mathbf{R}_1(\epsilon)
+	\end{equation}
+	\begin{tabular}
+		[h]{lrcl} avec~: & $\epsilon$ & $\ldots$ & l'inclinaison de l'écliptique \\
+		& $\Delta\epsilon$ & $\ldots$ & la nutation en latitude \\
+		& $\Delta\Lambda$ & $\ldots$ & la nutation en longitude \\
+	\end{tabular}
+
+	Pour l'inclinaison de l'écliptique, on a~:
+	\begin{displaymath}
+		\epsilon = \dmsprint{23}{26}{21.448} - \secdegprint{46.815} \; T - \secdegprint{0.00059} \; T^2 + \secdegprint{0.001813} \; T^3
+	\end{displaymath}
+	Après l'acceptation en 1980 par l'\textbf{International Astronomical Union} (IAU) de la théorie de nutation basée sur un modèle élastique de la terre, $\Delta\Lambda$ est calculé à l'aide d'un développement en série avec 106 coéfficients et $\Delta\epsilon$ à l'aide d'un développement avec 64 coéfficients. Les termes les plus importants sont~:
+	\begin{eqnarray}
+		\label{eq-rmtg:11} \Delta\Lambda &=& -\secdegprint{17.1996} \; \sin\Omega - \secdegprint{1.3187} \; \sin(2F-2D-2\Omega) - \secdegprint{0.2274} \; \sin(2F-2\Omega) \qquad \\
+		\label{eq-rmtg:12} \Delta\epsilon &=& \secdegprint{9.2024} \; \cos\Omega + \secdegprint{0.5736} \; \cos(2F-2D-2\Omega) + \secdegprint{0.0927} \; \sin(2F-2\Omega)
+	\end{eqnarray}
+	\begin{tabularx}
+		{\linewidth}{lllX} où~: & $\Omega$ & \ldots & la longitude moyenne du noeud ascendant de la lune \\
+		& $D$ & \ldots& l'angle moyen d'élongation de la lune \\
+		& $F=\lambda_M-\Omega$ & \ldots& où $\lambda_M$ le prentemps géographique de la lune \\
+	\end{tabularx}
+
+	L'application des matrices de rotation pour la précession et pour la nutation mène à la déterminaison des coordonnées instantanées ou équatoriales universelles vraies $(X,Y,Z)_T$.
+
+	\item[Conséquences du mouvement de précession de la terre] ~\\
+	Une conséquence de le précession est que l'étoile polaire change continuellement. Actuellement, l'étoile \textbf{\textsc{Polaris}} est très commode pour indiquer la direction du nord géographique. En \numprint[BC]{3000} l'étoile \textsc{Thuban} était l'étoile polaire. Dû à la précession, aussi l'orientation du pôle, de l'équateur et de l'équinoxe varient.
+	\begin{figure}
+		[!ht]
+		\centering
+		\includegraphics[height=.3
+		\textheight]{./03-REFSYSTEMS/FIGS/outside_view_of_precession}
+
+		%
+		\hspace*{1cm}
+
+		%
+
+		\includegraphics[height=.3
+		\textheight]{./03-REFSYSTEMS/FIGS/precession_northern_hemisphere}
+
+		%
+
+		\caption{Illustration de la précession de la terre}
+		\label{fig:illustratieprecessie}
+	\end{figure}
+\end{compactdesc}
+
+%\clearpage{}
+\subsection{Les paramètres d'orientation de la terre ou \emph{Earth Orientation Parameters}}
+\label{sec:eop}
+
+Les \textbf{Earth Orientation Parameters} (EOP) décrivent les mouvements irréguliers de la terre. Ceux-ci reprennent
+\begin{inparaenum}
+	[(a)]
+	\item le \textbf{mouvement polaire} ou \textbf{polhodie} et
+	\item la \textbf{mouvement de rotation} journalier de la terre autour de son axe de rotation $PP'$.
+\end{inparaenum}
+\begin{compactdesc}
+	\item [Le mouvement polaire ou polhodie de l'axe de rotation de la terre] ~\\
+	Le \textbf{mouvement polaire} se manifeste par un mouvement de l'axe de rotation $PP'$ de la terre par rapport à la croûte terrestre. Au contraire de la précession et de la nutation de la terre, les paramètres décrivant l'orientation de l'axe de rotation ne peuvent pas être déduits à partir d'un modèle théorique, mais sont déterminés sur base de mesures effectuées dans un cadre de coopération internationale. Avant le début des techniques de géodésie spatiale, ces mesures s'appuiaient principalement sur des observation astronomiques d'astres. Depuis 1988 des nouvelles techniques sont appliquées et l'\textbf{International Earth Rotation Servcie} (IERS) en est l'organisme coordinateur. A ce jour, se sont principalement des mesures de distances vers des satellites et la lune à l'aide d'un laser qui sont utilisées pour déterminer ces paramètres, ainsi que des techniques VLBI.
+
+	Le mouvement polaire est constitué de
+	\begin{inparaenum}
+		[(a)]
+		\item une composante quasi-périodique, dénoté par le terme \textbf{Chandler wobble} avec une période de \numprint[jours]{435} et une magnitude d'environ \secdegprint{0.7}, qui
+		\item se superpose sur un mouvement de translation très progressif, principalement en direction occidentale,
+	\end{inparaenum}
+
+	La position de l'axe de rotation instantané ou vrai de la terre est exprimé par rapport du CIO (\emph{Conventional International Origin}) défini de façon conventionnelle. La position du pôle instantané ou vrai par rapport au CIO est déterminée par les coordonnées $x_P,y_P$ dans le plan tangent à la terre au pôle CIO (Figure~\ref{fig:poolbewassen}).
+	\begin{figure}
+		[!ht]
+		\centering \scalebox{.8}{
+		\input{./03-REFSYSTEMS/FIGS/poolbewegingassen.pdf_t}}
+		\caption{Système de référence pour la mesure du mouvement polaire}
+		\label{fig:poolbewassen}
+	\end{figure}
+	Les deux axes sont supposés tangents à la sphère céleste à hauteur de Greenwich, tandis que l'axe de $y_P$ est supposé positif vers l'ouest (Figure~\ref{fig:polhodiebeweging}).
+	\begin{figure}
+		[!ht]
+		\begin{center}
+			\includegraphics[width=.8\linewidth]{./03-REFSYSTEMS/FIGS/polhodygray}
+			\caption{Le mouvement polaire ou polhodie (détail de 2000--2006 et positions moyennes de 1900--2000)}
+			\label{fig:polhodiebeweging}
+		\end{center}
+	\end{figure}
+	Le mouvement polaire est dû
+	\begin{inparaenum}
+		[(a)]
+		\item aux mouvements du noyau et de l'enveloppe de la terre,
+		\item à la redistribution de la masse aquatique causée par la fonte de la calotte glacière en Groenland et
+		\item au relèvement isostatique, ce qui correspond à l'élévation lente des parties de continents qui étaient enfoncées par des glaciers avant.
+	\end{inparaenum}
+	\item[Le mouvement journalier de rotation de la terre] ~\\
+	Sous la notion de \textbf{mouvement journalier de rotation} de la terre, on entend le mouvement de rotation de la terre supposé solide autour de son axe de rotation $PP'$. La terre tourne vers l'est. Vu à partir de \textsc{Polaris}, la terre tourne en sens anti-horlogique. La section~\ref{sec:Tijd} donne le détail des échelles de temps dérivées de ce mouvement. L'ITRS fixé à la terre tourne par rapport à l'ICRS. L'angle entre les deux axes $X$ dans le plan équatorial peut être mesuré à chaque instant par le \textbf{Greenwich Apparent Sidereal Time} $\GAST$ et par le $\UT{1}$ (Section~\ref{sec:siderale-tijd}).
+\end{compactdesc}
+La géométrie de la transformation entre l'ITRS vrai ou instantané et l'ICRS est illustré dans la figure~\ref{fig:eopparameters}.
+\begin{figure}
+	[!ht]
+	\begin{center}
+		\scalebox{0.8}{
+		\input{./03-REFSYSTEMS/FIGS/EOPparameters.pdf_t}}
+		\caption{Transformation entre l'ITRS vrai et le ICRS}
+		\label{fig:eopparameters}
+	\end{center}
+\end{figure}
+La transformation de l'ITRS instantané ou vrai vers l'ICRS vrai ou instantané est composée de 3 rotations successives. Les paramètres de ces rotations sont~:
+\begin{compactitem}
+	\item le temps Sideral (ou temps astral) vrai de Greenwich, GAST (\textbf{Greenwich Actual Sideral Time})~;
+	\item le coordonnées polaires $(x_P, y_P)$.
+\end{compactitem}
+
+La matrice de transformation pour la transition entre les systèmes instantanés donne~:
+\begin{equation}
+	\label{eq-rmtg:13} \mathbf{S} = \mathbf{R}_3(-\GAST) \mathbf{R}_1(y_P) \mathbf{R}_2(x_P)
+\end{equation}
+Par la faible magnitude des coordonnées $(x_P;y_P)$ du vrai pôle par rapport au CTP, on peut affirmer que~:
+\begin{displaymath}
+	\mathbf{R}_1(y_P) \mathbf{R}_2(x_P) = \left[
+	\begin{array}
+		[h]{ccc} 1 & 0 & 0 \\
+		0 & 1 & y_P \\
+		0 & -y_P & 1
+	\end{array}
+	\right] \; \left[
+	\begin{array}
+		[h]{ccc} 1 & 0 & -x_P \\
+		0 & 1 & 0 \\
+		x_P & 0 & 1
+	\end{array}
+	\right] \; = \; \left[
+	\begin{array}
+		[h]{ccc} 1 & 0 & -x_P \\
+		x_p y_p & 1 & y_P \\
+		x_P & -y_P & 1
+	\end{array}
+	\right]
+\end{displaymath}
+
+\subsection{Le rôle de l'IERS}
+\label{sec:iers}
+
+Actuellement, le \textbf{International Earth Rotation Service} IERS est responsable pour déterminer ces références. Dans le futur, le CTS sera déterminé à l'aide d'un réseau global de stations d'observation fondamentale, dont les coordonnées seront relevées avec les techniques les plus précises.
+
+Dans le processus de calcul de la matrice $S$, on a à faire avec les variables $(x_P,y_P,\mbox{GAST})$ inconnues jusqu'à présent. On ne peut pas calculer ces variables en utilisant une formule simple, et ces variables peuvent varier de façon importante en une période de quelques semaines. L'IERS a été fondé pour disséminer les valeurs de ces variables. A cet effet, l'IERS rassemble différentes estimations de $x_P$; $y_P$ et $\mbox{UT1}-\mbox{UTC}$ et elle a pour tâche d'introduire les secondes intercalaire (Figure~\ref{fig:leapsecond}) dans l'UTC.
+\begin{figure}
+	[!ht]
+	\begin{center}
+		\scalebox{0.8}{
+		\input{./03-REFSYSTEMS/FIGS/leapsecond.pdf_t}}
+		\caption{Datation d'un événement pendant une seconde intercalaire}
+		\label{fig:leapsecond}
+	\end{center}
+\end{figure}
+Ces valeurs proviennent de différentes institutions internationales\footnote{La Section \textbf{Temps \& Méridien} de l'Observatoire Royale de Belgique est une des institutions participantes} et sont traitées d'une telle façon que des synthèses du mois écoulé et aussi des prévisions pour les mois suivants en découlent. Pour des calculs de trajectoires plus précis, les valeurs prédites dans les synthèses ne suffisent pas et on utilise souvent les valeurs finales de la synthèse de l'IERS Bulletin B (Annexe~\ref{sec:bijlage-A}).
+
+\subsection{Systèmes True of Date}
+\label{sec:true-date-syst}
+
+Des systèmes de référence sont souvent qualifiés de systèmes \textbf{True Of Date}. Ceci signifie qu'on fait un choix temporaire d'un système de coordonnées quasi-inertiel qui s'écarte de la définition J2000. Le choix fait que la matrice $P$ et $N$ dans l'équation~\ref{eq-rmtg:5} devient la matrice unitaire. Des effets de précession et nutation ne sont dans ce cas-ci pas calculés par rapport à un instant de référence (par exemple J2000) mais à un instant choisi arbitrairement. Ces systèmes \textbf{True Of Date} sont valables à un instant donné et peuvent être appliqués de façon approximative pour des instants avoisinant l'instant de référence choisi. L'avantage de cette approche est que la matrice $P$ et $N$ ne doivent plus être déterminées, ce qui simplifie amplement les transformations. La matrice $S$ doit par contre encore bien être calculée par ce que les angles GAST, $x_P$ et $y_P$ changent bien en un laps de temps limité. Een programme de calcul de trajectoire pour satellites terrestres qui ne dure que quelques jours ne semble pas subir trop de gêne par cette approximation. La position et vitesse obtenue de cette façon peuvent être transformés a postériori de façon simple vers le système J2000.
+

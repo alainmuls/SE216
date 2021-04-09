@@ -33,13 +33,15 @@
 % % \refwarning
 \graphicspath{ %
   {./01-METROLOGY/FIGS/}, %
-  {./02-BOLDRIEHOEK/FIGS/} %
+  {./02-BOLDRIEHOEK/FIGS/}, %
+  {./03-REFSYSTEMS/FIGS/}, %
 }
 
 \includeonly{
   ./SE115ng-titlepage.nl, %
   ./01-METROLOGY/metrology-master.nl, %
   ./02-BOLDRIEHOEK/boldriehoekmaster.nl, %
+  ./03-REFSYSTEMS/refsystmaster.nl, %
   ./NULL }
 
 \DeclareGraphicsExtensions{.pdf,.png,.eps,.jpg} %
@@ -58,7 +60,7 @@
 
 \include{./01-METROLOGY/metrology-master.nl}
 \include{./02-BOLDRIEHOEK/boldriehoekmaster.nl}
-% \input{./REFSYSTEMS/refsystmaster.nl}
+\include{./03-REFSYSTEMS/refsystmaster.nl}
 % \input{./CARTOGRAPHY/cartomaster.nl}
 % \input{./RUIMTEGEODESIE/ruimtemaster.nl}
 % \input{./PHYSGEODESY/physgeodmaster.nl}

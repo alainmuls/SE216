@@ -1,0 +1,111 @@
+
+
+% -*- root: ../SE115master.nl.tex -*-
+% \section{De elementen van de  geodesie}
+% \label{sec:elementsastrogeod}
+% De geodetische netten van de klassieke geodesie worden georiënteerd en verankerd door astronomische waarnemingen. De bepaling van de astronomische breedte, de astronomische lengte en het astronomische azimut laten toe de afwijking van de verticaal in een punt te berekenen. De kennis van deze waarde laat toe een correcte keuze van de omwentelingsellipsoïde te maken en haar te oriënteren zodat ze het beste samen valt met de geoïde. De nationale referenties maken eveneens gebruik van het astronomische azimut.
+\section{De elementen van de geodesie}
+\label{sec:elementsastrogeod}
+
+\subsection{De geodetische oppervlakken}
+\label{sec:surfaces-geod}
+
+In de geodesie worden de metingen uitgevoerd in een punt $M''$ dat behoort tot het \textbf{topografische oppervlak}. Dit oppervlak stemt overeen met de reële (actuele) vorm van de aarde~: ze is erg onregelmatig en haar vorm verandert voortdurend onder invloed van de acties van de natuur (erosie, vulkanisme, \ldots) en de mens (bouwwerven, landbouw, \ldots). Dit oppervlak kan niet gebruikt worden voor het uitvoeren van wiskundige bewerkingen of voor het leggen van verbanden tussen verschillende punten van dit topografische oppervlak. De geodeet doet daarom een beroep op twee kunstmatige oppervlakken (Figuur~\ref{fig:3oppgeodesie} en Sectie~\ref{sec:surfaces-geod})~:
+\begin{compactdesc}
+	\item[de geoïde] wordt bepaald door het equipotentiaal oppervlak van de zwaartekracht dat aansluit bij het gemiddelde niveau van de oceanen, verlengd onder de continenten. Het vormt het fysische model van de aarde en wordt gebruikt als referentieoppervlak voor de rapportering van de planimetrische coördinaten en de altimetrische hoogte van een punt. De metingen uitgevoerd op het topografische oppervlak worden overgebracht naar de geoïde~;
+
+	\item[de omwentelingsellipsoïde] vormt het mathematische model en laat toe verbanden tussen punten te leggen aan de hand van een berekening of formule op een geometrisch lichaam.
+\end{compactdesc}
+
+De geoïde wordt bepaald door een equipotentiaal oppervlak van de zwaartekracht beschreven door een reeks van harmonische functies van \textsc{Bessel} (Sectie~\ref{sec:Reeksontwikkeling-V})~:
+\begin{equation}
+	\label{eq-asge:6} U = \frac{GM_03-REFSYSTEMS}{r} \left[ 1 + \sum_{n=2}^\infty \sum_{k=0}^n \; \left( \frac{a}{r} \right)^n \left( C_{nk} \cos k\lambda + S_{nk} \sin k\lambda \right) P_{nk}(\cos \theta) \right]
+\end{equation}
+\begin{tabular}
+	[h]{lrl} met~: & $\lambda$ & \ldots de geodetische lengte \\
+	& $\theta = 90^\circ - \varphi$ & \ldots de geodetische co-breedte \\
+	& $P_{nk}$ & \ldots de geassocieerde functies van \textsc{Legendre} \\
+	& $C_{nk}, S_{nk}$ & \ldots de harmonische coëfficiënten van de aardse graviteitspotentiaal.
+\end{tabular}
+
+De eerste term van deze ontwikkeling $\frac{GM_03-REFSYSTEMS}{r}$ stemt overeen met een ideale aarde, de andere termen worden gezamenlijk gegroepeerd onder de titel \textbf{de (gravitatie)stoorpotentiaal} $R$. De centrifugale versnelling wordt uit de potentiaal $V = \frac{1}{2} \omega^2 r_{p}^{2}$ afgeleid, waarbij $r_p$ de straal van de parallelcirkel is.
+
+De potentiaal van de zwaartekracht wordt aldus bekomen door~:
+\begin{equation}
+	\label{eq-asge:7} W = \frac{GM_03-REFSYSTEMS}{r} + R + V
+\end{equation}
+
+De geoïde is een equipotentiaaloppervlak van de zwaartekracht, zodat $W=\mbox{C}^{\mbox{te}}$. Tussen het oneindig aantal potentiaalvlakken (ook \emph{hoogtevlakken} of \emph{niveauvlakken} genoemd) wordt de geoïde gekozen als het equipotentiaaloppervlak van de zwaartekracht dat overeenstemt met het gemiddelde niveau van de oceanen verlengd onder de continenten.
+
+Een punt $M''$ op het topografische oppervlak (Figuur~\ref{fig:3oppgeodesie}) wordt gekenmerkt door de richting van de verticaal $v''$ loodrecht op het niveauvlak dat doorheen $M''$ gaat. Deze verticaal $v''$ is rakend aan de krachtlijn van de zwaartekracht. Het overeenstemmende punt $M'$ op de geoïde is het snijpunt van de krachtlijn van de zwaartekracht doorheen $M''$ met de geoïde. De kenmerkende richting is de verticaal $v'$ die rakend is aan de krachtlijn van de zwaartekracht op de geoïde. Door het neerlaten van de normaal $n$ vanuit $M'$ op de omwentelingsellipsoïde bekomt men het corresponderende punt $M$ op de omwentelingsellipsoïde. De karakteristieke richting in $M$ is de normaal $n$, die loodrecht staat op de geometrische figuur die de omwentelingsellipsoïde is.
+\begin{figure}
+	[!ht]
+	\begin{center}
+		\scalebox{.9}{
+		\input{./03-REFSYSTEMS/FIGS/geodet_oppervl.pdf_t}}
+		\caption{De 3 oppervlakken van de geodesie}
+		\label{fig:3oppgeodesie}
+	\end{center}
+\end{figure}
+
+De hoogte $H$ van het punt $M''$ is de afstand gemeten volgens de krachtlijn van de zwaartekracht tussen de punten $M''$ en $M'$~: deze hoogte refereert naar het fysische oppervlak (de geoïde) en wordt de \textbf{ortometrische hoogte} genoemd. De hoogte van de geoïde $N$ is de rechtlijnige afstand gemeten volgens de normaal tussen de geoïde (het punt $M'$) en de omwentelingsellipsoïde (het punt $M$) en wordt door de term \textbf{geoïdeondulatie} aangeduid. De \textbf{ellipsoïdale hoogte} $h$ is de hoogte gemeten volgens de normaal $n$ van het topografische punt $M''$ boven de omwentelingsellipsoïde. Ze is nagenoeg gelijk aan de som van de ortometrische hoogte $H$ en de geoïdeondulatie $N$~: $h \approx H+N$.
+
+De figuur~\ref{fig:geoid} toont de geoïdeondulatie bekomen door hoog nauwkeurige satellietwaarnemingen.
+\begin{figure}
+	[!ht]
+	\centering
+	\includegraphics[width=0.55
+	\textwidth]{./03-REFSYSTEMS/FIGS/geoid-height-2.png}
+
+	%
+	\hspace*{3mm}
+
+	%
+
+	\includegraphics[width=0.4
+	\textwidth]{./03-REFSYSTEMS/FIGS/geoids-sm.jpg}
+	\caption{De geoïde afgeleid uit satellietwaarnemingen}
+	\label{fig:geoid}
+\end{figure}
+
+% \subsection{De afwijking van de verticaal}
+% \label{sec:deviation-verticale}
+% De afwijking van de verticaal $\theta$ is de hoek ingesloten tussen de normaal $n$ op de omwentelingsellipsoïde in het punt $M$ en de verticaal $v'$ op de geoïde in het punt $M'$. De meting van deze hoek gebeurt in het punt $M''$ op het topografisch oppervlak. Aangezien de equipotentiaaloppervlakken niet evenwijdig zijn, vormt de krachtlijn van de zwaartekracht een gebogen lijn (Figuur~\ref{fig:3oppgeodesie}). De kromming van de krachtlijn introduceert een fout $\theta'$ op de meting die men meestal kan verwaarlozen.
+% Astronomische of gravimetrische metingen laten toe de waarde van de afwijking van de verticaal te meten. De (precisie)nivellering laat toe de waarde van de ortometrische hoogte $H$ te bepalen, terwijl een astronomische nivellering en/of gravimetrische metingen de geoïdeondulatie $N$ bepaalt. Metingen naar satellietsystemen (zoals bvb. het GPS systeem) leveren de ellipsoïdale hoogte $h$ op.
+% De componenten van de afwijking van de verticaal in het punt $M$ volgens de meridiaan $\epsilon$ en volgens de eerste verticaal $\eta$ zijn~:
+% \begin{equation}
+%   \label{eq-asge:1}
+%   \left\{
+%   \begin{array}[h]{rcl}
+%     \epsilon & = & \varphi' - \varphi \\
+%     \eta & = & (\lambda' - \lambda) \cos \varphi'
+%   \end{array}
+%   \right.
+% \end{equation}
+% De \emph{controle van \textsc{Laplace}} laat toe het geodetisch azimut $A$ te bepalen~:
+% \begin{displaymath}
+%   A = A' + (\lambda' - \lambda) \sin \varphi'
+% \end{displaymath}
+\subsection{De referentiesystemen in de astronomische geodesie}
+\label{sec:syst-coord-astrogeod}
+
+De referentiesystemen in de astronomische geodesie zijn \emph{richtingindicatoren}~: ze duiden een richting aan zonder aan de afstand belang te hechten en baseren zich op de boldriehoeksmeetkunde. De punten, richtingen en cirkels worden geprojecteerd op de hemelsfeer waarvan de oorsprong gekozen wordt in functie van het te behandelen probleem. De meest voorkomende sferische referentiesystemen en hun gebruik zijn~:
+\begin{compactitem}
+	\item de astronomische en geodetische \textbf{geografische coördinaten}, respectievelijk $(\lambda',\varphi')$ en $(\lambda,\varphi)$, gebruikt voor het vastleggen van de \textbf{positie van een waarnemer}~;
+	\item de \textbf{uranografische coördinaten} $(\alpha,\delta)$ leggen de \textbf{positie van hemellichamen} vast~;
+	\item de \textbf{horizontale coördinaten} $(A',z)$ soms ook aangeduid door de benaming \emph{lokale coördinaten} worden gebruikt voor het uitvoeren van de \textbf{metingen}~;
+	\item de \textbf{uurcoördinaten} $(\LHA,\delta)$ vormen de basis voor de \textbf{datering} of \textbf{tijdsmeting}.
+\end{compactitem}
+
+De uranografische coördinaten veranderen slechts zeer weinig in functie van de tijd. De factoren die deze trage variaties veroorzaken zijn~:
+\begin{compactitem}
+	\item de eigenbeweging van de ster~;
+	\item de precessie en nutatiebeweging van de aarde~;
+	\item de dagelijkse en omwentelingsbeweging van de aarde~:
+	\begin{compactitem}
+		\item de verplaatsing van de aarde veroorzaakt de jaarlijkse en dagelijkse parallax~;
+		\item de snelheid van de aarde is de oorzaak van de jaarlijkse en dagelijkse aberratie.
+	\end{compactitem}
+\end{compactitem}
+
+De optische waarneming van een ster wordt beïnvloed door systematische factoren die hun oorsprong vinden in fysische fenomenen of instrumentale invloeden. Kleine correcties dienen aangebracht te worden voor de atmosferische refractie, de parallax, de aberratie en de instrumentele fouten.

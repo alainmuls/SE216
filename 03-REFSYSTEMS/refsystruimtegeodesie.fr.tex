@@ -1,0 +1,239 @@
+
+% -*- root: ../SE115master.fr.tex -*-
+\section{Systèmes de références géodésiques spatiaux 3D}
+\label{sec:Reference-Systems-Frames}
+
+\subsection{Introduction}
+\label{sec:inleidingrefsyst}
+
+Une des ambitions principales de la géodésie (spatiale) est de déterminer les coordonnées des points sur la surface de la terre. Les positions des stations sol ne sont, ni observables directement, ni des grandeurs absolues (ou rationnelles (Section~\ref{sec:metrologie})). Les positions sont référencées vers une \textbf{référence}. Une référence géodésique est constituée par un \textbf{System} (\emph{système}) ou le modèle mathématique et par un \textbf{Frame} (\emph{matérialisation}) lequel est une réalisation du système à un moment donné.
+
+Un système de référence est réalisé par l'exécution de mesures qui permettent le calcul les coordonnées des point du frame. La plupart du temps, on utilise des techniques de géodésie spatiale pour déterminer ces coordonnées. Les sytèmes et frames doivent tenir compte de la dynamique de la terre~: mouvements de la terre, tectonique des plaques et déformations de la croûte terrestre, des effets de pression de l'atmosphère et des océans, \ldots{}.
+
+\subsection{Terminologie}
+\label{sec:terminologie}
+
+Un \textbf{système (system)} est un ensemble de définitions et de conventions qui déterminent les fondements théoriques de la référence. Le \textbf{frame} en est la matérialisation est repose sur des techniques de mesure qui permettent de déterminer les coordonnées de points. Nous distinguons~:
+\begin{compactitem}
+	\item \textbf{Ideal Reference System (IRS ou Système de Référence Idéal)} est une notion purement théorique et est non-accessible et non-réalisable~:
+	\item \textbf{Conventional Reference System (CRS ou Système de Référence Conventionnel)} est un ensemble de conventions, constantes et algoritmes qui est mis en oeuvre pour déterminer les positions de différents objets dans l'IRS~:
+	\item \textbf{Conventional Reference Frame (CRF ou Implémentation de Référence Conventionnelle)} est un ensemble d'objets matériels avec leurs coordonnées. Ils implémentent l'IRS et le rende accessible pour l'utilisateur. Vu que des objets dans l'espace ou sur terre sont soumis à des mouvements, il faut également détailler la variation de ces valeurs dans le temps~:
+	\item \textbf{Coordinate System (CS ou Système de Coordonnées)} détermine le format des coordonnées des objets matériels~: cartésien $(X,Y,Z)$, géodésique $(\varphi,\lambda,h$, \ldots{}
+\end{compactitem}
+
+\subsection{Le système de référence idéal et les systèmes de coordonnées}
+\label{sec:het-idea-refer}
+
+Un système de référence idéal est une notion mathématique qui ne peut pas être matérialisée. Les systèmes de références définis tentent d'approximer au meilleur un système de référence idéal.
+
+{
+\deffr{Un \textbf{système idéal de référence} est défini de façon mathématique dans un espace Euclidien à 3 dimensions par~:
+\begin{equation}
+	\label{eq:2} \left( O,\vec E \right)
+\end{equation}
+\begin{tabular}
+	[h]{llll} avec~: & $O$ & \ldots{} & un point dans l'espace qui constitue l'origine\\
+	& $\vec E$ & \ldots{}& une base ortonormale $\left( \vec e_1, \vec e_2,\vec e_3 \right)$ pour que $\vec e_i . \vec e_j = \delta_{ij}$
+\end{tabular}
+}}
+
+Des systèmes de coordonnées qui sont possibles et étant liés à un système de référence sont représentés sur la figure~\ref{fig:coordsyst}.
+\begin{figure}
+	[!ht]
+	\begin{center}
+		\subfigure[sur une sphère]{\scalebox{.8}{
+		\input{./03-REFSYSTEMS/FIGS/coordsystbol.pdf_t}}} \subfigure[sur un ellipsoïde de révolution]{\scalebox{.8}{
+		\input{./03-REFSYSTEMS/FIGS/coordsystrevell.pdf_t}}}
+		\caption{Systèmes de coordonnées liés à un système de référence}
+		\label{fig:coordsyst}
+	\end{center}
+\end{figure}
+\begin{compactitem}
+	\item \textbf{cartésien}~: $\left( X_P,Y_P,Z_P \right)$
+	\item \textbf{sphérique}~: $\left( r_P,\theta_P,\lambda_P \right)$
+	\item \textbf{cylindrique}~: $\left( \rho_P,\lambda_P,Z_P \right)$
+	\item \textbf{ellipsoïdal}~: $\left( \varphi_P,\lambda_P,h_P \right)$
+	\item \textbf{cartographique}~: $\left( E_P,N_P \right)$ (après projection, voir section~\ref{sec:kartografie}) et $H_P$
+\end{compactitem}
+
+La conversion des coordonnées sphériques $(r,\lambda,\theta)_P$ vers les composantes cartésiennes $(X,Y,Z)_P$ repose sur les relations~:
+\begin{equation}
+	\label{eq-rmtg:7} \left\{
+	\begin{array}
+		[h]{rl} X =& r \cos\theta \cos\lambda \\
+		Y =& r \cos\theta \sin\lambda \\
+		Z =& r \sin\theta
+	\end{array}
+	\right. \qquad \left\{
+	\begin{array}
+		[h]{rl} r =& \sqrt{X^2 + Y^2 + Z^2} \\
+		\lambda =& \arctan\displaystyle\frac{Y}{X} \\
+		\theta =& \arctan\displaystyle\frac{Z}{\sqrt{X^2 + Y^2}}
+	\end{array}
+	\right.
+\end{equation}
+tandis que celle sur l'ellipsoïde de révolution $(X,Y,Z)_P \Leftrightarrow (\varphi,\lambda,h)_P$ repose sur les relations suivantes~:
+\begin{equation}
+	\label{eq:3} \left\{
+	\begin{array}
+		[h]{rl} X =& (N+h) \cos\varphi\cos\lambda \\
+		Y =& (N+h) \cos\varphi\sin\lambda \\
+		Z =& \left( N (1-e^2) + h \right) \sin\varphi
+	\end{array}
+	\right. \qquad \left\{
+	\begin{array}
+		[h]{rl} \lambda =& \arctan \left( \displaystyle\frac{Y}{X} \right) \\
+		\varphi =& \arctan \left( \displaystyle\frac{Z + e^2 N \sin\varphi}{\sqrt{X^2+Y^2}} \right) \\
+		h =& \displaystyle\frac{\sqrt{X^2+Y^2}}{\cos\varphi} - N
+	\end{array}
+	\right.
+\end{equation}
+\begin{tabular}
+	[h]{lll} avec~: & $N = \displaystyle\frac{a}{\sqrt{1-e^2\sin^2\varphi}}$ & \ldots{} le rayon de courbure selon la première verticale
+\end{tabular}
+
+\subsection{L'\emph{International Celestial Reference} et l'\emph{International Terrestrial Reference System}}
+\label{sec:CRFrame}
+
+La géodésie spatiale (Section~\ref{sec:ruimtegeodesie}) repose principalement sur deux systèmes de références\footnote{Pour des renseignements supplémentaires on peut consulter l'URL http://hpiers.obspm.fr de l'IERS (\emph{International Earth Rotation Service})}~:
+\begin{compactitem}
+	\item un système de référence inertiel fixe dans l'espace (ICRS \textbf{International Celestial Reference System}) dans lequel on peut intégrer les équations de mouvement de \textsc{Newton}~;
+	\item un système de référence terrestre fixe par rapport à la terre (ICTS \textbf{International Terrestrial Reference System}) auquel sont liés les stations d'observation et dans lequel les résultats des techniques de géodésie spatiale sont décrits.
+\end{compactitem}
+Ces systèmes de références sont influencés par des effets géodynamiques qui font que d'une part les directions de référence et d'autre part les coordonnées des stations sol évoluent en fonction du temps. Le paragraphes suivants traîtent de ces systèmes et donnent un aperçu de l'influence et de la modélisation de ces effets géodynamiques.
+
+\subsubsection{L'International Celestial Reference System (ICRS)}
+\label{sec:icrs-systeem}
+
+Dans un sens strict, les équations de mouvement newtoniennes ne sont que valables dans un système de référence absolument inertiel, ce qui veut dire que le système de référence est en repos absolu ou ne peut être que soumis à un mouvement rectiligne non-accéléré.
+
+Depuis 1994, l'IAU (\emph{International Astronomical Union}) a défini l'ICRS comme étant le nouveau système de référence fondamental. L'ICRS est réalisé par un ICRF (\emph{International Celestial Reference Frame}) basé sur les positions d'environ 400 sources radio extra-galactiques (ou \emph{quasars}) qui sont observées par des techniques VLBI (\emph{Very Long Baseline Interferometry}). Ces sources radio sont situées à de très grandes distances, grâce à quoi elles ne manifestent pas de mouvements apparents.
+
+% WEGGECOMMENTARIEERD iom NL VERSIE VAN ALAIN :
+% L'orientation de ce système possède une précision de \numprint[mas]{0.3}\footnote{\numprint[mas]{1} (milli-arc-second) = \secdegprint{0.001} ou un millième d'une arc-seconde}. \\
+
+% BLOK TOEGEVOEGD, IOM MET NL VERSIE VAN ALAIN :
+\ac{VLBI} signifie pour ainsi dire une interférométrie à base très longue, et est un type d'interférométrie qui est utilisé dans l'astronomie
+~\cite{schluter2007international}. Ce concept se base sur l'observation simultanée d'un objet à l'aide de plusieurs radiotéléscopes. Les images des téléscopes sont alors composées. Ce faisant, on simule un téléscope ayant un diamètre qui est égal à la distance entre les deux téléscope les plus éloignés: la soit-disant ligne de base. Le données de chaque antenne sont pourvues d'un label de temps fourni par une horloge atomique locale et ensuite emmagasinées sur bande magnétique ou disque dur. Ensuite ces données sont corrélées pour mener à une image en résultat. Pour cette raison, on parle d'un téléscope radio à synthèse (Figure~\ref{fig:principe-VLBI}).
+\begin{figure}
+	[!htbp]
+	\centering
+	\includegraphics[width=0.5
+	\textwidth]{./03-REFSYSTEMS/FIGS/VLBI1.jpg}
+	\caption{Principe de mesures \acs{VLBI}}
+	\label{fig:principe-VLBI}
+\end{figure}
+La résolution qui peut être obtenue par l'interférométrie est proportionnel à la fréquence d'observation et de la longueur de la ligne de base. Grâce à cette technique VLBI, cette ligne de base peut être plus importante que lors de l'interférométrie classique qui exige des antennes physiquement liées. \\
+
+
+{
+\deffr{Le \textbf{\textbf{International Celestial Reference System}} (ICRS) est déterminé par~:
+\begin{compactitem}
+	\item l'origine qui coïncide avec le barycentre du système solaire
+	\item les axes qui sont invariables par rapport à l'espace. \\
+\end{compactitem}
+}}
+
+Le \textbf{barycentre} entre deux masses est défini comme étant le point autour duquel les deux masses balancent sous l'influence de leur forces gravitationnelles mutuelles. Quand une lune décrit son orbite autour d'une planète, ou quand une planète parcoure une orbite autour de son étoile, ces deux corps décrivent une orbite autour d'un point qui est légèrement éloigné de la centre massique du corps céleste le plus lourd. Le barycentre est un des deux points focaux de l'orbite (en forme d'ellipse) (Section~\ref{sec:ruimtegeodesie}) décrite par chaque corps céleste.
+
+Pour le cas simple de deux corps célestes, la distance $r_1$ du premier corps céleste vers le barycentre est déterminé par~:
+\begin{displaymath}
+	r_1 = a \frac{m_2}{m_1+m_2} = \frac{a}{1+\frac{m_1}{m_2}}
+\end{displaymath}
+\begin{tabularx}
+	{
+	\textwidth{}}{lllX} avec~: & $a$ & \ldots{} & la distance entre le centre de masse des deux corps \\
+	& $m_1$ en $m_2$ & \ldots{} & la masse des deux corps.
+\end{tabularx}
+Le centre de masse du deuxième corps est situé à une distance $r_2 = a - r_1$ du barycentre (Figure~\ref{fig:barycentrum}).
+\begin{figure}
+	[!ht]
+	\centering \scalebox{.8}{
+	\input{./03-REFSYSTEMS/FIGS/barycentrumzonaarde.pdf_t}}
+	\caption{Le barycentre des deux corps célestes}
+	\label{fig:barycentrum}
+\end{figure}
+Application sur le système soleil--terre avec $m_03-REFSYSTEMS = 1$, $m_{\odot} = \numprint{333000} m_03-REFSYSTEMS$, $a = \numprint[AU]{1} = \numprint[\kilo\meter]{150000000}$ donne $r_1 = \numprint[\kilo\meter]{449} = \numprint{0.000646} a$.
+
+Le \textbf{pôle}, et par conséquent l'\textbf{équateur}, de l'ICRS est déterminé par des mesures VLBI, corrigées en accordance avec les modèles de précession et de nutation (Section~\ref{sec:mouv-terre}).
+% WEGGECOMMENTARIEERD IOM NL VERSIE VAN ALAIN :
+% , et est déplacé par rapport à la position du pôle $P$ à l'instant J2000.0 (01 Jan 2000) (Figure~\vref{fig:poolicrs})
+% \begin{figure}
+% 	[!ht]
+% 	\centering
+% 	\includegraphics[width=.8
+% 	\textwidth]{./03-REFSYSTEMS/FIGS/icrs_fk5}
+% 	\caption{Direction du pôle ICRS par rapport au pôle J2000.0 et du pôle déterminé par des observations vers des étoiles visibles (catalogue FK5 )}
+% 	\label{fig:poolicrs}
+% \end{figure}
+% L'axe $\mathbf{X}_{\ICRS}$ de l'ICSR est défini par la déterminaison de l'ascension droite de différentes sources radio à l'aide d'observations VLBI (Figure~\vref{fig:radiobronnen}).
+% \begin{figure}
+% 	[!ht]
+% 	\centering
+% 	\includegraphics[width=.45
+% 	\textwidth]{./03-REFSYSTEMS/FIGS/radiobronnen_icrs}
+
+% 	%
+% 	\hspace{1cm}
+
+% 	%
+
+% 	\includegraphics[width=.45
+% 	\textwidth]{./03-REFSYSTEMS/FIGS/radiobronnen1_icrs}
+
+% 	%
+
+% 	\caption{Les sources (radio) utilisées pour la définition en l'entretien de l'ICRS}
+% 	\label{fig:radiobronnen}
+% \end{figure}
+
+Le système ICRS correspond (pour ainsi dire) avec l'indicatrice de direction des coordonnées uranographiques $\left( \alpha,\delta \right)$ (Section~\ref{sec:uranographique}).
+\begin{figure}
+	[!ht]
+	\begin{center}
+		\scalebox{0.9}{
+		\input{./03-REFSYSTEMS/FIGS/universequatsyst.pdf_t}}
+		\caption{L'international celestial reference system}
+		\label{fig:equat-univers-syst}
+	\end{center}
+\end{figure}
+On doit faire attention au choix de l'origine de l'ICRS. Pour des vols interplanétaires de satellites, le centre est pris en coïncidence avec le barycentre du système solaire, tandis que pour des satellites terrestres ce centre coïncide pour des raisons pratiques avec le centre de masse de la terre.
+
+Remarquons encore que la relativité générale démontre qu'un système inertiel n'est que valable dans un environnement local, raison pour laquelle il est plus correct de parler d'un \textbf{système quasi-inertiel}. Ceci est sûrement le cas quand le centre du système de référence est situé dans le centre de masse de la terre, vu que ce point subit des accélérations (légères) dû aux effets qu'exercent le soleil, la lune, les planètes et le système de la Voie Lactée.
+
+\subsubsection{L'International Terrestrial Reference System (ITRS)}
+\label{sec:itrs-systeem}
+
+Un système de référence terrestre est par nature fermement lié à la croûte externe de la Terre sur laquelle se trouvent les stations terrestres. Vu que la Terre est déformable et à cause des mouvements tectoniques de l'écorce terrestre, des conditions doivent être posées aux mouvements de translation et de rotation de la surface terrestre pour la définition du \textbf{International Terrestrial Reference System} (ITRS).
+
+{
+\deffr{L'\textbf{International Terrestrial Reference System} (ITRS) (Figure~\ref{fig:terrefsyst}) est basé sur les coordonnées de stations d'observation déterminé dans un réseau géodésique global
+\begin{compactitem}
+	\item L'origine de ce système coïncide avec le centre de masse $\oplus$ de la terre, y compris les océans et l'atmosphère. Des mesures actuelles démontrent que les variations saisonnales engendrent une déviation de la position du centre de masse, allant de quelques millimètres à \numprint[\centi\meter]{1}~;
+	\item l'axe positif $Z$ pointe vers le \textbf{Conventional International Origin} (CIO). Ce pôle correspond au point d'intersection entre la position moyenne de l'axe rotation de la terre durant la période 1900-1905 et la sphère céleste~;
+	\item l'axe positif $X$ pointe vers le méridien supérieur astronomique moyen de \textsc{Greenwich}~;
+	\item l'axe $Y$, situé dans le plan équatorial, complète de façon directe le système cartésien avec sens de rotation vers la droite.
+\end{compactitem}
+\begin{figure}
+	[!ht]
+	\begin{center}
+		\scalebox{0.9}{
+		\input{./03-REFSYSTEMS/FIGS/terrefsyst.pdf_t}}
+		\caption{Le système de référence terrestre international}
+		\label{fig:terrefsyst}
+	\end{center}
+\end{figure}
+}}
+
+L'IERS réalise annuelement une matérialisation da l'ITRS. Ces réalisations sont indiquées par le \textbf{ITRFxx}, où \textbf{xx} désigne l'année, par exemple ITRF94, ITRF00, ITRF07, \ldots{}. Ces matérialisations reposent sur une combination de solutions calculées dans diverses centres d'analyses en se servant de différentes techniques issues de la géodésie spatiale~: GPS, VLBI, SLR (\emph{Satellite Laser Ranging}), LLR (\emph{Lunar Laser Ranging}) et DORIS (\emph{Doppler Orbitography and Radiopositioning Integrated by Satellite}). Ces techniques de la géodésie spatiale utilisent de stations réparties mondialement, où un nombre de tehniques sont éventuellement collocalisées (Figure~\ref{fig:itrfcollocatie}).
+\begin{figure}
+	[!ht]
+	\centering
+	\includegraphics[width=.7
+	\textwidth]{./03-REFSYSTEMS/FIGS/colocatedrift}
+	\caption{Aperçu des stations sol qui participent à la matérialisation de l'ITRS}
+	\label{fig:itrfcollocatie}
+\end{figure}
+
+Ce système correspond à l'indicatrice de direction des coordonnées géographiques (Section~\ref{sec:geogr-coord}).
+
