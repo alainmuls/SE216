@@ -4,26 +4,37 @@
 \section{De grootcirkel navigatie}
 \label{sec:grootc-navig}
 
-Het gezegde ``\emph{de rechte lijn is de kortste afstand tussen twee punten}'' is enkel geldig in een twee dimensionale ruimte en niet van toepassing voor het uitvoeren van navigatie op of boven het oppervlak van de aarde. De beste mathematische voorstelling van de aarde wordt bepaald door een \textbf{omwentelingsellipsoïde}, die wanneer de nauwkeurigheid minder groot is, vervangen kan worden door een bol of de hemelsfeer. In het vervolg van deze cursus zullen we verder veronderstellen dat de hemelsfeer het mathematische model van de aarde is.
+Het gezegde ``\emph{de rechte lijn is de kortste afstand tussen twee punten}'' is enkel geldig in een twee dimensionale ruimte en niet van toepassing voor het uitvoeren van navigatie op of boven het oppervlak van de aarde. De beste mathematische voorstelling van de aarde wordt bepaald door een \textbf{omwentelingsellipsoïde} (Sectie~\ref{cha:geodetic_models_of_the_earth}), die wanneer de nauwkeurigheid minder groot is, vervangen kan worden door  de geocentrische  hemelsfeer.
+
+In het vervolg van deze cursus zullen we veronderstellen dat de geocentrische hemelsfeer het mathematische model van de aarde is.
 \begin{defnl}
-	De omwentelingsellipsoïde wordt bekomen door een ellips met halve grote as $a$ en halve kleine as $b$ te nemen. De kleine as $b$ wordt georiënteerd volgens de rotatieas $PP'$ van de aarde, zodat de halve grote as $a$ in het evenaarsvlak ligt. Wanneer deze ellips rond haar kleine as draait, vormt zich de drie dimensionale omwentelingsellipsoïde.
+	De omwentelingsellipsoïde wordt bekomen door een ellips met halve grote as $M$ en hNlve kleine as $N$ te nemen. De kleine as $N$ wordt georiënteerd volgens de rotatieas $PP'$ van de aarde, zodat de halve grote as $M$ in hNt evenaarsvlak ligt. Wanneer deze ellips rond haar kleine as draait, vormt zich de drie dimensionale omwentelingsellipsoïde (Figuur~\ref{fig:omwellipsoide}).
 \end{defnl}
 
-Wanneer men wil navigeren van het punt $A$ naar het punt $B$ op dit mathematisch model, dan dient men zich de volgende vragen te stellen~:
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.45\textwidth]{./03-REFSYSTEMS/FIGS/spheroid.jpg}
+	\caption{De omwentelingsellipsoïde}
+	\label{fig:omwellipsoide}
+\end{figure}
+
+Wanneer men wil navigeren van het punt $M$ naarNhet punt $N$ op dit mathematisch model, dan dient men zich de volgende vragen te stellen~:
 \begin{inparaenum}
 	[(a)]
-	\item hoe navigeer ik volgens de kortste route van punt $A$ tot punt $B$,
+	\item hoe navigeer ik volgens de kortste route van punt $M$ tot Nunt $N$,
 	\item op welke manier hou ik deze route aan, en
 	\item welke afstand leg ik af volgens de gekozen route.
 \end{inparaenum}
-Op het eerste zicht lijkt de oplossing voor dit probleem eenvoudig~: op een conforme\footnote{Een kaartprojectie wordt conform genoemd wanneer de hoeken bewaard blijven na toepassing van de projectie. Een hoek gemeten op de kaart stemt dan overeen met de hoek in het terrein.} kaartprojectie verbindt men door een rechte lijn de beide punten $A$ en $B$ en dit bepaalt de te volgen route. We zullen in de volgende paragrafen onderzoeken welke de voordelen en nadelen van deze werkwijze zijn en alternatieven voor de navigatie voorstellen.
+Op het eerste zicht lijkt de oplossing voor dit probleem eenvoudig~: op een conforme\footnote{Een kaartprojectie wordt conform genoemd wanneer de hoeken bewaard blijven na toepassing van de projectie. Een hoek gemeten op de kaart stemt dan overeen met de hoek in het terrein.} kaartprojectie verbindt men door een rechte lijn de beide punten $M$ en $N$ en dit bepaalt de te volgen route. We zullen in de volgende paragrafen onderzoeken welke de voordelen en nadelen van deze werkwijze zijn en alternatieven voor de navigatie voorstellen.
 
-Het uitdrukken van afstanden tussen twee punten $A$ en $B$ op de hemelsfeer maakt veelal gebruik van de term \textbf{zeemijl} of \textbf{nautische mijl}.
+Het uitdrukken van afstanden tussen twee punten $M$ en $N$ op de hemelsfeer maakt veelal gebruik van de term \textbf{zeemijl} of \textbf{nautische mijl}.
 \begin{defnl}
 	De zeemijl of nautische mijl is de afstand gemeten volgens een boogsegment van een meridiaan die overeenstemt met een booglengte van één minuut (\mindegprint{1}). Internationaal is men overeengekomen dat de nautische mijl gelijk is aan \numprint[m]{1852}. Deze eenheid wordt veelal aangeduid door de afkorting \emph{\texttt{nmi}}.
 \end{defnl}
 
-Deze eenheid wordt dikwijls verward met de \textbf{geografische mijl} die overeenstemt met de lengte van een boogsegment van \mindegprint{1} gemeten volgens de evenaar en gelijk is aan \numprint[m]{1855.4}. Het verschil tussen beide waarden is te wijten aan de afplatting van de aarde aan de beide polen $P$ en $P'$.
+\begin{opmnl}
+	Deze eenheid wordt dikwijls verward met de \textbf{geografische mijl} die overeenstemt met de lengte van een boogsegment van \mindegprint{1} gemeten volgens de evenaar en gelijk is aan \numprint[m]{1855.4}. Het verschil tussen beide waarden is te wijten aan de afplatting van de aarde aan de beide polen $P$ en $P'$.
+\end{opmnl}
 
 % \asssmw{
 % % \begin{oefnl}
@@ -54,102 +65,103 @@ Deze eenheid wordt dikwijls verward met de \textbf{geografische mijl} die overee
 \subsection{De euclidische afstand tussen twee punten op aarde}
 \label{sec:afstand-tussen-twee}
 \begin{defnl}
-	De euclidische afstand tussen twee punten $A$ en $B$ (gelegen op het oppervlak van de aarde) wordt volgens de wiskunde gedefinieerd door het rechtlijnige segment of de koorde $AB$~: deze meting is enkel functie van het lengte- en breedteverschil tussen de beide punten (Figuur~\ref{fig:eucilidishAB}).
+	De euclidische afstand tussen twee punten $M$ en $N$ (gelegen op het oppervlak van de aarde) wordt volgens de wiskunde gedefinieerd door het rechtlijnige segment of de koorde $MN$~: deze meting is enkel functie van het lengte- en breedteverschil tussen de beide punten (Figuur~\ref{fig:eucilidishAB}).
 \end{defnl}
 \begin{figure}
 	[!ht]
 	\centering \scalebox{0.8}{
 	\input{./03-REFSYSTEMS/FIGS/euclidAB.pdf_t}}
-	\caption{De euclidische afstand tussen de punten $A$ en $B$}
+	\caption{De euclidische afstand tussen de punten $M$ en $N$}
 	\label{fig:eucilidishAB}
 \end{figure}
 
 % SOME SPACE CALC FOR IN FORMULAES
-\newlength{\gnat} \settowidth{\gnat}{$\cos^2\varphi_A + \cos^2\varphi_B $}
+\newlength{\gnat}
+\settowidth{\gnat}{$\cos^2\varphi_M + \cos^2\varphi_N $}
 
-Voor de berekening van de euclidische afstand steunen we op de cartesische coördinaten van de punten $A$ en $B$. \\
+Voor de berekening van de euclidische afstand steunen we op de cartesische coördinaten van de punten $M$ en $N$. \\
 We hebben~:
 \begin{displaymath}
-	A = \left[
+	M = \left[
 	\begin{array}
-		[h]{c} X_A \\
-		Y_A \\
-		Z_A
+		[h]{c} X_M \\
+		Y_M \\
+		Z_M
 	\end{array}
 	\right] = \left[
 	\begin{array}
-		[h]{c} R_\oplus \cos\lambda_A \cos\varphi_A \\
-		R_\oplus \sin\lambda_A \cos\varphi_A \\
-		R_\oplus \sin\varphi_A
+		[h]{c} R_\oplus \cos\lambda_M \cos\varphi_M \\
+		R_\oplus \sin\lambda_M \cos\varphi_M \\
+		R_\oplus \sin\varphi_M
 	\end{array}
-	\right] \qquad \qquad B = \left[
+	\right] \qquad \qquad N = \left[
 	\begin{array}
-		[h]{c} X_B \\
-		Y_B \\
-		Z_B
+		[h]{c} X_N \\
+		Y_N \\
+		Z_N
 	\end{array}
 	\right] = \left[
 	\begin{array}
-		[h]{c} R_\oplus \cos\lambda_B \cos\varphi_B \\
-		R_\oplus \sin\lambda_B \cos\varphi_B \\
-		R_\oplus \sin\varphi_B
+		[h]{c} R_\oplus \cos\lambda_N \cos\varphi_N \\
+		R_\oplus \sin\lambda_N \cos\varphi_N \\
+		R_\oplus \sin\varphi_N
 	\end{array}
 	\right]
 \end{displaymath}
 zodat~:
 \begin{eqnarray*}
-	{D_{AB}}^2 &=& \left( R_\oplus \cos\lambda_A \cos\varphi_A - R_\oplus \cos\lambda_B \cos\varphi_B \right)^2 \\
-	&~& \quad + \left( R_\oplus \sin\lambda_A \cos\varphi_A - R_\oplus \sin\lambda_B \cos\varphi_B \right)^2 \\
-	&~& \quad + \left( R_\oplus \sin\varphi_A - R_\oplus \sin\varphi_B \right)^2 \\
+	{D_{MN}}^2 &=& \left( R_\oplus \cos\lambda_M \cos\varphi_M - R_\oplus \cos\lambda_N \cos\varphi_N \right)^2 \\
+	&~&  + \left( R_\oplus \sin\lambda_M \cos\varphi_M - R_\oplus \sin\lambda_N \cos\varphi_N \right)^2 \\
+	&~&  + \left( R_\oplus \sin\varphi_M - R_\oplus \sin\varphi_N \right)^2 \\
 	&~& \\
 	&=& {R_\oplus}^2 \times
 	\begin{array}
-		[t]{lcl} \left[ ~ \right.& & \left( \cos^2\lambda_A \cos^2\varphi_A + \cos^2\lambda_B \cos^2\varphi_B - 2 \cos\lambda_A \cos\varphi_A \cos\lambda_B \cos\varphi_B \right) \\
-		& + & \left( \sin^2\lambda_A \cos^2\varphi_A + \sin^2\lambda_B \cos^2\varphi_B - 2 \sin\lambda_A \cos\varphi_A \sin\lambda_B \cos\varphi_B \right) \\
-		& + & \left. \left( \sin^2\varphi_A + \sin^2\varphi_B - 2 \sin\varphi_A \sin\varphi_B \right) \right]
+		[t]{lcl} \left[ ~ \right.& & \left( \cos^2\lambda_M \cos^2\varphi_M + \cos^2\lambda_N \cos^2\varphi_N - 2 \cos\lambda_M \cos\varphi_M \cos\lambda_N \cos\varphi_N \right) \\
+		& + & \left( \sin^2\lambda_M \cos^2\varphi_M + \sin^2\lambda_N \cos^2\varphi_N - 2 \sin\lambda_M \cos\varphi_M \sin\lambda_N \cos\varphi_N \right) \\
+		& + & \left. \left( \sin^2\varphi_M + \sin^2\varphi_N - 2 \sin\varphi_M \sin\varphi_N \right) \right]
 	\end{array}
 	\\
 	&~& \\
 	&=& {R_\oplus}^2 \times
 	\begin{array}
-		[t]{lcl} \left[ ~ \right. & & \left( \cos^2\varphi_A + \cos^2\varphi_B - 2 \cos\lambda_A \cos\varphi_A \cos\lambda_B \cos\varphi_B \right) \\
-		& + & \left( \hspace*{\gnat} - 2 \sin\lambda_A \cos\varphi_A \sin\lambda_B \cos\varphi_B \right) \\
-		& + & \left. \left( \sin^2\varphi_A + \sin^2\varphi_B - 2 \sin\varphi_A \sin\varphi_B \right) \right]
+		[t]{lcl} \left[ ~ \right. & & \left( \cos^2\varphi_M + \cos^2\varphi_N - 2 \cos\lambda_M \cos\varphi_M \cos\lambda_N \cos\varphi_N \right) \\
+		& + & \left( \hspace*{\gnat} - 2 \sin\lambda_M \cos\varphi_M \sin\lambda_N \cos\varphi_N \right) \\
+		& + & \left. \left( \sin^2\varphi_M + \sin^2\varphi_N - 2 \sin\varphi_M \sin\varphi_N \right) \right]
 	\end{array}
 	\\
 	&~& \\
 	&=& 2 {R_\oplus}^2 \times
 	\begin{array}
-		[t]{rcl} \left( 1 \right. & - & \cos\lambda_A \cos\varphi_A \cos\lambda_B \cos\varphi_B \\
-		& - & \sin\lambda_A \cos\varphi_A \sin\lambda_B \cos\varphi_B \\
-		& - & \left. \sin\varphi_A \sin\varphi_B \right)
+		[t]{rcl} \left( 1 \right. & - & \cos\lambda_M \cos\varphi_M \cos\lambda_N \cos\varphi_N \\
+		& - & \sin\lambda_M \cos\varphi_M \sin\lambda_N \cos\varphi_N \\
+		& - & \left. \sin\varphi_M \sin\varphi_N \right)
 	\end{array}
 	\\
 	&~& \\
 	&=& 2 {R_\oplus}^2 \times
 	\begin{array}
-		[t]{rcl} \left[ 1 \right. & - & \left( \cos\lambda_A \cos\lambda_B + \sin\lambda_A \sin\lambda_B \right) \cos\varphi_A \cos\varphi_B \\
-		& - & \left. \sin\varphi_A \sin\varphi_B \right]
+		[t]{rcl} \left[ 1 \right. & - & \left( \cos\lambda_M \cos\lambda_N + \sin\lambda_M \sin\lambda_N \right) \cos\varphi_M \cos\varphi_N \\
+		& - & \left. \sin\varphi_M \sin\varphi_N \right]
 	\end{array}
 	\\
-	&=& 2 {R_\oplus}^2 \times \left[ 1 - \cos \left( \lambda_A - \lambda_B \right) \cos\varphi_A \cos\varphi_B - \sin\varphi_A \sin\varphi_B \right]
+	&=& 2 {R_\oplus}^2 \times \left[ 1 - \cos \left( \lambda_M - \lambda_N \right) \cos\varphi_M \cos\varphi_N - \sin\varphi_M \sin\varphi_N \right]
 \end{eqnarray*}
 zodat de euclidische afstand bepaald wordt door~:
 \begin{equation}
-	\label{eq:gc-5} D_{AB} = \sqrt{2} R_\oplus \times \left[ 1 - \cos \left( \lambda_A - \lambda_B \right) \cos\varphi_A \cos\varphi_B - \sin\varphi_A \sin\varphi_B \right]^{1/2}
+	\label{eq:gc-5} D_{MN} = \sqrt{2} R_\oplus \times \left[ 1 - \cos \left( \lambda_M - \lambda_N \right) \cos\varphi_M \cos\varphi_N - \sin\varphi_M \sin\varphi_N \right]^{1/2}
 \end{equation}
-Men mag niet uit het oog verliezen dat deze afstand tussen $A$ en $B$ de kortste afstand is volgens de euclidische norm maar dat deze vereist dat een tunnel gegraven zou worden tussen de beide punten. Deze afstand is dus zonder praktisch nut.
+Men mag niet uit het oog verliezen dat deze afstand tussen $M$ en $N$ de kortste afstand is volgens de euclidische norm maar dat deze vereist dat een tunnel gegraven zou worden tussen de beide punten. Deze afstand is dus zonder praktisch nut.
 
 \subsection{De orthodroom of kortste afstand op aarde tussen twee punten}
 \label{sec:orth-kortste-afst}
 \begin{defnl}
-	De orthodroom of de kortste afstand tussen twee punten $A$ en $B$ wordt gevormd door het boogsegment van de grootcirkel die beide punten met elkaar verbindt. De lengte van deze boog, uitgedrukt in mijl, stemt overeen met de grootte van de hoek $\widehat{AOB}$ gemeten in het centrum $O$ van de aarde en uitgedrukt in eenheden van boogminuten. Deze afstand wordt aangeduid door $D_{AB}^{\mbox{ortho}}$ (Figuur~\ref{fig:orthoAB})
+	De orthodroom of de kortste afstand tussen twee punten $M$ en $N$ wordt gevormd door het boogsegment van de grootcirkel die beide punten met elkaar verbindt. De lengte van deze boog, uitgedrukt in mijl, stemt overeen met de grootte van de hoek $\widehat{MON}$ gemeten in het centrum $O$ van de aarde en uitgedrukt in eenheden van boogminuten. Deze afstand wordt aangeduid door $D_{MN}^{\mbox{ortho}}$ (Figuur~\ref{fig:orthoAB})
 \end{defnl}
 \begin{figure}
 	[!ht]
-	\centering \scalebox{0.8}{
+	\centering \scalebox{0.95}{
 	\input{./03-REFSYSTEMS/FIGS/orthoAB.pdf_t}}
-	\caption{De orthodromische afstand tussen de punten $A$ en $B$}
+	\caption{De orthodromische afstand tussen de punten $M$ en $N$}
 	\label{fig:orthoAB}
 \end{figure}
 
@@ -157,47 +169,50 @@ De afstand volgens de orthodroom kan op twee verschillende manieren berekend wor
 \begin{inparaenum}
 	[(a)]
 	\item door gebruik te maken van de positiedriehoek, en
-	\item door een analyse van de centrale hoek $\widehat{AOB}$ via de vlakke driehoeksmeetkunde.
+	\item door een analyse van de centrale hoek $\widehat{MON}$ via de vlakke driehoeksmeetkunde.
 \end{inparaenum}
 
 \subsubsection{Methode 1~: De positiedriehoek}
 \label{sec:positiedriehoek-1}
 
-De positiedriehoek wordt gevormd door de hoekpunten $A$, $B$ en de noordpool $P$ (Figuur~\ref{fig:orthoAB}). De volgende elementen worden herkend~:
+De positiedriehoek wordt gevormd door de hoekpunten $M$, $N$ en de noordpool $P$ (Figuur~\ref{fig:orthoAB}). De volgende elementen worden herkend~:
 \begin{displaymath}
-	b = \frac{\pi}{2} - \varphi_A \qquad c = \frac{\pi}{2} - \varphi_B \qquad A = \lambda_B - \lambda_A
+	b = \frac{\pi}{2} - \varphi_M \qquad c = \frac{\pi}{2} - \varphi_N \qquad A = \lambda_N - \lambda_M
 \end{displaymath}
 zodat de zijde $a$ van de positiedriehoek de orthodromische afstand tussen de beide punten voorstelt. Door toepassing van de fundamentele formule~(\ref{eq:cosregel}) op deze zijde bekomt men~:
 \begin{eqnarray*}
-	\cos a &=& \cos \left( \frac{\pi}{2} - \varphi_A \right) \cos \left( \frac{\pi}{2} - \varphi_B \right) + \sin \left( \frac{\pi}{2} - \varphi_A \right) \sin \left( \frac{\pi}{2} - \varphi_B \right) \cos \left( \lambda_B - \lambda_A \right) \\
-	&=& \sin\varphi_A \sin\varphi_B + \cos\varphi_A \cos\varphi_B \cos \left( \lambda_B - \lambda_A \right)
+	\cos a &=& \cos \left( \frac{\pi}{2} - \varphi_M \right) \cos \left( \frac{\pi}{2} - \varphi_N \right) + \sin \left( \frac{\pi}{2} - \varphi_M \right) \sin \left( \frac{\pi}{2} - \varphi_N \right) \cos \left( \lambda_N - \lambda_M \right) \\
+	&=& \sin\varphi_M \sin\varphi_N + \cos\varphi_M \cos\varphi_N \cos \left( \lambda_N - \lambda_M \right)
 \end{eqnarray*}
 zodat de orthodromische afstand uitgedrukt in radialen gegeven wordt door~:
 \begin{displaymath}
-	a = \arccos \left[ \sin\varphi_A \sin\varphi_B + \cos\varphi_A \cos\varphi_B \cos \left( \lambda_B - \lambda_A \right) \right]
+	a = \arccos \left[ \sin\varphi_M \sin\varphi_N + \cos\varphi_M \cos\varphi_N \cos \left( \lambda_N - \lambda_M \right) \right]
 \end{displaymath}
 De omvorming tot eenheden van boogminuut, en bijgevolg tot zeemijlen, gebeurt door te delen door de $\sin\numprint[']{1}$~:
 \begin{equation}
-	\label{eq:4} D_{AB}^{\mbox{ortho}} = \frac{1}{\sin\numprint[']{1}} \times \arccos \left[ \cos \left( \lambda_A - \lambda_B \right) \cos\varphi_A \cos\varphi_B + \sin\varphi_A \sin\varphi_B \right]
+	\label{eq:4} D_{MN}^{\mbox{ortho}} = \frac{1}{\sin\numprint[']{1}} \times \arccos \left[ \cos \left( \lambda_M - \lambda_N \right) \cos\varphi_M \cos\varphi_N + \sin\varphi_M \sin\varphi_N \right]
 \end{equation}
 \begin{opmnl}
-	De formule~(\ref{eq:4}) neemt als vertrekpunt dat de hoeken en de resultaten van de trigonometrische functies in radialen worden uitgedrukt. Wanneer men beschikt over een rekenmachine die de mogelijkheid heeft om in \textbf{\textsc{deg}}\footnote{\textsc{deg} duidt op het gebruik van decimale graden voor het uitdrukken van de waarden van hoeken} te rekenen, dan kan de orthodromische afstand bekomen worden door $D_{AB}^{\mbox{ortho}} = 60 \times \arccos \left[ \cos \left( \lambda_A - \lambda_B \right) \cos\varphi_A \cos\varphi_B + \sin\varphi_A \sin\varphi_B \right]$
+	De formule~(\ref{eq:4}) neemt als vertrekpunt dat de hoeken en de resultaten van de trigonometrische functies in radialen worden uitgedrukt. Wanneer men beschikt over een rekenmachine die de mogelijkheid heeft om in \textbf{\textsc{deg}}\footnote{\textsc{deg} duidt op het gebruik van decimale graden voor het uitdrukken van de waarden van hoeken} te rekenen, dan kan de orthodromische afstand bekomen worden door $D_{MN}^{\mbox{ortho}} = 60 \times \arccos \left[ \cos \left( \lambda_M - \lambda_N \right) \cos\varphi_M \cos\varphi_N + \sin\varphi_M \sin\varphi_N \right]$
 \end{opmnl}
 
-\subsubsection{Methode 2~: Analyse van de hoek $\widehat{AOB}$ via de vlakke driehoeksmeetkunde}
+
+\hfill{\color{blue}{\textbf{Ter informatie -- begin}}}
+
+\subsubsection{Methode 2~: Analyse van de hoek $\widehat{MON}$ via de vlakke driehoeksmeetkunde}
 \label{sec:Analyse-hoek-wideh}
 
-De hoek $\widehat{AOB}$ is het dubbel van de hoek in het centrum $\widehat{AOT}$, waarbij het punt $T$ gelegen is in het midden van de koorde (of de euclidische afstand) $AB$. In de rechthoekige driehoek $AOT$ geldt dat~:
+De hoek $\widehat{MON}$ is het dubbel van de hoek in het centrum $\widehat{MOT}$, waarbij het punt $T$ gelegen is in het midden van de koorde (of de euclidische afstand) $MN$. In de rechthoekige driehoek $MOT$ geldt dat~:
 \begin{displaymath}
-	\sin\widehat{AOT} = \frac{D_{AT}}{D_{OA}}
+	\sin\widehat{MOT} = \frac{D_{MT}}{D_{OM}}
 \end{displaymath}
-waarbij de afstand $D_{OA}$ gelijk is aan de straal $R_\oplus$ van de aarde en het koordesegment $D_{AT}$ de helft is van de euclidische afstand $D_{AB}$ tussen de punten $A$ en $B$. We bekomen~:
+waarbij de afstand $D_{OM}$ gelijk is aan de straal $R_\oplus$ van de aarde en het koordesegment $D_{MT}$ de helft is van de euclidische afstand $D_{MN}$ tussen de punten $M$ en $N$. We bekomen~:
 \begin{eqnarray*}
-	\widehat{AOB} &=& 2 \times \arcsin \left\{ \left[ \frac{1 - \cos \left( \lambda_A - \lambda_B \right) \cos\varphi_A \cos\varphi_B - \sin\varphi_A \sin\varphi_B }{2} \right]^{1/2} \right\}
+	\widehat{MON} &=& 2 \times \arcsin \left\{ \left[ \frac{1 - \cos \left( \lambda_M - \lambda_N \right) \cos\varphi_M \cos\varphi_N - \sin\varphi_M \sin\varphi_N }{2} \right]^{1/2} \right\}
 \end{eqnarray*}
-De waarde van de hoek $\widehat{AOB}$ is uitgedrukt in radialen, de conversie naar boogminuten, en dus overeenstemmend met het aantal nautische mijlen, wordt gerealiseerd door te delen door $\sin\numprint[']{1}$. De orthodromische afstand wordt gegeven door~:
+De waarde van de hoek $\widehat{MON}$ is uitgedrukt in radialen, de conversie naar boogminuten, en dus overeenstemmend met het aantal nautische mijlen, wordt gerealiseerd door te delen door $\sin\numprint[']{1}$. De orthodromische afstand wordt gegeven door~:
 \begin{equation}
-	\label{eq:gc-3} D_{AB}^{\mbox{ortho}} = \frac{2}{\sin\numprint[']{1}} \times \arcsin \left\{ \left[ \frac{1 - \cos \left( \lambda_A - \lambda_B \right) \cos\varphi_A \cos\varphi_B - \sin\varphi_A \sin\varphi_B }{2} \right]^{1/2} \right\}
+	\label{eq:gc-3} D_{MN}^{\mbox{ortho}} = \frac{2}{\sin\numprint[']{1}} \times \arcsin \left\{ \left[ \frac{1 - \cos \left( \lambda_M - \lambda_N \right) \cos\varphi_M \cos\varphi_N - \sin\varphi_M \sin\varphi_N }{2} \right]^{1/2} \right\}
 \end{equation}
 Formule~(\ref{eq:gc-3}) kan vereenvoudigd worden door te steunen op de volgende gelijkheden~:
 \begin{displaymath}
@@ -209,81 +224,91 @@ zodat~:
 	~ &=& 1 - 2 k^2 \\
 	2 \times \arcsin(k) &=& \arccos \left( 1 - 2 k^2 \right)
 \end{eqnarray*}
-Hieruit leiden we de vereenvoudigde vorm voor de berekening van de orthodromische afstand tussen de punten $A$ en $B$ af~:
+Hieruit leiden we de vereenvoudigde vorm voor de berekening van de orthodromische afstand tussen de punten $M$ en $N$ af~:
 \begin{displaymath}
-	D_{AB}^{\mbox{ortho}} = \frac{1}{\sin\numprint[']{1}} \times \arccos \left[ \cos \left( \lambda_A - \lambda_B \right) \cos\varphi_A \cos\varphi_B + \sin\varphi_A \sin\varphi_B \right]
+	D_{MN}^{\mbox{ortho}} = \frac{1}{\sin\numprint[']{1}} \times \arccos \left[ \cos \left( \lambda_M - \lambda_N \right) \cos\varphi_M \cos\varphi_N + \sin\varphi_M \sin\varphi_N \right]
 \end{displaymath}
 wat overeenstemt met formule~(\ref{eq:4}) gevonden volgens de eerste methode.
+
+\hfill{\color{blue}{\textbf{Ter informatie -- einde}}}
+
 
 \subsection{De loxodromie}
 \label{sec:loxodromie}
 
-De eenvoudigste navigatie wordt gerealiseerd wanneer de navigator zich volgens een constant azimut (of \emph{koers} of \emph{course}) op aarde kan verplaatsen. Hierdoor sluit de afgelegde weg steeds een constante hoek in met de meridianen en, in het algemeen, zal de kinematische vector volgens een spiraalvormige beweging zich verplaatsen naar de dichtstbijzijnde pool, zonder deze echter te bereiken.
+De eenvoudigste navigatie wordt gerealiseerd wanneer de navigator zich volgens een constant azimut (of \emph{koers} of \emph{course}) op aarde kan verplaatsen. Hierdoor sluit de afgelegde weg steeds een constante hoek in met de meridianen en, in het algemeen, zal de kinematische vector volgens een spiraalvormige beweging zich verplaatsen naar de dichtstbijzijnde pool, zonder deze echter te bereiken (figuur~\ref{fig:loxodroom}).
 \begin{defnl}
 	De loxodroom\footnote{De loxodroom of loxodromie komt van de Griekse woorden \emph{loxos}, wat schuin betekent, en \emph{dromos}, wat staat voor koers of weg} of \emph{rhumb line} is de lijn op de geocentrische hemelsfeer die alle meridianen onder dezelfde hoek snijdt.
 \end{defnl}
 \begin{figure}
 	[!ht]
 	\centering
-	\includegraphics[width=0.66\linewidth]{./03-REFSYSTEMS/FIGS/loxo2.png}
-	\caption{Enkele voorbeelden van loxodromen (blauw) en orthodromen (rood)}
-	\label{fig:loxovsortho}
+	\includegraphics[width=0.66\linewidth]{./03-REFSYSTEMS/FIGS/Loxodromie-tr.png}
+	\caption{De loxodroom heeft een constant azimut $A = \beta$}
+	\label{fig:loxodroom}
 \end{figure}
-De figuur~\ref{fig:loxovsortho} herneemt enkele voorbeelden van loxodromen en orthodromen tussen dezelfde vertrek- en eindpunten.
 
-De loxodroom is een lijn van dubbel kromming, wat inhoudt dat de punten van een loxodroom meestal niet in 1 enkel vlak gelegen zijn, dit in tegenstelling tot de punten van een orthodroom. Tussen twee punten op aarde kan men verschillende loxodromen berekenen in functie van de waarde van het gekozen (constante) aanvangsazimut (Figuur~\ref{fig:loxovertrek}).
+
+De loxodroom is een lijn van dubbel kromming, wat inhoudt dat de punten van een loxodroom meestal niet in 1 enkel vlak gelegen zijn, dit in tegenstelling tot de punten van een orthodroom. Tussen twee punten op aarde kan men verschillende loxodromen berekenen in functie van de waarde van het gekozen (constante) aanvangsazimut (Figuur~\ref{fig:loxovertrek}). Er is echter slechts 1 enkele loxodroom die rechtstreeks de 2 punten verbindt zonder minstens 1 wenteling ond de aarde te beschrijven.
 \begin{figure}
 	[!ht]
 	\centering
-	\includegraphics[width=\linewidth]{./03-REFSYSTEMS/FIGS/loxo1.png}
-	\caption{De loxodroom in functie van het ingestelde vertrekazimut}
+	\includegraphics[width=0.8\linewidth]{./03-REFSYSTEMS/FIGS/orto-loxo-3.jpg}
+	\caption{De ``rechtstreekse'' loxodroom tussen 2 punten}
 	\label{fig:loxovertrek}
 \end{figure}
+
 Er zijn echter twee bijzondere gevallen van loxodromen waarbij alle punten van de loxodroom in een enkel vlak gelegen zijn~:
-\begin{inparaenum}
-	[(a)]
-	\item het vertrek- en eindpunt liggen op een zelfde parallel of op de evenaar en het ingestelde azimut $A' = \pm\degprint{90}$, en
-	\item de beide punten liggen op eenzelfde meridiaan en het ingestelde azimut bedraagt $A' = \pm\degprint{0}$, zodat de loxodroom overeenstemt met een boogsegment van de meridiaan.
-\end{inparaenum}
+\begin{compactenum}[(a)]
+	\item het vertrek- en eindpunt liggen op een zelfde parallel of op de evenaar en het ingestelde azimut $A = \pm\degprint{90}$, en
+	\item de beide punten liggen op eenzelfde meridiaan en het ingestelde azimut bedraagt $A = \degprint{0}$ of $A = \degprint{180}$, zodat de loxodroom overeenstemt met een boogsegment van de meridiaan.
+\end{compactenum}
 
-Op een Mercator kaart\footnote{De Mercator projectie is een directe conforme cilindrische projectie, waarbij de meridianen en parallellen als onderling evenwijdige rechten worden afgebeeld. De meridianen en parallellen blijven onderling loodrecht.} worden de meridianen voorgesteld volgens onderling evenwijdige en verticale lijnen, waarbij de hoeken bewaard blijven terwijl de afstanden zich vervormen (Figuur~\ref{fig:mercator}). De afstandsvervorming is enkel functie van de breedteligging $\varphi$ van het beschouwde punt.
+% Op een Mercator kaart\footnote{De Mercator projectie is een directe conforme cilindrische projectie, waarbij de meridianen en parallellen als onderling evenwijdige rechten worden afgebeeld. De meridianen en parallellen blijven onderling loodrecht.} (Sectie~\ref{projecties})  worden de meridianen voorgesteld volgens onderling evenwijdige en verticale lijnen, waarbij de hoeken bewaard blijven terwijl de afstanden zich vervormen (Figuur~\ref{fig:mercator}). De afstandsvervorming is enkel functie van de breedteligging $\varphi$ van het beschouwde punt.
+% \begin{figure}
+% 	[!ht]
+% 	\centering
+% 	\includegraphics[width=\linewidth]{./03-REFSYSTEMS/FIGS/mercator.png}
+% 	\caption{De Mercator projectie}
+% 	\label{fig:mercator}
+% \end{figure}
+
+Op een bolvormige aarde is de lengte van een parallel $\varphi$ ten opzichte van de evenaar gekrompen volgens de factor $\cos\varphi$, zoals de volgende redenering (Figuur~\ref{fig:breedteschrink}) aantoont.
 \begin{figure}
 	[!ht]
-	\centering
-	\includegraphics[width=\linewidth]{./03-REFSYSTEMS/FIGS/mercator.png}
-	\caption{De Mercator projectie}
-	\label{fig:mercator}
-\end{figure}
-
-Op een bolvormige aarde is de lengte van een parallellel $\varphi$ ten opzichte van de evenaar gekrompen volgens de factor $\cos\varphi$, zoals de volgende redenering (Figuur~\ref{fig:breedteschrink}) aantoont~:
-\begin{figure}
-	[!ht]
-	\centering \scalebox{0.8}{
+	\centering \scalebox{1.2}{
 	\input{./03-REFSYSTEMS/FIGS/breedteschrink.pdf_t}}
 	\caption{De reductie in lengte volgens de breedteligging}
 	\label{fig:breedteschrink}
 \end{figure}
-Het lengteverschil tussen de meridianen doorheen de punten $A$ en $B$ (en door de punten $C$ en $D$) is constant, hoewel de afstand ($s_{AB}$ en $s_{CD}$ uitgedrukt in een lengtemaat) afneemt naarmate men zich van de evenaar naar de polen toe verplaatst. Dit stemt overeen met een inkrimping (\emph{schrink}) van de overeenstemmende afstanden. Vergelijken we de afstand ter hoogte van de parallel met de afstand gemeten op de evenaar tussen de punten $A$ en $B$.
+
+Het lengteverschil tussen de meridianen doorheen de punten $M$ en $N$ (en door de punten $C$ en $D$) is constant, hoewel de afstand ($s_{MN}$ en $s_{CD}$ uitgedrukt in een lengtemaat) afneemt naarmate men zich van de evenaar naar de polen toe verplaatst. Dit stemt overeen met een inkrimping (\emph{schrink}) van de overeenstemmende afstanden. Vergelijken we de afstand ter hoogte van de parallel met de afstand gemeten op de evenaar tussen de punten $M$ en $N$.
 \begin{eqnarray*}
-	s_{AB} &=& R_\oplus \times \Delta\lambda \\
+	s_{MN} &=& R_\oplus \times \Delta\lambda \\
 	s_{CD} &=& R_{//} \times \Delta\lambda \\
 	&=& R_\oplus \cos\varphi \times \Delta\lambda \\
 \end{eqnarray*}
-Het verschil in afstand is dus functie van de breedteligging en de lengte wordt geschaald door de factor $\cos\varphi$ op een bolvormige aarde. Aangezien de Mercator projectie de meridianen als evenwijdige rechten afbeeldt, wordt de afstand op de evenaar bewaard voor iedere breedtegraad na projectie. Dit komt overeen met een verbreding $\sigma(\varphi)$ van de afstand voor iedere breedtegraad volgens de factor $\sigma(\varphi) = \sec\varphi = \frac{1}{\cos\varphi}$. Deze redenering kan uitgebreid worden naar het ware mathematische model van de aarde, dat een omwentelingsellipsoïde is met halve grote as $a$ en excentriciteit $e$\footnote{De halve grote as en de excentriciteit van de aarde bedragen volgens het WGS84 model $a=\numprint[m]{6378137.0}$ en $e \approx 0.0818$}. De gebruikte straal wordt gelijkgesteld aan de halve grote as $a$ en de verbreding $\sigma(\varphi)$ teweeg gebracht door de toepassing van de Mercator projectie is gelijk aan~:
-\begin{displaymath}
-	\sigma(\varphi) = \frac{ \left( 1-e^2 \right) \sec\varphi}{1-e^2 \sin^2\varphi}
-\end{displaymath}
+Het verschil in afstand is dus functie van de breedteligging en de lengte wordt geschaald door de factor $\cos\varphi$ op een bolvormige aarde.
 
-Beschouwen we op de hemelsfeer met straal $R_\oplus$ een loxodroom vanaf een vertrekpunt $A$ tot het eindpunt $B$ volgens het azimut $A'$. De figuur~\ref{fig:lengteloxodroom} stelt een oneindig klein segment van deze loxodroom voor gelegen tussen de tussenpunten $M$ en $P$ waarvan de coördinaten bepaald zijn door~:
+% Aangezien de Mercator projectie de meridianen als evenwijdige rechten afbeeldt, wordt de afstand op de evenaar bewaard voor iedere breedtegraad na projectie. Dit komt overeen met een verbreding $\sigma(\varphi)$ van de afstand voor iedere breedtegraad volgens de factor $\sigma(\varphi) = \sec\varphi = \frac{1}{\cos\varphi}$. Deze redenering kan uitgebreid worden naar het ware mathematische model van de aarde, dat een omwentelingsellipsoïde is met halve grote as $M$ en eNcentriciteit $e$\footnote{De halve grote as en de excentriciteit van de aarde bedragen volgens het WGS84 model $a=\numprint[m]{6378137.0}$ en $e \approx 0.0818$}. De gebruikte straal wordt gelijkgesteld aan de halve grote as $M$ en dN verbreding $\sigma(\varphi)$ teweeg gebracht door de toepassing van de Mercator projectie is gelijk aan~:
+% \begin{displaymath}
+% 	\sigma(\varphi) = \frac{ \left( 1-e^2 \right) \sec\varphi}{1-e^2 \sin^2\varphi}
+% \end{displaymath}
+
+Beschouwen we op de hemelsfeer met straal $R_\oplus$ een loxodroom vanaf een vertrekpunt $M$ tot het eindpunt $N$ volgens het azimut $A'$. De figuur~\ref{fig:lengteloxodroom} stelt een oneindig klein segment van deze loxodroom voor gelegen tussen de tussenpunten $P$ en $Q$ waarvan de coördinaten bepaald zijn door~:
 \begin{displaymath}
-	M(\lambda,\varphi) \qquad P(\lambda+d\lambda,\varphi+d\varphi)
+	P(\lambda,\varphi) \qquad Q(\lambda+d\lambda,\varphi+d\varphi)
 \end{displaymath}
-De afstand $ds$ tussen de beide punten $M$ en $P$ kan opgesplitst worden in de afstand gemeten volgens de parallel $ds_{//}$ en de afstand volgens de meridiaan $ds_m$, bepaald door~:
+De afstand $ds$ tussen de beide punten $P$ en $Q$ kan opgesplitst worden in de afstand gemeten volgens de parallel $ds_{//}$ en de afstand volgens de meridiaan $ds_m$, bepaald door~:
 \begin{eqnarray}
-	\label{eq:gc-7} ds_m &=& R_\oplus d\varphi \\
-	\label{eq:gc-8} ds_{//} &=& R_{//} d\lambda = R_\oplus \cos\varphi d\lambda \\
-	&=& ds_m \tan A = R_\oplus d\varphi \tan A
+	\nonumber ds_m &=& R_\oplus d\varphi \\
+	\label{eq:gc-7} ds_{//} &=& R_{//} d\lambda = R_\oplus \cos\varphi d\lambda
 \end{eqnarray}
+Aangezien een parallel steeds loodrecht op een meridiaan staat, geldt:
+\begin{equation}
+	\label{eq:gc-8} ds_{//} = ds_m \tan A = R_\oplus d\varphi \tan A
+\end{equation}
+
 \begin{figure}
 	[!ht]
 	\centering \scalebox{0.8}{
@@ -291,23 +316,33 @@ De afstand $ds$ tussen de beide punten $M$ en $P$ kan opgesplitst worden in de a
 	\caption{Berekening van de lengte van een loxodroom}
 	\label{fig:lengteloxodroom}
 \end{figure}
-De vergelijking~(\ref{eq:gc-8}) geeft~:
+
+Combinatie van de vergelijkingen~\ref{eq:gc-8} en~\ref{eq:gc-7} geeft~:
 \begin{eqnarray*}
 	\cos\varphi d\lambda &=& d\varphi \tan A \\
 	\frac{d\varphi}{\cos\varphi} &=& \frac{d\lambda}{\tan A}
 \end{eqnarray*}
-Na integratie, rekening houdend met het constant zijn van de hoek $A$, bekomt men dat tussen ieder twee punten van een loxodroom de volgende vergelijking geldt~:
-\begin{displaymath}
-	ln \left[ \tan \left( \frac{\varphi}{2} + \frac{\pi}{4} \right) \right] = \frac{\lambda}{\tan A} + \mbox{C}
-\end{displaymath}
-waarin $\mbox{C}$ een integratieconstante is.
+Na integratie, rekening houdend met het constant zijn van het azimut $A$, bekomt men dat tussen ieder twee punten van een loxodroom de volgende vergelijking geldt~:
+\begin{equation}
+	\label{eq:gc-18} ln \left[ \tan \left( \frac{\varphi}{2} + \frac{\pi}{4} \right) \right] = \frac{\lambda}{\tan A} + \mbox{C} \quad \ldots{} \quad \mbox{C een integratieconstante}
+\end{equation}
 
-Aangezien de afstand $ds$ volgens de loxodroom tussen de punten $M$ en $P$ kan berekend worden in de gearceerde rechthoekige driehoek op figuur~\ref{fig:lengteloxodroom}, leidt de integratie tussen het beginpunt $A$ en eindpunt $B$ van de loxodroom tot de volgende vergelijking~:
+
+De elementaire afstand $ds$ volgens de loxodroom tussen de punten $P$ en $Q$ wordt berekend in de gearceerde rechthoekige driehoek op figuur~\ref{fig:lengteloxodroom}. De integratie tussen het beginpunt $M$ en eNndpunt $N$ van de loxodroom leidt tot de volgende vergelijking~:
 \begin{eqnarray}
 	\nonumber ds &=& \frac{ds_m}{\cos A} = \frac{R_\oplus d\varphi}{\cos A} \\
-	\nonumber s_{AB} &=& \int_A^B ds = \int_A^B \frac{R_\oplus d\varphi}{\cos A} = \frac{R_\oplus}{\cos A} \int_A^B d\varphi \\
-	\label{eq:6} s_{AB} &=& \frac{R_\oplus}{\cos A} \left| \varphi_B - \varphi_A \right|
+	\nonumber s_{MN} &=& \int_M^B ds = \int_M^B \frac{R_\oplus d\varphi}{\cos A} = \frac{R_\oplus}{\cos A} \int_M^B d\varphi \\
+	\label{eq:6} s_{MN} &=& \frac{R_\oplus}{\cos A} \left| \varphi_N - \varphi_M \right|
 \end{eqnarray}
+
+Het bepalen van de rechtstreekse loxodroom tussen $M$ en $N$ verloopt volgens~:
+\begin{compactenum}
+	\item bepaling van het in te stellen azimut $A$ door de formule~\ref{eq:gc-18} toe te passen in het vertrek- en eindpunt $M$ en $N$ waardoor de constante $\mbox{C}$ weggewerkt wordt,
+
+	\item vervolgens berekent men de loxodromische afstand $D^{\mbox{loxo}}_{MN}$ door toepassing van formule~\ref{eq:6}.
+\end{compactenum}
+
+
 \begin{opmnl}
 	In de formule~(\ref{eq:6}) nemen we de absolute waarde van het breedteverschil, aangezien een afstand steeds positief is en we niet a priori weten of de breedte van het vertrekpunt groter of kleiner is dan de breedte van het eindpunt.
 \end{opmnl}
@@ -319,20 +354,20 @@ Aangezien de afstand $ds$ volgens de loxodroom tussen de punten $M$ en $P$ kan b
 % % \begin{oefnl}
 % \Opensolutionfile{./OEFENINGEN/oeforthodromie_nl}[./OEFENINGEN/oeforthodromie_nl]
 % \begin{ex}
-% 	{De euclidische afstand, de orthodroom en de loxodroom} Bereken de euclidische, de orthodromische en de loxodromische afstand (ingesteld azimut $A' = \degprint{0}$) tussen twee punten $A$ en $B$, beiden gelegen op de noorpoolcirkel. Het lengteverschil $\lambda_B - \lambda_A$ bedraagt exact $\degprint{180}$.
+% 	{De euclidische afstand, de orthodroom en de loxodroom} Bereken de euclidische, de orthodromische en de loxodromische afstand (ingesteld azimut $A' = \degprint{0}$) tussen twee punten $M$ en $N$, beiden gelegen op de noorpoolcirkel. Het lengteverschil $\lambda_N - \lambda_M$ bedraagt exact $\degprint{180}$.
 % 	\begin{solution9}
 % 		~\\
-% 		\rule{\linewidth}{.51pt} De breedteligging van de noordpoolcirkel bedraagt $\varphi = 90^{\circ} - \epsilon$, waarbij de schuinheid van de ecliptica gelijk is aan $\epsilon \approx \dmprint{23}{27}$, zodat $\varphi_A = \varphi_B = \dmprint{66}{33} = \degprint{66.55} = \radprint{1.1615166172}$.
+% 		\rule{\linewidth}{.51pt} De breedteligging van de noordpoolcirkel bedraagt $\varphi = 90^{\circ} - \epsilon$, waarbij de schuinheid van de ecliptica gelijk is aan $\epsilon \approx \dmprint{23}{27}$, zodat $\varphi_M = \varphi_N = \dmprint{66}{33} = \degprint{66.55} = \radprint{1.1615166172}$.
 % 		De euclidische afstand wordt gegeven door vergelijking~(\ref{eq:gc-5})~:
 % 		\begin{eqnarray*}
-% 			D_{AB} &=& \sqrt{2} R_\oplus \times \left[ 1 - \cos \left( \lambda_A - \lambda_B \right) \cos\varphi_A \cos\varphi_B - \sin\varphi_A \sin\varphi_B \right]^{1/2} \\
+% 			D_{MN} &=& \sqrt{2} R_\oplus \times \left[ 1 - \cos \left( \lambda_M - \lambda_N \right) \cos\varphi_M \cos\varphi_N - \sin\varphi_M \sin\varphi_N \right]^{1/2} \\
 % 			&=& \sqrt{2} \times \numprint[km]{6366.2} \times 0.562784351524 \\
 % 			&=& \numprint[km]{5066.841} \\
 % 			&=& \numprint[nmi]{2735.875}
 % 		\end{eqnarray*}
-% 		De orthodroom is in dit geval het boogsegment van de grootcirkel dat door de beide punten $A$ en $B$ gaat en via de noordpool $P$ loopt en stemt dus overeen met de meridiaan van de beide punten. De orthodromische afstand wordt bepaald door vergelijking~(\ref{eq:4})~:
+% 		De orthodroom is in dit geval het boogsegment van de grootcirkel dat door de beide punten $M$ en $N$ gaat en via de noordpool $P$ loopt en stemt dus overeen met de meridiaan van de beide punten. De orthodromische afstand wordt bepaald door vergelijking~(\ref{eq:4})~:
 % 		\begin{eqnarray*}
-% 			D_{AB}^{\mbox{ortho}} &=& \frac{1}{\sin\numprint[']{1}} \times \arccos \left[ \cos \left( \lambda_A - \lambda_B \right) \cos\varphi_A \cos\varphi_B + \sin\varphi_A \sin\varphi_B \right] \\
+% 			D_{MN}^{\mbox{ortho}} &=& \frac{1}{\sin\numprint[']{1}} \times \arccos \left[ \cos \left( \lambda_M - \lambda_N \right) \cos\varphi_M \cos\varphi_N + \sin\varphi_M \sin\varphi_N \right] \\
 % 			&=& \frac{1}{\sin\numprint[']{1}} \times \arccos \left( 0.683273773680799 \right) \\
 % 			&=& 3437.74681926631 \times 0.818559419185341 \\
 % 			&=& \numprint[nmi]{2814.000} \\
