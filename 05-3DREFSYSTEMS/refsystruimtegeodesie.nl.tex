@@ -4,23 +4,34 @@
 \section{Ruimtegeodetische 3D referentiesystemen }
 \label{sec:Reference-Systems-Frames}
 
+De sferisch richtingsindicatoren houden geen rekening met de derde dimensie, namelijk de hoogte of de afstand. In de volgende paragrafen worden de 3D geodetische systemen gedefinieerd die overeenstemmen met de voorgaande richtingsindicatoren.
+
 \subsection{Inleiding}
 \label{sec:inleidingrefsyst}
 
-%%% BEGIN AM
-Eén van de voornaamste doelen van de (ruimte)geodesie is het bepalen van coördinaten voor punten op de oppervlakte van de aarde. De posities van grondstations zijn noch rechtstreeks waar te nemen noch absolute (of rationele (Sectie~\ref{sec:metrologie})) grootheden. De posities worden gerefereerd naar een \textbf{referentie}. Een geodetische referentie wordt gevormd door een \textbf{System} (\emph{systeem}) of het mathematische model en door een \textbf{Frame} (\emph{materialisatie}) welke de verwezenlijking op een bepaald tijdstip is van het systeem.
+
+Eén van de voornaamste doelen van de (ruimte)geodesie is het bepalen van coördinaten voor punten op de oppervlakte van de aarde. De posities van grondstations zijn noch rechtstreeks waar te nemen noch absolute (of rationele (Sectie~\ref{sec:metrologie})) grootheden. De posities worden gerefereerd naar een \textbf{referentie}.
+
+
+\begin{defnl}
+	Een geodetische referentie wordt gevormd door~:
+	\begin{compactenum}
+		\item  een \textbf{System} (\emph{systeem}) of het mathematische model en
+		\item een \textbf{Frame} (\emph{materialisatie}) welke de verwezenlijking op een bepaald tijdstip is van het systeem.
+	\end{compactenum}
+\end{defnl}
 
 Een referentiesysteem wordt gerealiseerd door het uitvoeren van metingen die toelaten de coördinaten van de punten van het frame te berekenen. Veelal wordt gebruik gemaakt van ruimte-geodetische technieken om deze coördinaten te bepalen. De systemen en frames dienen rekening te houden met de dynamica van de aarde~: bewegingen van de aarde, platentektoniek en vervormingen van de aardkorst, drukeffecten van de atmosfeer en de oceanen, \ldots{}.
 
 \subsection{Terminologie}
 \label{sec:terminologie}
 
-Een \textbf{systeem (system)} is een geheel van definities en conventies die de theoretische grondslag van de referentie bepalen. Het \textbf{frame} is de materialisatie ervan en steunt op meettechnieken die toelaten de coördinaten van punten te bepalen. We onderscheiden~:
+Een \textbf{referentie systeem (reference system)} is een geheel van definities en conventies die de theoretische grondslag van de referentie bepalen. Het \textbf{reference frame} is de materialisatie ervan en steunt op meettechnieken die toelaten de coördinaten van punten te bepalen. We onderscheiden~:
 \begin{compactitem}
-	\item \textbf{\ac{IRS} of Ideaal Referentie Systeem} is een zuiver theoretisch begrip en niet toegankelijk of realiseerbaar~:
-	\item \textbf{\ac{CRS} of Conventioneel Referentie Systeem} is een geheel van conventies, constanten en algoritmen die gebruikt worden om de posities van de diverse voorwerpen binnen het IRS te bepalen~:
-	\item \textbf{\ac{CRF} of Conventioneel Referentie Implementatie} is een geheel van materiële voorwerpen met hun coördinaten. Zij implementeren het IRS en maken het toegankelijk voor de gebruiker. Aangezien voorwerpen in de ruimte of op aarde onderhevig zijn aan bewegingen, behoort eveneens de variatie van deze waarden met de tijd gedetailleerd te worden~:
-	\item \textbf{\ac{CS} of Coördinaten Systeem} bepaalt het formaat van de coördinaten van de materiële voorwerpen~: cartesisch $(X,Y,Z)$, geodetisch $(\varphi,\lambda,h$, \ldots{}
+	\item \textbf{\ac{IRS}} of \textbf{Ideaal Referentie Systeem} is een zuiver theoretisch begrip en niet toegankelijk of realiseerbaar~;
+	\item \textbf{\ac{CRS}} of \textbf{Conventioneel Referentie Systeem} is een geheel van conventies, constanten en algoritmen die gebruikt worden om de posities van de diverse voorwerpen binnen het IRS te bepalen~;
+	\item \textbf{\ac{CRF}} of \textbf{Conventioneel Referentie Implementatie} is een geheel van materiële voorwerpen met hun coördinaten. Zij implementeren het IRS en maken het toegankelijk voor de gebruiker. Aangezien voorwerpen in de ruimte of op aarde onderhevig zijn aan bewegingen, behoort eveneens de variatie van deze waarden met de tijd gedetailleerd te worden~;
+	\item \textbf{\ac{CS}} of \textbf{Coördinaten Systeem} bepaalt het formaat van de coördinaten van de materiële voorwerpen~: cartesisch $(X,Y,Z)$, geodetisch $(\varphi,\lambda,h)$, \ldots{}
 \end{compactitem}
 
 \subsection{Het ideaal referentiesysteem en coördinaatsystemen}
@@ -38,6 +49,7 @@ Een ideaal referentiesysteem is een wiskundig begrip dat niet gematerialiseerd k
 	& $\vec E$ & \ldots{}& een orthonormale basis $\left( \vec e_1, \vec e_2,\vec e_3 \right)$ zodat $\vec e_i . \vec e_j = \delta_{ij}$
 \end{tabular}
 }}
+
 Mogelijke coördinatensystemen verbonden aan een referentiesysteem worden op figuur~\ref{fig:ruimtecoordsyst} voorgesteld.
 \begin{figure}[ht]
 \centering
@@ -54,25 +66,24 @@ Mogelijke coördinatensystemen verbonden aan een referentiesysteem worden op fig
 \end{figure}
 \begin{compactitem}
 	\item \textbf{cartesisch}~: $\left( X_P,Y_P,Z_P \right)$
-	\item \textbf{sferisch}~: $\left( r_P,\theta_P,\lambda_P \right)$
-	\item \textbf{cilindrisch}~: $\left( \rho_P,\lambda_P,Z_P \right)$
-	\item \textbf{ellipsoïdaal}~: $\left( \varphi_P,\lambda_P,h_P \right)$
-	\item \textbf{cartografisch}~: $\left( E_P,N_P \right)$ (na projectie, zie sectie~\ref{sec:kartografie}) en $H_P$
+	\item \textbf{sferisch}~: $\left( r_P,\varphi_P,\lambda_P \right)$
+	\item \textbf{ellipsoïdaal}~: $\left( \varphi_P,\lambda_P,h_P \right)$ (definitie van $h_P$, zie Sectie~\ref{cha:geodetic_models_of_the_earth})
+	\item \textbf{cartografisch}~: $\left( E_P,N_P \right)$ (na projectie, zie sectie~\ref{sec:kartografie}) en $H_P$ (definitie van $H_P$ zie Sectie~\ref{cha:geodetic_models_of_the_earth}).
 \end{compactitem}
 
-De omrekening van de sferische coördinaten $(r,\lambda,\theta)_P$ naar de cartesische componenten $(X,Y,Z)_P$ steunt op de betrekkingen~:
+De omrekening van de sferische coördinaten $(r,\lambda,\varphi)_P$ naar de cartesische componenten $(X,Y,Z)_P$ steunt op de betrekkingen~:
 \begin{equation}
 	\label{eq-rmtg:7} \left\{
 	\begin{array}
-		[h]{rl} X =& r \cos\theta \cos\lambda \\
-		Y =& r \cos\theta \sin\lambda \\
-		Z =& r \sin\theta
+		[h]{rl} X =& r \cos\varphi \cos\lambda \\
+		Y =& r \cos\varphi \sin\lambda \\
+		Z =& r \sin\varphi
 	\end{array}
 	\right. \qquad \left\{
 	\begin{array}
 		[h]{rl} r =& \sqrt{X^2 + Y^2 + Z^2} \\
 		\lambda =& \arctan\displaystyle\frac{Y}{X} \\
-		\theta =& \arctan\displaystyle\frac{Z}{\sqrt{X^2 + Y^2}}
+		\varphi =& \arctan\displaystyle\frac{Z}{\sqrt{X^2 + Y^2}}
 	\end{array}
 	\right.
 \end{equation}

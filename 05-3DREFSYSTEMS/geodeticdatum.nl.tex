@@ -7,14 +7,14 @@
 \subsection{Inleiding tot de geodetische datums}
 \label{sec:inleiding-geoddatum}
 
-Aangezien het vastleggen van de coördinaten (planimetrisch en/of altimetrisch) van punten steeds gebeurt ten opzichte van een referentie, die zelf opgebouwd werd door te steunen op reële waaremingen, dient men het concept van een \textbf{geodetisch datum} te introduceren.
+Aangezien het vastleggen van de coördinaten (planimetrisch en/of altimetrisch) van punten steeds gebeurt ten opzichte van een referentie, die zelf opgebouwd werd door te steunen op reële waarnemingen, dient men het concept van een \textbf{geodetisch datum} te introduceren.
 
 {
 \defnl{ Een \textbf{geodetisch datum} \emph{(Geodetic Datum)} definieert de \textbf{vorm} en \textbf{grootte} van de aarde en de \textbf{oorsprong} en \textbf{oriëntatie} van het coördinatensysteem dat gebruikt wordt om de aarde, in haar geheel (globaal) of een gedeelte van de aarde (regionaal) te beschrijven.
 
 Een geodetisch datum is de \textbf{materialisatie} van een coördinatensysteem dat resulteert uit de keuze van de numerieke waarden voor de coördinaten van meerdere datum-punten.}}
 
-De verschillende landen en regio's en hun respectieve geodetische organisaties steunen voor de identificatie van punten in hun geografische informatiesysteem, voor hun precieze plaatsbepaling en voor de navigatie, historisch op verschillende geodetische datums. Deze verscheidenheid aan geodetische datums en de vooruitgang van de technologie, die het vandaag mogelijk maakt globale afstandsmetingen of positiebepalingen uit te voeren met sub-meter nauwkeurigheden, vereisen daarom een grote voorzichtigheid bij de keuze van en de transformatie tussen geodetische datums. Het refereren van coördinaten naar een verkeerd geodetisch datum kan resulteren in positiefouten van meerdere \mrprint{100}. Men spreekt van een \textbf{globaal datum} wanneer de referentie tracht een referentie te vormen voor het beschrijven van de ganse aarde. Een \textbf{regionaal datum} laat toe om een regio of nationaal territorium zo goed mogelijk te beschrijven.
+De verschillende landen en regio's en hun respectieve geodetische organisaties steunen voor de identificatie van punten in hun geografische informatiesysteem, voor hun precieze plaatsbepaling en voor de navigatie, historisch op verschillende geodetische datums. Deze verscheidenheid aan geodetische datums en de vooruitgang van de technologie, die het vandaag mogelijk maakt globale afstandsmetingen of positiebepalingen uit te voeren met sub-meter nauwkeurigheid, vereisen daarom een grote voorzichtigheid bij de keuze van en de transformatie tussen geodetische datums. Het refereren van coördinaten naar een verkeerd geodetisch datum kan resulteren in positiefouten van meerdere \mrprint{100}. Men spreekt van een \textbf{globaal datum} wanneer de referentie tracht een referentie te vormen voor het beschrijven van de ganse aarde. Een \textbf{regionaal datum} laat toe om een regio of nationaal territorium zo goed mogelijk te beschrijven.
 
 In het geval van een \textbf{altimetrisch datum} is het voldoende één enkel punt vast te leggen~: het \textbf{altimetrisch referentiepunt} wat typisch een getijdenpeil (\emph{tidal gauge}) aan de kust is. Voor België ligt deze referentie in \textsc{Oostende} en bepaalt de nul-hoogte of referentievlak voor de tweede algemene waterpassing (TAW) als het gemiddelde van de lage getijden.
 
@@ -82,7 +82,7 @@ De overgang van de geodetisch geografische coördinaten naar dit cartesische sys
 \end{equation}
 met $N$ de normaalkromtestraal volgens de eerste verticaal~: $$N = \frac{a}{\sqrt{1-e^2\sin^2 \varphi}} = \frac{a}{\sqrt{1-f(2-f)\sin^2 \varphi}}$$
 
-De inverse tranformatie berust meestal op een iteratieve techniek. Een mogelijke overgang is~:
+De inverse transformatie berust meestal op een iteratieve techniek. Een mogelijke overgang is~:
 \begin{equation}
 	\label{eq-rmtg:18} \left\{
 	\begin{array}
@@ -167,17 +167,17 @@ Wanneer absolute coördinaten worden getransformeerd tussen beide systemen, dan 
 
 Het beschreven regionale geodetisch datum leent zich tot de bepaling van de \textbf{planimetrische coördinaten} van punten behorende tot de regio. Door het ontbreken van een verband tussen het mathematisch model en de aardse graviteitspotentiaal leent de omwentelingsellipsoïde zich niet als referentieoppervlak voor de hoogte. Hiervoor wordt in het algemeen de \textbf{geoïde} of het \textbf{fysische model} van de aarde gekozen. De geoïde stemt overeen met het equipotentiaaloppervlak samenvallend met het gemiddelde zeeniveau en verlengd onder de continenten.
 
-Het verschil tussen de geoïde en de omwentelingsellipsoïde wordt de \textbf{geoïdeondulatie} $N$ genoemd en bedraagt normaal nooit meer dan $\pm\mrprint{100}$. Tussen de genivelleerde ortometrische hoogte $H$ (ten opzichte van de geoïde), de ellipsoïdale hoogte $h$ en de geoïdeondulatie bestaat benaderd\footnote{Dit verband is benaderd vermits de ortometrische hoogte gemeten wordt volgens de kromlijnige krachtlijn van de zwaartekracht, terwijl de ellipsoïdale hoogte en de geoïdeondulatie rechtlijnige afstanden zijn} het verband~:
+Het verschil tussen de geoïde en de omwentelingsellipsoïde wordt de \textbf{geoïde ondulatie} $N$ genoemd en bedraagt normaal nooit meer dan $\pm\mrprint{100}$. Tussen de genivelleerde orthometrische hoogte $H$ (ten opzichte van de geoïde), de ellipsoïdale hoogte $h$ en de geoïde ondulatie bestaat benaderd\footnote{Dit verband is benaderd vermits de orthometrische hoogte gemeten wordt volgens de kromlijnige krachtlijn van de zwaartekracht, terwijl de ellipsoïdale hoogte en de geoïde ondulatie rechtlijnige afstanden zijn} het verband~:
 \begin{equation}
 	\label{eq-rmtg:21} h = N + H
 \end{equation}
-Om ellipsoïdale hoogten $h$ afgeleid uit de ruimtegeodetische technieken te kunnen combineren met de terrestrische genivelleerde ortometrische hoogten $H$ dient men te beschikken over de geoïdeondulatie $N$. De figuur toont de geoïdeondulatie voor België zoals bepaald door het Nationaal Geografisch Instituut (NGI) en laat toe de normale hoogte boven de ETRS89 ellipsoïde te corrigeren naar de ortometrisch TAW (\emph{Tweede Algemene Waterpassing}) hoogte gebruikt in België.
+Om ellipsoïdale hoogten $h$ afgeleid uit de ruimtegeodetische technieken te kunnen combineren met de terrestrische genivelleerde orthometrische hoogten $H$ dient men te beschikken over de geoïde ondulatie $N$. De figuur toont de geoïde ondulatie voor België zoals bepaald door het Nationaal Geografisch Instituut (NGI) en laat toe de normale hoogte boven de ETRS89 ellipsoïde te corrigeren naar de orthometrische TAW (\emph{Tweede Algemene Waterpassing}) hoogte gebruikt in België.
 \begin{figure}
 	[!ht]
 	\centering
 	\includegraphics[width=.6
 	\textwidth]{./03-REFSYSTEMS/FIGS/hBG03}
-	\caption{Het hoogte-correctierooster hBG03 is afgeleid uit de combinatie van het geoïdemodel BG03 (zwaartekracht) met 3735 punten bepaald via GPS en waterpassing (punten van het Beref netwerk)}
+	\caption{Het hoogte-correctierooster hBG03 is afgeleid uit de combinatie van het geoïde model BG03 (zwaartekracht) met 3735 punten bepaald via GPS en waterpassing (punten van het BEREF netwerk)}
 	\label{fig:hBG03}
 \end{figure}
 
@@ -244,7 +244,7 @@ Het nieuwe World Geodetic System werd het \textbf{WGS84} systeem genoemd en is a
 	\label{tab:globaldatums}
 \end{table}
 
-De laatste revisie van het WGS84 systeem bevat eveneens een geoïde of \emph{Earth Gravity Model} waarvan de resolutie ongeveer \numprint[\kilo\meter]{100} bedraagt. De geoïdeondulatie $N$ bedraagt voor een globale omwentelingsellipsoïde maximaal \numprint{100} (Figuur~\ref{fig:geoidewgs84}).
+De laatste revisie van het WGS84 systeem bevat eveneens een geoïde of \emph{Earth Gravity Model} waarvan de resolutie ongeveer \numprint[\kilo\meter]{100} bedraagt. De geoïde ondulatie $N$ bedraagt voor een globale omwentelingsellipsoïde maximaal \numprint{100} (Figuur~\ref{fig:geoidewgs84}).
 \begin{figure}
 	[!ht]
 	\begin{center}
@@ -266,7 +266,7 @@ De laatste revisie van het WGS84 systeem bevat eveneens een geoïde of \emph{Ear
 
 Het bestaan van verschillende globale en regionale geodetische datums noodzaakt het bestaan van transformaties waarbij de coördinaten van punten behorende tot één geodetisch datum (het \emph{source datum $s$}) getransformeerd kunnen worden naar de coördinaten uitgedrukt in een ander geodetisch datum (het \emph{target datum $t$}).
 
-De transformatie van coördinaten of \textbf{datum transformatie} is impliciet een concatenatie van meerdere opeenvolgende stappen (Figuur~\ref{fig:transfgeoddatum}).
+De transformatie van coördinaten of \textbf{datum transformatie} is impliciet een samenvoeging van meerdere opeenvolgende stappen (Figuur~\ref{fig:transfgeoddatum}).
 \begin{sidewaysfigure}
 	{!ht}
 	\centering \scalebox{.8}{
@@ -284,13 +284,13 @@ Om deze stappen te illustreren nemen we als voorbeeld de transformatie van het B
 	\end{compactitem}
 	\item de mogelijke voorstellingen van de coördinaten van punten op de WGS84 ellipsoïde zijn~:
 	\begin{compactitem}
-		\item de UTM (\emph{Universal Transverse Mercator}) projectie $\left( E, N \right)$ en de ortometrische hoogte $H$ boven de EGM96 geoïde~;
+		\item de UTM (\emph{Universal Transverse Mercator}) projectie $\left( E, N \right)$ en de orthometrische hoogte $H$ boven de EGM96 geoïde~;
 		\item de geodetisch geografische coördinaten $\left( \varphi, \lambda, h \right)$ op de WGS84 ellipsoïde~;
 		\item de geocentrische cartesische coördinaten $\left( X, Y, Z \right)$ op de WGS84 ellipsoïde.
 	\end{compactitem}
 \end{compactitem}
 
-De transformatie tussen de coördinaten van de projectie $\left( E, N \right)$ en de geodetisch geografische coördinaten $\left( \varphi, \lambda \right)$ op de ellipsoïde wordt behandeld in Sectie~\ref{sec:kartografie} (toepassing van de \emph{directe} en \emph{inverse} projectievergelijkingen). De ortometrische hoogte $H$ wordt aan de hand van de geoïde omgevormd tot een ellipsoïdale hoogte $h$.
+De transformatie tussen de coördinaten van de projectie $\left( E, N \right)$ en de geodetisch geografische coördinaten $\left( \varphi, \lambda \right)$ op de ellipsoïde wordt behandeld in Sectie~\ref{sec:kartografie} (toepassing van de \emph{directe} en \emph{inverse} projectievergelijkingen). De orthometrische hoogte $H$ wordt aan de hand van de geoïde omgevormd tot een ellipsoïdale hoogte $h$.
 
 De transformatie tussen de geodetisch geografische $\left( \varphi, \lambda, h \right)$ en geocentrisch cartesische $\left( X, Y, Z \right)$ coördinaten verloopt volgens vergelijkingen~\eqref{eq-rmtg:17} en~\eqref{eq-rmtg:18}.
 
