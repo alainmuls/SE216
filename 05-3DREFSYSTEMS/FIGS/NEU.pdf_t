@@ -42,8 +42,10 @@
 }}}}
 \put(3496,175){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{.82,0,.82}$A_\star$}%
 }}}}
-\put(3729,570){\makebox(0,0)[rb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{.82,0,.82}$\delta_\star$}%
+\put(3729,570){\makebox(0,0)[rb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{.82,0,.82}$h_\star$}%
 }}}}
 \put(2371,-564){\makebox(0,0)[rb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,.56,0}parallel of $M$}%
+}}}}
+\put(4141,1019){\makebox(0,0)[b]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{.69,0,.69}$z_\star$}%
 }}}}
 \end{picture}%

@@ -1,0 +1,181 @@
+%!TEX root = ../sc021master.tex
+
+\section{Drie-dimensionale referentiesystemen} % (fold)
+\label{sec:drie_dimensionale_referentiesystemen}
+
+In de voorgaande hoofdstukken werden de richtingsindicatoren en de hoogte beschreven. Het samenvoegen van beiden leidt tot de definitie van de 3D referentiesystemen.
+
+
+Kunstmatige satellieten orbieten rond de aarde en hun beweging is gemodelleerd op basis van de wetten van de mechanica (Sectie~\ref{cha:kepler}). Waarnemingen naar satellieten worden (meestal) op de aarde uitgevoerd. De wetten van de mechanica zijn geldig in een inertieel referentiesysteem dat vast verbonden is met de sterren. Binnen zo'n inertieel systeem draait de aarde om zijn rotatieas. Om de aardgebonden resultaten van satelliet- (of astronomische) waarnemingen te kunnen beschrijven, is een geschikt aardvast referentiesysteem nodig. Het verband tussen het aardvaste en de inertiële referentie wordt bepaald door tijdsmetingen. De waarnemingen worden beschreven in een referentie verbonden aan de positie op aarde van de waarnemer.
+
+In de geodesie onderscheiden we daarom 3 referentie~:
+\begin{compactenum}[(a)]
+	\item het \textbf{\acf{ECI}} waarin de wetten van de mechanica toegepast worden,
+	\item het \textbf{\acf{ECEF}} gebruikt om posities op aarde voor te stellen,
+	\item het \textbf{\acf{NEU}} waarin de waarnemer de observaties uitvoert
+\end{compactenum}
+De rotatie van het \ac{ECEF} systeem in het \ac{ECI} systeem staat in rechtstreeks verband met de tijd.
+
+
+
+\subsection{De \acf{ECEF} referentie} % (fold)
+\label{sub:de_ecef_referentie}
+
+
+Het referentiesysteem \acf{ECEF}\footnote{Een \ac{ECEF} referentie wordt ook door de term \acf{CTS} aangeduid.} wordt gebruikt om de locatie te beschrijven van een station en om satelliet- of astronomische waarnemingen op het aardoppervlak te interpreteren. Dit systeem is een rechtshandig Cartesiaans systeem $(X, Y, Z)$ (zie Figuur~\ref{fig:ECEF}) en wordt gedefinieerd door \cite{3DRefSystems}:
+\begin{enumerate}
+	\item de \textbf{oorsprong $O$} valt samen met het massacentrum $\oplus$ van de aarde,
+	\item de \textbf{$Z$-as} valt samen met de gemiddelde\footnote{Als gevolg van verschillende bewegingen van de aarde, wordt naar het systeem verwezen op een specifieke tijd of tijdsperiode en een gemiddelde oriëntatie van de rotatieas over deze periode wordt gebruikt.} rotatieas $PP'$. De gemiddelde pool $P$ wordt, door internationale conventie, aangeduid door \acf{CIO},
+	\item de \textbf{$X$-as} verwijst naar de gemiddelde meridiaan van Greenwich, ook wel bekend als de \ emph{oorsprongsmeridiaan} of \ emph{prime meridian},
+	\item de \textbf{$Y$-as} ligt in het gemiddelde equatoriale vlak, loodrecht op de $Z$-as, en is gericht naar \hdegprint{E}{90} om het rechtshandige referentiesysteem te voltooien.
+\end{enumerate}
+
+\begin{figure}[!ht]
+	\centering
+	\scalebox{0.99}{\input{./05-3DREFSYSTEMS/FIGS/ECEF.pdf_t}}
+	\caption{Het \acs{ECEF} referentiesysteem}
+	\label{fig:ECEF}
+\end{figure}
+
+Het referentiesysteem \ac{ECEF} is gerelateerd aan de sferische richtingsindicator van geografische coördinaten $(\lambda, \varphi) $ en de ellipsoïdale hoogte $h$. Afhankelijk van het wiskundige model van de aarde, zijn de conversieformules tussen de cartesische $(X, Y, Z)$ en geografische / hoogte coördinaten $(\lambda, \varphi, h)$ ~:
+\begin{itemize}
+	\item \textbf{sferische model} van de aarde ($a = b = R_\oplus$)~:
+	\begin{itemize}
+		\item geocentrische afstand van $M$~: $r = R_\oplus + h$
+		\item cartesische naar geografische conversie~:
+		\begin{equation}
+			\label{eq:XYZ2llh-spher}
+			\displaystyle
+			\left[
+				\begin{array}{c}
+					\lambda \\[4mm] \varphi \\[4mm] r
+				\end{array}
+			\right]
+			=
+			\displaystyle
+			\left[
+				\begin{array}{c}
+					\arctan \frac{Y}{X} \\[4mm]
+					\arctan \frac{Z}{\sqrt{X^2 + Y^2}} \\[4mm]
+					\sqrt{X^2 + Y^2 + Z^2}
+				\end{array}
+			\right]
+		\end{equation}
+		\item cartesische naar geografische conversie~:
+		\begin{equation}
+			\label{eq:llh2XYZ-spher}
+			\displaystyle
+			\left[
+				\begin{array}{c}
+					X \\[4mm] Y \\[4mm] Z
+				\end{array}
+			\right]
+			=
+			\displaystyle
+			\left[
+				\begin{array}{c}
+					r \cos\varphi \cos\lambda \\[4mm]
+					r \cos\varphi \sin\lambda \\[4mm]
+					r \sin\varphi
+				\end{array}
+			\right]
+		\end{equation}
+	\end{itemize}
+	\item \textbf{ellipsoïdaal model} van de aarde $(a, f)$~:
+	\begin{itemize}
+		\item cartesische naar geografische conversie~:
+		\begin{equation}
+			\label{eq:XYZ2llh-ellipsoid}
+			\displaystyle
+			\left[
+				\begin{array}{c}
+					\lambda \\[4mm] \varphi \\[4mm] h
+				\end{array}
+			\right]
+			=
+			\displaystyle
+			\left[
+				\begin{array}{c}
+					\arctan \frac{Y}{X} \\[4mm]
+					\arctan
+						\left[ \frac{Z}{\sqrt{X^2 + Y^2}
+							\left(
+								1 - e^2 \frac{N}{N + h}
+							\right)}
+						\right] \\[4mm]
+					\frac{\sqrt{X^2 + Y^2}}{\cos\varphi} - N
+				\end{array}
+			\right]
+		\end{equation}
+		\item cartesische naar geografische conversie~:
+		\begin{equation}
+			\label{eq:llh2XYZ-ellipsoid}
+			\displaystyle
+			\left[
+				\begin{array}{c}
+					X \\[4mm] Y \\[4mm] Z
+				\end{array}
+			\right]
+			=
+			\displaystyle
+			\left[
+				\begin{array}{c}
+					(N + h) \cos\varphi \cos\lambda \\[4mm]
+					(N + h) \cos\varphi \sin\lambda \\[4mm]
+					\left( N (1-e^2) + h \right) \sin\varphi
+				\end{array}
+			\right]
+		\end{equation}
+		waarbij de kromtestraal van de primaire verticale $N$ (zie Figuur~\ref{fig:CEF}) wordt gegeven door~:
+		\begin{equation}
+			\label{eq:N-prime-vertical}
+			N = \frac{a}{\sqrt{1 - e^2 \sin^2 \varphi}}
+		\end{equation}
+		In vergelijking~\ref{eq:XYZ2llh-ellipsoid}, moeten $\lambda$ en $h$ worden opgelost door iteratie. Het iteratieproces convergeert echter snel, aangezien $h \ll N$ \cite{geographic-cartesian}.
+	\end{itemize}
+\end{itemize}
+
+
+\subsection{Het \acf{ECI} systeem} % (fold)
+\label{sub:eci-reference-system}
+
+
+De beweging van satellieten volgt de mechanica van Newton geldig in een  inertieel systeem. De \acf{ICRS} of \acf{ECI} (zie Figuur~\ref{fig:ECI-reference-system}) is de internationale inertiële referentie die wordt gebruikt en wordt gedefinieerd door~:
+\begin{enumerate}
+	\item de \textbf{oorsprong $O$} valt samen met het massacentrum $\oplus$ van de aarde,
+	\item de \textbf{$Z$-axis} is de \acf{CIO},
+	\item de \textbf{$X$-axis} is gericht naar het lenteequinox $\gamma$ op tijdstip J2000.0\footnote{J2000.0 is de Julian date  voor 1 januari 2000 om \hrprint{12} \cite{julian-date}.},
+	\item de \textbf{$Y$-axis} gelegen in het evenaarsvlak en vervolledigt het rechtsdraaiend cartesisch systeem.
+\end{enumerate}
+Dit systeem beschrijft de jaarlijkse beweging rond de zon, maar draait niet ten opzichte van de  \ac{CIO}. Het is dus geen volwaardig inertieel systeem maar voor de beperkte duur van de beschrijving van het orbiet van een satelliet vormt het een \textbf{quasi-inerieel systeem}.
+
+
+\begin{figure}[!ht]
+	\centering
+	\scalebox{0.99}{\input{./05-3DREFSYSTEMS/FIGS/ECI.pdf_t}}
+	\caption{Het \acs{ECI} referentiesysteem}
+	\label{fig:ECI-reference-system}
+\end{figure}
+
+Het \ac{ECI}-systeem is direct gerelateerd aan de richtingsindicator van de uranografische coördinaten $(\alpha, \delta)$ die wordt gebruikt om de richting van het hemellichaam $\star$ aan te geven. De conversie tussen $(X_\text{ECI}, Y_\text{ECI}, Z_\text{ECI})$ en $(\alpha, \delta, r_\star)$ is vergelijkbaar met de conversies~\ref{eq:XYZ2llh-spher} en  \ref{eq:llh2XYZ-spher}.
+
+
+\subsection{Het lokale geodetische referentiesysteem} % (fold)
+\label{sub:het_lokale_geodetische_refsyst}
+
+Het referentiesysteem dat toegankelijk is voor een waarnemer in punt $M$ is een lokaal systeem dat is gekoppeld aan de $ZZ'$-as\footnote{De $ZZ'$-as is de lokale verticale $v'$ wanneer wordt verwezen naar het fysieke model of de geoïde en is de lokale normale $n$ wanneer wordt verwezen naar het wiskundige model of ellipsoïde.} van de waarnemer. Zij materialiseert de lokale verticaal (of normale) en het lokale horizonvlak van de waarnemer en stemt overeen met de richtingsindicator van de horizontale coördinaten $(A_\star, \delta_\star, r_\star)$. Het lokale geodetische referentiesysteem wordt ook aangeduid door  \acf{NEU}, (zie Figuur~\ref{fig:NEU-reference-system}) en wordt gedefinieerd door~:
+\begin{enumerate}
+	\item de \textbf{oorsprong $O$} valt samen met de positie van de waarnemer $M$,
+	\item de \textbf{$N$-as} is georiënteerd naar het Noorden en gelegen in het lokale horizontaalvlak,
+	\item de \textbf{$E$-as} is georiënteerd naar het Oosten en gelegen in het lokale horizontaalvlak,
+	\item de \textbf{$U$-as} is georiënteerd naar het zenith $Z$ en valt samen met de lokale verticaal $v'$ of de lokale normaal $n$.
+\end{enumerate}
+
+\begin{figure}[!ht]
+	\centering
+	\scalebox{1.15}{\input{./05-3DREFSYSTEMS/FIGS/NEU.pdf_t}}
+	\caption{Het lokale geodetische  \acs{NEU} referentiesysteem}
+	\label{fig:NEU-reference-system}
+\end{figure}
+
+Merken we op dat het \ac{NEU} systeem linksdraaiend is en dus een onrechtstreeks systeem bepaalt. Het \acf{NED} wordt bekomen door de $U$-as te vervangen door de $D$-as en een rechtshandig systeem is.
