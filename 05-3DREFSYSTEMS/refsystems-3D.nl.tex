@@ -179,3 +179,56 @@ Het referentiesysteem dat toegankelijk is voor een waarnemer in punt $M$ is een 
 \end{figure}
 
 Merken we op dat het \ac{NEU} systeem linksdraaiend is en dus een onrechtstreeks systeem bepaalt. Het \acf{NED} wordt bekomen door de $U$-as te vervangen door de $D$-as en een rechtshandig systeem is.
+
+Het \ac{NEU} systeem is rechtstreeks verbonden met de richtingsindicator van de horizontale coördinaten  door~:
+\begin{itemize}
+	\item \ac{NEU} naar horizontale coördinaten conversie~:
+	\begin{equation}
+		\label{eq:NEU-horiz}
+		\displaystyle
+		\left[
+			\begin{array}{c}
+				N_{\star} \\ E_{\star} \\ U_{\star}
+			\end{array}
+		\right]
+		=
+		\displaystyle
+		\left[
+			\begin{array}{c}
+				r_{\star} \cos h_{\star} \cos A_{\star} \\
+				r_{\star} \cos h_{\star} \sin A_{\star} \\
+				r_{\star} \sin h_{\star}
+			\end{array}
+		\right]
+		=
+		\displaystyle
+		\left[
+			\begin{array}{c}
+				r_{\star} \sin z_{\star} \cos A_{\star}  \\
+				r_{\star} \sin z_{\star} \sin A_{\star}  \\
+				r_{\star} \cos z_{\star}
+			\end{array}
+		\right]
+	\end{equation}
+	\item \ac{NEU} naar horizontale coördinaten conversie~:
+	\begin{equation}
+		\label{eq:horiz-NEU}
+		\displaystyle
+		\left[
+			\begin{array}{c}
+				r_{\star} \\ A_{\star} \\ z_{\star}
+			\end{array}
+		\right]
+		=
+		\displaystyle
+		\left[
+			\begin{array}{c}
+				\displaystyle \sqrt{E_{\star}^2 + N_{\star}^2 + U_{\star}^2} \\
+				\displaystyle \arctan{\frac{E_{\star}}{N_{\star}}} \\
+				\displaystyle \arccos{\frac{U_{\star}}{\sqrt{E_{\star}^2 + N_{\star}^2 + U_{\star}^2}}} \\
+			\end{array}
+		\right]
+	\end{equation}
+\end{itemize}
+
+
