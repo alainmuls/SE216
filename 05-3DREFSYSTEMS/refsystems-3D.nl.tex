@@ -163,7 +163,7 @@ Het \ac{ECI}-systeem is direct gerelateerd aan de richtingsindicator van de uran
 \subsection{Het lokale geodetische referentiesysteem} % (fold)
 \label{sub:het_lokale_geodetische_refsyst}
 
-Het referentiesysteem dat toegankelijk is voor een waarnemer in punt $M$ is een lokaal systeem dat is gekoppeld aan de $ZZ'$-as\footnote{De $ZZ'$-as is de lokale verticale $v'$ wanneer wordt verwezen naar het fysieke model of de geoïde en is de lokale normale $n$ wanneer wordt verwezen naar het wiskundige model of ellipsoïde.} van de waarnemer. Zij materialiseert de lokale verticaal (of normale) en het lokale horizonvlak van de waarnemer en stemt overeen met de richtingsindicator van de horizontale coördinaten $(A_\star, \delta_\star, r_\star)$. Het lokale geodetische referentiesysteem wordt ook aangeduid door  \acf{NEU}, (zie Figuur~\ref{fig:NEU-reference-system}) en wordt gedefinieerd door~:
+Het referentiesysteem dat toegankelijk is voor een waarnemer in punt $M$ is een lokaal systeem dat is gekoppeld aan de $ZZ'$-as\footnote{De $ZZ'$-as is de lokale verticale $v'$ wanneer wordt verwezen naar het fysieke model of de geoïde en is de lokale normale $n$ wanneer wordt verwezen naar het wiskundige model of ellipsoïde.} van de waarnemer. Zij materialiseert de lokale verticaal (of normaal) en het lokale horizonvlak van de waarnemer en stemt overeen met de richtingsindicator van de horizontale coördinaten $(A_\star, z_\star, r_\star)$\footnote{De richtingsindicator van de horizontale coördinaten maakt gebruik van de hoogtehoek $h$. Om vergissing te vermijden met de ellipsoïdale hoogte $h$ zullen we de hoogtehoek voorstellen door $h_{\star}$ en in de formules vervangen door haar complement, de zenitale afstand $z_{\star} = \degprint{90} - h_{\star}$.}. Het lokale geodetische referentiesysteem wordt ook aangeduid door  \acf{NEU}, (zie Figuur~\ref{fig:NEU-reference-system}) en wordt gedefinieerd door~:
 \begin{enumerate}
 	\item de \textbf{oorsprong $O$} valt samen met de positie van de waarnemer $M$,
 	\item de \textbf{$N$-as} is georiënteerd naar het Noorden en gelegen in het lokale horizontaalvlak,
@@ -178,7 +178,12 @@ Het referentiesysteem dat toegankelijk is voor een waarnemer in punt $M$ is een 
 	\label{fig:NEU-reference-system}
 \end{figure}
 
-Merken we op dat het \ac{NEU} systeem linksdraaiend is en dus een onrechtstreeks systeem bepaalt. Het \acf{NED} wordt bekomen door de $U$-as te vervangen door de $D$-as en een rechtshandig systeem is.
+Merken we op dat het \ac{NEU} systeem linksdraaiend is en dus een onrechtstreeks systeem bepaalt. Rechtstreeks referenties worden bekomen door~:
+\begin{itemize}
+	\item de $U$-as te vervangen door de $D$-as waardoor we het rechtshandige \textbf{\acf{NED}} verkrijgen, of
+	\item de volgorde van de assen te veranderen en het \textbf{\acf{ENU}} systeem te gebruiken.
+\end{itemize}
+
 
 Het \ac{NEU} systeem is rechtstreeks verbonden met de richtingsindicator van de horizontale coördinaten  door~:
 \begin{itemize}
@@ -231,4 +236,66 @@ Het \ac{NEU} systeem is rechtstreeks verbonden met de richtingsindicator van de 
 	\end{equation}
 \end{itemize}
 
+
+\subsection{Transformatie tussen \acs{ENU} en \acs{ECEF} systeem} % (fold)
+\label{sub:transformatie_van_enu_naar_ecef}
+
+Het transformeren van geodetische coördinaten $(\lambda, \varphi, h)$ naar lokale \ac{ENU} coördinaten van het lokale geodetische systeem verloopt in 2 fasen~:
+\begin{enumerate}
+	\item zet geodetische geografische coördinaten $(\lambda, \varphi, h)$ om in cartesische \ac{ECEF}-coördinaten $(X, Y, Z)$, vervolgens
+    \item converteer de cartesische \ac{ECEF}-coördinaten naar lokale \ac{ENU}-coördinaten $(E_{\star}, N_{\star}, U_{\star})$.
+\end{enumerate}
+
+\begin{compactdesc}
+	\item [Conversie van \ac{ECEF} naar \ac{ENU} coördinaten] ~\\
+		Om van \ac{ECEF}-coördinaten naar de lokale geodetische coördinaten  te transformeren, hebben we een lokaal referentiepunt nodig, wat de plaats is van de waarnemer.
+
+		De waarnemer is bijvoorbeeld een radar $M$ met geodetische geografische coördinaten $(X_{M}, Y_{M}, Z_{M}) \leftrightarrow (\lambda_{M}, \varphi_{M}, h_{M})$ dat een vliegtuig (het hemellichaam $\star$) waarneemt waarvan de geodetische geografische coördinaten $(X_{\star}, Y_{\star}, Z_{\star}) \leftrightarrow (\lambda_{\star}, \varphi_{\star}, h_{\star})$ zijn.
+
+		De vector $(E_{\star}, N_{\star}, U_{\star})  \leftrightarrow (A_{\star}, z_{\star}, r_{\star})$ die van de radar $M$ naar het vliegtuig $\star$ in de lokale geodetische referentie \ac{ENU} wijst, wordt bekomen door~:
+
+		\begin{equation}
+			\label{eq:ecef2enu}
+			\begin{bmatrix}
+				E_{\star} \\ N_{\star} \\ U_{\star}
+			\end{bmatrix} =
+			\begin{bmatrix}
+				-\sin \lambda_{M} & \cos \lambda_{M} & 0 \\
+				-\sin \varphi_{M} \cos \lambda_{M} & -\sin \varphi_{M} \sin \lambda_{M} & \cos \varphi_{M} \\
+				\cos \varphi_{M} \cos \lambda_{M} & \cos \varphi_{M} \sin \lambda_{M} & \sin \varphi_{M}
+			\end{bmatrix}
+			\begin{bmatrix}
+				X_{\star} -  X_{M} \\
+				Y_{\star} -  Y_{M} \\
+				Z_{\star} -  Z_{M}
+			\end{bmatrix}
+		\end{equation}
+
+	\item [Conversie van \ac{ENU} naar \ac{ECEF} coördinaten] ~\\
+ 		Dit is de omkering van de \ac{ECEF} naar \ac{ENU}-transformatie (\ref{eq:ecef2enu})~:
+
+
+		\begin{equation}
+			\label{eq:enu2ecef}
+			\begin{bmatrix}
+				X_{\star} \\
+				Y_{\star} \\
+				Z_{\star}
+			\end{bmatrix}
+			 =
+			\begin{bmatrix}
+				-\sin \lambda_{M} & -\sin \varphi_{M} \cos \lambda_{M} & \cos \varphi_{M} \cos \lambda_{M} \\
+				\cos \lambda_{M} & -\sin \varphi_{M} \sin \lambda_{M} & \cos \varphi_{M} \sin \lambda_{M} \\
+				0 & \cos \varphi_{M} & \sin \varphi_{M}
+			\end{bmatrix}
+			\begin{bmatrix}
+				E_{\star} \\ N_{\star} \\ U_{\star}
+			\end{bmatrix} +
+			\begin{bmatrix}
+				X_{M} \\
+				Y_{M} \\
+				Z_{M}
+			\end{bmatrix}
+		\end{equation}
+\end{compactdesc}
 

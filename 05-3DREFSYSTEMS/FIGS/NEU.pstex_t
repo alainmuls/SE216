@@ -48,4 +48,6 @@
 }}}}
 \put(4141,1019){\makebox(0,0)[b]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{.69,0,.69}$z_\star$}%
 }}}}
+\put(2611,-1411){\makebox(0,0)[rb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}$\oplus$}%
+}}}}
 \end{picture}%
