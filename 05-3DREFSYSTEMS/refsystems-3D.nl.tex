@@ -3,12 +3,18 @@
 \section{Drie-dimensionale referentiesystemen} % (fold)
 \label{sec:drie_dimensionale_referentiesystemen}
 
+
+\subsection{Inleiding} % (fold)
+\label{sub:inleiding}
+
+% subsection inleiding (end)
+
 In de voorgaande hoofdstukken werden de richtingsindicatoren en de hoogte beschreven. Het samenvoegen van beiden leidt tot de definitie van de 3D referentiesystemen.
 
 
 Kunstmatige satellieten orbieten rond de aarde en hun beweging is gemodelleerd op basis van de wetten van de mechanica (Sectie~\ref{cha:kepler}). Waarnemingen naar satellieten worden (meestal) op de aarde uitgevoerd. De wetten van de mechanica zijn geldig in een inertieel referentiesysteem dat vast verbonden is met de sterren. Binnen zo'n inertieel systeem draait de aarde om zijn rotatieas. Om de aardgebonden resultaten van satelliet- (of astronomische) waarnemingen te kunnen beschrijven, is een geschikt aardvast referentiesysteem nodig. Het verband tussen het aardvaste en de inertiële referentie wordt bepaald door tijdsmetingen. De waarnemingen worden beschreven in een referentie verbonden aan de positie op aarde van de waarnemer.
 
-In de geodesie onderscheiden we daarom 3 referentie~:
+In de geodesie onderscheiden we daarom 3 referenties~:
 \begin{compactenum}[(a)]
 	\item het \textbf{\acf{ECI}} waarin de wetten van de mechanica toegepast worden,
 	\item het \textbf{\acf{ECEF}} gebruikt om posities op aarde voor te stellen,
@@ -16,7 +22,7 @@ In de geodesie onderscheiden we daarom 3 referentie~:
 \end{compactenum}
 De rotatie van het \ac{ECEF} systeem in het \ac{ECI} systeem staat in rechtstreeks verband met de tijd.
 
-
+De volgende paragrafen definiëren deze referenties in een vereenvoudigde vorm, aangezien een exacte definitie steunt op de kennis van de bewegingen van de aarde zoals de precessie, nutatie en de poolbeweging en de bijhorende gemiddelde posities van de oorsprongsmeridiaan, het evenaarsvlak en het lenteequinox $\gamma$.
 
 \subsection{De \acf{ECEF} referentie} % (fold)
 \label{sub:de_ecef_referentie}
@@ -237,8 +243,8 @@ Het \ac{NEU} systeem is rechtstreeks verbonden met de richtingsindicator van de 
 \end{itemize}
 
 
-\subsection{Transformatie tussen \acs{ENU} en \acs{ECEF} systeem} % (fold)
-\label{sub:transformatie_van_enu_naar_ecef}
+\subsubsection{Transformatie tussen \acs{ENU} en \acs{ECEF} systeem} % (fold)
+\label{ssub:transformatie_van_enu_naar_ecef}
 
 Het transformeren van geodetische coördinaten $(\lambda, \varphi, h)$ naar lokale \ac{ENU} coördinaten van het lokale geodetische systeem verloopt in 2 fasen~:
 \begin{enumerate}
@@ -299,3 +305,83 @@ Het transformeren van geodetische coördinaten $(\lambda, \varphi, h)$ naar loka
 		\end{equation}
 \end{compactdesc}
 
+
+\subsection{Overgang van het \acs{ECI} naar het \acs{ECEF} systeem} % (fold)
+\label{sub:overgang_ECI_ECEF}
+
+De rotatie of spin van de aarde is de rotatie van planeet aarde om zijn eigen as. De aarde draait oostwaarts, in prograde beweging. Gezien vanaf de noordpoolster Polaris, draait de aarde tegen de klok in.
+
+De noordpool $P$, ook wel de geografische noordpool of terrestrische noordpool genoemd, is het punt op het noordelijk halfrond waar de rotatieas $PP'$ van de aarde het oppervlak snijdt. Dit punt verschilt van de magnetische noordpool van de aarde. De zuidpool $P'$ is het andere punt waar de rotatieas van de aarde het oppervlak snijdt, in Antarctica.
+
+De aarde draait eenmaal per ongeveer 24 uur ten opzichte van de zon, maar eenmaal per 23 uur, 56 minuten en 4 seconden ten opzichte van andere verre sterren. De rotatie van de aarde vertraagt enigszins met de tijd zodat  een dag korter was in het verleden. Dit komt door de getijdeneffecten die de maan, en in minder mate de zon, heeft op de rotatie van de aarde. Atoomklokken laten zien dat een moderne tijd ongeveer 1,7 milliseconden langer is dan een eeuw geleden, waardoor de snelheid waarmee \ac{UTC} wordt aangepast langzaam wordt verhoogd met schrikkelseconden.
+
+Wetenschappers meldden dat de aarde in 2020 sneller is gaan draaien, nadat ze in de decennia daarvoor consequent vertraagde. Daarom bespreken ingenieurs wereldwijd een negatieve schrikkelseconde alsook andere mogelijke tijdwaarnemingsmaatregelen.
+
+Het \acf{IERS} definieert~:
+\begin{itemize}
+	\item een \textbf{gemiddelde ``zonne''dag} bepaalt door de (veranderlijke) rotatie van de aarde om haar rotatieas $PP'$ en ten opzichte van de gemiddelde zon\footnote{De invoering van een ``gemiddelde'' zon was nodig om een uniforme tijdschaal, \ac{UT2} aangeduid, te definiëren.}
+	\item een \textbf{siderale dag} bepaalt door de dagelijkse rotatie van de aarde en ten opzichte van de gemiddelde lenteequinox.
+\end{itemize}
+Gedurende de jaarlijkse translatie van de aarde rond de zon, ziet een waarnemer het lenteequinox punt 1 maal meer doorheen zijn bovenmeridiaan gaan dan de gemiddelde zon, zodat gedurende dit jaar er 1 siderale dag meer geteld wordt dan de gemiddelde (zonne)dag (Figuur~\ref{fig:duurtijdtropischjaar}). Het gemiddelde tropische jaar in 2000, gedefinieerd als de tijdspanne gedurende dewelke de ecliptische lengte van de zon toeneemt met \degprint{360}, zijn er \numprint{365.24219879}  gemiddelde dagen van \numprint[\second]{86400}.
+
+
+
+% \begin{figure}[htbp]
+% 	\centering
+% 	\includegraphics[width=0.75\textwidth]{./05-3DREFSYSTEMS/FIGS/sidereal_day.png}
+% 	\caption{Verschil tussen de siderale en middelbare dag}
+% 	\label{fig:sideraal-middelbaar}
+% \end{figure}
+
+
+
+\begin{figure}[h]
+  \begin{center}
+    \vspace{1cm}
+    \scalebox{0.8}{\input{./05-3DREFSYSTEMS/FIGS/duurtijdtropischjaar.pdf_t}}
+    \caption{Duurtijd tropisch jaar uitgedrukt in siderale dagen}
+    \label{fig:duurtijdtropischjaar}
+  \end{center}
+\end{figure}
+
+Na een tropisch jaar, zullen de middelbare zon en het lenteequinox zich terug in dezelfde richting bevinden. Gedurende deze periode heeft de waarnemer het lenteequinox éénmaal meer waargenomen dan de middelbare zon. Men heeft dus dat~:
+\begin{eqnarray*}
+  \numprint[tropisch~ jaar]{1} & = & \numprint[~middelbare ~ dagen]{365.24219879}
+  \\
+  & = & \numprint[~siderale~ dagen]{366.24219879}
+\end{eqnarray*}
+
+Hieruit volgt dat~:
+\begin{displaymath}
+  \alpha = \frac{\degprint{360}}{\numprint{365.24219879}} =
+  \dmsprint{0}{59}{08.330407}
+\end{displaymath}
+
+De voorgaande redenering laat toe het verband uit te werken tussen een tijdschaal uitgedrukt in middelbare tijd en in siderale tijd~:
+\begin{eqnarray*}
+  \numprint[md]{1} =
+  \frac{\numprint{366.24219879}}{\numprint{365.24219879}} \,\mbox{sd} &
+  = & \numprint[sd]{1.0027379092649} \\
+  & = & \numprint[sd]{1} + \hmsprint{0}{03}{56.55536} \; \ST \\
+\end{eqnarray*}
+\begin{displaymath}
+  \Rightarrow \Delta t_{s} = \Delta t_{m} (1 + \numprint{0.0027379092649})
+\end{displaymath}
+\begin{eqnarray*}
+  1 \; \mbox{sd} =
+  \frac{\numprint{365.24219879}}{\numprint{366.24219879}} \; \mbox{md}
+  & = & \numprint[md]{0.99726956641454} \\
+  & = & \numprint[md]{1} - \hmsprint{0}{03}{55.90946} \; \mbox{MT} \\
+\end{eqnarray*}
+\begin{displaymath}
+  \Rightarrow \Delta t_{m} = \Delta t_{s} (1 -
+  \numprint{0.0027304335855})
+\end{displaymath}
+
+De schijnbare rotatie van het lenteequinox $\gamma$ ten opzichte van de oorsprongsmeridiaan van Greenwich bepaalt de \ac{GAST} (Figuur~\ref{fig:ECEFvsECI}). Deze hoek staat in rechtstreeks verband met de richtingsindicator van de uurcoördinaten.
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.65\textwidth]{./05-3DREFSYSTEMS/FIGS/ECIvsECEFrotation.png}
+	\caption{De \acs{GAST} en rotatie van \acs{ECEF} ten opzichte van het \acs{ECI} systeem}
+	\label{fig:ECEFvsECI}
+\end{figure}
