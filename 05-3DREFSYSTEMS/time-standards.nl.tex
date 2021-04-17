@@ -1,0 +1,98 @@
+
+\subsection{Tijd standaarden} % (fold)
+\label{sub:time_standards}
+
+
+\subsubsection{Tijd afgeleid uit astronomische waarnemingen} % (fold)
+\label{ssub:time_derived_from_astronomical_observations}
+
+% subsubsection time_derived_from_astronomical_observations (end)
+
+Standaardtijd \cite{universal-wiki}, zoals oorspronkelijk voorgesteld door de Schots-Canadees Sir Sandford Fleming in 1879, verdeelde de wereld in vierentwintig tijdzones (Figuur~\ref{fig:tijdzones}), die elk 15 lengtegraden lang waren. Alle klokken binnen elke zone zouden op dezelfde tijd worden ingesteld als de andere, maar verschilden een uur van die in de aangrenzende zones. De lokale tijd op de Royal Greenwich Observatory in Greenwich, Engeland, werd op 22 oktober 1884 aan het einde van de International Meridian Conference als standaard aangenomen, wat leidde tot het wijdverbreide gebruik van \ac{GMT} om lokale klokken in te stellen. Deze locatie werd gekozen omdat in 1884 tweederde van alle zeekaarten en kaarten deze al als nulmeridiaan gebruikte. In de periode tussen 1848 en 1972 hebben alle grote landen tijdzones aangenomen die zijn gebaseerd op de meridiaan van Greenwich.
+
+
+\begin{figure}[!ht]
+	\centering
+	\includegraphics[width=.95\textwidth]{./04-GEODMODELS/FIGS/time-zones}
+	\caption{De tijdzones}
+	\label{fig:time-zones}
+\end{figure}
+
+In 1935 werd de term \ac{UT} door de \ac{IAU} aanbevolen als een preciezere term dan \acf{GMT}, omdat \ac{GMT} zou kunnen verwijzen naar een astronomische dag die om \hmprint{12}{00} begint of een burgerlijke dag die begint om middernacht. De term \ac{GMT} blijft echter tot op de dag van vandaag algemeen gebruikt met betrekking tot civiele tijdwaarneming.
+
+\acf{UT} is een tijdstandaard gebaseerd op de rotatie van de aarde en vormt een moderne voortzetting van \ac{GMT} of de gemiddelde zonnetijd op de nulmeridiaan bij Greenwich. \acl{UT} is gebaseerd op de rotatie van de aarde ten opzichte van verre hemellichamen (sterren en quasars), maar met een schaalfactor en andere aanpassingen om ze dichter bij de zonnetijd te brengen. De nauwkeurigheid is niet beter dan een paar seconden per jaar en is dus niet langer geschikt als internationale tijdstandaard.
+
+
+
+\subsubsection{Tijd afgeleid van fysische fenomenen} % (fold)
+\label{ssub:time_derived_from_physical_phenomena}
+
+% subsubsection time_derived_from_physical_phenomena (end)
+
+Moderne tijdschalen, gebruikt binnen verschillende wetenschappelijke of dagelijkse \footnote{Voorbeelden zijn communicatiesystemen of computernetwerken.} toepassingen, hebben een veel hogere precisie nodig dan \ac{UT} kan bieden en zijn niet langer gebaseerd op astronomische waarnemingen zoals de dagelijkse rotatie van de aarde. Het \acf{BIPM} gebruikt een gewogen gemiddelde van ongeveer 250 atoomklokken in meer dan 50 nationale laboratoria om een tijdschaal te construeren met de naam \acf{TAI} (Figuur~\ref{fig:TAI-creatie}). \ac{TAI} tijd is een uniforme en stabiele schaal, die geen gelijke tred houdt met de enigszins onregelmatige rotatie van de aarde. Daarom is de \ac{TAI}-tijd actueel vele seconden verwijderd van de astronomische tijdschalen zoals \ac{UT}.
+
+\acf{UTC} is de tijdzone ``0'' van waaruit alle andere tijdzones over de hele wereld worden berekend. Het is vergelijkbaar met \acf{GMT}, maar in tegenstelling tot deze tijd is het niet gebaseerd op de rotatietijd van de aarde, maar op metingen van atoomklokken die het nauwkeurigst en vooral stabieler zijn in de tijd.
+
+Simpel gezegd, de \ac{UTC}-tijd verdeelt de tijd in dagen, uren, minuten en seconden, maar terwijl een dag altijd 24 uur is en een uur altijd 60 minuten, een minuut, terwijl het bijna altijd uit 60 seconden bestaat, kan het soms een periode zijn van 59 of 61 seconden. Op 30 juni 2015 is er rekening gehouden met een minuut met 61 seconden: deze variatie hangt af van de rotatietijd van de aarde rond de zon, die door fluctuaties in de snelheid niet constant is. Met deze wijziging in minuten, doe je dit om de vertraging tussen de \ac{UTC} en de astronomische tijd \ac{UT} binnen \numprint{0.9}  seconden te houden: indien nodig (typisch op 30 juni of 31 december), op aanbeveling van de International \acf{IERS}, die onder meer de maat van de rotatie van de aarde behandelt, wordt beschouwd als een minuut met een duur van 59 of 61 seconden. Het wordt meestal elke 36 maanden een seconde verwijderd, hoewel dit natuurlijk geen zekere en wetenschappelijke regel is. Deze tweede heet ``schrikkelseconde'' en de berekening begint vanaf 1972.
+
+Soms wordt de \ac{UTC}-tijd ook wel "Zoeloe-tijd" genoemd, simpelweg vanwege het feit dat tijd kort ``Z-time'' wordt genoemd in de zeevaart en de letter Z wordt uitgedrukt als ``Zoeloe'' in het fonetische alfabet van de NAVO.
+
+\begin{figure}[!ht]
+	\centering
+	\includegraphics[width=0.95\textwidth]{./04-GEODMODELS/FIGS/TAI}
+	\caption{Creation of \acs{TAI}}
+	\label{fig:TAI-creation}
+\end{figure}
+
+
+\begin{table}
+	\begin{tabular}{ccc}
+		\textbf{Limits of validity (at 0h UTC)} &	\textbf{TAI - UTC (s)} &	\textbf{GPS - UTC (s)} \\
+		\toprule
+		1972-01-01 - 1972-07-01 & 10 & \\
+		1972-07-01 - 1973-01-01 &	11 & \\
+		1973-01-01 - 1974-01-01 & 12 & \\
+		1974-01-01 - 1975-01-01 & 13 & \\
+		1975-01-01 - 1976-01-01 & 14 & \\
+		1976-01-01 - 1977-01-01 & 15 & \\
+		1977-01-01 - 1978-01-01 & 16 & \\
+		1978-01-01 - 1979-01-01 & 17 & \\
+		1979-01-01 - 1980-01-01 & 18 & \\
+		1980-01-01 - 1981-07-01 & 19 &	0 \\
+		1981-07-01 - 1982-07-01 & 20 &	1 \\
+		1982-07-01 - 1983-07-01 & 21 &	2 \\
+		1983-07-01 - 1985-07-01 & 22 &	3 \\
+		1985-07-01 - 1988-01-01 & 23 &	4 \\
+		1988-01-01 - 1990-01-01 & 24 &	5 \\
+		1990-01-01 - 1991-01-01 & 25 &	6 \\
+		1991-01-01 - 1992-07-01 & 26 &	7 \\
+		1992-07-01 - 1993-07-01 & 27 &	8 \\
+		1993-07-01 - 1994-07-01 & 28 &	9 \\
+		1994-07-01 - 1996-01-01 & 29 &	10 \\
+		1996-01-01 - 1997-07-01 & 30 &	11 \\
+		1997-07-01 - 1999-01-01 & 31 &	12 \\
+		1999-01-01 - 2006-01-01 & 32 &	13 \\
+		2006-01-01 - 2009-01-01 & 33 &	14 \\
+		2009-01-01 - 2012-07-01 & 34 &	15 \\
+		2012-07-01 - 2015-07-01 & 35 &	16 \\
+		2015-07-01 - 2017-01-01 &	36 &	17 \\
+		2017-01-01 - ????-??-??	& 37	& 18  \\
+		\bottomrule
+	\end{tabular}
+	\caption{Schrikkelseconden of Leap seconds}
+	\label{tbl:leap-seconds}
+\end{table}
+
+
+
+\section{Samenvatting} % (fold)
+\label{sec:samenvatting}
+
+Figuur~\ref{fig:3Dsystemen} \cite{kissai} toont de verschillende 3D ruimtegeodetische referentiesystemen alsook het verloop van de tijd.
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.8\textwidth]{./05-3DREFSYSTEMS/FIGS/ECEF-ECI-frame-and-NED-frame.png}
+	\caption{De 3D ruimtegeodetische systemen}
+	\label{fig:3Dsystemen}
+\end{figure}
+% subsubsection samenvatting (end)

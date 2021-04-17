@@ -43,7 +43,7 @@ Het referentiesysteem \acf{ECEF}\footnote{Een \ac{ECEF} referentie wordt ook doo
 	\label{fig:ECEF}
 \end{figure}
 
-Het referentiesysteem \ac{ECEF} is gerelateerd aan de sferische richtingsindicator van geografische coördinaten $(\lambda, \varphi) $ en de ellipsoïdale hoogte $h$. Afhankelijk van het wiskundige model van de aarde, zijn de conversieformules tussen de cartesische $(X, Y, Z)$ en geografische / hoogte coördinaten $(\lambda, \varphi, h)$ ~:
+Het referentiesysteem \ac{ECEF} is gerelateerd aan de \textbf{sferische richtingsindicator van geografische coördinaten} $(\lambda, \varphi) $ en de ellipsoïdale hoogte $h$. Afhankelijk van het wiskundige model van de aarde, zijn de conversieformules tussen de cartesische $(X, Y, Z)$ en geografische / hoogte coördinaten $(\lambda, \varphi, h)$ ~:
 \begin{itemize}
 	\item \textbf{sferische model} van de aarde ($a = b = R_\oplus$)~:
 	\begin{itemize}
@@ -163,7 +163,7 @@ Dit systeem beschrijft de jaarlijkse beweging rond de zon, maar draait niet ten 
 	\label{fig:ECI-reference-system}
 \end{figure}
 
-Het \ac{ECI}-systeem is direct gerelateerd aan de richtingsindicator van de uranografische coördinaten $(\alpha, \delta)$ die wordt gebruikt om de richting van het hemellichaam $\star$ aan te geven. De conversie tussen $(X_\text{ECI}, Y_\text{ECI}, Z_\text{ECI})$ en $(\alpha, \delta, r_\star)$ is vergelijkbaar met de conversies~\ref{eq:XYZ2llh-spher} en  \ref{eq:llh2XYZ-spher}.
+Het \ac{ECI}-systeem is direct gerelateerd aan de \textbf{richtingsindicator van de uranografische coördinaten} $(\alpha, \delta)$ die wordt gebruikt om de richting van het hemellichaam $\star$ aan te geven. De conversie tussen $(X_\text{ECI}, Y_\text{ECI}, Z_\text{ECI})$ en $(\alpha, \delta, r_\star)$ is vergelijkbaar met de conversies~\ref{eq:XYZ2llh-spher} en  \ref{eq:llh2XYZ-spher}.
 
 
 \subsection{Het lokale geodetische referentiesysteem} % (fold)
@@ -191,7 +191,7 @@ Merken we op dat het \ac{NEU} systeem linksdraaiend is en dus een onrechtstreeks
 \end{itemize}
 
 
-Het \ac{NEU} systeem is rechtstreeks verbonden met de richtingsindicator van de horizontale coördinaten  door~:
+Het \ac{NEU} systeem is rechtstreeks verbonden met de \textbf{richtingsindicator van de horizontale coördinaten} $(A, z = \degprint{90} - h)$  door~:
 \begin{itemize}
 	\item \ac{NEU} naar horizontale coördinaten conversie~:
 	\begin{equation}
@@ -319,7 +319,7 @@ Wetenschappers meldden dat de aarde in 2020 sneller is gaan draaien, nadat ze in
 
 Het \acf{IERS} definieert~:
 \begin{itemize}
-	\item een \textbf{gemiddelde ``zonne''dag} bepaalt door de (veranderlijke) rotatie van de aarde om haar rotatieas $PP'$ en ten opzichte van de gemiddelde zon\footnote{De invoering van een ``gemiddelde'' zon was nodig om een uniforme tijdschaal, \ac{UT2} aangeduid, te definiëren.}
+	\item een \textbf{gemiddelde ``zonne''dag} bepaalt door de (veranderlijke) rotatie van de aarde om haar rotatieas $PP'$ en ten opzichte van de gemiddelde zon\footnote{De invoering van een ``gemiddelde'' zon was nodig om een uniforme tijdschaal, \ac{UT2} aangeduid, te definiëren. \ac{UT2} is van historisch belang en wordt zelden meer gebruikt.}
 	\item een \textbf{siderale dag} bepaalt door de dagelijkse rotatie van de aarde en ten opzichte van de gemiddelde lenteequinox.
 \end{itemize}
 Gedurende de jaarlijkse translatie van de aarde rond de zon, ziet een waarnemer het lenteequinox punt 1 maal meer doorheen zijn bovenmeridiaan gaan dan de gemiddelde zon, zodat gedurende dit jaar er 1 siderale dag meer geteld wordt dan de gemiddelde (zonne)dag (Figuur~\ref{fig:duurtijdtropischjaar}). Het gemiddelde tropische jaar in 2000, gedefinieerd als de tijdspanne gedurende dewelke de ecliptische lengte van de zon toeneemt met \degprint{360}, zijn er \numprint{365.24219879}  gemiddelde dagen van \numprint[\second]{86400}.
@@ -338,7 +338,7 @@ Gedurende de jaarlijkse translatie van de aarde rond de zon, ziet een waarnemer 
 \begin{figure}[h]
   \begin{center}
     \vspace{1cm}
-    \scalebox{0.8}{\input{./05-3DREFSYSTEMS/FIGS/duurtijdtropischjaar.pdf_t}}
+    \scalebox{0.7}{\input{./05-3DREFSYSTEMS/FIGS/duurtijdtropischjaar.pdf_t}}
     \caption{Duurtijd tropisch jaar uitgedrukt in siderale dagen}
     \label{fig:duurtijdtropischjaar}
   \end{center}
@@ -378,10 +378,11 @@ De voorgaande redenering laat toe het verband uit te werken tussen een tijdschaa
   \numprint{0.0027304335855})
 \end{displaymath}
 
-De schijnbare rotatie van het lenteequinox $\gamma$ ten opzichte van de oorsprongsmeridiaan van Greenwich bepaalt de \ac{GAST} (Figuur~\ref{fig:ECEFvsECI}). Deze hoek staat in rechtstreeks verband met de richtingsindicator van de uurcoördinaten.
+De schijnbare rotatie van het lenteequinox $\gamma$ ten opzichte van de oorsprongsmeridiaan van Greenwich bepaalt de \ac{GAST} (Figuur~\ref{fig:ECEFvsECI}). Deze hoek staat in rechtstreeks verband met de \textbf{richtingsindicator van de uurcoördinaten} $(\delta, \LAST)$.
 \begin{figure}[htbp]
 	\centering
 	\includegraphics[width=0.65\textwidth]{./05-3DREFSYSTEMS/FIGS/ECIvsECEFrotation.png}
 	\caption{De \acs{GAST} en rotatie van \acs{ECEF} ten opzichte van het \acs{ECI} systeem}
 	\label{fig:ECEFvsECI}
 \end{figure}
+

@@ -1,0 +1,77 @@
+
+\subsection{Time standards} % (fold)
+\label{sub:time_standards}
+
+
+\subsubsection{Time derived from astronomical observations} % (fold)
+\label{ssub:time_derived_from_astronomical_observations}
+
+% subsubsection time_derived_from_astronomical_observations (end)
+
+Standard time~\cite{universal-wiki}, as originally proposed by Scottish-Canadian Sir Sandford Fleming in 1879, divided the world into twenty-four time zones (Figure~\ref{fig:time-zones}), each one covering 15 degrees of longitude. All clocks within each zone would be set to the same time as the others, but differed by one hour from those in the neighbouring zones. The local time at the Royal Greenwich Observatory in Greenwich, England, was adopted as standard on 22 October 1884 at the end of the International Meridian Conference, leading to the widespread use of \ac{GMT}  to set local clocks. This location was chosen because by 1884 two-thirds of all nautical charts and maps already used it as their prime meridian. During the period between 1848 and 1972, all of the major countries adopted time zones based on the Greenwich meridian.
+
+\begin{figure}[!ht]
+	\centering
+	\includegraphics[width=.95\textwidth]{./04-GEODMODELS/FIGS/time-zones}
+	\caption{Time zones}
+	\label{fig:time-zones}
+\end{figure}
+
+In 1935, the term \ac{UT} was recommended by the \ac{IAU}  as a more precise term than Greenwich Mean Time, because \acf{GMT} could refer to either an astronomical day starting at noon or a civil day starting at midnight. The term \acf{GMT} persists, however, in common usage to this day in reference to civil timekeeping.
+
+
+\acf{UT} is a time standard based on Earth's rotation and constitutes a modern continuation of \acs{GMT} or the mean solar time on the Prime Meridian at Greenwich.  \acl{UT} is based on Earth's rotation relative to distant celestial objects (stars and quasars), but with a scaling factor and other adjustments to make them closer to solar time. Its accuracy is not  better than a few seconds a year and is thus no longer suited as an international time standard.
+
+\subsubsection{Time derived from physical phenomena} % (fold)
+\label{ssub:time_derived_from_physical_phenomena}
+
+% subsubsection time_derived_from_physical_phenomena (end)
+
+Modern time scales, used within different scientific or day-to-day\footnote{Examples are communication systems or computer networks.} applications, have a need for a much higher precision than \ac{UT} can offer and are no longer based on astronomical observations such as the daily rotation of the earth. The \ac{BIPM} uses a weighted average from approximately 250 atomic clocks located in about 50 national laboratories to construct a time scale called \ac{TAI} (Figure~\ref{fig:TAI-creation}). \ac{TAI} time is a uniform and stable scale, which does not keep in step with the slightly irregular rotation of the Earth. Therefore \ac{TAI} time is many seconds off from UTC time.
+
+
+\begin{figure}[!ht]
+	\centering
+	\includegraphics[width=0.95\textwidth]{./04-GEODMODELS/FIGS/TAI}
+	\caption{Creation of \acs{TAI}}
+	\label{fig:TAI-creation}
+\end{figure}
+
+
+\begin{table}
+	\begin{tabular}{ccc}
+		\textbf{Limits of validity (at 0h UTC)} &	\textbf{TAI - UTC (s)} &	\textbf{GPS - UTC (s)} \\
+		\toprule
+		1972-01-01 - 1972-07-01 & 10 & \\
+		1972-07-01 - 1973-01-01 &	11 & \\
+		1973-01-01 - 1974-01-01 & 12 & \\
+		1974-01-01 - 1975-01-01 & 13 & \\
+		1975-01-01 - 1976-01-01 & 14 & \\
+		1976-01-01 - 1977-01-01 & 15 & \\
+		1977-01-01 - 1978-01-01 & 16 & \\
+		1978-01-01 - 1979-01-01 & 17 & \\
+		1979-01-01 - 1980-01-01 & 18 & \\
+		1980-01-01 - 1981-07-01 & 19 &	0 \\
+		1981-07-01 - 1982-07-01 & 20 &	1 \\
+		1982-07-01 - 1983-07-01 & 21 &	2 \\
+		1983-07-01 - 1985-07-01 & 22 &	3 \\
+		1985-07-01 - 1988-01-01 & 23 &	4 \\
+		1988-01-01 - 1990-01-01 & 24 &	5 \\
+		1990-01-01 - 1991-01-01 & 25 &	6 \\
+		1991-01-01 - 1992-07-01 & 26 &	7 \\
+		1992-07-01 - 1993-07-01 & 27 &	8 \\
+		1993-07-01 - 1994-07-01 & 28 &	9 \\
+		1994-07-01 - 1996-01-01 & 29 &	10 \\
+		1996-01-01 - 1997-07-01 & 30 &	11 \\
+		1997-07-01 - 1999-01-01 & 31 &	12 \\
+		1999-01-01 - 2006-01-01 & 32 &	13 \\
+		2006-01-01 - 2009-01-01 & 33 &	14 \\
+		2009-01-01 - 2012-07-01 & 34 &	15 \\
+		2012-07-01 - 2015-07-01 & 35 &	16 \\
+		2015-07-01 - 2017-01-01 &	36 &	17 \\
+		2017-01-01 - ????-??-??	& 37	& 18  \\
+		\bottomrule
+	\end{tabular}
+	\caption{Leap seconds}
+	\label{tbl:leap-seconds}
+\end{table}
