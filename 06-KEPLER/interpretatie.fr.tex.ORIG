@@ -1,0 +1,300 @@
+
+\subsection{Discussion de l'équation des trajectoires}
+\label{sec:Besprvergbanen}
+
+Les trois équations\\
+\begin{center}
+  \begin{tabular}{rcl}
+    \textbf{intégrale de l'énergie} & $\displaystyle E_M = \frac{V^2}{2} -
+    \frac{GM}{r} $ & 
+    Equation~\vref{eq:energieInt} \\
+    & & \\
+    \textbf{vitesse aréolaire} & $\displaystyle \vec{H} = \vec{r} \times
+    \vec{V}$ & Equation~\vref{eq-rmtg:39} \\
+    & & \\
+    \textbf{intégrale de la trajectoire} & $\displaystyle r =
+    \frac{\frac{h^2}{\mu}}{\frac{h^2}{\mu}A \cos\theta + 1}$ & 
+    Equation~\vref{eq-rmtg:42} \\
+  \end{tabular}\\
+\end{center}
+permettent de formuler les conclusions suivantes~: \\
+\begin{compactenum}
+\item la trajectoire décrite par une masse ponctuelle $m$ sous l'influence du
+  travail gravitationnel d'une masse ponctuelle $M$ est une courbe qui
+  appartient à la famille des coniques (cercle, ellipse, parabole,
+  hyperbole)~;
+\item un des foyers de l'orbite coïncide avec la masse attirante $M$~;
+\item la somme des énergies potentielles spécifiques et cinétiques de la
+  masse ponctuelle $m$ est constante pendant le mouvement. L'augmentation de
+  la distance jusqu'à la masse attirante $M$ va de paire avec une diminution
+  de la vitesse de sorte que l'intégrale de l'énergie reste constante~;
+\item le déplacement a lieu dans un plan qui est fixe dans l'espace
+  inertiel~;
+\item la vitesse de surface de la masse $m$ autour de la masse ponctuelle
+  centrale $M$ est constante.
+\end{compactenum}
+
+
+La table~\vref{tab:kogelsneden} montre les paramètres les plus importants
+pour les différentes coniques.
+\begin{longtable}{|ll|cccc|}
+  \rowcolor{black}\color{white}\textbf{Paramètre} & &
+  \color{white}\textbf{Cercle} &
+  \color{white}\textbf{Ellipse} &
+  \color{white}\textbf{Parabole} &
+  \color{white}\textbf{Hyperbole} \\\hline
+  \endhead
+
+  \hline \multicolumn{4}{r}{{\scriptsize{Suite sur la page suivante}}} 
+  \endfoot
+
+  \hline
+  \caption{Paramètres d'une section conique}
+  \label{tab:kogelsneden}
+  \endlastfoot
+
+  Excentricité      & $e$   & $0$    & $0<e<1$           & $1$       & $e>1$ \\
+  Paramètre           & $q$   & $a_s$  & $a_s(1-e^2)$      & $q$       & $a_s(e^2-1)$ \\
+  Demi grand axe      & $a_s$ & $a_s$  & $a_s$             & $\infty$  & $a_s<0$ \\
+  Demi petit axe     & $b_s$ & $a_s$  & $a_s\sqrt{1-e^2}$ & ---       & $a_s\sqrt{e^2-1}$ \\
+  Distance péricentre & $r_P$ & $a_s$  & $a_s(1-e)$        & $p/2$     & $a_s(e-1)$ \\
+  Distance apocentre & $r_A$ & $a_s$ & $a_s(1+e)$ & $\infty$ & $\infty$ \\
+  \hline
+\end{longtable}
+Le paramètre $q$ dépend uniquement de la vitesse aréolaire $h$~:
+\begin{equation}
+  \label{eq:q-parameter}
+  q = \frac{h^2}{GM}
+\end{equation}
+Puisque l'énergie totale spécifique est constante, elle peut être formulée en
+un point spécifique de l'orbite. Si nous choisissons le péricentre P.
+$$
+E_M = \frac{{V_P}^2}{2} - \frac{GM}{r_P} $$ Plus tard, il sera démontré qu'au
+péricentre\footnote{Un raisonnement analogue est valable pour l'apocentre} P
+le vecteur vitesse $\dot{\vec{x}}_P$ est perpendiculaire au vecteur position
+$\vec{r}_P$.  La grandeur de la vitesse de surface est déterminée par~:
+$$ h = r_P V_P $$
+de sorte que~:
+$$ E_M = \frac{h^2}{2 r_P^2} - \frac{GM}{r_P} $$
+Après introduction de la distance au péricentre pour une orbite elliptique,
+on obtient~:
+$$ h^2 = GM a (1-e^2) $$
+\begin{eqnarray}
+  \label{eq:WaardeEm}
+  E_M &=& \frac{GM a (1-e^2)}{2a^2 (1-e)^2} - \frac{GM}{a (1-e)} \nonumber \\
+  E_M &=& - \frac{GM}{2a}
+\end{eqnarray}
+Une expression analogue est valable pour toutes les formes de coniques.
+L'équation~\vref{eq:WaardeEm} exprime que \textbf{le demi grand axe d'une
+  orbite est exclusivement déterminé par l'énergie spécifique totale}. En
+d'autres termes, le demi grand axe $a$ d'une orbite est défini par l'énergie
+spécifique totale de la masse ponctuelle $m$ sur sa trajectoire.
+
+Étant donné que la vitesse de surface $h$ est uniquement fonction du
+paramètre $q$ (suivant l'équation~\vref{eq:q-parameter}), l'intégrale de
+l'énergie ou l'énergie spécifique totale $E_M$ et la vitesse de surface
+$\vec{H}$ caractérisent ensemble la forme de la trajectoire via
+l'excentricité numérique $e$.
+\begin{eqnarray}
+  \label{eq:excentriciteit}
+  e = \sqrt{1+\frac{2 E_M h^2}{(GM)^2}}
+\end{eqnarray}
+Cette relation est obtenue en utilisant $q=\frac{h^2}{GM}$,
+$e=\frac{h}{GM}$ et $q=a(1-e^2)$ pour une orbite elliptique. \\
+L'énergie spécifique totale pour les différentes coniques est (en tenant
+compte des valeurs spécifiques reprises dans la
+table~\vref{tab:kogelsneden}~)~:
+\begin{eqnarray}
+  \label{eq:specifiekeEnergieAllen}
+  E_M = -\frac{GM}{2a} \qquad &~& \text{pour l'ellipse (cercle)} \nonumber \\
+  E_M = 0             \qquad &~& \text{pour la parabole}  \\
+  E_M =  \frac{GM}{2a} \qquad &~& \text{pour l'hyperbole} \nonumber
+\end{eqnarray}
+Dans une orbite fermée (ellipse ou cercle, $a>0$), l'énergie spécifique
+totale est toujours négative. Il faut pour cela tenir compte du fait que le
+niveau zéro de l'énergie potentiel fut fixé à l'infini. La valeur absolue de
+l'énergie potentielle est toujours plus grande que l'énergie cinétique pour
+des orbites fermées, ce qui signifie que la masse ponctuelle $m$ est liée à
+la masse ponctuelle $M$ par le travail de la force gravitationnelle.  Quand
+la balance énergétique est positive, il reste à une distance infinie toujours
+de l'énergie cinétique. La masse ponctuelle $m$ peut donc s'échapper du
+travail gravitationnel de la masse $M$.
+
+Lorsque l'équation~\vref{eq:specifiekeEnergieAllen} est substituée dans
+l'équation~\vref{eq:energieInt} et que la vitesse est déterminée pour les
+coniques possibles correspondantes, on obtient~:
+\begin{equation}
+  \label{eq:specifiekeEnergieAllen2}
+  \begin{array}[h]{lll}
+    V_{\text{E}}^2 &= GM \left( \displaystyle\frac{2}{r} - \frac{1}{a_s} \right) &\qquad
+    \text{voor de ellips (cirkel)} \nonumber \\ 
+    V_{\text{P}}^2 &= \displaystyle\frac{2GM}{r}                               &\qquad 
+    \text{voor de parabool}  \\ 
+    V_{\text{H}}^2 &= GM \left( \displaystyle\frac{2}{r} + \frac{1}{a_s} \right) &\qquad
+    \text{voor de hyperbool} \nonumber     
+  \end{array}
+\end{equation} 
+
+\section{Généralisation des lois de Kepler}
+\label{sec:Veralg-wett-Kepler}
+
+\subsection{Première loi généralisée de Kepler}
+\label{sec:Veralg-eerste-wet}
+
+La première loi de Kepler est également valable pour des corps dont la
+répartition de masse présente une symétrie sphérique. Dans sa forme la plus
+générale, cette loi est~:
+
+
+\begin{wetfr}
+  \textbf{Première loi généralisée de \textsc{Kepler}~:} \\
+  Sous l'influence d'une force gravitationnelle, un corps céleste se déplace
+  suivant une section conique, à savoir~: le cercle, l'ellipse, la parabole
+  ou l'hyperbole.
+\end{wetfr}
+
+
+
+On peut facilement démontrer qu'un raisonnement géométrique sur la
+figure~\vref{fig:anomalieE} mène à l'intégrale de la trajectoire
+(équation~\vref{eq-rmtg:42}). Nous avons~:
+\begin{eqnarray*}
+  |F_2m|^2 &=& |F_1m|^2 + |F_1F_2|^2 - 2|F_1m||F_1F_2| \cos
+  (\degprint{180}-\theta) \\
+  (2a-r)^2 &=& r^2 + 4a^2e^2 + 2 r a e \cos \theta
+\end{eqnarray*}
+Il suit après classement des termes et une résolution suivant $r$ que~:
+\begin{equation}
+  \label{eq:Kepler1Wisk}
+  r = \frac{a(1-e^2)}{1+e \cos \theta} = \frac{r_P (1+e)}{1+e \cos \theta}
+\end{equation}
+L'équation ci-dessus est identique à l'intégrale de la trajectoire
+(équation~\vref{eq-rmtg:42}) obtenue en s'appuyant sur la mécanique de
+Newton.
+
+
+\subsection{Deuxième loi généralisée de Kepler}
+\label{sec:Veralg-tweede-wet}
+
+
+\begin{wetfr}
+  \textbf{Deuxième loi généralisée de \textsc{Kepler}~:} \\
+  Le vecteur position d'un corps céleste soumis au travail gravitationnel
+  d'un autre corps, décrit des surfaces égales en des intervalles de temps
+  égaux.
+\end{wetfr}
+
+
+L'équation~\vref{eq-rmtg:39} de la vitesse de surface $\vec{H}$ démontre que
+si $r$ varie, le corps céleste possède une vitesse angulaire $\dot\theta$ non
+constante. On peut également en déduire que la vitesse au péricentre est plus
+grande que la vitesse à l'apocentre.  La grandeur $h$ de la vitesse de
+surface peut, pour un déplacement fermé d'une planète (satellite) autour du
+soleil (terre), être obtenue par~:
+
+
+\begin{compactdesc}
+\item [Méthode 1~:] pendant la période sidérale $T$ d'une planète, la surface
+  $S = \pi ab$ est décrite par le vecteur position de la planète. Vu que la
+  vitesse de surface est constante~: $dS/dt = S/T$. La grandeur h devient~:
+$$   h = \frac{2\pi ab}{T} = \frac{2\pi a.a\sqrt{1-e^2}}{T} $$
+
+{\deffr{~
+    \begin{compactdesc}
+    \item [La vitesse angulaire moyenne~:] La vitesse angulaire moyenne $n$
+      d'une planète sur son orbite autour du soleil est $n = \frac{2\pi}{T}$
+    \end{compactdesc}
+  }}
+
+L'introduction de $n$ dans l'équation pour $h$~:
+\begin{equation}
+  \label{eq:grootteMethode1}
+  h = n a^2 \sqrt{1-e^2}
+\end{equation}
+
+\item [Méthode~2~:] dérivons deux fois l'inverse de
+  l'équation~\vref{eq:Kepler1Wisk} par rapport à l'anomalie vraie $\theta$~:
+  \begin{eqnarray*}
+    \frac{d(1/r)}{d\theta}     &=& \frac{-e \sin \theta}{r_P (1+e)} \\
+    \frac{d^2(1/r)}{d\theta^2} &=& \frac{-e \cos \theta}{r_P (1+e)} \\
+  \end{eqnarray*}
+  Les expression ci-dessus sont remplacées dans la
+  formule~\vref{eq-rmtg:41}~:
+  \begin{eqnarray}
+    \label{eq:grootteMethode2}
+    \frac{GM}{h^2} &=& \frac{1+e \cos \theta}{r_P (1+e)} - \frac{e \cos \theta}{r_P (1+e)} =
+    \frac{1}{r_P (1+e)} \nonumber \\
+    h^2 &=& GM r_P (1+e) = GM a (1-e^2)
+  \end{eqnarray}
+\end{compactdesc}
+
+
+
+\subsection{Troisième loi généralisée de Kepler}
+\label{sec:Veralg-derde-wet}
+
+
+\begin{wetfr}
+  \textbf{Troisième loi généralisée de \textsc{Kepler}~:} \\
+  Le carré de la période sidérale d'une planète est proportionnel au cube de
+  son demi grand axe.
+\end{wetfr}
+
+
+Le facteur de proportionnalité peut être obtenu à partir des deux méthodes
+précédentes.
+\begin{eqnarray*}
+  h^2 &=& GM a (1-e^2) = n^2 a^4 (1-e^2) \\
+  GM  &=& \frac{4 \pi^2}{T^2} a^3 \\
+\end{eqnarray*}
+de sorte que la formulation de la troisième loi de Kepler est donnée par~:
+\begin{equation}
+  \label{eq:Kepler2Wisk}
+  \frac{a^3}{T^2} = \frac{GM}{4 \pi^2}
+\end{equation}
+
+\begin{remfr}
+  Si la masse ponctuelle $m$ n'est pas négligeable par rapport à $M$, alors la troisième loi de Kepler doit être corrigée~:
+  \begin{displaymath}
+    \frac{{a_s}^3}{T^2} = \frac{G(M+m)}{4 \pi^2} 
+  \end{displaymath}
+\end{remfr}
+%\end{vertbar}  
+
+
+\subsection{La constante de gravitation universelle $G$}
+\label{sec:univ-gravcte}
+
+Si la troisième loi de Kepler est exprimée avec les unités des astronomes,
+dont~:
+\begin{center}
+  \begin{tabular}[h]{rl}
+    Unité de longueur & l'unité astronomique \\
+    Unité de masse & la masse du soleil $M_{\odot}$ \\
+    Unité de temps & le jour moyen [d]\\
+  \end{tabular}\\
+\end{center}
+et si on considère le mouvement de la terre autour du soleil ($m_{\oplus} <<
+M_{\odot}$) , alors on a que~:
+\begin{eqnarray*}
+  \frac{G (M_{\odot} + m_{\oplus})}{4 \pi^2} &=& \frac{a_{\oplus}^3}{T_{\oplus}^2} \\
+  G &=& \frac{a_{\oplus}^3 4 \pi^2}{M_{\odot} T_{\oplus}^2} = \frac{1^3 4 \pi^2}{1
+    T_{\oplus}^2} \\
+  &=& \left( \frac{2 \pi}{T_{\oplus}} \right)^2 = (0,017202098950)^2 \qquad \left[
+    \frac{\text{AU}^3}{M_{\oplus} . d^2} \right]
+\end{eqnarray*}
+Pour obtenir la valeur de $G$, une conversion d'unités suffit. On obtient~:
+\begin{center}
+  G = \numprint[\cubic{\meter}\per\kilo\gram\square{\second}]{6.672299e-11}
+\end{center}
+A l'inverse, on peut calculer la masse $M_{\odot}$ du soleil en connaissant la
+valeur de $G$.
+
+
+
+
+
+%%% Local Variables:
+%%% mode: latex
+%%% TeX-master: "../as003master.fr"
+%%% End:

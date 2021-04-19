@@ -1,0 +1,148 @@
+
+\section{Interpretation}
+
+\subsection{Interpretation}
+
+\begin{frame}
+  \frametitle{Space Geodesy -- Keplerian orbital mechanics}
+
+  \begin{itemize}
+  \item \cbl{Interpretation}
+    \begin{itemize}
+    \item \setlength{\MiniPageLeft}{0.25\linewidth}
+      \setlength{\MiniPageRight}{\linewidth}
+      \addtolength{\MiniPageRight}{-\MiniPageLeft}
+      \begin{minipage}[t]{\MiniPageLeft}
+        Fundamental equations
+      \end{minipage}%
+      \begin{minipage}[t]{\MiniPageRight}
+        \begin{tabbing}
+          \cgr{Specific energy} \hspace*{6mm}\= $\displaystyle E_M = \frac{V^2}{2} -
+          \frac{GM}{r} $ \\
+          \cgr{Momentum integral} \> $\displaystyle\vec{H} = \vec{r} \times
+          \vec{V}$  \\
+          \cgr{Equation of orbits} \> $\displaystyle r =
+          \frac{\frac{h^2}{\mu}}{\frac{h^2}{\mu}A \cos\theta + 1}$ \\        
+        \end{tabbing}
+      \end{minipage}
+    \item<2-> \setlength{\MiniPageLeft}{0.20\linewidth}
+      \setlength{\MiniPageRight}{\linewidth}
+      \addtolength{\MiniPageRight}{-\MiniPageLeft}
+      \begin{minipage}[t]{\MiniPageLeft}
+        Conclusions
+      \end{minipage}%
+      \begin{minipage}[t]{\MiniPageRight}
+        \vspace*{-.7\baselineskip}\begin{itemize}[<3->]
+        \item orbit is a \cgr{conic section}
+        \item $M$ in a \cgr{focal point} of conic section
+        \item
+          \begin{tabbing}
+            \cgr{constant specific energy $E_M$}~: \= $r \nearrow
+            \; \Rightarrow V \searrow$ \\
+            \> $r \searrow \;\Rightarrow V \nearrow$ 
+          \end{tabbing}
+        \item $m$ orbits in a \cgr{plane}
+        \item $m$ has \cgr{constant momentum $\vec H$}
+        \end{itemize}
+      \end{minipage}
+    \end{itemize}
+  \end{itemize}
+\end{frame}
+
+
+
+\begin{frame}
+  \frametitle{Space Geodesy -- Keplerian orbital mechanics}
+
+  \begin{itemize}
+  \item \cbl{Orbital conic sections}
+    \begin{itemize}
+    \item Main properties \scriptsize{ \begin{tabular}{|ll|cccc|}
+          \rowcolor{black}\color{white}\textbf{Parameter} & &
+          \color{white}\textbf{Cirkel} & \color{white}\textbf{Ellips} &
+          \color{white}\textbf{Parabool} & \color{white}\textbf{Hyperbool}
+          \\\hline
+          Excentriciteit      & $e$   & $0$    & $0<e<1$           & $1$       & $e>1$ \\
+          Parameter           & $q$   & $a_s$  & $a_s(1-e^2)$      & $q$       & $a_s(e^2-1)$ \\
+          Halve grote as      & $a_s$ & $a_s$  & $a_s$             & $\infty$  & $a_s<0$ \\
+          Halve kleine as     & $b_s$ & $a_s$  & $a_s\sqrt{1-e^2}$ & ---       & $a_s\sqrt{e^2-1}$ \\
+          Afstand pericentrum & $r_P$ & $a_s$  & $a_s(1-e)$        & $p/2$     & $a_s(e-1)$ \\
+          Afstand apocentrum & $r_A$ & $a_s$ & $a_s(1+e)$ & $\infty$ &
+          $\infty$ \\\hline
+        \end{tabular}
+      }
+    \item<2-> $\displaystyle q = \frac{h^2}{GM}$ \ldots{} only depends on $h$
+    \item <3->Constant $E_M$ \uncover<4->{\pointer{} evaluation in perigee
+        $\displaystyle E_M = \frac{{V_P}^2}{2} - \frac{GM}{r_P}$ } \\
+      
+        \begin{tabbing}
+          \uncover<5->{Peculiarities~:} \= \uncover<6->{$\vec{r}_P \perp \dot{\vec{x}}_P$} \\
+          \> \uncover<6->{$r_P$ minimal, so that $\frac{dr}{dt} = 0$}
+        \end{tabbing}
+      \item <7->Elliptical orbit~: $h^2 = GM a_s (1-e^2)$
+        \begin{eqnarray}
+          \label{eq:WaardeEm}
+          E_M &=& \frac{GM a_s (1-e^2)}{2a_s^2 (1-e)^2} - \frac{GM}{a_s (1-e)} \nonumber \\
+          \cgr{E_M} & \cgr{=} & \cgr{- \frac{GM}{2a_s}}
+        \end{eqnarray}
+      \item <8->Form of orbit determined by $E_M$ and $h = \left| \vec H
+        \right|$ because $e = \displaystyle\sqrt{1+\frac{2 E_M h^2}{(GM)^2}}$
+      \end{itemize}
+  \end{itemize}
+
+\end{frame}
+
+
+
+
+\begin{frame}
+  \frametitle{Space Geodesy -- Keplerian orbital mechanics}
+
+  \begin{itemize}
+  \item \cbl{Orbital conic sections}
+    \begin{itemize}
+    \item Total specific energy for conical sections
+      \begin{displaymath}
+        \begin{array}[h]{lll}
+          E_M &= -\displaystyle\frac{GM}{2a_s} &\qquad \text{for ellipse (circle)}  \\
+          E_M &= 0             &\qquad \text{for parabola}  \\
+          E_M &=  \displaystyle\frac{GM}{2a_s} &\qquad \text{for hyperbola}           
+        \end{array}
+      \end{displaymath}
+    \item<2-> Velocities for conical sections
+      \begin{displaymath}
+        \begin{array}[h]{lll}
+          V_{\text{E}}^2 &= GM \left( \displaystyle\frac{2}{r} - \frac{1}{a_s} \right) &\qquad
+          \text{for ellipse (circle)}  \\ 
+          V_{\text{P}}^2 &= \displaystyle\frac{2GM}{r}                               &\qquad 
+          \text{for parabola}  \\ 
+          V_{\text{H}}^2 &= GM \left( \displaystyle\frac{2}{r} + \frac{1}{a_s} \right) &\qquad
+          \text{for hyperbola}      
+        \end{array}
+      \end{displaymath} 
+    \end{itemize}
+  \end{itemize}
+\end{frame}
+
+
+
+
+
+
+
+%%
+%% slidesinterpretation.tex
+%% 
+%% Made by Alain Muls
+%% Login   <amuls@geod02>
+%% 
+%% Started on  Sun Mar  1 00:20:06 2009 Alain Muls
+%% Last update Sun Mar  1 00:20:06 2009 Alain Muls
+%%
+
+%%% Local Variables: 
+%%% mode: latex
+%%% TeX-master: "../as003slidesmaster"
+%%% eval: (ispell-change-dictionary "british")
+%%% eval: (flyspell-mode 1)
+%%% End: 

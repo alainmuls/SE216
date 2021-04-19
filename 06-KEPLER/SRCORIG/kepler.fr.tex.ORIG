@@ -1,0 +1,463 @@
+
+\section{Le problème de Kepler}
+\label{sec:Kepler-probleem}
+
+
+
+\subsection{Le problème des Deux Corps}
+\label{sec:probleem-Twee-Lich}
+
+Le problème de Kepler est également connu sous le nom ``\emph{Le problème des
+  Deux Corps}'' où on étudie quelle est l'orbite d'une masse ponctuelle $m$
+sous l'influence du travail gravitationnel d'une masse ponctuelle $M$. Ce
+problème possède une solution analytique et est souvent utilisé comme point
+de départ pour le calcul analytique des perturbations, conséquence de forces
+perturbatrices qui perturbent le système idéal des deux corps.
+
+L'équation de mouvement d'un satellite, formulée dans un système inertiel de
+coordonnées, donne~:
+\begin{equation}
+  \label{eq-rmtg:31}
+  \ddot{\vec{x}} = \nabla V + \sum_i \vec{f}^i
+\end{equation}
+où $\ddot{\vec{x}}$ est le vecteur accélération dans le système inertiel et
+$V$ représente la fonction de potentiel gravitationnel.  Les vecteurs
+$\vec{f}^i$ sont des perturbations accélératrices additionnelles. La forme de
+la fonction de potentiel gravitationnel $V$ est traitée dans le
+paragraphe~\vref{sec:Fysische-Geodesie} et est une fonction scalaire qui
+représente l'énergie potentielle exercée par l'ensemble des particules
+élémentaires qui composent la masse attirante $M$. Le gradient $\nabla V$ de
+la fonction de potentiel est de plus dirigé suivant la direction de
+l'accélération. L'équation vectorielle~\vref{eq-rmtg:31} peut être réécrite
+comme~:
+\begin{eqnarray}
+  \label{eq-rmtg:32}
+  \left\{
+    \begin{array}[h]{rcl}
+      \ddot x &=& \frac{\partial V}{\partial x} + \sum_i f_x^i \\
+      \ddot y &=& \frac{\partial V}{\partial y} + \sum_i f_y^i \\
+      \ddot z &=& \frac{\partial V}{\partial z} + \sum_i f_z^i
+    \end{array}
+  \right.
+\end{eqnarray}
+Les équations~\vref{eq-rmtg:32} sont générales et peuvent être utilisées pour
+chaque fonction de potentiel $V$.
+
+Pour le problème de Kepler (ou le problème des deux corps) nous limitons la
+fonction de potentiel au terme central $V=\frac{GM}{r} = \frac{\mu}{r}$ du
+potentiel gravitationnel terrestre.  $GM=\mu$ est donc la constante
+gravitationnelle de la terre et $r$ est la distance entre le centre de masse
+de la terre et la localisation $(x,y,z)$. Le système de trois équations
+différentielles de deuxième ordre~\vref{eq-rmtg:32} peut se ramener à un
+système de six équations différentielles de premier ordre~:
+\begin{equation}
+  \label{eq-rmtg:33}
+  \left\{
+    \begin{array}[h]{rclrcl}
+      \frac{\partial x}{\partial t} &=& \dot x \qquad \qquad \qquad & \frac{\partial \dot x}{\partial t} &=& \frac{-\mu x}{r^3} \\
+      \frac{\partial y}{\partial t} &=& \dot y \qquad \qquad \qquad & \frac{\partial \dot y}{\partial t} &=& \frac{-\mu y}{r^3} \\
+      \frac{\partial z}{\partial t} &=& \dot z \qquad \qquad \qquad & \frac{\partial \dot z}{\partial t} &=& \frac{-\mu z}{r^3}
+    \end{array}
+  \right.
+\end{equation}
+
+
+\subsection{Solution du problème de Kepler}
+\label{sec:Oplossing-Kepl-probl}
+
+Jusqu'à présent, nous avions accepté que les coordonnées $(x,y,z)$ formaient
+un système inertiel. A partir d'ici, nous acceptons cependant que $x$ et $y$
+se trouvent dans le plan orbital du satellite tandis que la coordonnée $z=0$.
+
+La solution du problème de Kepler se trouve plus facilement en exprimant les
+équations~\vref{eq-rmtg:32} et~\vref{eq-rmtg:33} en coordonnées polaires
+$(r,\theta)$ (figure~\vref{fig:poolcoord})~:
+\begin{figure}[htbp]
+  \begin{center}
+    \input{./RUIMTEGEODESIE/FIGS/poolcoord.pdf_t}
+    \caption{Le problème de Kepler en coordonnées polaires}
+    \label{fig:poolcoord}
+  \end{center}
+\end{figure}
+\begin{displaymath}
+  \left\{ 
+    \begin{array}[h]{l}
+      x = r \cos \theta \\
+      y = r \sin \theta    
+    \end{array}
+  \right.
+\end{displaymath}
+Après différentiation, on obtient les composantes de vitesse et
+d'accélération~:
+\begin{equation}
+  \label{eq:14}
+  \left\{ 
+    \begin{array}[h]{l}
+      \dot x = \dot r \cos\theta - r \dot \theta \sin\theta \\
+      \dot y = \dot r \sin\theta + r \dot \theta \cos\theta \\      
+    \end{array}
+  \right. 
+\end{equation}
+\begin{displaymath}
+  \left\{ 
+    \begin{array}[h]{l}
+      \ddot x = \ddot r \cos\theta - 2 \dot r \dot\theta \sin\theta - r
+      \ddot\theta \sin\theta - r \dot\theta^2 \cos\theta \\ 
+      \ddot y = \ddot r \sin\theta + 2 \dot r \dot\theta \cos\theta + r
+      \ddot\theta \cos\theta - r \ddot\theta^2 \sin\theta 
+    \end{array}
+  \right. 
+\end{displaymath}
+La composante d'accélération peut également être écrite comme~:
+\begin{equation}
+  \label{eq-rmtg:34}
+  \left[
+    \begin{array}[h]{l}
+      \ddot x \\ 
+      \ddot y
+    \end{array}
+  \right] =
+  \left[
+    \begin{array}[h]{ll}
+      \cos\theta & -\sin\theta \\
+      \sin\theta &  \cos\theta
+    \end{array}
+  \right]
+  \left[
+    \begin{array}[h]{l}
+      \ddot r - r \dot\theta^2 \\
+      2 \dot r \dot\theta + r \ddot \theta
+    \end{array}
+  \right]
+\end{equation}
+Le gradient dans l'expression~\vref{eq-rmtg:33} est transformé par un
+changement de variable en~:
+\begin{displaymath}
+  \left[
+    \begin{array}[h]{l}
+      \frac{\partial V}{\partial x} \\
+      \frac{\partial V}{\partial y}
+    \end{array}
+  \right] =
+  \left[
+    \begin{array}[h]{cc}
+      \frac{\partial r}{\partial x} & \frac{\partial \theta}{\partial x} \\
+      \frac{\partial r}{\partial y} & \frac{\partial \theta}{\partial y}
+    \end{array}
+  \right]
+  \left[
+    \begin{array}[h]{l}
+      \frac{\partial V}{\partial r} \\
+      \frac{\partial V}{\partial \theta}
+    \end{array}
+  \right]
+\end{displaymath}
+de sorte que nous pouvons écrire dans le cas spécifique du problème des deux
+corps que~:
+\begin{equation}
+  \label{eq-rmtg:35}
+  \left[
+    \begin{array}[h]{l}
+      \frac{\partial V}{\partial x} \\
+      \frac{\partial V}{\partial y}
+    \end{array}
+  \right] =
+  \left[
+    \begin{array}[h]{cc}
+      \cos\theta & \frac{-\sin \theta}{r} \\
+      \sin\theta & \frac{\cos \theta}{r}
+    \end{array}
+  \right]
+  \left[
+    \begin{array}[h]{l}
+      \frac{-\mu}{r^2} \\
+      0
+    \end{array}
+  \right]
+\end{equation}
+En introduisant les équations~\vref{eq-rmtg:35} et~\vref{eq-rmtg:34} dans la
+formule~\vref{eq-rmtg:33}, on trouve le système de deux équations
+différentielles qui décrit le mouvement de la masse ponctuelle $m$ autour de
+la masse ponctuelle $M$~:
+\begin{eqnarray}
+  \label{eq-rmtg:36} \ddot r - r \dot\theta^2 &=& \frac{-\mu}{r^2} \\
+  \label{eq-rmtg:37} 2 \dot r \dot\theta + r \ddot\theta &=& 0
+\end{eqnarray}
+
+
+\subsection{La loi d'impulsion}
+\label{sec:impulsenwet}
+
+L'interprétation des équations~\vref{eq-rmtg:36} et~\vref{eq-rmtg:37} exige
+l'introduction de la loi d'impulsion. La loi d'impulsion pose que le produit
+vectoriel du vecteur position $\vec r=\vec x$ avec son vecteur vitesse $\vec
+v=\dot {\vec x}$ est un vecteur constant en \textbf{grandeur} et en
+\textbf{direction}. Ce produit vectoriel donne~:
+\begin{equation}
+  \label{eq-rmtg:39}
+  \vec r \times \vec v = \vec x \times \dot {\vec x} = \vec H \quad
+  \Rightarrow \quad
+  \left[
+    \begin{array}[h]{ll}
+      x \\ y \\ 0
+    \end{array}
+  \right] \times
+  \left[
+    \begin{array}[h]{l}
+      \dot x \\ \dot y \\ 0
+    \end{array}
+  \right] =
+  \left[
+    \begin{array}[h]{c}
+      0 \\ 0 \\ x \dot y - y \dot x
+    \end{array}
+  \right]
+\end{equation}
+Il est facile de démontrer que le produit vectoriel est constant~:
+\begin{eqnarray*}
+  \ddot {\vec x} &=& \frac{-\mu}{r^3} \vec x \\
+  \Rightarrow \ddot {\vec x} \times \vec x &=& \vec 0 \\
+  \Rightarrow \frac{\partial}{\partial t} \left( \dot {\vec x} \times
+    \vec x \right) &=& \vec 0
+\end{eqnarray*}
+ce qui démontre l'indépendance par rapport au temps du produit vectoriel
+$\vec H$.
+
+Le vecteur $\vec H$ est perpendiculaire au plan instantané de déplacement du
+point $m$ et sa grandeur $h$ peut être calculée par~:
+\begin{eqnarray*}
+  \vec H &=& (r {\vec u}_r) \times (V {\vec u}_T) \\
+  &=& rV ({\vec u}_r \times {\vec u}_T) \\
+  &=& rV \sin\alpha {\vec u}_\perp \\
+  h &=& rV \sin \alpha\\
+\end{eqnarray*}
+Le vecteur unitaire ${\vec u}_T$ est tangent à l'orbite suivie tandis que le
+vecteur unitaire ${\vec u}_\perp$ est perpendiculaire au plan instantané de
+déplacement de la masse $m$.
+
+La surface élémentaire $dS$ qui est décrite par le vecteur position $\vec r$
+de la masse $m$ entre l'instant actuel $t$ et l'instant $t+dt$ peut être
+exprimée par~:
+\begin{displaymath}
+  dS = \frac{1}{2} (V dt).r.\sin\alpha \qquad \Rightarrow \qquad \frac{dS}{dt} =
+  \frac{1}{2} V r \sin\alpha
+\end{displaymath}
+La grandeur du produit vectoriel $h = \left| \vec H \right| =\left | \vec x
+  \times \dot {\vec x} \right|$ est le double de la \textbf{vitesse
+  surfacique} ou \textbf{vitesse aréolaire} de la masse $m$.
+
+
+L'interprétation physique de $\frac{\partial \vec H}{\partial t}=\vec 0$ est
+que la vitesse surfacique du mouvement d'une masse ponctuelle $m$ sous
+l'influence du travail gravitationnel d'une masse ponctuelle $M$ est
+constante. Cela signifie que le mouvement du satellite $m$ a lieu dans un
+plan \textbf{fixe dans l'espace} dont l'orientation ne change pas. L'adoption
+de $z=0$ est donc justifiée. Le vecteur $\vec H$ définit également le sens de
+rotation du satellite $m$ sur son orbite.
+
+
+
+\subsection{La formule de \textsc{Binet}}
+\label{sec:formule-Binet}
+
+Après substitution des coordonnées polaires, on obtient~:
+\begin{eqnarray*}
+  h = \left| \vec H \right|
+  &=& x \dot y - y \dot x \\
+  &=& r \cos\theta ( \dot r \sin\theta + r \dot\theta\cos\theta ) - r
+  \sin\theta( \dot r \cos\theta - r \dot\theta \sin\theta ) \\
+  &=& r^2 \dot\theta
+\end{eqnarray*}
+Vu que $h$ est une constante, nous trouvons après différentiation~:
+\begin{equation}
+  \label{eq-rmtg:38}
+  \dot h = 0 = 2 r \dot r \dot\theta + r^2 \ddot\theta
+\end{equation}
+Si on rejette la solution $r=0$, alors il suit que~:
+\begin{equation}
+  \label{eq-rmtg:40}
+  2 \dot r \dot\theta + r \ddot\theta = 0
+\end{equation}
+ce qui correspond à l'équation~\vref{eq-rmtg:37}. La solution du problème des
+deux corps se ramène donc à l'équation différentielle
+unique~\vref{eq-rmtg:36}. Cette équation est résolue après l'introduction
+d'un paramètre de substitution $r=1/u$. Quelques dérivées partielles sont~:
+\begin{displaymath}
+  \begin{array}[h]{c}
+    \displaystyle\frac{\partial u}{\partial r} = - \frac{1}{r^2} \\
+    \displaystyle\frac{\partial u}{\partial \theta} = \frac{\partial u}{\partial r}
+    \frac{\partial r}{\partial t} \frac{\partial t}{\partial \theta} =
+    \left(\frac{-1}{r^2}\right)(\dot r)\left({\dot\theta}^{-1}\right)=
+    \left(\frac{-1}{r^2}\right)(\dot r)\left(\frac{r^2}{h}\right)=
+    -\frac{\dot r}{h} \\
+    \displaystyle\frac{\partial^2 u}{\partial\theta^2} =\frac{\partial}{\partial t}
+    \left(\frac{\partial u}{\partial\theta}\right)
+    \frac{\partial t}{\partial \theta} = -\frac{\ddot r}{h}
+    {\dot\theta}^{-1} = -\frac{\ddot r}{h} \frac{r^2}{h} =
+    -\frac{\ddot r}{u^2 h^2}
+  \end{array}
+\end{displaymath}
+
+dont il suit que~:
+\begin{displaymath}
+  \ddot r = -u^2 h^2 \frac{\partial^2 u}{\partial\theta^2}
+\end{displaymath}
+La substitution des dérivées partielles dans l'équation~\vref{eq-rmtg:36}
+donne~:
+\begin{eqnarray}
+  \nonumber  -u^2 h^2 \frac{\partial^2 u}{\partial\theta^2} -
+  \frac{h^2}{r^3} &=& -\mu u^2 \\
+  \label{eq-rmtg:41} \frac{\partial^2 u}{\partial\theta^2} + u &=& \frac{\mu}{h^2}
+\end{eqnarray}
+L'équation~\vref{eq-rmtg:41} est appelée la \textbf{formule de
+  \textsc{Binet}} et établit l'équation différentielle des trajectoires pour
+une masse ponctuelle $m$ sous l'influence d'une seule masse ponctuelle $M$.
+
+
+\subsection{L'équation des orbites}
+\label{sec:verg-der-orbieten}
+
+La formule de \textsc{Binet} est une équation linéaire, non homogène,
+différentielle de deuxième ordre en $u=1/r$ à coefficients constants. La
+solution de cette équation est la somme de la solution particulière et de la
+solution de l'équation homogène.
+\begin{compactenum}
+\item \textbf{Solution Particulière}
+  \begin{displaymath}
+    u = \frac{\mu}{h^2} = \frac{GM}{h^2}
+  \end{displaymath}
+\item \textbf{Solution Homogène}
+  \begin{displaymath}
+    \frac{\partial^2 u}{\partial\theta^2} + u = 0
+  \end{displaymath}
+  est résolu en s'appuyant sur l'équation caractéristique~:
+  \begin{eqnarray*}
+    z^2 + 1 &=& 0 \qquad \Rightarrow \qquad z= \pm i \\
+    u &=& B e^{i\theta} + C e^{-i\theta} \\
+    &=& (B+C) \cos\theta + i (B-C) \sin\theta \\
+  \end{eqnarray*}
+  Le problème des deux corps est un problème physique réel et n'accepte donc
+  pas de solution imaginaire de sorte que $B=C$, ce qui ramène la solution
+  homogène à
+  \begin{displaymath}
+    u = 2B\cos\theta = A\cos\theta
+  \end{displaymath}
+\end{compactenum}
+La solution complète de la formule de \textsc{Binet} est donnée par~:
+\begin{eqnarray}
+  \nonumber u = \frac{1}{r} &=& A\cos\theta + \frac{\mu}{h^2} \\
+  \nonumber     r &=& \frac{h^2}{h^2 A \cos\theta + \mu} \\
+  \label{eq-rmtg:42} r &=& \frac{\frac{h^2}{\mu}}{\frac{h^2}{\mu}A \cos\theta + 1}
+\end{eqnarray}
+L'équation~\vref{eq-rmtg:42} représente l'\textbf{équation des orbites} ou
+\textbf{l'équation des trajectoires}.
+
+En mécanique céleste, on choisit comme direction de référence à partir de
+laquelle l'angle $\theta$ est mesuré la direction à partir de la masse
+ponctuelle attirante $M$ vers la position la plus proche que peut prendre la
+masse attirée $m$. Cette position est indiquée par le préfixe
+\textbf{péri}. Pour le mouvement des planètes autour du soleil, on parle du
+\textbf{périhélie}, tandis ue pour les satellites artificielle de la terre,
+ce point est appelé le \textbf{périgée}. Le point le plus éloigné de l'orbite
+de la masse $m$ est indiqué par le préfixe \textbf{apo} (Par ex. un aphélie,
+un
+apogée). \\
+Les coordonnées polaires de la masse ponctuelle $m$ sont appelées
+respectivement la \textbf{distance} $r$ et l'\textbf{anomalie vraie}
+$\theta$.
+
+L'équation des trajectoires représente la famille des sections de cône ou
+coniques (cercle, ellipse, parabole, hyperbole). Pour étudier la nature des
+orbites, nous repassons de la représentation en coordonnées polaires vers une
+représentation en coordonnées cartésiennes $(OXY)$
+(figure~\vref{fig:baankonieken}) où~:
+\begin{compactitem}
+\item l'axe $X$-as est dirigé suivant la ligne $M$-péricentre, c'est-à-dire
+  correspondant à la direction pour laquelle l'anomalie vraie $\theta=
+  0^\circ$~;
+\item l'axe $Y$ est perpendiculaire à l'axe $X$ et est parallèle à la
+  direction $\theta= 90^\circ$~;
+\item le centre $O$ ne correspond pas à la masse attirante $M$.
+\end{compactitem}
+\begin{figure}[htbp]
+  \begin{center}
+    \input{RUIMTEGEODESIE/FIGS/baankonieken.pdf_t}
+    \caption{Nature des orbites}
+    \label{fig:baankonieken}
+  \end{center}
+\end{figure}
+Après élimination de $(r,\theta)$ de l'équation~\vref{eq-rmtg:42}, nous
+obtenons~:
+\begin{displaymath}
+  (x-\epsilon)^2(1-e) + y^2 + 2eQ(x-\epsilon) = Q^2
+\end{displaymath}
+avec $Q=h^2/\mu$ et $e=Ah²/\mu$. La forme générale de cette équation
+correspond à celle des coniques (Section~\vref{sec:conische-secties}) dans un
+système d'axes cartésiens.  Le paramètre $q$ est appelé \textbf{paramètre de
+  point focal} et est la distance entre le point focal et la directrice de la
+conique.
+
+\subsection{L'énergie totale spécifique d'une masse ponctuelle sur son
+  orbite}
+\label{sec:totalenergy}
+
+
+
+Dans le cas du problème des deux corps, l'expression
+vectorielle~\vref{eq-rmtg:31} se ramène à~:
+\begin{displaymath}
+  \ddot{\vec{x}} + \frac{GM}{r^3} \vec{x} = \vec{0}
+\end{displaymath}
+Le produit scalaire de cette expression avec le vecteur vitesse
+$\dot{\vec{x}}$ donne~:
+\begin{displaymath}
+  \dot{\vec{x}} . \ddot{\vec{x}} + \frac{GM}{r^3} \dot{\vec{x}} . \vec{x} = 0 
+\end{displaymath}
+Le mouvement d'une masse ponctuelle $m$ sous l'influence du travail central
+de la gravité exercée par une masse ponctuelle $M$ est caractérisé par
+l'absence d'une accélération normale. Les vecteurs $\vec{x}$ et
+$\ddot{\vec{x}}$ sont dirigés suivant la direction dans laquelle la force
+centrale de gravité s'exerce (figure~\vref{fig:scalarproducts}).
+\begin{figure}[htbp]
+  \begin{center}
+    \scalebox{0.8}{\input{./RUIMTEGEODESIE/FIGS/scalarproduct.pdf_t}}
+    \caption{Position, vitesse et accélération d'un satellite}
+    \label{fig:scalarproducts}
+  \end{center}
+\end{figure} 
+Il suit donc que le produit scalaire $\dot{\vec{x}} .\vec{x} = \dot{x} r
+\cos(180^\circ - \alpha)$ et que $\dot{\vec{V}} .\vec{V} = (-\dot{V}) V \cos
+\alpha$. On obtient l'équation suivante~:
+\begin{displaymath}
+  V \dot{V} +  \frac{GM}{r^3} \dot{r} r = 0
+\end{displaymath}
+En sachant que $\frac{d}{dt} \left( \frac{V^2}{2} \right) = V \dot{V}$ et que
+$\frac{d}{dt} \left(- \frac{GM}{r} \right) = \frac{GM}{r^2} \dot{r}$, on
+trouve~:
+\begin{displaymath}
+  \frac{d}{dt} \left( \frac{V^2}{2} - \frac{GM}{r} \right) = 0
+\end{displaymath}
+L'intégrale de cette expression est une constante $E_M$ qui est appelée l'
+\textbf{intégrale de l'énergie spécifique} ou l'\textbf{énergie spécifique
+  totale}~:
+\begin{equation}
+  \label{eq:energieInt}
+  E_M = \frac{V^2}{2} - \frac{GM}{r}
+\end{equation}
+Le premier terme de l'énergie spécifique totale représente l'énergie
+cinétique d'une masse ponctuelle $m = \numprint[\kilo\gram]{1}$. Le deuxième
+terme correspond à l'énergie potentielle\footnote{Le signe ``-'' devant
+  l'énergie potentielle indique que la valeur de référence pour l'énergie
+  potentielle se trouve à l'infini~: $E_{pot}(r \rightarrow \infty) = 0$} du
+terme central de l'attraction gravitationnelle de la masse attirante $M$
+(paragraphe~\vref{sec:potentiel-gravifique}). L'énergie spécifique totale
+$E_M$ du système $(m,M)$ reste donc constante tant qu'aucune force extérieure
+n'est appliquée au système.
+
+
+
+
+%%% Local Variables: 
+%%% mode: latex
+%%% TeX-master: "../as003master.fr"
+%%% End: 

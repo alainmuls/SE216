@@ -1,0 +1,116 @@
+
+\section{Inleiding}
+\label{sec:Inleiding}
+
+De problematiek van de ruimtegeodesie kan herleid worden tot een
+eenvoudig probleem dat gelijkaardig is aan deze van de klassieke
+planimetrische geodetische netwerken. De ruimtegeodeet voert dezelfde
+soort richting- en afstandsmetingen uit zoals gebruikelijk in de
+traditionele landmeetkunde. Het verschil ligt erin dat de gebruikte
+bakens bewegende voorwerpen (bvb. artificiële satellieten van de
+aarde, neutronensterren, $\ldots$) zijn in tegenstelling tot de
+statische kerktorens of grondpunten die klassiek gebruikt worden.
+
+Een van de basisproblemen van de ruimtegeodesie is de bepaling van de
+eigen positie $\vec{R}_k$ aan de hand van waarnemingen uitgevoerd naar
+satellieten (Figuur~\vref{fig:ruimtegeodprinc}).
+\begin{figure}[htbp]
+  \begin{center}
+    \scalebox{0.9}{\input{./06-KEPLER/FIGS/ruimtegeodprinc.pdf_t}}
+    \caption{Principe van de ruimtegeodesie}
+    \label{fig:ruimtegeodprinc}
+  \end{center}
+\end{figure}
+De oplossing voor dit vraagstuk is triviaal wanneer de positievector
+$\vec{R}^j$ van de satelliet gekend is en de vector $\vec{R}_k^j$
+tussen de waarnemer $k$ en de satelliet $j$ gemeten wordt~:
+\begin{equation}
+  \label{eq-rmtg:27}
+  \vec{R}_k = \vec{R}^j - \vec{R}_k^j
+\end{equation}
+De positie van de satelliet kan bekomen worden door toepassing van de
+orbitale mechanica die toelaat de efemeriden van de satelliet te
+berekenen. De waarneming van de vectoriële afstand tussen de waarnemer
+en de satelliet kan echter niet gebeuren. De huidige technologie
+beschikt over de middelen om~:
+\begin{compactitem}
+\item de afstand tot de satelliet met hoge nauwkeurigheid te meten uit
+  looptijdmetingen van elektromagnetische signalen. Deze
+  afstandsmetingen bezitten echter geen informatie over de richting
+  naar de satelliet~;
+\item de afstandsveranderingen tot de satelliet te registreren welke
+  gebaseerd zijn op het waarnemen van het Doppler effect.
+\end{compactitem}
+ Om dit probleem op te lossen
+zullen dus meerdere metingen uitgevoerd dienen te worden.
+
+De context van de ruimtegeodesie overstijgt de beperkingen in afstand
+die de klassieke landmeetkunde karakteriseert waardoor grotere
+afstanden of basislijnen (enkele tientallen km tot continentale
+afstanden) gemeten kunnen worden. Bovendien kan de duur van een meting
+meerdere uren of dagen bedragen. Door deze verruiming van de tijds- en
+afstandsdimensie dient men rekening te houden met een aantal effecten
+die door de klassieke benadering verwaarloosd konden
+worden. Getijdenbewegingen van grondstations, getijdeneffecten op de
+satellieten, platentectoniek, ionosferische en troposferische
+refractie, $\ldots$ kunnen niet meer verwaarloosd worden voor grotere
+geodetische netwerken. Bovendien hebben we te maken met de beperkte
+nauwkeurigheid van de satellietbanen en aardrotatieparameters,
+relativistische effecten en instrumentele invloeden.
+
+
+
+
+\section{Mathematisch model van de ruimtegeodesie}
+\label{sec:Math-model-ruimtgeod}
+
+In het meest algemene geval kunnen de ruimtegeodetische meettechnieken
+gebruikt worden voor het opstellen van een stelsel niet-lineaire
+waarnemingsvergelijkingen~:
+\begin{equation}
+  \label{eq-rmtg:28}
+  \vec{z} = F(x_0,x_1,\ldots,x_n) + \epsilon
+\end{equation}
+waarbij $\vec{z}$ de waarnemingsvector voorstelt, $F$ een
+niet-lineaire functie welke afhankelijk is van de parameters
+$\vec{x}=(x_0,\ldots,x_n)^T$ en $\epsilon$ een sluitgrootheid is die
+een maat is voor het verschil tussen de waarnemingen en het model
+$F$. In het algemeen is $F$ een niet lineaire functie. Dit is
+bijvoorbeeld het geval wanneer $z$ een afstandsmeting is en $\vec{x}$
+de coördinaten in 3 dimensies voorstelt. Linearisatie is in dit geval
+vaak noodzakelijk om het probleem op te lossen met een kleinste
+kwadraten methode. \\
+De linearisatie verloopt als 't volgt~:
+\begin{equation}
+  \label{eq-rmtg:29}
+  \vec{z} = F(x_{0}^0, x_{1}^0,\ldots, x_{n}^0) + \Delta \vec{z} + \epsilon
+\end{equation}
+waarbij $\vec{x}_0 = (x_{0}^0, x_{1}^0,\ldots, x_{n}^0)^T$ de vector
+der benaderde parameterwaarden voorstelt en de grootheid $\Delta
+\vec{z}$ klein blijft.
+
+De grootheid $\Delta \vec{z}$ is meestal het resultaat van een Taylor
+reeksontwikkeling rond de benaderde parameterwaarden van de
+niet-lineaire functie $F$ en wordt gegeven door~:
+\begin{equation}
+  \label{eq-rmtg:30}
+  \Delta \vec{z} =
+  \left. \frac{\partial{F}}{\partial{x_0}} \right|_{\vec{x}_0} \Delta x_0 + \ldots
+  \left. \frac{\partial{F}}{\partial{x_n}} \right|_{\vec{x}_0} \Delta x_n + \epsilon
+\end{equation}
+
+De studie van de ruimtegeodetische technieken bepaalt de vorm van de
+functie $F$, zoekt naar een beste keuze van het linearisatiepunt (maw.
+de benaderde parameterwaarden) $\vec{x}_0$ en bestudeert de aard van
+de gekozen parameters $\vec{x}$.
+
+
+
+
+
+%%% Local Variables:
+%%% mode: latex
+%%% TeX-master: "../as003master.nl"
+%%% eval: (ispell-change-dictionary "nederlands")
+%%% eval: (flyspell-mode 1)
+%%% End:

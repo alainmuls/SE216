@@ -1,0 +1,316 @@
+
+\subsection{Bespreking van de vergelijking van de banen}
+\label{sec:besprvergbanen}
+
+
+De drie vergelijkingen
+\begin{center}
+  \begin{tabular}{rcl}
+    \textbf{energieintegraal} & $\displaystyle E_M = \frac{V^2}{2} -
+    \frac{GM}{r} $ & 
+    Vergelijking~\vref{eq:energieInt} \\
+    & & \\
+    \textbf{oppervlaktesnelheid} & $\displaystyle\vec{H} = \vec{r} \times
+    \vec{V}$ & Vergelijking~\vref{eq-rmtg:39} \\
+    & & \\
+    \textbf{baanintegraal} & $\displaystyle r =
+    \frac{\frac{h^2}{\mu}}{\frac{h^2}{\mu}A \cos\theta + 1}$ & 
+    Vergelijking~\vref{eq-rmtg:42} \\
+  \end{tabular}\\
+\end{center}
+laten toe de volgende conclusies te formuleren~: \\
+\begin{compactenum}
+\item de baan beschreven door een puntmassa $m$ onder invloed van de
+  gravitationele werking van een puntmassa $M$ is een kromme die tot de
+  familie der konieken behoort (cirkel, ellips, parabool, hyperbool)~;
+\item één der brandpunten van de baan valt samen met de aantrekkende massa
+  $M$~;
+\item de som van de specifieke potentiële en kinetische energie van de
+  puntmassa $m$ is constant tijdens de beweging. Bij een toename van de
+  afstand tot de aantrekkende massa $M$ verandert de snelheid op zodanige
+  wijze dat de energieintegraal constant blijft. Aangezien de
+  oppervlaktesnelheid bovendien constant blijft, zal een afname van de
+  afstand gepaard gaanmet een toename van de snelheid en vice versa~;
+\item de beweging grijpt plaats in een vlak dat vastligt in de inertiële
+  ruimte~;
+\item de oppervlaktesnelheid van de massa $m$ rond de centrale puntmassa $M$
+  is constant.
+\end{compactenum}
+
+
+Tabel~\vref{tab:kogelsneden} toont de belangrijkste parameters voor de
+verschillende konieken.
+\begin{longtable}{|ll|cccc|}
+  \rowcolor{black}\color{white}\textbf{Parameter} & &
+  \color{white}\textbf{Cirkel} &
+  \color{white}\textbf{Ellips} &
+  \color{white}\textbf{Parabool} &
+  \color{white}\textbf{Hyperbool} \\\hline
+  \endhead
+
+  \hline \multicolumn{4}{r}{{\scriptsize{Vervolg op volgende bladzijde}}} 
+  \endfoot
+
+  \hline
+  \caption{Parameters van een kegelsnede}
+  \label{tab:kogelsneden}
+  \endlastfoot
+
+  Excentriciteit      & $e$   & $0$    & $0<e<1$           & $1$       & $e>1$ \\
+  Parameter           & $q$   & $a_s$  & $a_s(1-e^2)$      & $q$       & $a_s(e^2-1)$ \\
+  Halve grote as      & $a_s$ & $a_s$  & $a_s$             & $\infty$  & $a_s<0$ \\
+  Halve kleine as     & $b_s$ & $a_s$  & $a_s\sqrt{1-e^2}$ & ---       & $a_s\sqrt{e^2-1}$ \\
+  Afstand pericentrum & $r_P$ & $a_s$  & $a_s(1-e)$        & $p/2$     & $a_s(e-1)$ \\
+  Afstand apocentrum & $r_A$ & $a_s$ & $a_s(1+e)$ & $\infty$ & $\infty$ \\
+  \hline
+\end{longtable}
+De parameter $q$ hangt enkel af van de oppervlaktesnelheid $h$~:
+\begin{equation}
+  \label{eq:q-parameter}
+  q = \frac{h^2}{GM}
+\end{equation}
+Vermits de totale specifieke energie constant is, kan zij geformuleerd worden
+in een specifiek punt van het orbiet. Kiezen we hiertoe het pericentrum P.
+\begin{displaymath}
+  E_M = \frac{{V_P}^2}{2} - \frac{GM}{r_P}
+\end{displaymath}
+Een eenvoudige redenering toont aan dat in het pericentrum\footnote{Een
+  analoge redenering is geldig voor het apocentrum} P de snelheidsvector
+$\dot{\vec{x}}_P$ loodrecht staat op de positievector $\vec{r}_P$. In het
+pericentrum $P$ is de afstand tot de aantrekkende massa $M$ minimaal, zodat
+$\frac{dr}{dt} = 0$, wat aangeeft dat de snelheidsvector loodrecht op de
+afstandsvector staat.  De grootte van de oppervlaktesnelheid wordt bepaald
+door~:
+$$ h = r_P V_P $$
+zodat~:
+$$ E_M = \frac{h^2}{2 r_P^2} - \frac{GM}{r_P} $$
+Na invoering van de afstand tot het pericentrum voor een ellipsvormige baan,
+bekomt men~:
+$$ h^2 = GM a_s (1-e^2) $$
+\begin{eqnarray}
+  \label{eq:WaardeEm}
+  E_M &=& \frac{GM a_s (1-e^2)}{2a_s^2 (1-e)^2} - \frac{GM}{a_s (1-e)} \nonumber \\
+  E_M &=& - \frac{GM}{2a_s}
+\end{eqnarray}
+Een analoge uitdrukking geldt voor alle vormen van kegelsneden.
+Vergelijking~\vref{eq:WaardeEm} drukt uit dat de halve grote as $a_s$ van een
+orbiet uitsluitend bepaald wordt door de totale specifieke energie. In andere
+termen uitgedrukt, de halve grote as $a_s$ van een orbiet bepaalt de totale
+specifieke energie van de puntmassa $m$ op haar baan.
+
+Aangezien de oppervlaktesnelheid $h$ volgens
+vergelijking~\vref{eq:q-parameter} enkel functie is van de parameter $q$
+bepalen de energieintegraal of totale specifieke energie $E_M$ en de
+oppervlaktesnelheid $\vec{H}$ gezamenlijk de vorm van de baan
+gekarakteriseerd door de numerieke excentriciteit $e$.
+\begin{eqnarray}
+  \label{eq:excentriciteit}
+  e = \sqrt{1+\frac{2 E_M h^2}{(GM)^2}}
+\end{eqnarray}
+Deze vergelijking bekomt men door gebruik te maken van $q=\frac{h^2}{GM}$,
+$e=\frac{h}{GM}$ en $q=a_s(1-e^2)$ voor een ellipsvormige baan. 
+
+De totale specifieke energie voor de verschillende konieken zijn, rekening
+houdend met de specifieke waarden hernomen in Tabel~\vref{tab:kogelsneden}~:
+\begin{eqnarray}
+  \label{eq:specifiekeEnergieAllen}
+  E_M = -\frac{GM}{2a_s} \qquad &~& \text{voor de ellips (cirkel)} \nonumber \\
+  E_M = 0             \qquad &~& \text{voor de parabool}  \\
+  E_M =  \frac{GM}{2a_s} \qquad &~& \text{voor de hyperbool} \nonumber
+\end{eqnarray}
+In een gesloten baankromme (ellips en cirkel, $a_s>0$) is de totale
+specifieke energie steeds negatief. Men dient ermee rekening te houden dat
+het nulniveau voor de potentiële energie op oneindig vastgelegd werd. De
+absolute waarde van de potentiële energie is voor gesloten baankrommen steeds
+groter dan de kinetische energie, waardoor de puntmassa $m$ onder werking van
+de gravitatiekracht aan de puntmassa $M$ gebonden is. Wanneer de
+energiebalans positief is blijft er op een oneindige afstand nog steeds
+kinetische energie over. Hierdoor kan de puntmassa $m$ ontsnappen aan de
+gravitationele werking van de massa $M$.
+
+Wanneer vergelijking~\vref{eq:specifiekeEnergieAllen} gesubstitueerd wordt in
+de vergelijking~\vref{eq:energieInt} en de snelheid wordt bepaald
+overeenstemmend met de mogelijke kegelsneden, bekomt men~:
+\begin{equation}
+  \label{eq:specifiekeEnergieAllen2}
+  \begin{array}[h]{lll}
+    V_{\text{E}}^2 &= GM \left( \displaystyle\frac{2}{r} - \frac{1}{a_s} \right) &\qquad
+    \text{voor de ellips (cirkel)} \nonumber \\ 
+    V_{\text{P}}^2 &= \displaystyle\frac{2GM}{r}                               &\qquad 
+    \text{voor de parabool}  \\ 
+    V_{\text{H}}^2 &= GM \left( \displaystyle\frac{2}{r} + \frac{1}{a_s} \right) &\qquad
+    \text{voor de hyperbool} \nonumber     
+  \end{array}
+\end{equation} 
+
+\section{Veralgemening van de wetten van Kepler}
+\label{sec:Veralg-wett-Kepler}
+
+\subsection{Veralgemeende eerste wet van Kepler}
+\label{sec:Veralg-eerste-wet}
+
+De eerste wet van Kepler is eveneens geldig voor lichamen waarvan de
+massaverdeling een sferische symmetrie vertonen. In haar meest algemene vorm
+luidt deze wet~:
+
+
+\begin{wetnl}
+  \textbf{Veralgemeende eerste wet van \textsc{Kepler}} \\
+  onder de invloed van een gravitationele kracht verplaatst een hemellichaam
+  zich volgens een konische sectie, zijnde~: de cirkel, de ellips, de
+  parabool of de hyperbool.
+\end{wetnl}
+
+ 
+
+
+Men kan eenvoudig aantonen dat een geometrische redenering op de
+Figuur~\vref{fig:anomalieE} leidt tot de baanintegraal
+(Vergelijking~\vref{eq-rmtg:42}). We hebben~:
+\begin{eqnarray*}
+  |F_2m|^2 &=& |F_1m|^2 + |F_1F_2|^2 - 2|F_1m||F_1F_2| \cos
+  (\degprint{180}-\theta) \\
+  (2a_s-r)^2 &=& r^2 + 4a_s^2e^2 + 2 r a_s e \cos \theta
+\end{eqnarray*}
+Hieruit volgt na een rangschikking van de termen en het oplossen naar $r$~:
+\begin{equation}
+  \label{eq:Kepler1Wisk}
+  r = \frac{a_s(1-e^2)}{1+e \cos \theta} = \frac{r_0 (1+e)}{1+e \cos \theta}
+\end{equation}
+Bovenstaande vergelijking is identiek aan de baanintegraal
+(vergelijking~\vref{eq-rmtg:42}) bekomen door te steunen op de mechanica van
+Newton.
+
+
+\subsection{Veralgemeende tweede wet van Kepler}
+\label{sec:Veralg-tweede-wet}
+
+
+\begin{wetnl}
+  \textbf{Veralgemeende tweede wet van \textsc{Kepler}} \\
+  de liggingsvector van een hemellichaam, onderworpen aan de gravitationele
+  werking van een ander lichaam, beschrijft in gelijke tijdsintervallen
+  gelijke oppervlakten.
+\end{wetnl}
+
+
+De vergelijking~\vref{eq-rmtg:39} van de oppervlaktesnelheid $\vec{H}$ toont
+aan dat indien $r$ veranderlijk is, het hemellichaam een niet constante
+hoeksnelheid $v$ bezit. Men kan er eveneens uit af leiden dat de snelheid in
+het pericentrum groter is dan de snelheid in het apocnetrum. De grootte $h$
+van de oppervlaktesnelheid kan, voor de gesloten beweging van een planeet
+(satelliet) rond de zon (aarde), bekomen worden door~:
+
+\begin{compactdesc}
+\item [Methode 1~:] gedurende de siderale periode $T$ van een planeet wordt
+  de oppervlakte $S = \pi a_s b_s$ beschreven door de liggingsvector van de
+  planeet. Aangezien de oppervlaktesnelheid constant is geldt $dS/dt =
+  S/T$. De grootte $h$ wordt~:
+  \begin{displaymath}
+    h = \frac{2\pi a_s b_s}{T} = \frac{2\pi a_s.a_s\sqrt{1-e^2}}{T}
+  \end{displaymath}
+
+  \begin{defnl}
+    \textbf{De gemiddelde hoeksnelheid} \\
+    de gemiddelde hoeksnelheid $n$ van een planeet op haar baan om de zon (of
+    van een satelliet om de aarde) bedraagt $n = \frac{2\pi}{T}$
+  \end{defnl}
+
+
+  Introduceren we $n$ in de voorgaande vergelijking voor $h$~:
+  \begin{equation}
+    \label{eq:grootteMethode1}
+    h = n a_s^2 \sqrt{1-e^2}
+  \end{equation}
+\item [Methode~2~:] leiden we de inverse van de
+  Vergelijking~\vref{eq:Kepler1Wisk} tweemaal af naar de ware anomalie
+  $\theta$~:
+  \begin{eqnarray*}
+    \frac{d(1/r)}{d\theta}     &=& \frac{-e \sin \theta}{r_0 (1+e)} \\
+    \frac{d^2(1/r)}{d\theta^2} &=& \frac{-e \cos \theta}{r_0 (1+e)} \\
+  \end{eqnarray*}
+  Bovenstaande uitdrukkingen worden vervangen in de
+  formule~\vref{eq-rmtg:41}~:
+  \begin{eqnarray}
+    \label{eq:grootteMethode2}
+    \frac{GM}{h^2} &=& \frac{1+e \cos \theta}{r_0 (1+e)} - \frac{e
+      \cos \theta}{r_0 (1+e)} = \frac{1}{r_0 (1+e)} \nonumber \\
+    h^2 &=& GM r_0 (1+e) = GM a_s (1-e^2)
+  \end{eqnarray}
+\end{compactdesc}
+
+
+
+\subsection{Veralgemeende derde wet van Kepler}
+\label{sec:Veralg-derde-wet}
+
+
+\begin{wetnl}
+  \textbf{Veralgemeende derde wet van \textsc{Kepler}} \\
+  het kwadraat van de siderale omlooptijd van een planeet is evenredig met de
+  derde macht van haar halve grote as.
+\end{wetnl}
+
+
+
+De evenredigheidsfactor kan uit beide bovenstaande methoden bekomen worden.
+\begin{eqnarray*}
+  h^2 &=& GM a_s (1-e^2) = n^2 {a_s}^4 (1-e^2) \\
+  GM  &=& \frac{4 \pi^2}{T^2} {a_s}^3 \\
+\end{eqnarray*}
+zodat de formulering van de derde wet van Kepler gegeven wordt door~:
+\begin{equation}
+  \label{eq:Kepler2Wisk}
+  \frac{{a_s}^3}{T^2} = \frac{GM}{4 \pi^2}
+\end{equation}
+
+\begin{opmnl}
+  Indien de puntmassa $m$ niet verwaarloosbaar is ten opzichte van $M$ dan
+  dient de derde wet van Kepler gecorrigeerd te worden tot~:
+  \begin{displaymath}
+    \frac{{a_s}^3}{T^2} = \frac{G(M+m)}{4 \pi^2} 
+  \end{displaymath}
+\end{opmnl}
+
+
+\subsection{De universele graviteitsconstante $G$}
+\label{sec:univ-gravcte}
+
+Indien de derde wet van Kepler uitgedrukt wordt in de eenheden van de
+astronomen, met name~:
+\begin{center}
+  \begin{tabular}[h]{rl}
+    Lengteeenheid & de astronomische eenheid \\
+    Eenheid van massa & de massa van de zon $M_{\odot}$ \\
+    Tijdseenheid & de gemiddelde dag [d] \\
+  \end{tabular}\\
+\end{center}
+en wordt de beweging van de aarde om de zon ($m_{\oplus} << M_{\odot}$)
+beschouwd, dan geldt~:
+\begin{eqnarray*}
+  \frac{G (M_{\odot} + m_{\oplus})}{4 \pi^2} &=&
+  \frac{a_{\oplus}^3}{T_{\oplus}^2} \\
+  G &=& \frac{a_{\oplus}^3 4 \pi^2}{M_{\odot} T_{\oplus}^2} = \frac{1^3
+    4 \pi^2}{1 T_{\oplus}^2} \\
+  &=& \left( \frac{2 \pi}{T_{\oplus}} \right)^2 =
+  (\numprint{0.017202098950})^2 \qquad \left[
+    \frac{\text{AU}^3}{M_{\oplus} . d^2} \right]
+\end{eqnarray*}
+Om de fysische waarde van $G$ te bekomen volstaat een conversie van
+eenheden. Men bekomt~:
+\begin{center}
+  G = \numprint[\cubic{\meter}\per\kilo\gram\square{\second}]{6.672299e-11}
+\end{center}
+Omgekeerd kan men door de kennis van $G$ de massa $M_{\odot}$ van de zon
+berekenen.
+
+
+
+
+
+%%% Local Variables:
+%%% mode: latex
+%%% TeX-master: "../as003master.nl"
+%%% eval: (ispell-change-dictionary "nederlands")
+%%% eval: (flyspell-mode 1)
+%%% End:

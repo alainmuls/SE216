@@ -1,0 +1,224 @@
+
+\section{De vergelijking van Kepler}
+\label{sec:vergelijking-Kepler}
+
+De vergelijking van de banen~\vref{eq-rmtg:41} bepaalt het verband
+$r=f(\theta)$ tussen de polaire coördinaten $(r,\theta)$ van een puntmassa
+$m$ onder invloed van de gravitationele werking van de massa $M$. In deze
+vergelijking ontbreekt de veranderlijke tijd $t$, die ons toelaat om de
+positie van een satelliet op een bepaald tijdstip te berekenen. Het
+expliciteren van de veranderlijke $t$ in de bovenstaande vergelijking stelt
+het \textbf{Probleem der efemeriden}. Het is immers niet mogelijk twee
+functies op te stellen zodat~:
+\begin{displaymath}
+  r = f_1 ( t ) \qquad \qquad \text{en} \qquad \qquad \theta = f_2 (t)
+\end{displaymath}
+Om dit probleem te omzeilen wordt de \textbf{excentrische anomalie} $E$
+ingevoerd zodat de positie van de satelliet bekomen wordt door~:
+\begin{displaymath}
+  r = g_1 ( E ) \qquad \qquad \text{en} \qquad \qquad \theta = g_2
+  (E) \qquad \qquad \text{en} \qquad \qquad E = g_3 (t)
+\end{displaymath}
+
+In de verdere paragrafen behandelen we het geval van een ellipsvormige baan
+(Figuur~\vref{fig:anomalieE}).
+
+
+De excentrische anomalie $E$ wordt ingevoerd aan de hand van de
+Figuur~\vref{fig:anomalieE}. Vanuit het centrum van het orbiet construeert
+men de omschrijvende cirkel met straal gelijk aan de halve grote as $a_s$ van
+het orbiet. Vanuit de positie $m$ van de satelliet, ingenomen op het tijdstip
+$t$, laat men de normaal neer op de lijn der beide brandpunten $F_1 F_2$. De
+aantrekkende massa $M$ bevindt zich in het eerste brandpunt $F_1$. Deze
+normaal bepaalt het punt $m'$ op de omschrijvende cirkel en het voetpunt
+$m''$ op de lijn der brandpunten. De ware anomalie $\theta$ is de hoek tussen
+de richting naar het pericentrum en de actuele positie van de satelliet
+gemeten in het brandpunt $F_1$. We voeren de excentrische anomalie $E$ in als
+de hoek tussen de richting naar het pericentrum en de huidige positie van de
+satelliet $m$ gezien vanuit het centrum van de ellips. Beide hoeken worden
+positief gemeten volgens de verplaatsingszin van de satelliet $m$.
+
+\begin{figure}[htbp]
+  \begin{center}
+    \scalebox{1.2}{\input{./06-KEPLER/FIGS/anomalieE.pdf_t}}
+    \caption{De ellipsvormige baan}
+    \label{fig:anomalieE}
+  \end{center}
+\end{figure}
+
+Het orbitale cartesische assenstelsel $(F_1xyz)$ heeft als oorsprong $F_1$,
+de $x$-as is georiënteerd naar het pericentrum, de $z$-as is georiënteerd
+volgens de oppervlaktesnelheid $\vec{H}$ terwijl de $y$-as het cartesiaanse
+assenstelsel vervolledigt en gelegen is in het orbietvlak.
+
+\subsection{De geocentrische afstand in functie van de excentrische
+  anomalie}
+\label{sec:afst-funct-excentr}
+
+De coördinaten van de satelliet $m$ in de orbitale referentie $(Oxyz)$ worden
+bekomen door~:
+  \begin{equation}
+    \label{eq:42}
+    \left\{
+      \begin{array}[h]{l}
+        x = r \cos \theta = a_s ( \cos E - e ) \\
+        y = r \sin \theta
+      \end{array}
+    \right.
+  \end{equation}
+Duiden we de $y$-coördinaat van~:
+\begin{compactitem}
+\item het punt $m$ aan door $y_e$ (de index $e$ duidt op de ellips)
+\item het punt $m'$ aan door $y_c$ (de index $c$ duidt op de cirkel)
+\end{compactitem}
+en maken we gebruik van de eigenschap van de ellips dat~:
+\begin{displaymath}
+  \frac{y_e}{y_c} = \frac{b_s}{a_s}
+\end{displaymath}
+Dan heeft men~:
+\begin{equation}
+  \label{eq:41}
+  y_e = y_c \frac{b_s}{a_s} = a_s \sin E \frac{b_s}{a_s} = b_s \sin E
+  = a_s \sqrt{1-e^2} \sin E
+\end{equation}
+De geocentrische afstand $r$ wordt bekomen door~:
+\begin{equation}
+  \label{eq:40}
+  r = \sqrt{x^2+y^2} = a_s (1-e \cos E)
+\end{equation}
+
+In het pericentrum $P$ en het apocentrum $A$ geldt~:
+\begin{displaymath}
+  r_P = a_s ( 1-e ) \qquad \text{en} \qquad r_A = a_s ( 1+e )
+\end{displaymath}
+Men kan eveneens aantonen dat~:
+\begin{displaymath}
+  \left(
+    \frac{dr}{d\theta}
+  \right)_{P (\theta=0)} =
+  \left(
+    \frac{dr}{d\theta}
+  \right)_{A (\theta=\pi)} = 0
+\end{displaymath}
+wat aanduidt dat de radiale component van de snelheid in beide punten gelijk
+nul is. De snelheidsvector staat dus loodrecht op de positievector in het
+pericentrum en het apocentrum. Deze eigenschap, gecombineerd met de perkenwet
+van \textsc{Kepler}, laat op een eenvoudige wijze toe de grootte $h$ van de
+oppervlaktesnelheid te berekenen~:
+\begin{displaymath}
+  h = V_P r_P = V_A r_A
+\end{displaymath}
+Hieruit volgt $\frac{V_P}{V_A} = \frac{r_A}{r_P} = \frac{1+e}{1-e}$ wat
+aantoont dat de snelheid in het pericentrum groter is dan deze in
+het apocentrum. \\
+De excentriciteit kan berekend worden uit~:
+\begin{displaymath}
+  e = \frac{r_A-r_P}{r_A+r_P} = \frac{h_A-h_P}{h_A+h_P}
+\end{displaymath}
+waarbij $h$ de hoogte van de satelliet is boven het (sferisch veronderstelde)
+oppervlak van de aarde.
+
+\subsection{De ware anomalie in functie van de excentrische anomalie}
+\label{sec:ware-anom-funct}
+
+Door de combinatie van de vergelijkingen~\vref{eq:42},~\vref{eq:41} en
+\vref{eq:40} bekomt men~:
+\begin{eqnarray}
+  \label{eq:44} \cos\theta &=& \frac{\cos E - e}{1-e \cos E} \\
+  \nonumber \sin\theta &=& \frac{\sqrt{1-e^2}\sin E}{1-e \cos E} \\
+  \nonumber \tan^2 \frac{\theta}{2} = \frac{1-\cos \theta}{1+\cos \theta} &=&
+  \left(
+    \frac{1+e}{1-e}
+  \right)  \tan^2 \frac{E}{2}
+\end{eqnarray}
+waardoor de gezochte uitdrukking gegeven wordt door~:
+\begin{equation}
+  \label{eq:43}
+  \tan\frac{\theta}{2} = \sqrt{\frac{1+e}{1-e}} \tan\frac{E}{2}
+\end{equation}
+
+
+\subsection{De excentrische anomalie als functie van de tijd}
+\label{sec:excenanom-tijd}
+
+$t_P$ is het tijdstip van de laatste pericentrumdoorgang van de satelliet
+$m$. Evalueren we het oppervlak dat door de voerstraal beschreven werd
+gedurende het tijdsinterval $t-t_P$~:
+\begin{displaymath}
+  dS = \frac{1}{2} r^2 d\theta
+\end{displaymath}
+Door de vergelijking~\vref{eq:44} te differentiëren bekomt men~:
+\begin{equation}
+  \label{eq:13}
+  d\theta = \frac{\sqrt{1-e^2}}{1-e\cos E} dE
+\end{equation}
+waardoor de oppervlakte $S$ beschreven gedurende het tijdsinterval $t-t_P$
+berekend wordt aan de hand van~:
+\begin{eqnarray*}
+  S &=& \int_{t_P}^t \; \frac{{a_s}^2}{2} \sqrt{1-e^2} (1-e \cos E) dE
+  \\
+  &=& \frac{{a_s}^2}{2} \sqrt{1-e^2} (E-e \sin E)
+\end{eqnarray*}
+Door toepassing van de perkenwet van \textsc{Kepler}
+(Sectie~\vref{sec:Veralg-derde-wet}) geldt dat de oppervlakte $S$ evenredig
+is met het tijdsinterval $t-t_P$ en dat gedurende de siderale periode $T$ van
+de satelliet de oppervlakte van de ellips beschreven wordt door de voerstraal
+$r$~:
+\begin{displaymath}
+  h = 2.\frac{dS}{dt} = 2.\frac{S}{t-t_P} = 2.\frac{\pi a_s b_s}{T}
+\end{displaymath}
+waaruit de \textbf{vergelijking van \textsc{Kepler}} volgt~:
+\begin{equation}
+  \label{eq:45}
+  E-e \sin E = n (t-t_P) = \overline{M}
+\end{equation}
+\begin{tabularx}{\linewidth}{lllX}
+  met~: & $n = \frac{2\pi}{T} = \sqrt{\frac{GM}{{a_s}^3}}$ & $\ldots$
+  & de gemiddelde hoeksnelheid van de satelliet op haar orbiet. \\
+  & $\overline{M} = n(t-t_P)$ & $\ldots$ & de gemiddelde anomalie
+\end{tabularx}
+
+
+
+\subsection{Formules voor het hyperbolisch orbiet}
+\label{sec:Form-hyperb-orbiet}
+
+Wanneer het orbiet beschreven door de satelliet een hyperbolische baan is,
+kan men de formules hiervoor bekomen door de volgende subsituties door te
+voeren~:
+\begin{eqnarray*}
+  a &\rightarrow& -a \\
+  E &\rightarrow& -jH \\
+  \cos E &\rightarrow& \cosh H \\
+  \sin E &\rightarrow& -j \sinh H \\
+  \tan E &\rightarrow& -j \tanh \frac{H}{2} \\
+  \sqrt{1-e} &\rightarrow& j\sqrt{e-1} \\
+  \sqrt{1-e^2} &\rightarrow& j\sqrt{e^2-1} \\
+\end{eqnarray*}
+\begin{tabularx}{\linewidth}{lllX}
+  met~: & $j$ & $\ldots$ & basis voor de imaginaire getallen
+  ($j=\sqrt{-1}$) \\
+  & $H$ & $\ldots$ & de hyperbolische excentrische anomalie
+\end{tabularx}
+De formules zijn~:
+\begin{eqnarray*}
+  x &=& a_s ( e- \cosh H ) \\
+  y &=& a_s \sqrt{e^2-1} \sinh H \\
+  r &=& a_s ( e \cosh H -1 ) \\
+  \cos\theta &=& \frac{e-\cosh H}{e \cosh H - 1} \\
+  \sin\theta &=& \frac{\sqrt{e^2-1} \sinh H}{e \cosh H - 1} \\
+  \cosh H &=& \frac{\cos\theta + e}{1 + e \cos\theta} \\
+  \sinh H &=& \frac{\sqrt{e^2-1} \sin\theta}{1+e \cos\theta} \\
+  e \sinh H - H &=& n_H (t-t_P)
+\end{eqnarray*}
+
+
+
+
+
+%%% Local Variables:
+%%% mode: latex
+%%% TeX-master: "../as003master.nl"
+%%% eval: (ispell-change-dictionary "nederlands")
+%%% eval: (flyspell-mode 1)
+%%% End:

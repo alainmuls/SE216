@@ -1,0 +1,245 @@
+\section{Les éléments orbitaux de \textsc{Kepler}}
+\label{sec:kepler-elementen}
+
+Dans le cas d'une orbite keplerienne, le satellite se déplace sur une conique
+située dans un plan fixe par rapport au repère $R$ de l'espace inertiel,
+ayant comme origine le centre de masse du corps attractif $M$. Précisons que
+pour un satellite gravitant autour de la terre, le plan de référence du
+repère $(OXY)$ est l'équateur et que, pour une planète ou une sonde
+interplanétaire, on prend le plan de l'écliptique.
+
+A un instant donné $t$ on peut caractérisér la position du satellite dans le
+repère $R$ si on connaît les éléments suivants~:
+\begin{compactitem}
+\item l'orientation du plan de l'orbite par rapport au repère $R$~;
+\item la position de l'orbite dans son plan~;
+\item les dimensions et la forme de la conique (ou de l'orbite)~;
+\item la position du satellite sur son orbite.
+\end{compactitem}
+
+Le plan de l'orbite coupe le plan de référence suivant la droite $NON'$.  Le
+point $N$, qui correspond au passage du satellite de l'hémisphère Sud à
+l'hémisphère Nord, est appelé le \textbf{noeud ascendant} et le point $N'$ le
+noeud descendant (figure~\vref{fig:keplerelementen}). La droite $NON'$ est
+appelée la
+\textbf{ligne des noeuds} \\
+La direction de $\vec{ON}$ est repérée par l'angle $\Omega$ appelé
+\textbf{ascension droite du noeud ascendant}. \\
+L'angle que forme le plan orbital avec le plan de référence $(OXY)$, noté
+$i$, est l'\textbf{inclinaison} du plan de l'orbite. $i$ est compté
+positivement de \degprint{0} et \degprint{180}. Si $\degprint{0} < i <
+\degprint{90}$, le sens de parcours se projette sur le plan de référence
+$(OXY)$ suivant le sens direct~: on dit que \emph{l'orbite est directe}.  Si
+$\degprint{90} < i < \degprint{180}$, l'orbite est appelée \emph{rétrograde}.
+Une \textbf{orbite polaire} est caractérisée par $i = \degprint{90}$.Quand le
+plan orbital est confondu avec le plan de référence $(OXY)$, on dit que
+l'orbite est \emph{équatoriale} (ou \textbf{écliptique})~: on ne peut pas
+définir les noeuds.
+
+\begin{figure}[htbp]
+  \begin{center}
+    \scalebox{0.8}{\input{RUIMTEGEODESIE/FIGS/keplerelementen.pdf_t}}
+    \caption{Les éléments orbitaux (ou de Kepler)}
+    \label{fig:keplerelementen}
+  \end{center}
+\end{figure}
+
+La position de l'orbite dans son plan est définie par la position de la ligne
+joignant le centre du corps attractif $M$ au péricentre\footnote{Cette ligne
+  est appelée \emph{ligne des apsides} dans le cas d'un mouvement elliptique}
+$P$. Plus précisément, on définit le périgée\footnote{Le périgée est le
+  péricentre dans le cas d'un satellite de la terre. On parle de périhélie
+  pour une planète ou une sonde interplanétaire.} de l'orbite par l'angle
+$\omega$ que fait l'axe $\vec{OP}$ avec la ligne des noeuds. Cet angle est
+appelé l'\textbf{argument du périgée} et est compris entre \degprint{0} et
+\degprint{360}. L'angle $\omega$ n'est pas défini dans le cas d'un mouvement
+circulaire.
+
+
+La dimension de la conique est déterminée par son \textbf{demi-grand axe}
+$a_s$, tandis que l'\textbf{excentricité} $e$ détermine la forme de l'orbite.
+
+La position du satellite étant définie par son anomalie vraie $\theta$ et son
+rayon vecteur $r$, il est nécessaire de connaître l'anomalie excentrique
+$E$. Ceci implique de connaître la date $t_P$ de passage au péricentre afin
+de résoudre l'équation de \textsc{Kepler}. $t_P$ fixe le péricentre, et par
+conséquent l'orbite, dans le plan orbital. Souvent ce paramètre est remplacé
+par le couple $(\overline{M}_0,t_0)$ obtenu par~:
+\begin{displaymath}
+  \overline{M} = n (t-t_P) = n( t-t_0 ) + n ( t_0-t_P ) = n(t-t_0) + \overline{M}_0
+\end{displaymath}
+
+\begin{tabularx}{17cm}{lllX}
+  avec~: & $t_0$ & $\ldots$ & un temps de référence appartenant à un
+  arc d'orbite du satellite \\
+  & $\overline{M}_0$ & $\ldots$ & l'anomalie moyenne à l'instant de
+  référence $t_0$ \\
+\end{tabularx}
+
+On définit également les concepts suivants~:\\
+\begin{tabularx}{17cm}{lX}
+  $\Omega+\omega$ & = la  \emph{longitude} du périgée~; \\
+  $\omega+\theta$ & = l'\emph{argument de latitude} du satellite~; \\
+  $\Omega+\omega+\theta$ & = la \emph{longitude orbitale} du satellite~; \\
+  $\Omega+\omega+\overline{M}$ & = la \emph{longitude moyenne} du satellite. \\
+\end{tabularx}
+
+Les composantes de vitesse dans les coordonnées de trajectoire du satellite
+sont calculées selon\footnote{L'élaboration de ces équations repose sur les
+  équations~\vref{eq:Kepler1Wisk}, \vref{eq:13} et \vref{eq:14}}~:
+\begin{equation}
+  \label{eq:15}
+  \left[
+    \begin{array}[h]{c}
+      \dot x \\ \dot y \\ \dot z 
+    \end{array} 
+  \right] = \left[
+    \begin{array}[h]{c}
+      -\sin E \\ \sqrt{1-e^2} \cos E \\ 0 
+    \end{array}
+  \right] \frac{n a_s}{1 - e \cos E} = \left[
+    \begin{array}[h]{c}
+      -\sin\theta \\ e + \cos\theta \\ 0
+    \end{array}
+  \right] \frac{n a_s}{\sqrt{1 - e^2}}
+\end{equation}
+
+
+\section{La solution du problème des éphémérides}
+\label{sec:efemeriden}
+
+
+\begin{deffr}
+  \textbf{Ephémérides} \\
+  Des éphémérides sont des tableaux ou des fonctions qui permettent de
+  localiser une planète ou un satellite (naturel ou artificiel) sur son
+  orbite en fonction du temps
+\end{deffr}
+
+Les coordonnées du satellite sont déterminées par les lois de \textsc{Kepler}
+dans la référence $(Oxyz)$ liée au plan orbital
+(Figuur~\vref{fig:poolcoord}). Tableau~\vref{tab:efemeriden} fait la synthèse
+~:
+\begin{compactitem}
+\item des calculs qui mènent à la déterminaison de la position orbitale et de
+  la vitesse du satellite exprimée en coordonnées polaires $\left( r, \theta
+  \right)$, et
+\item des transformations des coordonnées polaires $\left( r, \theta \right)$
+  vers les coordonnées orbitales cartésiennes $\left( F_1xyz \right)$
+  (Figure~\vref{fig:anomalieE})
+\end{compactitem}
+
+\begin{longtable}{|l|l|p{.45\linewidth}|}
+  \rowcolor{black}\textbf{\color{white}Grandeur} &
+  \textbf{\color{white}Formule} & \textbf{\color{white}Remarque}
+  \\\hline\hline
+  \endhead
+
+  \hline \multicolumn{3}{r}{{\scriptsize{Suite sur la page suivante}}} \\
+  \endfoot
+
+  \hline
+  \caption{Solution au problème d'éphéméride pour une orbite en forme
+    d'ellipse}
+  \label{tab:efemeriden}
+  \endlastfoot 
+
+%  \multicolumn{3}{l}{\rowcolor{grijs}Calculs préparatifs} \\
+  Troisième loi de Kepler & $\displaystyle\frac{{a_s}^3}{T^2} =
+  \displaystyle\frac{GM}{4 \pi^2}$ &
+  Section~\vref{sec:Veralg-derde-wet} et Equ~\vref{eq:Kepler2Wisk} \\
+  Vitesse angulaire moyenne & $n = \displaystyle\frac{2 \pi}{T}$ &
+  Section~\vref{sec:Veralg-tweede-wet} \\
+  Anomalie moyenne & $\overline{M} = n (t-t_P)$ &
+  Section~\vref{sec:excenanom-tijd} \\
+  Anomalie excentrique & $E-e \sin E = \overline{M}$ &
+  Section~\vref{sec:excenanom-tijd} et Equ~\vref{eq:45} \\\hline\hline
+
+%   \multicolumn{3}{l}{\rowcolor{grijs}Coordonnées polaires $\left( r, \theta
+%     \right)$ dans le plan orbital} \\
+  Distance au péricentre & $r = a_s (1-e \cos E)$ &
+  Section~\vref{sec:afst-funct-excentr} et Equ~\vref{eq:42} \\
+  Anomalie vraie & $\tan\frac{\theta}{2} = \sqrt{\frac{1+e}{1-e}}
+  \tan\frac{E}{2}$ & Section~\vref{sec:ware-anom-funct} et Equ~\vref{eq:43}
+  \\\hline\hline
+
+  \rowcolor{grijs}
+  Coordonnées d'orbite $\left( xyz \right)$ & ~ & \\
+  & $x = a_s ( \cos E - e )$ &
+  Section~\vref{sec:afst-funct-excentr} et Equ~\vref{eq:42} \\
+  & $y = a_s \sqrt{1-e^2} \sin E$ & Section~\vref{sec:afst-funct-excentr}
+  et Equ~\vref{eq:41} \\
+  & $z = 0$ & Section~\vref{sec:Besprvergbanen} \\\hline\hline
+
+  \multicolumn{3}{l}{\rowcolor{grijs}Vitesse en coordonnées orbitales $(\dot
+    x,\dot y,\dot z)$} \\
+  & \multicolumn{2}{|l|}{$\left[
+      \begin{array}[h]{c}
+        \dot x \\ \dot y \\ \dot z 
+      \end{array} 
+    \right] = \left[
+      \begin{array}[h]{c}
+        -\sin E \\ \sqrt{1-e^2} \cos E \\ 0 
+      \end{array}
+    \right] \frac{n a_s}{1 - e \cos E} $  \quad{Equ~\vref{eq:15}}} \\\hline
+\end{longtable} 
+
+
+ 
+% NEXT BLOCK MOVED TO A DEDICATED SUB-FILE "transformaties.fr.tex"
+% (P.Fardeau, Jan 2009))
+
+% \section{Matrice de transformation vers le système d'axes orbital}
+% \label{sec:Transform-orbiet}
+
+% A partir du référentiel inertiel $R \equiv (0XYZ)$ on peut passer au
+% système d'axes orbital $(Oxyz)$ par l'application d'un certain nombre de
+% matrices de rotations élémentaires et vice versa. La matrice de
+% transformation ${\cal R}$ est obtenue par ~:
+% \begin{eqnarray*}
+%   {\cal R} &=& {\cal R}_3(\omega) {\cal R}_1(i){\cal R}_3(\Omega) \\
+%   &~& \\ &=&
+%   \left[
+%     \begin{array}[h]{ccc}
+%       \cos\omega \cos\Omega - \sin\omega \cos i \sin\Omega &
+%       \cos\omega \sin\Omega + \sin\omega \cos i \cos\Omega &
+%       \sin\omega \sin i \\
+%       -\sin\omega \cos\Omega - \cos\omega \cos i \sin\Omega &
+%       -\sin\omega \sin\Omega + \cos\omega \cos i \cos\Omega &
+%       \cos\omega \sin i \\
+%       \sin i \sin\Omega &
+%       -\sin i \cos\Omega &
+%       \cos i
+%     \end{array}
+%   \right]
+% \end{eqnarray*}
+
+
+% \begin{figure}[htbp]
+%   \begin{center}
+%     \scalebox{0.8}{\input{RUIMTEGEODESIE/FIGS/localorbitalrefsyst.pdf_t}}
+%     \caption{La référence orbitale locale}
+%     \label{fig:localorbitalrefsyst}
+%   \end{center}
+% \end{figure}
+% D'une façon analogue, on peut calculer la matrice de transformation qui
+% permet le passage vers une référence locale orbitale $(mRSW)$
+% avec~: \\
+% \begin{tabularx}{17cm}{lllX}
+%   avec~: & $m$ & $\ldots$ & la position actuelle du satellite est
+%   l'origine de la référence orbitale locale \\
+%   & $R$ & $\ldots$ & vecteur unitaire dirigé suivant le vecteur de direction $\vec{r}$ \\
+%   & $W$ & $\ldots$ & vecteur unitaire parallèle à la vitesse de surface $\vec{H}$ \\
+%   & $S$ & $\ldots$ & complète la référence directe.\\
+% \end{tabularx}
+% Cette matrice de transformation est obtenue en remplaçant l'argument du
+% périgée $\omega$ par l'argument de latitude $\omega+\theta$ du satellite
+% dans la relation précédente.
+
+
+
+
+%%% Local Variables:
+%%% mode: latex
+%%% TeX-master: "../as003master.fr"
+%%% End:

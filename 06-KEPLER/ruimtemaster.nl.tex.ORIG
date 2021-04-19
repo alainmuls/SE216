@@ -1,0 +1,21 @@
+
+%%% subdir RUIMTEGEODESIE
+\chapter{Ruimtegeodesie}
+\label{sec:ruimtegeodesie}
+
+\minitoc
+
+
+\input{./RUIMTEGEODESIE/inleiding.nl}
+\input{./RUIMTEGEODESIE/kepler.nl}
+\input{./RUIMTEGEODESIE/interpretatie.nl}
+\input{./RUIMTEGEODESIE/vergelijkingkepler.nl}
+\input{./RUIMTEGEODESIE/elementskepler.nl}
+\input{./RUIMTEGEODESIE/transformaties.nl}
+
+
+
+%%% Local Variables: 
+%%% mode: latex
+%%% TeX-master: "../as003master.nl"
+%%% End: 

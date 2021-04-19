@@ -1,0 +1,161 @@
+%%
+%% conicsections.tex
+%%
+%% Made by Alain Muls
+%% Login   <amuls@geod02>
+%%
+%% Started on  Thu Jan  8 15:45:01 2009 Alain Muls
+%% Last update Thu Jan  8 15:45:01 2009 Alain Muls
+%%
+
+
+\chapter{De conische secties}
+\label{sec:conische-secties}
+
+\section{Definitie van de konieken of conische secties}
+\label{sec:def-koniek}
+
+
+Een \textbf{conische sectie} of \textbf{koniek} wordt gedefinieerd als de
+kromme die wordt bekomen door de intersectie van een kegel met een vlak.
+\begin{figure}[!ht]
+  \centering
+  \includegraphics[width=.8\linewidth{}]{./06-KEPLER/FIGS/koniek1}
+  \caption{Vorming van een conische sectie of koniek}
+  \label{fig:konischesectie}
+\end{figure}
+De \textbf{hyperbool}, de \textbf{parabool} en de \textbf{ellips} zijn de 3
+types konieken, de \textbf{cirkel} is een bijzonder geval van de ellips.
+Wanneer de snijding tussen het vlak en de kegel
+(Figuur~\vref{fig:konischesectie}) een gesloten kromme is, bekomt men de
+ellips. Wanneer het vlak evenwijdig is aan één van de beschrijvende rechten
+van de kegel, dan is de koniek onbegrensd en wordt hij parabool genoemd. In
+het andere geval bekomt men een hyperbool waarbij het vlak beide kanten van
+de kegel snijdt.
+
+
+
+Konieken worden gekenmerkt door de volgende eigenschap
+(Figuur~\vref{fig:geometriekoniek}) die afhankelijk is van één vast punt $F$
+(het brandpunt), een rechte $L$ (de directrice) en een niet negatief reëel
+getal $e \geq 0$ (de excentriciteit)~:
+\begin{defnl}
+  \textbf{Een conische sectie} \\
+  Een conische sectie wordt gevormd door alle punten voor de welke de afstand
+  tot het brandpunt $F$ gelijk is aan $e$-maal hun afstand tot de directrice
+  $L$.
+\end{defnl}
+Wanneer de excentriciteit $0 \leq e < 1$, dan is de koniek een ellips, voor
+$e = 1$ is de koniek een parabool en voor $e > 1$, de koniek is een
+hyperbool.
+\begin{figure}[!ht]
+  \centering
+  \includegraphics[width=.35\linewidth{}]{./06-KEPLER/FIGS/koniek2}
+  \caption{Geometrische eigenschap van een koniek}
+  \label{fig:geometriekoniek}
+\end{figure}
+
+
+
+\section{Cartesiaanse en polaire voorstelling van een koniek}
+\label{sec:cartesischpolairkoniek}
+
+In een cartesische coördinatensysteem is de grafiek van een kwadratische
+functie in 2 veranderlijken $x$ en $y$ steeds een conische sectie. De
+vergelijking is van de vorm~:
+\begin{displaymath}
+  A x^2 + B xy + C y^2 + D x + E y + F = 0
+\end{displaymath}
+Wanneer~:
+\begin{tabularx}{\textwidth{}}{llX}
+  $B^2 - 4 A C < 0$ & \ldots{} & de koniek is een ellips. Wanneer $A=C$ en
+  $B=0$ dan bekomt men een cirkel, \\
+  $B^2 - 4 A C = 0$ & \ldots{} & de koniek is een parabool,\\
+  $B^2 - 4 A C > 0$ & \ldots{} & de koniek is een hyperbool.
+\end{tabularx}
+
+In polaire coördinaten $\left( \rho,\theta \right)$, met één brandpunt in de
+oorsprong en, indien beschikbaar, het andere brandpunt gelegen op de
+referentierichting ($\theta = \degprint{0}$), wordt een koniek voorgesteld
+door~:
+\begin{displaymath}
+  \rho = \frac{l}{1 + e \cos \theta}
+\end{displaymath}
+waarbij $l$ de halve lengte is van de koorde doorheen een brandpunt
+evenwijdig aan de directrice.
+
+\section{Parameters van een koniek}
+\label{sec:parameters-koniek}
+
+De \textbf{lineaire excentriciteit} $\epsilon = ae$ is de afstand van het
+centrum tot het brandpunt (of één van beide brandpunten). \\
+De \textbf{loodrechte koorde} $2l$ is de lengte van de koorde evenwijdig
+aan de directrice $L$ doorheen een brandpunt. \\
+De \textbf{brandpuntsparameter} $q$ is de afstand van één van beide
+brandpunten tot de directrice.
+\begin{figure}[!ht]
+  \centering
+  \scalebox{0.8}{\input{./06-KEPLER/FIGS/koniekparameter.pdf_t}}
+  \caption{De parameters van een koniek}
+  \label{fig:parameterkoniek}
+\end{figure}
+
+
+
+\begin{longtable}{|c|c|c|c|c|c|}
+  \rowcolor{black}\textbf{\color{white}Koniek} &
+  \textbf{\color{white}Vergelijking} & \textbf{\color{white}Excentriciteit} &
+  \textbf{\color{white}Lineaire} & \textbf{\color{white}Halve lood-} &
+  \textbf{\color{white}Brandpunts-} \\
+  \rowcolor{black} & & & \textbf{\color{white}excentriciteit} &
+  \textbf{\color{white}rechte koorde} &
+  \textbf{\color{white}parameter} \\
+  \rowcolor{black} & & \textbf{\color{white}$e$} &
+  \textbf{\color{white}$\epsilon=ae$} & \textbf{\color{white}$l$} &
+  \textbf{\color{white}$q$} \\
+  \hline\hline
+  \endhead
+
+  \hline \multicolumn{3}{r}{{\scriptsize{Vervolg op volgende bladzijde}}} \\
+  \endfoot
+
+  cirkel & $x^2+y^2 = r^2$ & 0 & 0 & $r$ & $\infty$ \\\hline
+
+  \multirow{2}{*}{ellips} & $\displaystyle\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1$ &
+  \multirow{2}{*}{$\displaystyle\frac{\sqrt{a^2-b^2}}{a}$} &
+  \multirow{2}{*}{$\displaystyle\sqrt{a^2-b^2}$} &
+  \multirow{2}{*}{$\displaystyle\frac{b^2}{a}$} &
+  \multirow{2}{*}{$\displaystyle\frac{b^2}{\sqrt{a^2-b^2}}$} \\
+  & $\displaystyle\frac{x^2}{b^2} + \frac{y^2}{a^2} = 1$ & & & & \\\hline
+
+  \multirow{2}{*}{parabool} & $y^2 = 4ax$ & \multirow{2}{*}{1} &
+  \multirow{2}{*}{$a$} & \multirow{2}{*}{$2a$} & \multirow{2}{*}{$2a$} \\
+  & $x^2 = 4ay$ & & & & \\\hline
+
+  \multirow{2}{*}{hyperbool} & $\displaystyle\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1$ &
+  \multirow{2}{*}{$\displaystyle\frac{\sqrt{a^2+b^2}}{a}$} &
+  \multirow{2}{*}{$\displaystyle\sqrt{a^2+b^2}$} &
+  \multirow{2}{*}{$\displaystyle\frac{b^2}{a}$} &
+  \multirow{2}{*}{$\displaystyle\frac{b^2}{\sqrt{a^2+b^2}}$} \\
+  & $\displaystyle\frac{x^2}{b^2} - \frac{y^2}{a^2} = 1$ & & & & \\\hline
+
+
+
+  \hline
+  \caption{Parameters van een koniek}
+  \label{tab:koniek}
+  \endlastfoot
+
+\end{longtable}
+
+
+
+
+
+
+%%% Local Variables:
+%%% mode: latex
+%%% TeX-master: "../as003master.nl"
+%%% eval: (ispell-change-dictionary "nederlands")
+%%% eval: (flyspell-mode 1)
+%%% End:

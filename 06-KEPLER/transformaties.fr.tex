@@ -1,0 +1,200 @@
+\section{Matrice de transformation à partir de et vers le système d'axes orbital}
+\label{sec:Transform-orbiet}
+
+
+\subsection{Les angles d' Euler}
+\label{sec:hoeken-Euler}
+
+Las angles d'\textsc{Euler} permettent d'exprimer l'orientation dans l'espace
+d'un système référentiel vis-à-vis d'un autre système référentiel, à l'aide
+d'au maximum troi rotations élémentaires successives. Sur la
+figure~\vref{fig:eulerangles} le système référentiel sur lequel la rotation
+doit être effectuée est dénoté par $\left( x_s, y_s, z_s \right) $ et le
+système référentiel (fixe) par $\left( x_t, y_t, z_t \right)$.
+\begin{figure}[!ht]
+  \centering
+  \scalebox{.9}{\input{./06-KEPLER/FIGS/eulerangles.pdf_t}}
+  \caption{Les angles d'Euler entre deux références dans l'espace}
+  \label{fig:eulerangles}
+\end{figure}
+La ligne $NN'$ est la ligne de noeuds et est formée par la ligne
+d'intersection des plan de référence des deux références. Les angles sont~: \\
+\begin{tabularx}{\linewidth{}}{llX}
+  $\alpha$ & \ldots{} & angle entre l'axe $x_t$ et la ligne de noeuds $NN'$, \\
+  $\beta$ & \ldots{} & angle entre l'axe $z_t$ et l'axe $z_s$, \\
+  $\gamma$ & \ldots{} & angle entre la ligne de noeuds $NN'$ et l'axe $x_s$.\\
+\end{tabularx}
+Les angles sont positifs quand la rotation est liée de façon directe à
+l'orientation de l'axe autour duquel la rotation élémentaire est
+effectuée. Dans la figure~\vref{fig:eulerangles} la convention $z-x-z$ est
+représentée, ce qui est une des différentes représentations, les autres
+conventions étant $x-y-z$,
+$z-y-x$, \ldots{}.
+
+Pour la convention $z-x-z$ les angles $\alpha$ et $\gamma$ sont définis  modulo $2 \pi$
+(par exemple compris dans $\left[ -\pi \ldots +\pi \right]$ ou $\left[ 0
+  \ldots 2\pi \right]$) tandis que l'angle $\beta$ est défini modulo $\pi$
+(de $\left[ 0 \ldots \pi \right]$ ou $\left[ -\pi/2 \ldots +\pi/2 \right]$).
+
+Les angles $\alpha$, $\beta$ et $\gamma$ sont définis de façon univoque sauf
+dans le cas singulier quand les deux plan de référence  $x_sy_s$ et
+$x_ty_t$ coïncident. Quand l'axe $z_s$ coïncide avec l'axe $z_t$ ($\beta=0$),
+alors il n'y a que moyen de déterminer la somme $\alpha + \gamma$. Quand les
+deux axes $z$ sont orientés de façon opposée ($\beta=-\pi$), alors il n'y a
+que moyen de déterminer la différence $\alpha-\gamma$. Ces incertitudes sont
+dénotées par le terme \emph{gimball lock}.
+
+
+\subsection{Application sur le mouvement d'un corps céleste}
+\label{sec:toepassing-eulerangle}
+
+La référence orbitale $(F_1xyz)$ est transformée vers la référence inertielle
+$(OXYZ)$ en se basant sur 3 rotations élémentaires successives
+(Figure~\vref{fig:orbit2inertial}).
+\begin{figure}[!ht]
+  \centering
+  \scalebox{.9}{\input{./06-KEPLER/FIGS/orbit2inertial.pdf_t}}
+  \caption{Passage de la référence orbitale $(F_1xyz)$ vers la référence inertielle $(OXYZ)$}
+  \label{fig:orbit2inertial}
+\end{figure}
+La transformation est réalisée par application de~:
+\begin{compactitem}
+\item d'abord on fait correspondre l'axe orbitale $x$ avec la ligne des
+  noeuds $NON'$ par l'application d'une rotation indirecte autour de l'axe
+  orbital $z$ avec une amplitude $\omega$~: \hfill{${\cal R}_3(-\omega)$}. \\
+  L'axe orbital $x$-as (axe $y$) tourne dans la plan orbital et vient
+  s'alligner sur $ON$. On obtient le systèmes d'axes $Ox' y' z'$ où $x'
+  \equiv ON$ et $z' \equiv z$.
+\item après, on fait basculer le plan orbital autour de la ligne des noeuds
+  (l'axe $x'$) et on fait correspondre ce plan avec le plan équatorial. La
+  rotation est indirecte autour d'un type d'axe $x'$ avec une amplitude de $i$~:
+  \hfill{${\cal
+      R}_1(-i)$}. \\
+  L'axe $z' \equiv z$ bascule jusqu'à ce qu'il corresponde avec l'axe
+  inertiel $Z$. De ceci suit aussi que l'axe $y'$-as bascule jusqu'à ce qu'il
+  se trouve dans le plan équatorial. On passe du système d'axes $0x' y' z'$
+  au système $Ox''y''z''$ où $x'' \equiv x'$ et $z'' \equiv Z$.
+\item finalement, on effectue un rotation autour de l'axe $z''$ en sens
+  indirecte avec une amplitude de $\Omega$ pour que l'axe $x''$ coïncide avec
+  l'axe $X$~: \hfill{${\cal R}_3(-\Omega)$}.\\
+  De ceci suit que l'axe $y''$ coïncide à son tour avec l'axe $Y$.
+\end{compactitem}
+La transformation du système d'axes orbital $(F_1xyz)$ vers le système d'axes
+inertiel $(OXYZ)$ ce déroule suivant~:
+\begin{equation}
+  \label{eq:12}
+  \left[
+    \begin{array}[h]{l}
+      X \\ Y \\ Z
+    \end{array}
+  \right] = {\cal R}_3(-\Omega) {\cal R}_1(-i) {\cal R}_3(-\omega)
+  \left[
+    \begin{array}[h]{l}
+      x \\ y \\ z
+    \end{array}
+  \right]
+\end{equation}
+ce qui donne après élaboration la matrice de rotation qui suit~:
+\begin{eqnarray*}
+  {\cal R}_{\text{orb} \rightarrow \text{ECI}} &=& {\cal R}_3(-\omega) {\cal
+    R}_1(-i){\cal R}_3(-\Omega) \\[\parskip]
+  &=&  \left[
+    \begin{array}[h]{ccc}
+      \cos\Omega \cos\omega - \sin\Omega \cos i \sin\omega &
+      -\sin\Omega \sin\omega - \sin\Omega \cos i \cos\omega &
+      \sin\Omega \sin i \\
+      \sin\Omega \cos\omega + \cos\Omega \cos i \sin\omega &
+      -\sin\Omega \sin\omega + \cos\Omega \cos i \cos\omega &
+      -\cos\Omega \sin i \\
+      \sin i \sin\omega &
+      \sin i \cos\omega &
+      \cos i
+    \end{array}
+  \right]
+\end{eqnarray*}
+
+
+A partir de la référence inertielle $R \equiv (0XYZ)$, l'application d'un nombre de
+matrices de rotation élémentaires permet le passage vers un
+système d'axes orbital $(F_1xyz)$. La matrice de transformation ${\cal R}$
+est obtenue par~:
+\begin{displaymath}
+  {\cal R}_{\text{ECI} \rightarrow \text{orb}} = {\cal R}_3(\omega) {\cal
+    R}_1(i){\cal R}_3(\Omega) = {\cal R}_{\text{orb} \rightarrow \text{ECI}}^{-1}
+\end{displaymath}
+
+A partir de la référence inertielle $0XYZ$ les coordonnées fixes vis-à-vis de
+la terre pour le satellite peuvent être obtenus par l'application d'une rotation directe ${\cal R}_3 \left(
+  \GAST \right)$ autour de l'axe $Z$ avec une amplitude égale au $\GAST$ (Greenwich Apparent Sideral Time).
+\begin{displaymath}
+  \begin{array}[h]{l}
+    {\cal R}_{\text{ECI} \rightarrow \text{ECEF}} = {\cal R}_3 (\GAST) \\[\parskip]
+    \left[
+      \begin{array}[h]{l}
+        X \\ Y \\ Z
+      \end{array}
+    \right]_{\text{ECEF}}
+    = {\cal R}_3 (\GAST)
+    \left[
+      \begin{array}[h]{l}
+        X \\ Y \\ Z
+      \end{array}
+    \right]_{\text{ECI}}
+  \end{array}
+\end{displaymath}
+
+
+
+
+% A partir du référentiel inertiel $R \equiv (0XYZ)$ on peut passer au système
+% d'axes orbital $(Oxyz)$ par l'application d'un certain nombre de matrices de
+% rotations élémentaires et vice versa. La matrice de transformation ${\cal R}$
+% est obtenue par ~:
+% \begin{eqnarray*}
+%   {\cal R} &=& {\cal R}_3(\omega) {\cal R}_1(i){\cal R}_3(\Omega) \\
+%   &~& \\ &=&
+%   \left[
+%     \begin{array}[h]{ccc}
+%       \cos\omega \cos\Omega - \sin\omega \cos i \sin\Omega &
+%       \cos\omega \sin\Omega + \sin\omega \cos i \cos\Omega &
+%       \sin\omega \sin i \\
+%       -\sin\omega \cos\Omega - \cos\omega \cos i \sin\Omega &
+%       -\sin\omega \sin\Omega + \cos\omega \cos i \cos\Omega &
+%       \cos\omega \sin i \\
+%       \sin i \sin\Omega &
+%       -\sin i \cos\Omega &
+%       \cos i
+%     \end{array}
+%   \right]
+% \end{eqnarray*}
+
+
+% \begin{figure}[htbp]
+%   \begin{center}
+%     \scalebox{0.8}{\input{./06-KEPLER/FIGS/localorbitalrefsyst.pdf_t}}
+%     \caption{La référence orbitale locale}
+%     \label{fig:localorbitalrefsyst}
+%   \end{center}
+% \end{figure}
+% D'une façon analogue, on peut calculer la matrice de transformation qui
+% permet le passage vers une référence locale orbitale $(mRSW)$
+% avec~: \\
+% \begin{tabularx}{17cm}{lllX}
+%   avec~: & $m$ & $\ldots$ & la position actuelle du satellite est
+%   l'origine de la référence orbitale locale \\
+%   & $R$ & $\ldots$ & vecteur unitaire dirigé suivant le vecteur de direction $\vec{r}$ \\
+%   & $W$ & $\ldots$ & vecteur unitaire parallèle à la vitesse de surface $\vec{H}$ \\
+%   & $S$ & $\ldots$ & complète la référence directe.\\
+% \end{tabularx}
+% Cette matrice de transformation est obtenue en remplaçant l'argument du
+% périgée $\omega$ par l'argument de latitude $\omega+\theta$ du satellite dans
+% la relation précédente.
+
+
+
+%%% Local Variables:
+%%% mode: latex
+%%% TeX-master: "../as003master.nl"
+%%% eval: (ispell-change-dictionary "francais")
+%%% eval: (flyspell-mode 1)
+%%% End:

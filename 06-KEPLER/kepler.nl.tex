@@ -1,0 +1,479 @@
+
+\section{Het Kepler probleem}
+\label{sec:Kepler-probleem}
+
+
+
+\subsection{Het probleem der Twee Lichamen}
+\label{sec:probleem-Twee-Lich}
+
+Het Kepler probleem staat ook bekend onder de naam ``\emph{Het
+  Probleem der Twee Lichamen}'' waarbij men bestudeert wat de baan is
+van een puntmassa $m$ onder de invloed van de gravitationele werking
+van een puntmassa $M$. Dit probleem heeft een analytische oplossing en
+wordt veelal gebruikt als uitgangspunt voor de analytische
+storingsrekening, waarbij stoorkrachten het ideale twee lichamen
+stelsel verstoren.
+
+De bewegingsvergelijking van een satelliet geformuleerd in een
+inertieel coördinatensysteem luidt~:
+\begin{equation}
+  \label{eq-rmtg:31}
+  \ddot{\vec{x}} = \nabla V + \sum_i \vec{f}^i
+\end{equation}
+waarbij $\ddot{\vec{x}}$ de versnellingsvector in het inertiële
+stelsel en $V$ de gravitationele potentiaalfunctie voorstelt. De
+vectoren $\vec{f}^i$ zijn additionele stoorversnellingen. De vorm van
+de gravitationele potentiaalfunctie $V$ wordt behandeld in
+paragraaf\vref{sec:Fysische-Geodesie} en is een scalaire functie die
+de potentiële energie voorstelt uitgeoefend door het geheel van
+elementaire massadeeltjes die de aantrekkende massa $M$ samenstellen.
+De gradiënt $\nabla V$ van de potentiaalfunctie is bovendien gericht
+volgens de richting van de valversnelling. De vectoriële
+vergelijking~\vref{eq-rmtg:31} kan herschreven worden als~:
+\begin{eqnarray}
+  \label{eq-rmtg:32}
+  \left\{
+    \begin{array}[h]{rcl}
+      \ddot x &=& \frac{\partial V}{\partial x} + \sum_i f_x^i \\
+      \ddot y &=& \frac{\partial V}{\partial y} + \sum_i f_y^i \\
+      \ddot z &=& \frac{\partial V}{\partial z} + \sum_i f_z^i
+    \end{array}
+  \right.
+\end{eqnarray}
+De vergelijkingen~\vref{eq-rmtg:32} zijn algemeen en kunnen voor
+iedere potentiaalfunctie $V$ gebruikt worden.
+
+Voor het Kepler probleem of het probleem der twee lichamen beperken we
+de potentiaalfunctie tot de centrale term $V=\frac{GM}{r} =
+\frac{\mu}{r}$ van de aardse graviteitspotentiaal. Hierbij is $GM=\mu$
+de gravitationele constante van de aarde en is $r$ de afstand tussen
+het massamiddelpunt van de aarde en de locatie $(x,y,z)$. Het stelsel
+van drie tweede graad differentiaalvergelijkingen~\vref{eq-rmtg:32}
+kan herleid worden tot een stelsel van zes differentiaalvergelijkingen
+van de eerste graad~:
+\begin{equation}
+  \label{eq-rmtg:33}
+  \left\{
+    \begin{array}[h]{rclrcl}
+      \frac{\partial x}{\partial t} &=& \dot x \qquad \qquad \qquad &
+      \frac{\partial \dot x}{\partial t} &=& \frac{-\mu x}{r^3} \\
+      \frac{\partial y}{\partial t} &=& \dot y \qquad \qquad \qquad &
+      \frac{\partial \dot y}{\partial t} &=& \frac{-\mu y}{r^3} \\
+      \frac{\partial z}{\partial t} &=& \dot z \qquad \qquad \qquad &
+      \frac{\partial \dot z}{\partial t} &=& \frac{-\mu z}{r^3}
+    \end{array}
+  \right.
+\end{equation}
+
+
+\subsection{Oplossing van het Kepler probleem}
+\label{sec:Oplossing-Kepl-probl}
+
+Tot nu toe hebben we aangenomen dat de coördinaten $(x,y,z)$ een
+inertieel systeem vormden. Vanaf hier nemen we echter aan dat $x$ en
+$y$ gelegen zijn in het baanvlak van de satelliet terwijl de
+coördinaat $z=0$.
+
+De oplossing van het probleem van Kepler verloopt door de
+vergelijkingen~\vref{eq-rmtg:33} uit te drukken in poolcoördinaten
+$(r,\theta)$ (Figuur~\vref{fig:poolcoord})~:
+\begin{figure}[htbp]
+  \begin{center}
+    \input{./06-KEPLER/FIGS/poolcoord.pdf_t}
+    \caption{Het Kepler probleem in poolcoördinaten}
+    \label{fig:poolcoord}
+  \end{center}
+\end{figure}
+\begin{displaymath}
+  \left\{
+    \begin{array}[h]{l}
+      x = r \cos \theta \\
+      y = r \sin \theta
+    \end{array}
+  \right.
+\end{displaymath}
+Na differentiëring bekomt men de snelheids- en
+versnellingscomponenten~:
+\begin{equation}
+  \label{eq:14}
+  \left\{
+    \begin{array}[h]{l}
+      \dot x = \dot r \cos\theta - r \dot \theta \sin\theta \\
+      \dot y = \dot r \sin\theta + r \dot \theta \cos\theta \\
+    \end{array}
+  \right.
+\end{equation}
+\begin{displaymath}
+  \left\{
+    \begin{array}[h]{l}
+      \ddot x = \ddot r \cos\theta - 2 \dot r \dot\theta \sin\theta - r
+      \ddot\theta \sin\theta - r \dot\theta^2 \cos\theta \\
+      \ddot y = \ddot r \sin\theta + 2 \dot r \dot\theta \cos\theta + r
+      \ddot\theta \cos\theta - r \ddot\theta^2 \sin\theta
+    \end{array}
+  \right.
+\end{displaymath}
+De versnellingscomponent kan ook geschreven worden als~:
+\begin{equation}
+  \label{eq-rmtg:34}
+  \left[
+    \begin{array}[h]{l}
+      \ddot x \\
+      \ddot y
+    \end{array}
+  \right] =
+  \left[
+    \begin{array}[h]{ll}
+      \cos\theta & -\sin\theta \\
+      \sin\theta &  \cos\theta
+    \end{array}
+  \right]
+  \left[
+    \begin{array}[h]{l}
+      \ddot r - r \dot\theta^2 \\
+      2 \dot r \dot\theta + r \ddot \theta
+    \end{array}
+  \right]
+\end{equation}
+De gradiënt in de uitdrukkingen~\vref{eq-rmtg:32} en~\vref{eq-rmtg:33} wordt door een
+verandering van veranderlijken omgevormd tot~:
+\begin{displaymath}
+  \left[
+    \begin{array}[h]{l}
+      \frac{\partial V}{\partial x} \\
+      \frac{\partial V}{\partial y}
+    \end{array}
+  \right] =
+  \left[
+    \begin{array}[h]{cc}
+      \frac{\partial r}{\partial x} & \frac{\partial \theta}{\partial x} \\
+      \frac{\partial r}{\partial y} & \frac{\partial \theta}{\partial y}
+    \end{array}
+  \right]
+  \left[
+    \begin{array}[h]{l}
+      \frac{\partial V}{\partial r} \\
+      \frac{\partial V}{\partial \theta}
+    \end{array}
+  \right]
+\end{displaymath}
+zodat we in het specifieke geval van het probleem der twee lichamen
+kunnen schrijven dat~:
+\begin{equation}
+  \label{eq-rmtg:35}
+  \left[
+    \begin{array}[h]{l}
+      \frac{\partial V}{\partial x} \\
+      \frac{\partial V}{\partial y}
+    \end{array}
+  \right] =
+  \left[
+    \begin{array}[h]{cc}
+      \cos\theta & \frac{-\sin \theta}{r} \\
+      \sin\theta & \frac{\cos \theta}{r}
+    \end{array}
+  \right]
+  \left[
+    \begin{array}[h]{l}
+      \frac{-\mu}{r^2} \\
+      0
+    \end{array}
+  \right]
+\end{equation}
+Door vergelijkingen~\vref{eq-rmtg:35} en~\vref{eq-rmtg:34} in te
+vullen in formule~\vref{eq-rmtg:33} vindt men het stelsel van twee
+differentiaalvergelijkingen die de beweging van de puntmassa $m$ rond
+de puntmassa $M$ beschrijft~:
+\begin{eqnarray}
+  \label{eq-rmtg:36} \ddot r - r \dot\theta^2 &=& \frac{-\mu}{r^2} \\
+  \label{eq-rmtg:37} 2 \dot r \dot\theta + r \ddot\theta &=& 0
+\end{eqnarray}
+
+
+\subsection{De impulsenwet}
+\label{sec:impulsenwet}
+
+De interpretatie van de vergelijkingen~\vref{eq-rmtg:36}
+en~\vref{eq-rmtg:37} vereist de introductie van de impulsenwet. De
+impulsenwet stelt dat het uitwendig product van de positievector $\vec
+r=\vec x$ met zijn snelheidsvector $\vec v=\dot {\vec x}$ een vector
+is die constant is in \textbf{grootte} en \textbf{richting}. Dit
+uitwendig product geeft~:
+\begin{equation}
+  \label{eq-rmtg:39}
+  \vec r \times \vec v = \vec x \times \dot {\vec x} = \vec H \quad
+  \Rightarrow \quad
+  \left[
+    \begin{array}[h]{ll}
+      x \\ y \\ 0
+    \end{array}
+  \right] \times
+  \left[
+    \begin{array}[h]{l}
+      \dot x \\ \dot y \\ 0
+    \end{array}
+  \right] =
+  \left[
+    \begin{array}[h]{c}
+      0 \\ 0 \\ x \dot y - y \dot x
+    \end{array}
+  \right]
+\end{equation}
+Het is eenvoudig aan te tonen dat het uitwendig product constant is~:
+\begin{eqnarray*}
+  \ddot {\vec x} &=& \frac{-\mu}{r^3} \vec x \\
+  \Rightarrow \ddot {\vec x} \times \vec x &=& \vec 0 \\
+  \Rightarrow \frac{\partial}{\partial t} \left( \dot {\vec x} \times
+    \vec x \right) &=& \vec 0
+\end{eqnarray*}
+wat de tijdsonafhankelijkheid van het uitwendig product $\vec H$
+aantoont.
+
+De vector $\vec H$ staat loodrecht op het ogenblikkelijk bewegingsvlak
+van het punt $m$ en zijn grootte $h$ kan berekend worden door~:
+\begin{eqnarray*}
+  \vec H &=& (r {\vec u}_r) \times (V {\vec u}_T) \\
+  &=& rV ({\vec u}_r \times {\vec u}_T) \\
+  &=& rV \sin\alpha {\vec u}_\perp \\
+  h &=& rV \sin \alpha\\
+\end{eqnarray*}
+De eenheidsvector ${\vec u}_T$ is rakend aan de gevolgde baan terwijl
+de eenheidsvector ${\vec u}_\perp$ loodrecht staat op het
+ogenblikkelijk vlak van de beweging van de massa $m$. De elementaire
+oppervlakte $dS$ die beschreven wordt door de liggingsvector $\vec r$
+van de massa $m$ tussen het actuele tijdstip $t$ en het tijdstip
+$t+dt$ wordt uitgedrukt door~:
+\begin{displaymath}
+  dS = \frac{1}{2} (V dt).r.\sin\alpha \qquad \Rightarrow \qquad \frac{dS}{dt} =
+  \frac{1}{2} V r \sin\alpha
+\end{displaymath}
+De grootte van het vectorprodukt $h = \left| \vec H \right| =\left |
+  \vec x \times \dot {\vec x} \right|$ is het dubbel van de
+\textbf{oppervlaktesnelheid} of \textbf{aerolaire snelheid} van de
+massa $m$.
+
+
+De fysische interpretatie van $\frac{\partial \vec H}{\partial t}=\vec
+0$ is dat de oppervlaktesnelheid van de beweging van een puntmassa $m$
+onder invloed van de gravitationele werking van een puntmassa $M$
+constant is. Dit houdt in dat de beweging van de satelliet $m$ gebeurt
+in een \textbf{ruimtevast vlak} dat haar oriëntatie niet verandert. De
+aanname $z=0$ is hierdoor gerechtvaardigd. De vector $\vec H$
+definieert eveneens de draaizin van de satelliet $m$ op haar baan.
+
+
+
+\subsection{De formule van \textsc{Binet}}
+\label{sec:formule-Binet}
+
+Na substitutie van de poolcoördinaten krijgen we~:
+\begin{eqnarray*}
+  h = \left| \vec H \right|
+  &=& x \dot y - y \dot x \\
+  &=& r \cos\theta ( \dot r \sin\theta + r \dot\theta\cos\theta ) - r
+  \sin\theta( \dot r \cos\theta - r \dot\theta \sin\theta ) \\
+  &=& r^2 \dot\theta
+\end{eqnarray*}
+Aangezien $h$ een constante is vinden we na differentiatie~:
+\begin{equation}
+  \label{eq-rmtg:38}
+  \dot h = 0 = 2 r \dot r \dot\theta + r^2 \ddot\theta
+\end{equation}
+Als we de oplossing $r=0$ verwerpen dan volgt hieruit dat~:
+\begin{equation}
+  \label{eq-rmtg:40}
+  2 \dot r \dot\theta + r \ddot\theta = 0
+\end{equation}
+wat overeenkomt met vergelijking~\vref{eq-rmtg:37}.
+
+De oplossing van het probleem der twee lichamen herleidt zich dus tot
+de enige differentiaalvergelijking~\vref{eq-rmtg:36}. Deze
+vergelijking wordt opgelost na het doorvoeren van de
+parametersubstitutie $r=1/u$. Enkele partiële afgeleiden zijn~:
+\begin{displaymath}
+  \begin{array}[h]{c}
+    \displaystyle\frac{\partial u}{\partial r} = - \frac{1}{r^2} \\
+    \displaystyle\frac{\partial u}{\partial \theta} = \frac{\partial u}{\partial r}
+    \frac{\partial r}{\partial t} \frac{\partial t}{\partial \theta} =
+    \left(\frac{-1}{r^2}\right)(\dot r)\left({\dot\theta}^{-1}\right)=
+    \left(\frac{-1}{r^2}\right)(\dot r)\left(\frac{r^2}{h}\right)=
+    -\frac{\dot r}{h} \\
+    \displaystyle\frac{\partial^2 u}{\partial\theta^2} =\frac{\partial}{\partial t}
+    \left(\frac{\partial u}{\partial\theta}\right)
+    \frac{\partial t}{\partial \theta} = -\frac{\ddot r}{h}
+    {\dot\theta}^{-1} = -\frac{\ddot r}{h} \frac{r^2}{h} =
+    -\frac{\ddot r}{u^2 h^2}
+  \end{array}
+\end{displaymath}
+waaruit volgt dat~:
+\begin{displaymath}
+  \ddot r = -u^2 h^2 \frac{\partial^2 u}{\partial\theta^2}
+\end{displaymath}
+Substitutie van de partiële afgeleiden in
+vergelijking~\vref{eq-rmtg:36} resulteert in~:
+\begin{eqnarray}
+  \nonumber  -u^2 h^2 \frac{\partial^2 u}{\partial\theta^2} -
+  \frac{h^2}{r^3} &=& -\mu u^2 \\
+  \label{eq-rmtg:41} \frac{\partial^2 u}{\partial\theta^2} + u &=& \frac{\mu}{h^2}
+\end{eqnarray}
+De vergelijking~\vref{eq-rmtg:41} wordt de \textbf{formule van
+  \textsc{Binet}} genoemd en stelt de differentiaalvergelijking van de
+banen voor van een puntmassa $m$ onder invloed van een enige puntmassa
+$M$.
+
+
+\subsection{De vergelijking der orbieten}
+\label{sec:verg-der-orbieten}
+
+De formule van \textsc{Binet} is een lineaire, niet homogene, tweede
+graads differentiaal vergelijking in $u=1/r$ met constante
+coëfficiënten. De oplossing van deze vergelijking is de som van de
+particuliere oplossing en de oplossing van de homogene vergelijking.
+\begin{compactenum}
+\item \textbf{Particuliere oplossing}
+  \begin{displaymath}
+    u = \frac{\mu}{h^2} = \frac{GM}{h^2}
+  \end{displaymath}
+\item \textbf{Homogene oplossing}
+  \begin{displaymath}
+    \frac{\partial^2 u}{\partial\theta^2} + u = 0
+  \end{displaymath}
+  wordt opgelost door te steunen op de karakteristieke vergelijking~:
+  \begin{eqnarray*}
+    z^2 + 1 &=& 0 \qquad \Rightarrow \qquad z= \pm i \\
+    u &=& B e^{i\theta} + C e^{-i\theta} \\
+    &=& (B+C) \cos\theta + i (B-C) \sin\theta \\
+  \end{eqnarray*}
+  Het twee lichamen probleem is een reëel fysisch probleem en heeft
+  geen imaginaire oplossing zodat $B=C$, waardoor de homogene
+  oplossing zich herleidt tot
+  \begin{displaymath}
+    u = 2B\cos\theta = A\cos\theta
+  \end{displaymath}
+\end{compactenum}
+De volledige oplossing van de formule van \textsc{Binet} wordt gegeven
+door~:
+\begin{eqnarray}
+  \nonumber u = \frac{1}{r} &=& A\cos\theta + \frac{\mu}{h^2} \\
+  \nonumber     r &=& \frac{h^2}{h^2 A \cos\theta + \mu} \\
+  \label{eq-rmtg:42} r &=& \frac{\frac{h^2}{\mu}}{\frac{h^2}{\mu}A \cos\theta + 1}
+\end{eqnarray}
+De vergelijking~\vref{eq-rmtg:42} stelt de \textbf{vergelijking der
+  orbieten} of \textbf{vergelijking der banen} voor.
+
+In de hemelmechanica kiest men als referentierichting vanaf dewelke de
+hoek $\theta$ gemeten wordt de richting vanaf de aantrekkende
+puntmassa $M$ naar de dichtst\-bij\-ge\-le\-gen po\-si\-tie die de
+aan\-ge\-trok\-ken massa $m$ kan aannemen. Deze positie wordt
+aangeduid door het voorzetsel \textbf{peri}. Voor de beweging van
+planeten rond de zon spreekt men van het \textbf{periheli}, terwijl
+voor kunstmatige satellieten van de aarde dit punt het
+\textbf{perigeum} wordt genoemd. Het meest verwijderde punt van het
+orbiet van de massa $m$ wordt met het voorvoegsel \textbf{apo}
+aangeduid (bvb. apoheli,
+apogeum). \\
+De polaire coördinaten van de puntmassa $m$ worden respectievelijk de
+\textbf{afstand} $r$ en de \textbf{ware anomalie} $\theta$ genoemd.
+
+De vergelijking der banen stelt de familie der kegeldoorsneden of
+konieken voor (cirkel, ellips, parabool, hyperbool). Om de natuur van
+de banen te onderzoeken gaan we over van de voorstelling in polaire
+\begin{figure}[htbp]
+  \begin{center}
+    \input{./06-KEPLER/FIGS/baankonieken.pdf_t}
+    \caption{Natuur van de orbieten}
+    \label{fig:baankonieken}
+  \end{center}
+\end{figure}
+coördinaten naar een voorstelling in cartesische coördinaten $(OXY)$
+(Figuur~\vref{fig:baankonieken}) waarbij~:
+\begin{compactitem}
+\item de $X$-as gericht is volgens de lijn $M$-pericentrum, dwz
+  samenvallend met de richting waarvoor de ware anomalie $\theta=
+  0^\circ$~;
+\item de $Y$-as staat loodrecht op de $X$-as en is evenwijdig aan de
+  richting $\theta= 90^\circ$~;
+\item het centrum $O$ valt niet samen met de aantrekkende massa $M$.
+\end{compactitem}
+Na eliminatie van $(r,\theta)$ uit vergelijking~\vref{eq-rmtg:42}
+bekomen we~:
+\begin{displaymath}
+  (x-\epsilon)^2(1-e^2) + y^2 + 2eq(x-\epsilon) = q^2
+\end{displaymath}
+met $q=h^2/\mu$ en $e=Aq=Ah^2/\mu$. De algemene vorm van deze vergelijking stemt
+overeen met deze van de konieken (Sectie~\vref{sec:conische-secties}) in een
+cartesisch assenstelsel.
+  De parameter $q$ wordt de \textbf{brandspuntparameter} genoemd en is de
+  afstand tussen het brandpunt en de directrice van de koniek.
+
+
+\subsection{De totale specifieke energie van een puntmassa op haar
+  orbiet}
+\label{sec:totalenergy}
+
+In het geval van het twee lichamen probleem herleidt de vectoriële
+uitdrukking~\vref{eq-rmtg:31} zich tot~:
+\begin{equation}
+  \label{eq:1}
+  \ddot{\vec{x}} + \frac{GM}{r^3} \vec{x} = \vec{0}
+\end{equation}
+Het scalaire product van deze uitdrukking met de snelheidsvector
+$\dot{\vec{x}}$ geeft~:
+\begin{displaymath}
+  \dot{\vec{x}} . \ddot{\vec{x}} + \frac{GM}{r^3} \dot{\vec{x}} . \vec{x} = 0
+\end{displaymath}
+De beweging van een puntmassa $m$ onder invloed van de centrale
+werking van de graviteit uitgeoefend door een puntmassa $M$ wordt
+gekenmerkt door de afwezigheid van een normale versnelling. De
+vectoren $\vec{x}$ en $\ddot{\vec{x}}$ zijn gericht volgens de
+richting waarin de centrale graviteitskracht werkt
+(Figure~\vref{fig:scalarprod}).
+\begin{figure}[htbp]
+  \begin{center}
+    \scalebox{0.8}{\input{./06-KEPLER/FIGS/scalarproduct.pdf_t}}
+    \caption{Ligging, snelheid en versnelling van een satelliet}
+    \label{fig:scalarprod}
+  \end{center}
+\end{figure}
+Hieruit volgt dat de scalaire produkten $\dot{\vec{x}} .\vec{x} =
+\dot{x} r \cos(180^\circ - \alpha)$ en $\dot{\vec{V}} .\vec{V} =
+(-\dot{V}) V \cos \alpha$ zijn. Men bekomt de volgende vergelijking~:
+\begin{displaymath}
+  V \dot{V} +  \frac{GM}{r^3} \dot{r} r = 0
+\end{displaymath}
+Wetende dat $\frac{d}{dt} \left( \frac{V^2}{2} \right) = V \dot{V}$ en
+dat $\frac{d}{dt} \left(- \frac{GM}{r} \right) = \frac{GM}{r^2}
+\dot{r}$, vindt men~:
+\begin{displaymath}
+  \frac{d}{dt} \left( \frac{V^2}{2} - \frac{GM}{r} \right) = 0
+\end{displaymath}
+De integraal van deze uitdrukking is een constante $E_M$ die de
+\textbf{integraal van de specifieke energie} of de \textbf{totale
+  specifieke energie} wordt genoemd~:
+\begin{equation}
+  \label{eq:energieInt}
+  E_M = \frac{V^2}{2} - \frac{GM}{r}
+\end{equation}
+De eerste term van de totale specifieke energie stelt de kinetische energie
+voor van een puntmassa $m = \numprint[\kilo\gram]{1}$. De tweede term stemt
+overeen met de potentiele energie\footnote{Het ``-'' teken voor de potentiele
+  energie duidt dat de referentiewaarde voor de potentiele energie zich op
+  oneindig bevindt~: $E_{pot}(r \rightarrow \infty) = 0$} van de centrale
+term van de gravitationele aantrekking van de aantrekkende massa $M$
+(Sectie~\vref{sec:potentiel-gravifique}). De totale specifieke energie $E_M$
+van het systeem $(m,M)$ blijft dus constant zolang er geen uitwendige
+krachten op het systeem worden toegepast.
+
+
+
+
+%%% Local Variables:
+%%% mode: latex
+%%% TeX-master: "../as003master.nl"
+%%% eval: (ispell-change-dictionary "nederlands")
+%%% eval: (flyspell-mode 1)
+%%% End:
+
+
+

@@ -1,0 +1,366 @@
+
+\subsection{Momentum integral}
+
+
+\begin{frame}
+  \frametitle{Space Geodesy -- Keplerian orbital mechanics}
+
+  \begin{itemize}
+  \item \cbl{Integral of Momentum}
+    \begin{itemize}
+    \item \cgr{The cross product of the position vector $\vec r=\vec x$ and
+        the velocity vector $\vec v=\dot {\vec x}$ is a vector $\vec{H}$ with
+        constant orientation and constant value}
+    \item <2->Expression
+      \begin{displaymath}
+        \vec r \times \vec v = \vec x \times \dot {\vec x} = \vec H \quad
+        \Rightarrow \quad
+        \left[
+          \begin{array}[h]{ll}
+            x \\ y \\ 0
+          \end{array}
+        \right] \times
+        \left[
+          \begin{array}[h]{l}
+            \dot x \\ \dot y \\ 0
+          \end{array}
+        \right] =
+        \left[
+          \begin{array}[h]{c}
+            0 \\ 0 \\ x \dot y - y \dot x
+          \end{array}
+        \right]
+      \end{displaymath}
+    \item <3->Demonstration
+      \begin{displaymath}
+        \ddot {\vec x} = \frac{-\mu}{r^3} \vec x \quad \pointer \quad
+        \ddot {\vec x} \times \vec x = \vec 0 \quad \pointer \quad
+        \frac{\partial}{\partial t} \left( \dot {\vec x} \times
+          \vec x \right) = \vec 0
+      \end{displaymath}
+    \item <4->Amplitude
+      \begin{displaymath}
+        \vec H = (r {\vec u}_r) \times (V {\vec u}_T) \quad \pointer \quad
+        \vec H = rV ({\vec u}_r \times {\vec u}_T) \quad \pointer \quad
+        \vec H = rV \sin\alpha {\vec u}_\perp 
+      \end{displaymath}
+      \begin{displaymath}
+        \cgr{h = rV \sin \alpha}
+      \end{displaymath}
+    \end{itemize}
+  \end{itemize}
+\end{frame}
+
+
+\begin{frame}
+  \frametitle{Space Geodesy -- Keplerian orbital mechanics}
+
+  \begin{itemize}
+  \item \cbl{Integral of Momentum}
+    \begin{itemize}
+    \item Interpretation
+      \begin{itemize}
+      \item Elementary surface $dS$ described by positional vector $\vec r$
+        of mass $m$ during $dt$
+        \begin{displaymath}
+          dS = \frac{1}{2} (V dt).r.\sin\alpha \qquad \Rightarrow \qquad \cgr{\frac{dS}{dt} =
+            \frac{1}{2} V r \sin\alpha}
+        \end{displaymath}
+      \item <2->Conclusion 1~: \cgr{$h = \left| \vec H \right| =\left | \vec
+            x \times \dot {\vec x} \right|$ equals $2\times$ areal speed of
+          mass $m$}
+      \item <3->Interpretation of $\frac{\partial \vec H}{\partial t}=\vec 0$
+        \pointer{} areal speed of mass $m$
+        under influence of gravitational pull of mass $M$ is constant \\
+        \uncover<4->{\pointer{}\cgr{mass $m$ orbits in a space fixed plane}}
+        \uncover<5->{\hfill{\pointer{} \cbl{hypothesis
+              verified~!}}} \\
+        \uncover<4->{\pointer{}\cgr{vector $\vec H$ determines orientation of
+            orbital plane}} \\
+        \uncover<4->{\pointer{}\cgr{vector $\vec H$ determines rotation
+            orientation of $m$ on its orbit}}
+      \end{itemize}
+    \end{itemize}
+  \end{itemize}
+\end{frame}
+
+\subsection{Equation of orbits}
+
+\begin{frame}
+  \frametitle{Space Geodesy -- Keplerian orbital mechanics}
+
+  \begin{itemize}
+  \item \cbl{Binet's formula}
+    \begin{itemize}
+    \item Integral of momentum~: $\vec r \times \vec v = \left[
+        \begin{array}[h]{ll}
+          x \\ y \\ 0
+        \end{array}
+      \right] \times \left[
+        \begin{array}[h]{l}
+          \dot x \\ \dot y \\ 0
+        \end{array}
+      \right] = \left[
+        \begin{array}[h]{c}
+          0 \\ 0 \\ x \dot y - y \dot x
+        \end{array}
+      \right]$
+      \begin{displaymath}
+        \begin{array}{c}
+          h = \left| \vec H \right|
+          = r \cos\theta ( \dot r \sin\theta + r \dot\theta\cos\theta ) - r
+          \sin\theta( \dot r \cos\theta - r \dot\theta \sin\theta ) \\
+          \cgr{h =  r^2 \dot\theta}
+        \end{array}
+      \end{displaymath}
+    \item<2-> Differentiation~: $\dot h = 0 = 2 r \dot r \dot\theta + r^2
+      \ddot\theta$, \uncover<3->{\crd{$r=0$ is not a solution}}
+      \uncover<3->{ \begin{displaymath} \cgr{2 \dot r \dot\theta + r
+            \ddot\theta = 0} \qquad \text{(cfr Equation~\ref{eq-rmtg:37})}
+        \end{displaymath}
+      }
+    \item <4-> Two body problem reduced to~:
+      \begin{displaymath}
+        \cgr{\ddot r - r \dot\theta^2 = \frac{-\mu}{r^2}} \qquad \text{(cfr
+          Equation~\ref{eq-rmtg:36})}
+      \end{displaymath}
+    \end{itemize}
+  \end{itemize}
+\end{frame}
+
+
+
+\begin{frame}
+  \frametitle{Space Geodesy -- Keplerian orbital mechanics}
+
+  \begin{itemize}
+  \item Solution~: parameter substitution $r=1/u$ and partial derivatives~:
+    {\footnotesize{ \begin{displaymath}
+          \begin{array}[h]{c}
+            \displaystyle\frac{\partial u}{\partial r} = - \frac{1}{r^2} \\
+            \displaystyle\frac{\partial u}{\partial \theta} = \frac{\partial u}{\partial r}
+            \frac{\partial r}{\partial t} \frac{\partial t}{\partial \theta} =
+            \left(\frac{-1}{r^2}\right)(\dot r)\left({\dot\theta}^{-1}\right)=
+            \left(\frac{-1}{r^2}\right)(\dot r)\left(\frac{r^2}{h}\right)=
+            -\frac{\dot r}{h} \\
+            \displaystyle\frac{\partial^2 u}{\partial\theta^2} =\frac{\partial}{\partial t}
+            \left(\frac{\partial u}{\partial\theta}\right)
+            \frac{\partial t}{\partial \theta} = -\frac{\ddot r}{h}
+            {\dot\theta}^{-1} = -\frac{\ddot r}{h} \frac{r^2}{h} =
+            -\frac{\ddot r}{u^2 h^2}
+          \end{array}
+        \end{displaymath}
+      }}
+  \item <2->It follows that \cbl{$\ddot r = -u^2 h^2 \frac{\partial^2
+        u}{\partial\theta^2}$}
+  \item <3->Substitution in Equation~\ref{eq-rmtg:36}
+    \begin{eqnarray}
+      \nonumber  -u^2 h^2 \frac{\partial^2 u}{\partial\theta^2} -
+      \frac{h^2}{r^3} &=& -\mu u^2 \\
+      \label{eq-rmtg:41}  \cgr{\frac{\partial^2 u}{\partial\theta^2} + u
+      }&\cgr{=}& \cgr{\frac{\mu}{h^2}} 
+    \end{eqnarray}
+    Equation~\ref{eq-rmtg:41} is \cbl{Binet's formula}
+  \end{itemize}
+\end{frame}
+
+
+
+\begin{frame}
+  \frametitle{Space Geodesy -- Keplerian orbital mechanics}
+
+  \begin{itemize}
+  \item \cbl{Solution of Binet's formula}
+    \begin{itemize}
+    \item linear, non homogeneous, differential equation, order 2
+    \item <2->Particular solution~: \uncover<3->{\cbl{$u =
+          \displaystyle\frac{\mu}{h^2} = \frac{GM}{h^2}$}}
+    \item <3-> Homogeneous solution~:
+      \uncover<4->{$\displaystyle\frac{\partial^2
+          u}{\partial\theta^2} + u = 0$} \\
+      \uncover<5->{ \setlength{\MiniPageLeft}{0.45\linewidth}
+        \setlength{\MiniPageRight}{\linewidth}
+        \addtolength{\MiniPageRight}{-\MiniPageLeft}
+        \begin{minipage}[t]{\MiniPageLeft}
+          \pointer{} characteristic equation
+        \end{minipage}%
+        \begin{minipage}[t]{\MiniPageRight} {\footnotesize{ $z^2 + 1 = 0
+              \qquad
+              \Rightarrow \qquad z= \pm i$ \\
+              $u = B e^{i\theta} + C e^{-i\theta}$ \\
+              $u = (B+C) \cos\theta + i (B-C) \sin\theta$ }}
+        \end{minipage}
+      } \uncover<6->{\cgr{real} problem~: $B = C$ \pointer{} \cbl{$u =
+          2B\cos\theta = A\cos\theta$}}
+    \item <7->Result~: $\displaystyle u = \frac{1}{r} = A\cos\theta +
+      \frac{\mu}{h^2} \pointer r = \frac{h^2}{h^2 A \cos\theta + \mu}$\\
+      \uncover<8->{\cgr{
+          \begin{equation}
+            \label{eq:3}
+            \text{Equation of the orbits~:} \qquad
+            \displaystyle r = \frac{\frac{h^2}{\mu}}{\frac{h^2}{\mu}A
+              \cos\theta + 1}
+          \end{equation}}}
+    \end{itemize}
+  \end{itemize}
+\end{frame}
+
+
+\begin{frame}
+  \frametitle{Space Geodesy -- Keplerian orbital mechanics}
+
+  \begin{itemize}
+  \item \cbl{Interpretation}
+    \begin{itemize}
+    \item Reference direction~: \\
+      \uncover<2->{\cgr{point of closest approach}, perigee, perihelion,
+        \ldots{} \\
+        furthest point~: apogee, apohelion, \ldots{}}
+    \item <3->\cgr{$r$ = distance, $\theta$ = true anomalie}
+    \item <4->Equation~\ref{eq:3} represent a \cgr{conic section}
+      \visible<4->{
+        \begin{center}
+          \scalebox{0.7}{\input{./RUIMTEGEODESIE/FIGS/baankonieken.pdf_t}}
+        \end{center}
+      }
+      \begin{displaymath}
+        (x-\epsilon)^2(1-e) + y^2 + 2eq(x-\epsilon) = q^2
+      \end{displaymath}
+      with $q=h^2/\mu$ and $e=Ah/\mu$
+    \end{itemize}
+  \end{itemize}
+\end{frame}
+
+
+
+\begin{frame}
+  \frametitle{Intermezzo -- Properties of a conic section}
+
+  \setlength{\MiniPageLeft}{0.50\linewidth}
+  \setlength{\MiniPageRight}{\linewidth}
+  \addtolength{\MiniPageRight}{-\MiniPageLeft}
+  \begin{minipage}[c]{\MiniPageLeft}
+    \includegraphics[width=.9\linewidth]{./RUIMTEGEODESIE/FIGS/koniek2} \\
+    Property~:  $d_{MF} = e \times d_{MM'}$
+  \end{minipage}%
+  \begin{minipage}[c]{\MiniPageRight}
+    \visible<2->{\scalebox{0.85}{\input{./RUIMTEGEODESIE/FIGS/koniekparameter.pdf_t}}
+    \\
+    \begin{tabbing}
+      Eq~: \= \footnotesize{$A x^2 + B xy + C y^2 + D x + E y + F = 0$} \\  
+      \> $\rho = \displaystyle\frac{l}{1 + e \cos \theta}$    
+    \end{tabbing}}
+  \end{minipage}        
+\end{frame}
+
+
+
+\begin{frame}
+  \frametitle{Intermezzo -- Properties of a conic section}
+
+  \scriptsize{
+      \centering
+      \begin{tabular}{|c|c|c|c|c|c|}\hline
+        \rowcolor{black} & \textbf{\color{white}Vergelijking} &
+        \textbf{\color{white}Excentriciteit} & 
+        \textbf{\color{white}Lineaire} & \textbf{\color{white}Halve lood-} &
+        \textbf{\color{white}Brandpunts-} \\
+        \rowcolor{black} & & & \textbf{\color{white}excentriciteit} &
+        \textbf{\color{white}rechte koorde} &
+        \textbf{\color{white}parameter} \\
+        \rowcolor{black} & & \textbf{\color{white}$e$} &
+        \textbf{\color{white}$\epsilon=ae$} & \textbf{\color{white}$l$} &
+        \textbf{\color{white}$q$} \\
+        \hline\hline
+      
+        cirkel & $x^2+y^2 = r^2$ & 0 & 0 & $r$ & $\infty$ \\\hline
+
+        {ellips} & $\displaystyle\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1$ &
+        {$\displaystyle\frac{\sqrt{a^2-b^2}}{a}$} &
+        {$\displaystyle\sqrt{a^2-b^2}$} &
+        {$\displaystyle\frac{b^2}{a}$} & 
+        {$\displaystyle\frac{b^2}{\sqrt{a^2-b^2}}$} \\
+        & $\displaystyle\frac{x^2}{b^2} + \frac{y^2}{a^2} = 1$ & & & & \\\hline
+
+        {parabool} & $y^2 = 4ax$ & {1} &
+        {$a$} & {$2a$} & {$2a$} \\ 
+        & $x^2 = 4ay$ & & & & \\\hline
+
+        {hyperbool} & $\displaystyle\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1$ &
+        {$\displaystyle\frac{\sqrt{a^2+b^2}}{a}$} &
+        {$\displaystyle\sqrt{a^2+b^2}$} &
+        {$\displaystyle\frac{b^2}{a}$} &  
+        {$\displaystyle\frac{b^2}{\sqrt{a^2+b^2}}$} \\
+        & $\displaystyle\frac{x^2}{b^2} - \frac{y^2}{a^2} = 1$ & & & & \\\hline
+
+      \end{tabular}
+
+  }
+\end{frame}
+
+
+\subsection{Specific energy}
+
+
+
+\begin{frame}
+  \frametitle{Space Geodesy -- Keplerian orbital mechanics}
+
+  \begin{itemize}
+  \item \cbl{Total specific energy of an orbiting point mass}
+    \begin{itemize}
+    \item Scalar product of fundamental equation with velocity vector~:
+      \begin{displaymath}
+        \dot{\vec{x}} . \ddot{\vec{x}} + \frac{GM}{r^3} \dot{\vec{x}} . \vec{x} = 0 
+      \end{displaymath}
+    \item Orientation of $\vec{x}$, $\dot{\vec{x}}$ and $\ddot{\vec{x}}$
+      \setlength{\MiniPageLeft}{0.50\linewidth}
+      \setlength{\MiniPageRight}{\linewidth}
+      \addtolength{\MiniPageRight}{-\MiniPageLeft}
+      \begin{minipage}[c]{\MiniPageLeft}
+        \visible<2->{\scalebox{0.5}{\input{./RUIMTEGEODESIE/FIGS/scalarproduct.pdf_t}}}
+      \end{minipage}%
+      \begin{minipage}[c]{\MiniPageRight}
+        \uncover<3->{
+          \begin{tabbing}
+            It follows that~: \= $\dot{\vec{x}} .\vec{x} = \dot{x} r
+            \cos(180^\circ - \alpha)$ \\
+            \> $\dot{\vec{V}} .\vec{V} = (-\dot{V}) V \cos \alpha$
+          \end{tabbing}
+        } \uncover<4->{
+          \begin{displaymath}
+            V \dot{V} +  \frac{GM}{r^3} \dot{r} r = 0
+          \end{displaymath}
+        } \uncover<5->{
+          \begin{displaymath}
+             \frac{d}{dt} \left( \frac{V^2}{2} - \frac{GM}{r} \right) = 0
+          \end{displaymath}
+        }
+      \end{minipage}
+    \item <6->\cgr{Total specific energy integral} (constant if no external forces)
+      \begin{equation}
+        \label{eq:energieInt}
+        \cgr{E_M = \frac{V^2}{2} - \frac{GM}{r}}
+      \end{equation}
+    \end{itemize}
+  \end{itemize}
+\end{frame}
+
+
+
+%% 
+%% slideslawimpulse.tex
+%% 
+%% Made by Alain Muls
+%% Login   <amuls@geod02>
+%% 
+%% Started on  Thu Feb 26 15:19:28 2009 Alain Muls
+%% Last update Thu Feb 26 15:19:28 2009 Alain Muls
+%%
+
+%%% Local Variables: 
+%%% mode: latex
+%%% TeX-master: "../as003slidesmaster"
+%%% eval: (ispell-change-dictionary "british")
+%%% eval: (flyspell-mode 1)
+%%% End: 

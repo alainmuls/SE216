@@ -1,0 +1,186 @@
+
+
+\section{Transformatiematrix van en naar het orbitale assenstelsel}
+\label{sec:Transform-orbiet}
+
+\subsection{De hoeken van Euler}
+\label{sec:hoeken-Euler}
+
+De \textsc{Euler}-hoeken laten toe om de ruimtelijke oriëntatie van een
+referentiestelsel ten opzichte van een ander referentiestelsel uit te drukken
+aan de hand van maximaal drie opeenvolgende elementaire rotaties. Op
+figuur~\vref{fig:eulerangles} wordt het te roteren referentiestelsel
+aangeduid door $\left( x_s, y_s, z_s \right) $ en het (vaste)
+referentiestelsel door $\left( x_t, y_t, z_t \right)$.
+\begin{figure}[!ht]
+  \centering
+  \scalebox{.9}{\input{./06-KEPLER/FIGS/eulerangles.pdf_t}}
+  \caption{De Euler hoeken tussen twee ruimtelijke referenties}
+  \label{fig:eulerangles}
+\end{figure}
+De lijn $NN'$ is de knopenlijn en wordt gevormd door de snijlijn van de
+referentievlakken van beide referenties. De hoeken zijn~: \\
+\begin{tabularx}{\linewidth{}}{llX}
+  $\alpha$ & \ldots{} & hoek tussen de $x_t$-as en de knopenlijn $NN'$, \\
+  $\beta$ & \ldots{} & hoek tussen de $z_t$-as en de $z_s$-as, \\
+  $\gamma$ & \ldots{} & hoek tussen de knopenlijn $NN'$ en de $x_s$-as.\\
+\end{tabularx}
+De hoeken zijn positief wanneer de rotatie rechtstreeks verbonden is met de
+oriëntatie van de as waarrond de elementaire rotatie wordt uitgevoerd. In
+figuur~\vref{fig:eulerangles} wordt de $z-x-z$-conventie voorgesteld en is
+één van de verschillende voorstellingen, andere conventies zijn $x-y-z$,
+$z-y-x$, \ldots{}.
+
+Voor de $z-x-z$-conventie zijn de hoeken $\alpha$ en $\gamma$ modulo $2 \pi$
+gedefinieerd (bvb begrepen in $\left[ -\pi \ldots +\pi \right]$ of $\left[ 0
+  \ldots 2\pi \right]$) terwijl de hoek $\beta$ modulo $\pi$ gedefinieerd is
+(van $\left[ 0 \ldots \pi \right]$ of $\left[ -\pi/2 \ldots +\pi/2 \right]$).
+
+De hoeken $\alpha$, $\beta$ en $\gamma$ zijn eenduidig gedefinieerd behalve
+in het singuliere geval wanneer de beide referentievlakken $x_sy_s$ en
+$x_ty_t$ samenvallen. Wanneer de $z_s$-as samenvalt met de $z_t$-as
+($\beta=0$), dan kan enkel de som $\alpha + \gamma$ bepaald worden. Indien de
+beide $z$-assen tegengesteld georiënteerd zijn ($\beta=-\pi$), dan kan enkel
+het verschil $\alpha-\gamma$ bepaald worden. Deze onbepaaldheden worden
+aangeduid door de term \emph{gimball lock}.
+
+
+
+
+
+
+
+
+\subsection{Toepassing op de beweging van een hemellichaam}
+\label{sec:toepassing-eulerangle}
+
+
+De orbitale referentie $(F_1xyz)$ wordt getransformeerd naar de inertiële
+referentie $(OXYZ)$ door te steunen op 3 opeenvolgende elementaire rotaties
+(Figuur~\vref{fig:orbit2inertial}).
+\begin{figure}[!ht]
+  \centering
+  \scalebox{.9}{\input{./06-KEPLER/FIGS/orbit2inertial.pdf_t}}
+  \caption{Overgang van de orbitale referentie $(F_1xyz)$ naar de inertiële
+    referentie $(OXYZ)$}
+  \label{fig:orbit2inertial}
+\end{figure}
+De overgang wordt gerealiseerd door toepassing van~:
+\begin{compactitem}
+\item eerst laten we de orbitale $x$-as samenvallen met de knopenlijn $NON'$
+  door toepassing van een onrechtstreekse rotatie rond de orbitale $z$-as met
+  amplitude $\omega$~: \hfill{${\cal R}_3(-\omega)$}. \\
+  De orbitale $x$-as ($y$-as) roteert in het baanvlak en komt op de lijn $ON$
+  te liggen. We bekomen het assenstelsel $Ox' y' z'$ waarbij $x' \equiv ON$ en
+  $z' \equiv z$.
+\item daarna kantelen we het orbitale vlak rond de knopenlijn ($x'$-as) en
+  laten we dit vlak samenvallen met het evenaarsvlak. De rotatie is
+  onrechtstreeks rond een type $x'$-as met amplitude $i$~: \hfill{${\cal
+      R}_1(-i)$}. \\
+  De $z' \equiv z$-as kantelt totdat ze samenvalt met de inertiële
+  $Z$-as. Hieruit volgt eveneens dat de $y'$-as kantelt totdat ze in het
+  evenaarsvlak ligt. We gaan over van het assenstelsel $0x' y' z'$ tot
+  $Ox''y''z''$ waarbij $x'' \equiv x'$ en $z'' \equiv Z$.
+\item uiteindelijk wordt een rotatie rond de $z''$-as doorgevoerd in
+  onrechtstreekse zin met amplitude $\Omega$ zodat de $x''$-as samenvalt met
+  de $X$-as~: \hfill{${\cal R}_3(-\Omega)$}.\\
+  Hieruit volgt dat de $y''$-as op haar beurt samenvalt met de $Y$-as.
+\end{compactitem}
+De transformatie van het orbitale assenstelsel $(F_1xyz)$ tot het inertiële
+assenstelsel $(OXYZ)$ verloopt volgens~:
+\begin{equation}
+  \label{eq:12}
+  \left[
+    \begin{array}[h]{l}
+      X \\ Y \\ Z
+    \end{array}
+  \right] = {\cal R}_3(-\Omega) {\cal R}_1(-i) {\cal R}_3(-\omega)
+  \left[
+    \begin{array}[h]{l}
+      x \\ y \\ z
+    \end{array}
+  \right]
+\end{equation}
+wat na uitwerking de volgende rotatiematrix oplevert~:
+\begin{eqnarray*}
+  {\cal R}_{\text{orb} \rightarrow \text{ECI}} &=& {\cal R}_3(-\omega) {\cal
+    R}_1(-i){\cal R}_3(-\Omega) \\[\parskip]
+  &=&  \left[
+    \begin{array}[h]{ccc}
+      \cos\Omega \cos\omega - \sin\Omega \cos i \sin\omega &
+      -\sin\Omega \sin\omega - \sin\Omega \cos i \cos\omega &
+      \sin\Omega \sin i \\
+      \sin\Omega \cos\omega + \cos\Omega \cos i \sin\omega &
+      -\sin\Omega \sin\omega + \cos\Omega \cos i \cos\omega &
+      -\cos\Omega \sin i \\
+      \sin i \sin\omega &
+      \sin i \cos\omega &
+      \cos i
+    \end{array}
+  \right]
+\end{eqnarray*}
+
+
+Vanuit de inertiële referentie $R \equiv (0XYZ)$ kan men door toepassing van
+een aantal elementaire rotatiematrices overgaan naar het orbitale
+assenstelsel $(F_1xyz)$. De transformatiematrix ${\cal R}$ wordt
+bekomen door~:
+\begin{displaymath}
+  {\cal R}_{\text{ECI} \rightarrow \text{orb}} = {\cal R}_3(\omega) {\cal
+    R}_1(i){\cal R}_3(\Omega) = {\cal R}_{\text{orb} \rightarrow \text{ECI}}^{-1}
+\end{displaymath}
+
+Vanuit de inertiële referentie $0XYZ$ kunnen de aardvaste coördinaten van de
+satelliet bekomen worden door een rechtstreekse rotatie ${\cal R}_3 \left(
+  \GAST \right)$ uit te voeren rond de $Z$-as waarvan de amplitude gelijk is
+aan de $\GAST$ (Greenwich Apparent Sideral Time).
+\begin{displaymath}
+  \begin{array}[h]{l}
+    {\cal R}_{\text{ECI} \rightarrow \text{ECEF}} = {\cal R}_3 (\GAST) \\[\parskip]
+    \left[
+      \begin{array}[h]{l}
+        X \\ Y \\ Z
+      \end{array}
+    \right]_{\text{ECEF}}
+    = {\cal R}_3 (\GAST)
+    \left[
+      \begin{array}[h]{l}
+        X \\ Y \\ Z
+      \end{array}
+    \right]_{\text{ECI}}
+  \end{array}
+\end{displaymath}
+
+
+% \begin{figure}[htbp]
+%   \begin{center}
+%     \scalebox{0.8}{\input{./06-KEPLER/FIGS/localorbitalrefsyst.pdf_t}}
+%     \caption{De lokale orbitale referentie}
+%     \label{fig:localorbitalrefsyst}
+%   \end{center}
+% \end{figure}
+% Op een analoge wijze kan men de transformatiematrix berekenen die toelaat
+% over te gaan naar een lokale orbitale referentie $(mRSW)$
+% (Figuur~\ref{fig:localorbitalrefsyst}) met~: \\
+% \begin{tabularx}{\linewidth}{lllX}
+%   met~: & $m$ & $\ldots$ & de actuele positie van de satelliet is de
+%   oorsprong van de lokale orbitale referentie \\
+%   & $R$ & $\ldots$ & eenheidsvector gericht volgens de
+%   richtingsvector $\vec{r}$ \\
+%   & $W$ & $\ldots$ & eenheidsvector evenwijdig aan de
+%   oppervlaktesnelheid $\vec{H}$ \\
+%   & $S$ & $\ldots$ & vervolledigt de rechtstreekse referentie.\\
+% \end{tabularx}
+% Deze transformatiematrix wordt bekomen door het argument van het perigeum
+% $\omega$ te vervangen door het breedteargument $\omega+\theta$ van de
+% satelliet in de voorgaande vergelijking.
+
+
+
+
+%%% Local Variables:
+%%% mode: latex
+%%% TeX-master: "../as003master.nl"
+%%% eval: (ispell-change-dictionary "nederlands")
+%%% eval: (flyspell-mode 1)
+%%% End:

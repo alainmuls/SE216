@@ -1,0 +1,156 @@
+%%
+%% conicsections.tex
+%%
+%% Made by Alain Muls
+%% Login   <amuls@geod02>
+%%
+%% Started on  Thu Jan  8 15:45:01 2009 Alain Muls
+%% Last update Thu Jan  8 15:45:01 2009 Alain Muls
+%%
+
+
+\chapter{Les sections coniques}
+\label{sec:conische-secties}
+
+\section{Definition des coniques ou sections coniques}
+\label{sec:def-koniek}
+
+
+Une \textbf{section conique} ou \textbf{conique} est défini comme la courbe
+qui est obtenue par l'intersection d'un cône avec un plan.
+\begin{figure}[!ht]
+  \centering
+  \includegraphics[width=.8\linewidth{}]{./06-KEPLER/FIGS/koniek1}
+  \caption{Formation d'une section conique ou d'une conique}
+  \label{fig:konischesectie}
+\end{figure}
+L'\textbf{hyperbole}, la \textbf{parabole} et l'\textbf{ellipse} sont les 3
+types de coniques, le \textbf{cercle} étant un cas spécifique de l'ellipse.
+Quand l'intersection entre le plan et le cône
+(Figure~\vref{fig:konischesectie}) résulte en une courbe fermée, on obtient
+l'ellipse. Quand le plan est parallèle à une des droites directrices du cône,
+la conique est infinie et elle est appelée parabole. Dans l'autre cas on
+obtient une hyperbole où le plan coupe les deux côtés du cône.
+
+
+
+Des coniques sont caractérisées par la propriété suivante
+(Figure~\vref{fig:geometriekoniek}) qui dépend d'un point fixe $F$
+(le point focal), une droite $L$ (la directrice) et un nombre réel non-négatif $e \geq 0$ (l'excentricité)~:
+\begin{deffr}
+  \textbf{Une section conique} \\
+  Une section conique est formée par tous les points pour lesquels la
+  distance au point focal $F$ est égal à $e$ fois leure distance jusqu'à la
+  directrice $L$.
+\end{deffr}
+Quand l'excentricité $0 \leq e < 1$, la conique est une ellipse, pour $e = 1$
+la conique est une parabole et pour $e > 1$, la conique est une hyperbole.
+\begin{figure}[!ht]
+  \centering
+  \includegraphics[width=.35\linewidth{}]{./06-KEPLER/FIGS/koniek2}
+  \caption{Propriété géométrique d'une conique}
+  \label{fig:geometriekoniek}
+\end{figure}
+
+
+
+\section{Représentation cartésienne et polaire d'une conique}
+\label{sec:cartesischpolairkoniek}
+
+Dans un système de coordonnées cartésien, le graphique d'une fonction
+quadratique en 2 variables $x$ et $y$ est toujours une section
+conique. L'équation est de la forme~:
+\begin{displaymath}
+  A x^2 + B xy + C y^2 + D x + E y + F = 0
+\end{displaymath}
+Quandr~:
+\begin{tabularx}{\textwidth{}}{llX}
+  $B^2 - 4 A C < 0$ & \ldots{} & la conique est une ellipse. Quand $A=C$ et
+  $B=0$ on obtient un cercle, \\
+  $B^2 - 4 A C = 0$ & \ldots{} & la conique est une parabole,\\
+  $B^2 - 4 A C > 0$ & \ldots{} & la conique est une hyperbole.
+\end{tabularx}
+
+En coordonnées polaires $\left( \rho,\theta \right)$, avec un point focal
+dans l'origine et, si disponible, l'autre point focal situé sur l'axe de la
+direction de référence ($\theta = \degprint{0}$), une conique est représentée
+par~:
+\begin{displaymath}
+  \rho = \frac{l}{1 + e \cos \theta}
+\end{displaymath}
+où $l$ est la demi longueur de la corde traversant un point focal et
+parallèle à la directrice.
+
+\section{Paramètres d'une conique}
+\label{sec:parameters-koniek}
+
+L'\textbf{excentricité linéaire} $\epsilon = ae$ est la distance du centre
+jusqu'au poinr focal (ou un des deux points focaux). \\
+La \textbf{corde orthogonale} $2l$ est la longueur de la corde parallèle à
+la directrice $L$ passant par un point focal. \\
+Le \textbf{paramètre de point focal} $q$ est la distance d'un des deux points
+focaux à la directrice.
+\begin{figure}[!ht]
+  \centering
+  \scalebox{0.8}{\input{./06-KEPLER/FIGS/koniekparameter.pdf_t}}
+  \caption{Les paramètres d'une conique}
+  \label{fig:parameterkoniek}
+\end{figure}
+
+
+
+\begin{longtable}{|c|c|c|c|c|c|}
+  \rowcolor{black}\textbf{\color{white}Conique} &
+  \textbf{\color{white}Equation} & \textbf{\color{white}Excentricité} &
+  \textbf{\color{white}Excentricité} & \textbf{\color{white}Demi corde} &
+  \textbf{\color{white}Paramètre de} \\
+  \rowcolor{black} & & & \textbf{\color{white}linéaire} &
+  \textbf{\color{white}orthogonale} &
+  \textbf{\color{white}point focal} \\
+  \rowcolor{black} & & \textbf{\color{white}$e$} &
+  \textbf{\color{white}$\epsilon=ae$} & \textbf{\color{white}$l$} &
+  \textbf{\color{white}$q$} \\
+  \hline\hline
+  \endhead
+
+  \hline \multicolumn{3}{r}{{\scriptsize{Suite sur la page suivante}}} \\
+  \endfoot
+
+  cercle & $x^2+y^2 = r^2$ & 0 & 0 & $r$ & $\infty$ \\\hline
+
+  \multirow{2}{*}{ellipse} & $\displaystyle\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1$ &
+  \multirow{2}{*}{$\displaystyle\frac{\sqrt{a^2-b^2}}{a}$} &
+  \multirow{2}{*}{$\displaystyle\sqrt{a^2-b^2}$} &
+  \multirow{2}{*}{$\displaystyle\frac{b^2}{a}$} &
+  \multirow{2}{*}{$\displaystyle\frac{b^2}{\sqrt{a^2-b^2}}$} \\
+  & $\displaystyle\frac{x^2}{b^2} + \frac{y^2}{a^2} = 1$ & & & & \\\hline
+
+  \multirow{2}{*}{parabole} & $y^2 = 4ax$ & \multirow{2}{*}{1} &
+  \multirow{2}{*}{$a$} & \multirow{2}{*}{$2a$} & \multirow{2}{*}{$2a$} \\
+  & $x^2 = 4ay$ & & & & \\\hline
+
+  \multirow{2}{*}{hyperbole} & $\displaystyle\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1$ &
+  \multirow{2}{*}{$\displaystyle\frac{\sqrt{a^2+b^2}}{a}$} &
+  \multirow{2}{*}{$\displaystyle\sqrt{a^2+b^2}$} &
+  \multirow{2}{*}{$\displaystyle\frac{b^2}{a}$} &
+  \multirow{2}{*}{$\displaystyle\frac{b^2}{\sqrt{a^2+b^2}}$} \\
+  & $\displaystyle\frac{x^2}{b^2} - \frac{y^2}{a^2} = 1$ & & & & \\\hline
+
+
+
+  \hline
+  \caption{Paramètres d'une conique}
+  \label{tab:koniek}
+  \endlastfoot
+
+\end{longtable}
+
+
+
+
+%%% Local Variables:
+%%% mode: latex
+%%% TeX-master: "../as003master.fr"
+%%% eval: (ispell-change-dictionary "francais")
+%%% eval: (flyspell-mode 1)
+%%% End:

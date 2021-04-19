@@ -1,0 +1,122 @@
+
+\section{Introduction}
+\label{sec:Inleiding}
+
+La problématique de la géodésie spatiale peut se ramener à un problème
+simple, de même nature que celui des réseaux de la géodésie
+planimétrique classique. Le géodésien spatial effectue les mêmes
+sortes de mesures de distances et de directions que celles en usage en
+arpentage traditionnel. La différence réside dans le fait que les
+balises utilisées sont des objets mobiles (par ex. satellites
+artificiels de la terre, étoiles à neutrons, $\ldots$) en opposition
+avec les clochers d'églises statiques ou les points au sol qui sont
+utilisés classiquement.
+
+La détermination de sa position propre $\vec{R}_k$ à l'aide
+d'observations effectuées vers les satellites
+(figure~\vref{fig-ruimtegeodprinc}) est un des problèmes de la
+géodésie spatiale.
+\begin{figure}[htbp]
+  \begin{center}
+    \scalebox{0.8}{\input{./06-KEPLER/FIGS/ruimtegeodprinc.pdf_t}}
+    \caption{Principe de la géodésie spatiale}
+    \label{fig-ruimtegeodprinc}
+  \end{center}
+\end{figure}
+La solution à cette question est triviale si le vecteur position
+$\vec{R}^j$ du satellite est connu et si le vecteur $\vec{R}_k^j$
+entre l'observateur $k$ et le satellite $j$ est mesuré~:
+\begin{equation}
+  \label{eq-rmtg:27}
+  \vec{R}_k = \vec{R}^j - \vec{R}_k^j
+\end{equation}
+La position du satellite peut être obtenue par l'application de la
+mécanique orbitale qui permet de calculer les éphémérides du
+satellite. L'observation de la distance vectorielle entre
+l'observateur et le satellite ne peut cependant pas se produire. La
+technologie actuelle dispose de moyens pour~:
+\begin{compactitem}
+\item mesurer la distance jusqu'au satellite avec une grande précision
+  à partir de la mesure du temps de parcours de signaux
+  électromagnétiques. Ces mesures de distances ne possèdent cependant
+  aucune information sur la direction du satellite~;
+\item d'enregistrer les variations de distances du satellite en se
+  basant sur l'observation de l'effet Doppler.
+\end{compactitem}
+Afin de résoudre ce problème, plusieurs mesures doivent être
+effectuées.
+
+Le contexte de la géodésie spatiale déborde des limites en distance
+qui caractérisent la géodésie classique dont les plus grandes
+distances ou lignes de base qui peuvent être mesurées sont de quelques
+dizaines de kilomètres jusqu'aux distances continentales. De plus, la
+durée d'une mesure peut être de plusieurs heures ou plusieurs jours. A
+cause de cet élargissement des dimensions temporelles et spatiale, on
+doit tenir compte d'un certain nombre d'effets qui peuvent être
+négligés par l'approche classique. Les mouvements saisonniers des
+stations au sol, les effets saisonniers sur les satellites, la
+tectonique des plaques, la réfraction ionosphérique et troposphérique,
+$\ldots$ ne peuvent plus être négligés pour de plus grands réseaux
+géodésiques. De plus, nous avons à faire avec la précision limitée des
+orbites des satellites et des paramètres de rotation de la terre, des
+effets relativistes et des influences instrumentales.
+
+
+
+
+\section{Le modèle mathématique de la géodésie spatiale}
+\label{sec:Math-model-ruimtgeod}
+
+Dans le cas le plus général, les techniques de mesures employées en
+géodésie spatiale peuvent être utilisées pour la rédaction d'un
+système non linéaire d'équations d'observation~:
+\begin{equation}
+  \label{eq-rmtg:28}
+  \vec{z} = F(x_0,x_1,\ldots,x_n) + \epsilon
+\end{equation}
+où $\vec{z}$ représente le vecteur des observations, $F$ une fonction
+non linéaire dépendante des paramètres $\vec{x}=(x_0,\ldots,x_n)^T$ et
+$\epsilon$ une valeur de fermeture qui est une mesure de la différence
+entre les observations et le modèle $F$. En général, $F$ est une
+fonction non linéaire. C'est par exemple le cas quand $z$ est une
+mesure de distance et que $\vec{x}$ représente les coordonnées en 3
+dimensions. Une linéarisation est dans ce cas souvent nécessaire pour
+résoudre le problème à l'aide de la
+méthode des moindres carrés. \\
+La linéarisation se déroule comme suit~:
+\begin{equation}
+  \label{eq-rmtg:29}
+  \vec{z} = F(x_{0}^0, x_{1}^0,\ldots, x_{n}^0) + \Delta \vec{z} + \epsilon
+\end{equation}
+où $\vec{x}_0 = (x_{0}^0, x_{1}^0,\ldots, x_{n}^0)^T$ représente le
+vecteur des valeurs approchées des paramètres et la grandeur $\Delta
+\vec{z}$ reste petite.
+
+La grandeur $\Delta \vec{z}$ est le plus souvent le résultat d'un
+développement en série de Taylor de la fonction non linéaire $F$
+autour des valeurs approchées des paramètres et est donnée par~:
+\begin{equation}
+  \label{eq-rmtg:30}
+  \Delta \vec{z} =
+  \left. \frac{\partial{F}}{\partial{x_0}} \right|_{\vec{x}_0} \Delta x_0 + \ldots
+  \left. \frac{\partial{F}}{\partial{x_n}} \right|_{\vec{x}_0} \Delta x_n + \epsilon
+\end{equation}
+
+L'étude des techniques de géodésie spatiale détermine la forme de la
+fonction $F$, recherche le meilleur choix du point de linéarisation
+(les valeurs approchées des paramètres) $\vec{x}_0$ et étudie le
+caractère des paramètres choisis $\vec{x}$.
+
+
+
+
+
+
+
+
+%%% Local Variables:
+%%% mode: latex
+%%% TeX-master: "../as005master.fr.tex"
+%%% eval: (ispell-change-dictionary "francais")
+%%% eval: (flyspell-mode 1)
+%%% End:

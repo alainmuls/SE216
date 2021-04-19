@@ -1,0 +1,220 @@
+
+\section{L'équation de Kepler}
+\label{sec:vergelijking-Kepler}
+
+L'équation es trajectoires~\vref{eq-rmtg:41} définit le rapport
+$r=f(\theta)$ entre les coordonnées polaires $(r,\theta)$ de la masse
+ponctuelle $m$ sous l'influence du travail gravitationnel de la masse
+$M$. Dans cette équation, il manque la variable temps $t$, qui nous
+permet de calculer la position d'un satellite à un instant
+déterminé. L'introduction de la variable $t$ dans l'expression
+ci-dessus pose le \textbf{Problème des éphémérides}. Il n'est en effet
+pas possible de rédiger deux fonction de sorte que~:
+\begin{displaymath}
+  r = f_1 ( t ) \qquad \qquad \text{et} \qquad \qquad \theta = f_2 (t)
+\end{displaymath}
+Afin d'éviter ce problème, on introduit l'\textbf{anomalie
+  excentrique} $E$ de sorte que la position du satellite est obtenue
+par~:
+\begin{displaymath}
+  r = g_1 ( E ) \qquad \qquad \text{et} \qquad \qquad \theta = g_2
+  (E) \qquad \qquad \text{et} \qquad \qquad E = g_3 (t)
+\end{displaymath}
+
+Dans les paragraphes suivants, nous traitons le cas d'une trajectoire
+elliptique (figure~\vref{fig:anomalieE}).
+
+
+L'anomalie excentrique $E$ est introduite à l'aide de la
+figure~\vref{fig:anomalieE}. A partir du centre de l'orbite, on
+construit un cercle circonscrit de rayon égal au demi grand axe $a_s$
+de l'orbite. A partir de la position $m$ du satellite à l'instant $t$,
+on trace la normale à la droite des deux foyers $F_1 F_2$. La masse
+attirante $M$ se trouve sur le premier foyer $F_1$. Cette normale
+définit le point $m'$ sur le cercle circonscrit et le point $m''$ sur
+la ligne des foyers. L'anomalie vraie $\theta$ est l'angle mesuré au
+foyer $F_1$ entre la direction du péricentre et la position actuelle
+du satellite. On introduit l'anomalie excentrique $E$ comme l'angle vu
+à partir du centre de l'ellipse entre la direction du péricentre et la
+position actuelle du satellite $m$. Les deux angles sont positifs et
+sont mesurés suivant le sens de déplacement du satellite $m$.
+
+\begin{figure}[htbp]
+  \begin{center}
+    \scalebox{1}{\input{RUIMTEGEODESIE/FIGS/anomalieE.pdf_t}}
+    \caption{La trajectoire elliptique}
+    \label{fig:anomalieE}
+  \end{center}
+\end{figure}
+
+Le système orbital d'axes cartésiens $(F_1xyz)$ a pour origine
+$F_1$. L'axe $x$ est orienté vers le péricentre. L'axe $z$ est dirigé
+suivant la vitesse de surface $\vec{H}$ tandis que l'axe $y$ complète
+le système d'axes cartésiens et se trouve dans le plan de l'orbite.
+
+\subsection{La distance géocentrique en fonction de l'anomalie
+  excentrique}
+\label{sec:afst-funct-excentr}
+
+Les coordonnées du satellite $m$ dans le référentiel orbital $(Oxyz)$
+sont obtenues par~:
+\begin{equation}
+  \label{eq:42} 
+  \left\{ 
+    \begin{array}[h]{l}
+      x = r \cos \theta = a_s ( \cos E - e ) \\
+      y = r \sin \theta
+    \end{array}
+  \right.
+\end{equation}
+Indiquons les coordonnées en $y$ du~:
+\begin{compactitem}
+\item point $m$ par $y_e$ (l'indice $e$ signifie sur l'ellipse)
+\item point $m'$ par $y_c$ (l'indice $c$ signifie sur le cercle)
+\end{compactitem}
+et utilisons la propriété de l'ellipse~:
+\begin{displaymath}
+  \frac{y_e}{y_c} = \frac{b_s}{a_s}
+\end{displaymath}
+Alors, on a~:
+\begin{equation}
+  \label{eq:41}
+  y_e = y_c \frac{b_s}{a_s} = a_s \sin E \frac{b_s}{a_s} = b_s \sin E
+  = a_s \sqrt{1-e^2} \sin E
+\end{equation}
+La distance géocentrique $r$ est obtenue par~:
+\begin{equation}
+  \label{eq:40}
+  r = \sqrt{x^2+y^2} = a_s (1-e \cos E)
+\end{equation}
+
+Au péricentre $P$ et à l'apocentre $A$, on a~:
+\begin{displaymath}
+  r_P = a_s ( 1-e ) \qquad \text{et} \qquad r_A = a_s ( 1+e )
+\end{displaymath}
+On peut également démontrer que~:
+\begin{displaymath}
+  \left(
+    \frac{dr}{d\theta} 
+  \right)_{P (\theta=0)} =
+  \left(
+    \frac{dr}{d\theta}
+  \right)_{A (\theta=\pi)} = 0
+\end{displaymath}
+ce qui signifie que la composante radiale de la vitesse aux deux
+points est nulle. Le vecteur vitesse est donc perpendiculaire au
+vecteur position au péricentre et à l'apocentre. Cette propriété,
+combinée avec la loi des aires de \textsc{Kepler}, permet de calculer
+de façon simple la valeur de $h$, la vitesse de surface~:
+\begin{displaymath}
+  h = V_P r_P = V_A r_A
+\end{displaymath}
+Il suit donc que $\frac{V_P}{V_A} = \frac{r_A}{r_P} = \frac{1+e}{1-e}$
+ce qui démontre que la vitesse au péricentre est plus grande que celle
+à l'apocentre. \\
+L'excentricité peut être calculée par~:
+\begin{displaymath}
+  e = \frac{r_A-r_P}{r_A+r_P} = \frac{h_A-h_P}{h_A+h_P}
+\end{displaymath}
+où $h$ représente l'altitude du satellite au dessus de la surface de la terre
+(supposée sphérique).
+
+\subsubsection{L'anomalie vraie en fonction de l'anomalie excentrique}
+\label{sec:ware-anom-funct}
+
+En combinant les équations~\vref{eq:42},~\vref{eq:41} et \vref{eq:40},
+on obtient~:
+\begin{eqnarray}
+  \label{eq:44} \cos\theta &=& \frac{\cos E - e}{1-e \cos E} \\
+  \nonumber \sin\theta &=& \frac{\sqrt{1-e^2}\sin E}{1-e \cos E} \\
+  \nonumber \tan^2 \frac{\theta}{2} = \frac{1-\cos \theta}{1+\cos \theta} &=&
+  \left(
+    \frac{1+e}{1-e}
+  \right)  \tan^2 \frac{E}{2}
+\end{eqnarray}
+ce qui donne pour l'expression recherchée~:
+\begin{equation}
+  \label{eq:43}
+  \tan\frac{\theta}{2} = \sqrt{\frac{1+e}{1-e}} \tan\frac{E}{2}
+\end{equation}
+
+
+\subsubsection{L'anomalie excentrique en fonction du temps}
+\label{sec:excenanom-tijd}
+
+$t_P$ est l'instant du dernier passage au péricentre du satellite
+$m$. Évaluons la surface décrite par le rayon pendant l'intervalle de
+temps $t-t_P$~:
+\begin{displaymath}
+  dS = \frac{1}{2} r^2 d\theta
+\end{displaymath}
+En différentiant l'équation~\vref{eq:44}, on obtient~:
+\begin{equation}
+  \label{eq:13}
+  d\theta = \frac{\sqrt{1-e^2}}{1-e\cos E} dE
+\end{equation}
+
+ce qui permet de calculer la surface $S$ décrite pendant l'intervalle
+de temps $t-t_P$ à l'aide de~:
+\begin{eqnarray*}
+  S &=& \int_{t_P}^t \; \frac{{a_s}^2}{2} \sqrt{1-e^2} (1-e \cos E) dE 
+  \\
+  &=& \frac{{a_s}^2}{2} \sqrt{1-e^2} (E-e \sin E)
+\end{eqnarray*}
+Par l'application de la loi des aires de \textsc{Kepler}
+(paragraphe~\vref{sec:Veralg-derde-wet}) on a que la surface $S$ est
+proportionnelle avec l'intervalle de temps $t-t_P$ et que pendant la
+période sidérale $T$ du satellite la surface de l'ellipse décrite par
+le rayon $r$ est~:
+\begin{displaymath}
+  h = 2.\frac{dS}{dt} = 2.\frac{S}{t-t_P} = 2.\frac{\pi a_s b_s}{T}
+\end{displaymath}
+On en déduit l'\textbf{équation de \textsc{Kepler}}~:
+\begin{equation}
+  \label{eq:45}
+  E-e \sin E = n (t-t_P) = \overline{M}
+\end{equation}
+\begin{tabularx}{17cm}{lllX}
+  avec~: & $n = \frac{2\pi}{T} = \sqrt{\frac{GM}{{a_s}^3}}$ & $\ldots$
+  & la vitesse angulaire moyenne du satellite sur son orbite. \\
+  & $\overline{M} = n(t-t_P)$ & $\ldots$ & l'anomalie moyenne \\
+\end{tabularx}
+
+
+
+\subsubsection{Formules pour l'orbite hyperbolique}
+\label{sec:Form-hyperb-orbiet}
+
+Lorsque l'orbite décrite par un satellite forme une trajectoire
+hyperbolique, on peut obtenir les formules ci-dessous en effectuant
+les différentes substitutions~:
+\begin{eqnarray*}
+  a &\rightarrow& -a \\  
+  E &\rightarrow& -jH \\
+  \cos E &\rightarrow& \cosh H \\
+  \sin E &\rightarrow& -j \sinh H \\
+  \tan E &\rightarrow& -j \tanh \frac{H}{2} \\
+  \sqrt{1-e} &\rightarrow& j\sqrt{e-1} \\
+  \sqrt{1-e^2} &\rightarrow& j\sqrt{e^2-1} \\
+\end{eqnarray*}
+\begin{tabularx}{17cm}{lllX}
+  avec~: & $j$ & $\ldots$ & la base pour les nombres imaginaires
+  ($j=\sqrt{-1}$) \\
+  & $H$ & $\ldots$ & l'anomalie excentrique hyperbolique \\
+\end{tabularx}
+Les formules sont~:
+\begin{eqnarray*}
+  x &=& a_s ( e- \cosh H ) \\
+  y &=& a_s \sqrt{e^2-1} \sinh H \\
+  r &=& a_s ( e \cosh H -1 ) \\
+  \cos\theta &=& \frac{e-\cosh H}{e \cosh H - 1} \\
+  \sin\theta &=& \frac{\sqrt{e^2-1} \sinh H}{e \cosh H - 1} \\
+  \cosh H &=& \frac{\cos\theta + e}{1 + e \cos\theta} \\
+  \sinh H &=& \frac{\sqrt{e^2-1} \sin\theta}{1+e \cos\theta} \\
+  e \sinh H - H &=& n_H (t-t_P) \\
+\end{eqnarray*}
+
+%%% Local Variables: 
+%%% mode: latex
+%%% TeX-master: "../as005master.fr"
+%%% End: 
