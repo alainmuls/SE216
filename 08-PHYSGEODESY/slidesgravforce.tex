@@ -1,0 +1,290 @@
+
+\section{Newton's mechanic}
+
+\subsection{Corner stones}
+
+\begin{frame}
+  \frametitle{Newton's machanics}
+
+  \begin{itemize}
+  \item \cbl{Corner stones}
+    \begin{itemize}
+    \item \cbl{Reference frames}
+      \begin{itemize}[<2->]
+      \item \cgr{Euclidian frame} \\
+        \uncover<3->{3 orthonormal axis, homogeneous and isotropic}
+      \item \cgr{Inertial frame} \\
+        \uncover<4->{$+$ origin can have uniform non-accelerated movement \\
+          $+$ Time is \cbl{absolute} \\ \hfill{\pointer{} \emph{Newton's
+              mechanic applies here}}}
+      \item \cgr{Relativistic frame} \\
+        \uncover<5->{$+$ Time is \cbl{relative}, influenced by \cgr{velocity}
+          \& \cgr{gravity} \\
+          Distance calculation~: \uncover<6->{ \begin{displaymath} dl^2 =
+              dx^2+dy^2+dz^2-(c.dt)^2 = (dx^2+dy^2+dz^2) + i^{2} (c.dt)^2
+            \end{displaymath} }}
+      \end{itemize}
+    \item \cbl{Point mass}
+      \begin{itemize}[<7->]
+      \item of mass $m$ but \crd{no dimension}
+      \item \cgr{extensible} to bodies with finite dimension with perfect
+        symmetric mass distribution 
+      \end{itemize}
+    \end{itemize}
+  \end{itemize}
+\end{frame}
+
+
+\subsection{Newton's laws}
+
+\begin{frame}
+  \frametitle{Newton's mechanic}
+
+  \begin{itemize}
+  \item \cbl{Definitions}
+    \begin{itemize}
+    \item position $\vec{x}(t)$
+    \item velocity $\vec{v}(t) = \lim_{\Delta t \rightarrow 0}
+      \frac{(\vec{x}+\Delta \vec{x})-\vec{x}}{(t+\Delta t)-t} =
+      \frac{d\vec{x}}{dt}$
+    \item acceleration $\vec{a}(t) = \lim_{\Delta t \rightarrow 0}
+      \frac{(\vec{v}+\Delta \vec{v})-\vec{v}}{(t+\Delta t)-t} =
+      \frac{d\vec{v}}{dt}$
+    \item momentum $\vec{p}=m\vec{v}$
+    \end{itemize}
+  \item <2->\cbl{Newton's laws}
+    \begin{itemize}
+    \item First law of Newton's mechanic
+      \begin{minipage}[h]{1.0\linewidth}
+        \visible<3->{\begin{block}{\cyl{First law~: Law of Inertia}} Every
+            body perseveres in its state of being at rest or of moving
+            uniformly straight forward, except insofar as it is compelled to
+            change its state by force impressed
+          \end{block}}
+      \end{minipage}
+    \item <3->Classic formulation~: $\vec{v} = \text{C$^{\text{te}}$}$
+    \item <4->Modern formulation~: \uncover<5->{$\frac{d\vec{p}}{dt} = \vec{0}$}
+    \end{itemize}
+  \end{itemize}
+\end{frame}
+
+
+
+\begin{frame}
+  \frametitle{Newton's mechanic}
+
+  \begin{itemize}
+  \item \cbl{Newton's laws}
+    \begin{itemize}
+    \item Second law of Newton's mechanic
+      \begin{minipage}[h]{1.0\linewidth}
+        \visible<2->{\begin{block}{\cyl{Second law~: Change of momentum}} The
+            change of momentum of a body is proportional to the impulse
+            impressed on the body, and happens along the straight line on
+            which that impulse is impressed
+          \end{block}}
+      \end{minipage}
+    \item <3->Classic formulation~: $\vec{F} = m \vec{a}$
+    \item <3->Modern formulation~: \uncover<4->{$\vec{F} =
+        \frac{d\vec{p}}{dt}$}
+    \item <5->Derivation of modern formulation when \cgr{special relativity}
+      $E = m c^2$ \\
+      \scriptsize{\begin{eqnarray*}
+          \vec{F} =  \frac{d\vec{p}}{dt} =  \frac{d\vec{m \vec{v}}}{dt}
+          &=& m \frac{d \vec{v}}{dt} + \frac{dm}{dt} \vec{v} \\
+          &=& m \frac{d \vec{v}}{dt} + \frac{1}{c^2}\frac{dE}{dt}  \vec{v} \\
+          &=& m \frac{d \vec{v}}{dt} + \frac{\vec{F} \centerdot \vec{v}}{c^2}
+          \vec{v}
+        \end{eqnarray*}}
+    \end{itemize}
+  \end{itemize}
+\end{frame}
+
+
+
+
+\begin{frame}
+  \frametitle{Newton's mechanic}
+
+  \begin{itemize}
+  \item \cbl{Newton's laws}
+    \begin{itemize}
+    \item Third law of Newton's mechanic
+      \begin{minipage}[h]{1.0\linewidth}
+        \visible<2->{\begin{block}{\cyl{Third law~: law of reciprocal
+                actions}} For a force there is always an equal and opposite
+            reaction: or the forces of two bodies on each other are always
+            equal and are directed in opposite directions
+          \end{block}}
+      \end{minipage}
+    \item <3->Classic formulation~: $\vec{F}_1 = - \vec{F}_2$
+    \item <3->Modern formulation~: \uncover<4->{$\vec{p}_{tot}=\vec{p}_1 +
+        \vec{p}_2 = \text{C$^{\text{te}}$}$}
+    \end{itemize}
+  \end{itemize}
+\end{frame}
+
+
+\subsection{Energy conservation}
+
+
+\begin{frame}
+  \frametitle{Conservation of energy}
+
+  \begin{itemize}
+  \item \cbl{Energy is a conserved quantity in classical mechanics}
+    \begin{itemize}
+    \item Definition $W_{12} = \int_1^2 \; \vec{F} \centerdot d\vec{r}$
+    \item <2->Derivation \scriptsize{\begin{eqnarray} \nobumber W_{12} = \int_1^2 \;
+          \vec{F} \centerdot d\vec{r} &=& m \int_1^2 \; \frac{d\vec{v}}{dt} \centerdot \vec{v}
+          dt = \frac{m}{2} \int_1^2 \; \frac{d}{dt} \left( \vec{v}^2
+          \right) dt \\
+          \label{eq:5} &=& \frac{m}{2} \left( {v_2}^2 - {v_1}^2 \right) = E_{c,2} -
+          E_{c,1}
+        \end{eqnarray}}
+    \item <3->Conservative force field \\
+      \setlength{\MiniPageLeft}{0.35\linewidth}
+      \setlength{\MiniPageRight}{\linewidth}
+      \addtolength{\MiniPageRight}{-\MiniPageLeft}
+      \begin{minipage}{\MiniPageLeft}
+        \visible<3->{ \scalebox{0.35}{\input{./PHYSGEODESY/FIGS/arbeid.pdf_t}}
+        }
+      \end{minipage}%
+      \begin{minipage}{\MiniPageRight}
+        \uncover<4->{\pointer{} \cgr{independent  of followed way} \\
+          \pointer{} \cgr{$= 0$ for closed curve} \\
+          \pointer{} Stokes for conservative force field \\
+          \begin{displaymath}
+            \nabla \times \vec{F} = \vec{0} =
+            \begin{array}[h]{|ccc|}
+              \vec{u}_x & \vec{u}_y & \vec{u}_z \\
+              \frac{\partial}{\partial x} & \frac{\partial}{\partial y} &
+              \frac{\partial}{\partial z} \\
+              F_x & F_y & F_z
+            \end{array}
+          \end{displaymath}
+        } 
+      \end{minipage}%
+    \end{itemize}
+  \end{itemize}
+\end{frame}
+
+
+
+
+\begin{frame}
+  \frametitle{Conservation of energy}
+
+  \begin{itemize}
+  \item \cbl{Energy is a conserved quantity in classical mechanics}
+    \begin{itemize}
+    \item Theorem of Stokes satisfied if \cgr{$\vec{F} = \nabla V$} where $V$
+      is the \cgr{potential} of the force $\vec{F}$
+    \item <2->Energy becomes \footnotesize{\begin{equation}
+          \label{eq:6}
+          W_{12} = \int_1^2 \; \nabla V \centerdot
+          d\vec{r} = \int_1^2 \; dV = V_2 - V_1
+        \end{equation}}
+    \item <3->(\vref{eq:5}) and (\vref{eq:6})
+      \uncover<4->{\pointer{} \cgr{conservation of energy $dE_c = dV$} \\
+        \footnotesize{
+          \begin{displaymath}
+            E_c - V = E = \text{C}^{\text{te}}
+          \end{displaymath}
+        }}
+    \item <4->Convention difference with physics $E_c + E_p = E$, where
+      $\vec{F}=-\nabla E_p$ \\
+      \uncover<5->{
+        \begin{itemize}
+        \item Physics $E_p (r \rightarrow \infty) = \infty$
+          \uncover<6->{\hfill{\pointer{} \cbl{enormous potential to build up
+                energy}}}
+        \item Geodesy $V (r \rightarrow \infty) = 0$
+          \uncover<6->{\hfill{\pointer{} \cbl{free from gravitational pull}}}
+        \end{itemize}
+}
+    \end{itemize}
+  \end{itemize}
+\end{frame}
+
+
+\section{Gravity potential} 
+
+\subsection{Universal law}
+
+
+\begin{frame}
+  \frametitle{Universal law of gravity}
+
+  \begin{itemize}
+  \item \cbl{Gravity according to Newton}
+    \begin{itemize}
+    \item $m$ in circular movement around $M$ at distance $l$ under influence
+      of \crd{not yet determined central force $\vec{F}$}
+      \only<1>{\scalebox{0.9}{\input{./PHYSGEODESY/FIGS/gravitatienewton.pdf_t}}}
+      \visible<2->{ \setlength{\MiniPageLeft}{0.35\linewidth}
+        \setlength{\MiniPageRight}{\linewidth}
+        \addtolength{\MiniPageRight}{-\MiniPageLeft}
+        \begin{minipage}{\MiniPageLeft}
+          \scalebox{0.35}{\input{./PHYSGEODESY/FIGS/gravitatienewton.pdf_t}}
+        \end{minipage}%
+        \begin{minipage}{\MiniPageRight}
+          $\Delta\theta = \displaystyle \frac{s}{l} = \frac{v \Delta
+            t}{l}$ \\
+          $\displaystyle \Delta\theta = \displaystyle \frac{\Delta
+            v}{v}$ \\
+          $\displaystyle a = \lim_{\Delta t \rightarrow 0}
+          \displaystyle\frac{\Delta v}{\Delta t} = \frac{v^2}{l}$ \\
+          \visible<3->{$\displaystyle F_{\text{cent}} = ma = \frac{mv^2}{l}$} \\
+          \visible<4->{$\displaystyle v = \frac{2\pi l}{T}$ with $T$ \ldots{}
+            sideral period} \\
+          \visible<5->{3rd law Kepler \pointer{} $T^2=kl^3$ \\
+            \pointer{} $F_{\text{cent}} = \frac{4\pi^2 m}{kl^2}$} \\
+          \visible<6->{Conc 1~: \cgr{$F_{\text{cent}} \propto
+              \displaystyle \frac{1}{l^2}$} and \cgr{$F_{\text{cent}} \propto
+              \displaystyle m$} } \\
+          \visible<7->{3rd law Newton \pointer{} reaction on point mass $M$} \\
+        \end{minipage}%
+      }
+    \item <8->Conclusion~2~: \cgr{$F_{\text{grav}} = \displaystyle \frac{GMm}{l^2}$} is
+      universal law of gravity
+    \end{itemize}
+  \end{itemize}
+\end{frame}
+
+
+
+
+\begin{frame}
+  \frametitle{Universal law of gravity}
+
+  \begin{itemize}
+  \item \cbl{Universal law of Gravity}
+    \begin{minipage}[h]{1.0\linewidth}
+      \visible<2->{\begin{block}{\cyl{Universal law of gravity}} Every point
+          mass attracts every other point mass by a force pointing along the
+          line intersecting both points. The force is \cgr{proportional to
+            the product of the two masses} and \cgr{inversely proportional to
+            the square of the distance} between the point masses
+        \end{block}}
+    \end{minipage}
+    \begin{itemize}
+    \item <3->Universal constant of gravity \cgr{$G =
+        \numprint[\cubic{\meter}\per\kilo\gram\square{\second}]{6.672e-11}$}
+    \item <4->extensible to finite bodies with perfect symmetrical mass
+      distribution
+    \end{itemize}
+  \end{itemize}
+\end{frame}
+
+
+
+ 
+
+
+%%% Local Variables: 
+%%% mode: latex
+%%% TeX-master: "../as003slidesmaster"
+%%% eval: (ispell-change-dictionary "british")
+%%% eval: (flyspell-mode 1)
+%%% End: 

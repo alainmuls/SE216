@@ -1,0 +1,404 @@
+
+\section{La mécanique suivant Newton}
+\label{sec:NewtonMechanica}
+
+En s'appuyant sur l'étude précise et les lois empiriques des orbites
+planétaires de \textsc{Johannes Kepler},
+\textsc{Isaac Newton} réussit à rédiger une théorie uniforme de la
+mécanique et de la gravitation. Il publia sont étude en 1687 dans son
+\emph{``Philosophiae Naturalis Principa Mathematica''}. Cette étude
+forme encore et toujours les piliers de la mécanique. Dans sa théorie,
+\textsc{Newton} se base sur les notions d'\textbf{espace
+  3-dimensionnel inertiel} et de \textbf{masse ponctuelle}.
+
+
+
+\subsection{Les piliers de la mécanique newtonienne}
+\label{sec:hoekstenen-Newt-mech}
+
+
+\subsubsection{L'espace euclidien, inertiel et relativiste}
+\label{sec:Eucl-Galel-relat}
+
+Un \textbf{espace euclidien} est formé par un système d'axes
+rectangulaires tridimensionnels de mêmes longueurs dans les 3 directions.
+L'espace est homogène et isotrope.
+
+Un \textbf{espace inertiel} est un espace euclidien qui subit un
+mouvement uniforme non accéléré. Le temps est une donnée absolue, de
+progression
+uniforme et non perturbé par des phénomènes qui
+se déroulent dans les dimensions spatiales. Dans un espace inertiel,
+le déplacement d'une horloge avec ou sans changement de vitesse n'a
+par conséquent aucune influence sur la marche de cette horloge.
+Le déplacement d'un objet modifie uniquement la position de cet objet,
+tandis que sa forme reste inchangée. Newton formula implicitement sa
+mécanique dans un espace inertiel.
+
+Dans un \textbf{espace relativiste}, le temps n'est plus une donnée
+absolue et il existe une interaction entre les dimensions temporelles
+et spatiales. \\ Cette dépendance a été démontrée
+expérimentalement. On constata ainsi une déviation de l'ordre de
+$10^{-12}$ dans la marche d'une horloge atomique qui se déplaçait à
+bord d'un avion à grande altitude à une vitesse de 900 km/hr. Des
+observations astronomiques, basées sur la propagation de signaux
+lumineux, démontrèrent que ces ondes électromagnétiques se courbent à
+proximité d'un corps lourd. Lors des observations d'étoiles, il fut
+constaté que la somme des angles internes observés d'un triangle
+déviait de $1''$ à $2''$ de $180^\circ$. Cette déviation est la
+conséquence de la force gravitationnelle  exercée par le corps
+lourd. Lors de la conception du \GPS (GPS), il fut tenu compte de la
+relativité générale pour régler la fréquence de base des horloges
+atomiques à bord des satellites. Pour obtenir une fréquence nominale
+de 10,23~MHz, la fréquence fut réglée avec un offset de
+$4.10^{-8}$~Hz.  \\ Dans un espace relativiste, on tient compte de
+l'influence de la vitesse (\emph{théorie de la relativité restreinte})
+et de la gravitation (\emph{relativité générale}) sur la composante
+temporelle. Le calcul d'une distance entre 2 points, ou la
+détermination d'une matrice de transformation entre des systèmes de
+référence, exige l'introduction de la dimension temps dans ces
+expressions. Ainsi, la distance dans un espace relativiste est
+déterminée par~:
+\begin{displaymath}
+dl^2 = dx^2+dy^2+dz^2-(c.dt)^2 = (dx^2+dy^2+dz^2) + i^{2} (c.dt)^2
+\end{displaymath}
+
+
+\subsubsection{La masse ponctuelle}
+\label{sec:puntmassa}
+
+La deuxième entité de base sur laquelle Newton appuya sa théorie est
+la \textbf{masse ponctuelle} qui possède une masse $m$ mais qui est
+sans dimension. \\
+Les résultats de la théorie newtonienne sont valables au sens strict
+uniquement pour cette masse ponctuelle, mais peuvent être assez
+facilement étendus vers des corps ayant une symétrie parfaite comme
+une sphère avec une répartition uniforme de masse ou une boule
+construite à partir de couches concentriques ayant des masses volumiques
+constantes.
+
+
+\subsection{La mécanique suivant Newton}
+\label{sec:mech-volg-Newt}
+
+La position d'un point à l'instant $t$ par rapport à une origine $O$, est
+désignée par le vecteur $\vec{x}(t)$. La vitesse vectorielle
+$\vec{v}(t)$ et l'accélération $\vec{a}(t)$ sont obtenues par~:
+\begin{eqnarray*}
+  \vec{v}(t) &=& \lim_{\Delta t \rightarrow 0} \frac{(\vec{x}+\Delta
+    \vec{x})-\vec{x}}{(t+\Delta t)-t} = \frac{d\vec{x}}{dt} \\
+  \vec{a}(t) &=& \lim_{\Delta t \rightarrow 0} \frac{(\vec{v}+\Delta
+    \vec{v})-\vec{v}}{(t+\Delta t)-t} = \frac{d\vec{v}}{dt}
+\end{eqnarray*}
+
+\noindent \textsc{Newton} introduisit le concept de
+\emph{quantité de mouvement} $\vec{p}$ d'un objet de masse $m$~:
+\begin{displaymath}
+  \vec{p}=m\vec{v}
+\end{displaymath}
+
+\noindent La première loi de la mécanique de \textsc{Newton} est la loi d'inertie.
+
+\begin{wetfr}
+  \textbf{La première loi de la Mécanique} \\
+  La vitesse d'une masse ponctuelle
+  reste constante, en grandeur et en direction, aussi longtemps
+  qu'aucune force extérieure n'est exercée sur cette masse ponctuelle.
+\end{wetfr}
+
+
+Cette loi peut également être exprimée par~: \emph{une masse ponctuelle garde son état d'équilibre ou son état de
+  mouvement rectiligne uniforme aussi longtemps qu'aucune force n'est exercée sur
+  cette masse ponctuelle}. \\
+La formulation classique de cette première loi de \textsc{Newton} est
+$\vec{v} = \text{C$^{\text{te}}$}$. La formulation moderne tient compte d'une possible variation de la
+masse de l'objet (p.e. une fusée) et s'exprime par~:
+\begin{equation}
+  \label{eq:p-Newton1}
+  \frac{d\vec{p}}{dt} = \vec{0}
+\end{equation}
+Une dérivation simple donne $m \frac{d\vec{v}}{dt} + \frac{dm}{dt}
+\vec{v} = \vec{0}$ de sorte que l'on retrouve la formulation classique
+pour une masse constante~:
+\begin{equation}
+  \label{Newton1st}
+  m \vec{a} = \vec{0} \qquad \qquad \text{aucune force, masse constante}
+\end{equation}
+
+\noindent La deuxième loi de  \textsc{Newton} est de fa\c{c}on implicite incorporée dans sa première
+loi par la phrase~: \emph{aussi longtemps qu'aucune force n'est exercée sur
+  cette masse ponctuelle}. L'application d'une force sur la masse
+ponctuelle va provoquer un changement de la grandeur et/ou de la
+direction du vecteur vitesse qui est exprimé par l'existence
+d'un vecteur accélération. la deuxième loi introduit le concept de la
+force~:
+
+\begin{wetfr}
+  \textbf{La deuxième loi de la Mécanique} \\
+  l'accélération attribuée à une
+  masse ponctuelle est proportionnelle à la
+  force appliquée, est dans sa direction et est inversement proportionelle à sa masse.
+\end{wetfr}
+
+
+La formulation classique de cette loi est $\vec{F} = m
+\vec{a}$. Si plusieurs forces agissent sur la masse ponctuelle,
+l'accélération résultante est l'accélération attribuée par la force qui
+est la résultante vectorielle des différentes forces qui agissent sur la masse
+ponctuelle. L'équation précédente suppose que la masse est constante. La
+formulation moderne tient compte d'une possible variation de la masse~:
+\begin{equation}
+  \label{Newton2nd}
+  \vec{F} = \frac{d\vec{q}}{dt}
+\end{equation}
+
+\noindent \textsc{Newton} lia à ces formulations précédentes le
+concept de \emph{masse inertielle} qui représente la résistance que
+chaque corps offre à chaque changement de sa situation actuelle. Si on
+applique une même force à deux masses différentes, le corps plus
+massif changera sa vitesse de façon moins prononcée que le corps moins massif.
+
+\noindent La troisième loi de \textsc{Newton} complète la théorie de la mécanique~:
+
+\begin{wetfr}
+  \textbf{La troisième loi de la Mécanique} \\
+  La loi de l'\emph{Action - Réaction} pose que pour chaque force qui est
+  exercée sur une masse ponctuelle, il existe une force égale en grandeur et
+  opposée de signe à cette force.
+\end{wetfr}
+
+
+\noindent La formulation moderne de cette troisième loi est désignée
+par le nom~: \emph{la conservation de la quantité de mouvement}. Considérons un système
+fermé formé par deux masses ponctuelles\footnote{Le raisonnement reste valable pour un
+  système composé de $n$ masses ponctuelles}. La quantité totale de mouvement
+de ce système fermé est  $\vec{p}_{tot}=\vec{p}_1 + \vec{p}_2 =
+\text{C$^{\text{te}}$}$ en absence de
+toute force extérieure au système. Prenons deux instants $t$ et $t'$
+distincts~:
+\begin{eqnarray*}
+  \vec{p}_1 + \vec{p}_2 &=& \vec{p'}_1 + \vec{p'}_2 \\
+  \frac{\Delta \vec{p}_1}{\Delta t} &=& - \frac{\Delta \vec{p}_2}{\Delta t}
+\end{eqnarray*}
+Pour des valeurs infiniment petites de $\Delta t$ on obtient la
+troisième loi classique
+de \textsc{Newton}~:
+\begin{equation}
+  \label{Newton3rd}
+  \vec{F}_1 = - \vec{F}_2
+\end{equation}
+
+
+\subsection{Conservation de l'énergie}
+\label{sec:Behoud-energie}
+
+
+Le travail $W$ d'une force $\vec{F}$ exercée sur la masse ponctuelle
+$m$ qui se déplace du point $1$ vers le point $2$ est défini par~:
+\begin{equation}
+  \label{eq:p-1}
+  W_{12} = \int_1^2 \; \vec{F} . d\vec{r}
+\end{equation}
+En faisant usage de la loi des forces~\vref{Newton2nd} et de
+$d\vec{r}=\vec{v}dt$, on obtient pour une masse constante $m$~:
+\begin{eqnarray}
+  W_{12} = \nonumber{} \int_1^2 \; \vec{F} . d\vec{r} &=& m \int_1^2 \;
+  \frac{d\vec{v}}{dt} . \vec{v} dt = \frac{m}{2} \int_1^2 \;
+  \frac{d}{dt}
+  \left(
+    \vec{v}^2
+  \right) dt \\
+  \label{eq-phs1:1} &=& \frac{m}{2}
+  \left(
+    {v_2}^2 - {v_1}^2
+  \right) = E_{c,2} - E_{c,1}
+\end{eqnarray}
+Quand le champ de forces qui s'applique sur la masse $m$ est conservatif
+(ce qui signifie qu'aucune force de frottement ou force
+dissipative ne sont présentes), alors le travail sur une courbe
+fermée est nul (figure~\vref{fig:conservatieFveld}). Le travail fourni
+pour déplacer la masse $m$ de $1$ vers $2$ est identique au travail
+pour déplacer la masse $m$ de $2$ vers $1$ ou, exprimé différemment~:
+le travail fourni par la force $\vec{F}$ est indépendant du chemin suivi.
+\begin{figure}[htbp]
+  \begin{center}
+    \scalebox{0.8}{\input{PHYSGEODESY/FIGS/arbeid.pdf_t}}
+    \caption{Champ de forces conservatif}
+    \label{fig:conservatieFveld}
+  \end{center}
+\end{figure}
+Suivant le théorème de Stokes, pour un champ de force conservatif $\vec{F}$~:
+\begin{equation}
+  \label{eq:p-2}
+  \nabla \times \vec{F} = \vec{0} =
+  \begin{array}[h]{|ccc|}
+    \vec{u}_x & \vec{u}_y & \vec{u}_z \\
+    \frac{\partial}{\partial x} & \frac{\partial}{\partial y} &
+    \frac{\partial}{\partial z} \\
+    F_x & F_y & F_z
+  \end{array}
+\end{equation}
+Cette condition est remplie si la force $\vec{F}$ est le gradient
+d'une fonction scalaire~:
+\begin{equation}
+  \label{eq:p-3}
+  \vec{F} = \nabla V
+\end{equation}
+La fonction scalaire  $V$ est appelée le potentiel. En combinant les
+équations~\vref{eq:p-3} et~\vref{eq:p-1}, on obtient~:
+\begin{displaymath}
+  W_{12} = \int_1^2 \; \nabla V . d\vec{r} = \int_1^2 \; dV = V_2 - V_1
+\end{displaymath}
+L'équation ci-dessus démontre que le travail $W_{12}$ exercé par la
+force $\vec{F}$ est égal à la différence de potentiel entre le point
+de départ et le point d'arrivée. En combinaison avec
+l'équation~\vref{eq-phs1:1}, cela donne la \textbf{loi de
+  conservation de l'énergie}~:
+\begin{displaymath}
+  dE_c = dV
+\end{displaymath}
+ce qui détermine après intégration \emph{la première intégrale de l'énergie}~:
+\begin{equation}
+  \label{eq:p-47}
+  E_c - V = E
+\end{equation}
+où $E$ représente l'énergie totale de l'élément de masse, qui est une
+constante dans un champ de forces conservatif.
+
+L'équation~\vref{eq:p-47} peut également être écrite sous la forme~:
+\begin{displaymath}
+  E_c + E_p = E
+\end{displaymath}
+où $E_p = -V$ est l'énergie potentielle de l'élément de masse. \\
+Il est important de remarquer qu'en physique, une autre convention de
+signe est adoptée pour la fonction scalaire potentiel, nommément
+$\vec{F}=-\nabla E_p$. Suivant cette convention, le potentiel est infini
+à une distance infinie. En mécanique céleste
+(chapitre~\vref{sec:ruimtegeodesie}), on adopte la convention que
+l'énergie est nulle à l'infini, ce qui est interprété comme la
+\emph{liberté} ou l'\emph{indépendance} d'un élément de masse
+par rapport à la force de gravitation d'un corps attractif quand cet
+élément de masse se trouve à une distance suffisamment grande de la
+masse attractive.
+
+\subsection{Formulation de la loi de la gravitation universelle suivant
+    Newton}
+\label{sec:Form-univ-grav}
+
+
+\textsc{Kepler} présumait déjà qu'une force universelle devait exister
+pour maintenir les planètes sur leur orbite autour du soleil. Il
+attribua cette force à une attraction magnétique exercée par le
+soleil.  \textsc{Newton} découvrit la loi universelle de la
+gravitation et l'appliqua d'abord au mouvement de la lune. Il parvint
+à décrire le mouvement orbital des planètes.
+
+Considérons une masse ponctuelle $m$ qui décrit un mouvement
+circulaire à une distance $l$ d'une force centrale encore indéterminée.
+Pour des raisons de symétrie, la vitesse $v$ de la masse ponctuelle
+$m$ est constante en grandeur mais change de direction en
+permanence. Cette variation de vitesse implique une accélération, l'\textbf{accélération centripète}. A l'instant $t$, la vitesse du corps
+est $\vec{v}$. Un intervalle infiniment petit $\Delta t$ plus tard, le
+corps a parcouru un angle de $\Delta\theta$ et a une vitesse de  $\vec{v'}=\vec{v}+\Delta\vec{v}$
+(figure~\vref{fig:middelpuntvliegend}). La grandeur des vitesses
+$\vec{v}$ et $\vec{v'}$ est $v$.  La trigonométrie montre que~:
+\begin{figure}[htbp]
+  \begin{center}
+    \scalebox{0.8}{\input{PHYSGEODESY/FIGS/gravitatienewton.pdf_t}}
+    \caption{Dérivation de la force de gravitation suivant Newton}
+    \label{fig:middelpuntvliegend}
+  \end{center}
+\end{figure}
+\begin{displaymath}
+  \Delta\theta = \frac{s}{l} = \frac{v \Delta t}{l}
+\end{displaymath}
+et~:
+\begin{displaymath}
+  \Delta\theta = \frac{\Delta v}{v}
+\end{displaymath}
+où la longueur $s$ de l'arc dans la limite où $\Delta t \rightarrow
+0$ correspond avec la longueur de la corde.
+
+L'accélération a comme grandeur~:
+\begin{displaymath}
+  a = \lim_{\Delta t \rightarrow 0} \frac{\Delta v}{\Delta t} = \frac{v^2}{l}
+\end{displaymath}
+Elle pointe vers le centre  de l'orbite circulaire.\\
+La grandeur de la force exercée sur la masse ponctuelle $m$ vaut~:
+\begin{equation}
+  \label{eq:p-centrifugaalkracht}
+  F_{cent} = ma = \frac{mv^2}{l}
+\end{equation}
+
+\noindent La vitesse de la masse ponctuelle peut être exprimée en
+fonction de sa période sidérale $T$~:
+\begin{displaymath}
+  v = \frac{2\pi l}{T}
+\end{displaymath}
+La troisième loi de \textsc{Kepler} (paragraphe~\ref{sec:Veralg-derde-wet})
+relie cette période sidérale au demi grand axe (ou rayon dans le
+cas d'une orbite circulaire) par la relation~:
+\begin{displaymath}
+  T^2=kl^3
+\end{displaymath}
+où $k$ est le facteur de proportionnalité. Par substitution des deux
+équations ci-dessus dans l'équation~\vref{eq:p-centrifugaalkracht},
+on obtient~:
+\begin{displaymath}
+  F_{cent} = \frac{4\pi^2 m}{kl^2}
+\end{displaymath}
+Cette expression montre que \emph{la force qui maintient la masse
+  ponctuelle sur son orbite circulaire est inversement proportionnelle
+ au carré du rayon $l$} et \emph{directement proportionnel à sa masse $m$}. \\
+Suivant la troisième loi de Newton (action-réaction) le corps au
+centre de masse $M$ subira une force égale en grandeur et de signe
+opposé. Cette force doit cependant être directement proportionnelle à
+la masse $M$ du corps central.\\
+En redéfinissant la constante $k$, on obtient que la force
+gravitationnelle exercée mutuellement est directement proportionnelle
+au produit des deux masses et est inversement proportionnelle au carré
+de la distance. La force agit suivant la ligne qui relie les deux
+masses ponctuelles. On obtient la \textbf{loi de la gravitation
+  universelle de Newton}~:
+\begin{equation}
+  \label{eq:p-graviteit}
+  F_{grav} = \frac{GMm}{l^2}
+\end{equation}
+
+%%% B ALAIN
+\begin{wetfr}
+  \textbf{La loi de la gravitation de \textsc{Newton}} \\
+  Chaque masse
+  (ponctuelle) dans l'univers exerce  sur chaque autre masse (ponctuelle) une force
+  d'attraction qui est directement proportionnelle au produit des deux
+  masses  et est inversement proportionnelle au carré de la distance
+  entre les deux masses (ponctuelles).
+\end{wetfr}
+
+
+\noindent $G$ est la constante de gravitation universelle et vaut~:
+\begin{displaymath}
+   G = \numprint[\cubic{\meter}\per\kilo\gram\square{\second}]{6.672e-11}
+\end{displaymath}
+
+\begin{remfr}
+  Ce raisonnement peut être étendu à des corps parfaitement symétriques comme
+  une sphère ayant une répartition de masse uniforme ou une sphère formée de
+  couches concentriques de masse volumique uniforme.
+\end{remfr}
+
+\begin{remfr}
+  La constante de gravitation universelle est probablement la constante
+  physique fondamentale ayant la plus grande incertitude étant donné que sa
+  valeur n'est connue qu'à 3 décimales près.
+\end{remfr}
+
+
+
+
+
+
+%%% Local Variables:
+%%% mode: latex
+%%% TeX-master: "../as005master.fr"
+%%% End:

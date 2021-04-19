@@ -1,0 +1,389 @@
+
+\subsection{Distance analysis}
+
+\begin{frame}
+  \frametitle{Gravity potential}
+
+  \begin{itemize}
+  \item \cbl{Analysis of distance $l_{PQ}$} \\
+    \only<1>{\scalebox{0.9}{\input{./PHYSGEODESY/FIGS/distanceanalyse.pdf_t}}}
+
+      \setlength{\MiniPageLeft}{0.35\linewidth}
+      \setlength{\MiniPageRight}{\linewidth}
+      \addtolength{\MiniPageRight}{-\MiniPageLeft}
+      \begin{minipage}{\MiniPageLeft}
+        \visible<2->{\scalebox{0.5}{\input{./PHYSGEODESY/FIGS/distanceanalyse.pdf_t}}}
+      \end{minipage}%
+      \begin{minipage}{\MiniPageRight}
+        \visible<3->{\scriptsize{inertial reference $\vec{e}_i=[\vec{e}_x \;
+            \vec{e}_y \; \vec{e}_z]^T$}} \\
+        \visible<4->{\scriptsize{
+            \begin{eqnarray*} l_{PQ} &=& \sqrt{\vec{l}_{PQ} . \vec{l}_{PQ}} =
+              \sqrt{(\vec{r}_P-\vec{r}_Q) (\vec{r}_P-\vec{r}_Q)} \\
+              &=& \sqrt{(x_P-x_Q)^2 + (y_P-y_Q)^2 + (z_P-z_Q)^2} \\
+              \frac{1}{l_{PQ}} &=& \frac{1}{\sqrt{(x_P-x_Q)^2 + (y_P-y_Q)^2 +
+                  (z_P-z_Q)^2}} \\
+              &=& \frac{1}{\sqrt{\sum_k \; {({x_P}^k - {x_Q}^k)}^2}} \\
+            \end{eqnarray*} 
+          }} \\
+        \visible<5->{\scriptsize{Using vector notation $\vec{x}=x^1 \vec{e}_1 + x^2
+            \vec{e}_2 + x^3 \vec{e}_3 = x^k \vec{e}_k$ \\
+            Derivations lead to
+            \begin{eqnarray*}
+              \frac{\partial}{\partial x^k}
+              \left(
+                \frac{1}{l_{PQ}}
+              \right)  &=& - \frac{{x_P}^k - {x_Q}^k}{{l_{PQ}}^3} \\
+              \frac{\partial^2}{\partial x^k \partial x^j}
+              \left(
+                \frac{1}{l_{PQ}}
+              \right) &=& \frac{1}{{l_{PQ}}^5} \;
+              \left(
+                3 ({x_P}^k - {x_Q}^k) ({x_P}^j - {x_Q}^j) - \delta_{kj} {l_{PQ}}^2
+              \right)
+            \end{eqnarray*}
+          }}
+      \end{minipage}%
+  \end{itemize}
+\end{frame}
+
+\subsection{Point mass}
+
+
+\begin{frame}
+  \frametitle{Gravity potential}
+
+  \begin{itemize}
+  \item \cbl{Gravity potential of point mass}
+    \begin{itemize}
+    \item gravitational acceleration $ \vec{a}_P = -G \frac{m_Q}{{l_{PQ}}^2}
+      \vec{e}_{PQ}$
+    \item <2->unit vector $\vec{e}_{PQ}= \frac{\vec{x}_P-\vec{x}_Q}{l_{PQ}}$
+    \item <3->combination $ \vec{a}_P = -G \frac{m_Q}{{l_{PQ}}^3} \left[
+        \begin{array}[h]{l}
+          x_P-x_Q \\ y_P-y_Q \\ z_P-z_Q
+        \end{array} 
+      \right]$
+    \item <4->Combination of previous equations yields \\
+      \begin{displaymath}
+        \cgr{\vec{a}_P = \nabla V} \quad \text{with} \quad  \cgr{V = G
+        \frac{m_Q}{l_{PQ}} + \text{C}^{\text{te}}} 
+      \end{displaymath}
+      $V$ is the \cgr{gravity potential} of mass $m_Q$
+    \end{itemize}
+
+  \end{itemize}
+\end{frame}
+
+
+
+\subsection{Finite body}
+
+
+\begin{frame}
+  \frametitle{Gravity potential}
+
+  \begin{itemize}
+  \item \cbl{Gravity potential of finite body} \\
+    \only<1>{
+        \begin{center}
+          \scalebox{1.2}{\input{./PHYSGEODESY/FIGS/potentielshape.pdf_t}}
+        \end{center}
+      }
+
+    \setlength{\MiniPageLeft}{0.35\linewidth}
+    \setlength{\MiniPageRight}{\linewidth}
+    \addtolength{\MiniPageRight}{-\MiniPageLeft}
+    \begin{minipage}{\MiniPageLeft}
+      \visible<2->{
+        \scalebox{0.7}{\input{./PHYSGEODESY/FIGS/potentielshape.pdf_t}} }
+    \end{minipage}%
+    \begin{minipage}{\MiniPageRight}
+      \visible<2->{mass density $\displaystyle \rho_Q \equiv \lim_{\Delta
+          {\mathcal V} \rightarrow 0} \; \frac{\Delta m}{\Delta {\mathcal V}}
+        = \frac{dm}{d{\mathcal V}}$} \\
+      \visible<3->{gravity potential in $P$ \cgr{\begin{displaymath} V_P = G
+            \int_{\mathcal V} \; \frac{\rho_Q}{l_{PQ}} d{\mathcal V}_Q
+          \end{displaymath}}
+      } \\
+      \visible<4->{gravitational acceleration of $P$
+        \cgr{\begin{displaymath}
+            \vec{a}_P = -G
+            \int_{\mathcal V} \; \frac{\rho_Q}{{l_{PQ}}^3} \vec{l}_{PQ}
+            d{\mathcal V}_Q
+          \end{displaymath}}
+        with $dx_Q dy_Q dz_Q = d{\mathcal V}_Q$ }
+    \end{minipage}%
+  \end{itemize}
+\end{frame}
+
+
+
+
+\begin{frame}
+  \frametitle{Gravity potential}
+
+  \begin{itemize}
+  \item \cbl{Gravity potential of spherical shell} \\
+    \only<1>{
+      \begin{center}
+        \scalebox{0.9}{\input{./PHYSGEODESY/FIGS/sphericalshell.pdf_t}}
+      \end{center}
+    }
+
+    \setlength{\MiniPageLeft}{0.35\linewidth}
+    \setlength{\MiniPageRight}{\linewidth}
+    \addtolength{\MiniPageRight}{-\MiniPageLeft}
+    \begin{minipage}{\MiniPageLeft}
+      \visible<2->{
+        \scalebox{0.5}{\input{./PHYSGEODESY/FIGS/sphericalshell.pdf_t}} }
+    \end{minipage}%
+    \begin{minipage}{\MiniPageRight}
+      \visible<2->{constant mass density $\rho$} \\[2mm]
+      \visible<3->{\footnotesize{$\vec{r}_P = \left[
+            \begin{array}[h]{l}
+              0 \\ 0 \\ r_P
+            \end{array}
+          \right] \quad \text{\&} \quad \vec{r}_Q = r_Q \left[
+            \begin{array}[h]{c}
+              \sin\theta \cos\lambda \\
+              \sin\theta \sin\lambda \\
+              \cos\theta
+            \end{array}
+          \right] $} } \\[2mm]
+      \visible<4->{$\vec{l}_{PQ} = \vec{r}_P - \vec{r}_Q = \left[
+          \begin{array}[h]{l}
+            -r_Q \sin\theta \cos\lambda \\
+            -r_Q \sin\theta \sin\lambda \\
+            r_P - r_Q \cos\theta
+          \end{array}
+        \right]$} \\[2mm]
+      \visible<5->{$l_{PQ} = \sqrt{{r_P}^2 + {r_Q}^2 - 2 r_P r_Q
+          \cos\theta}$} \\[2mm]
+      \visible<6->{$d{\mathcal V} = r_Q \sin\theta d\lambda \;\; r_Q d\theta
+        \;\; dr = {r_Q}^2 \sin\theta d\theta d\lambda dr$} \\[2mm]
+    \end{minipage}%
+    \visible<7->{\cgr{\scriptsize{\begin{eqnarray*} V_P &=& G \rho
+            \int_{r=R_i}^{R_o} \int_{\lambda=0}^{2\pi} \int_{\theta=0}^{\pi}
+            \frac{r^2 \sin\theta}{\sqrt{{r_P}^2 + r^2 - 2 r_P r \cos\theta}}
+            dr d\lambda d\theta  \\
+            \vec{a}_P &=& - G \rho \int_{r=R_i}^{R_o} \int_{\lambda=0}^{2\pi}
+            \int_{\theta=0}^{\pi} \frac{r^2 \sin\theta}{ \left( {r_P}^2 + r^2
+                - 2 r_P r \cos\theta \right)^{3/2}} \left[
+              \begin{array}[h]{l}
+                -r \sin\theta \cos\lambda \\
+                -r \sin\theta \sin\lambda \\
+                r_P - r \cos\theta
+              \end{array}
+            \right] dr d\lambda d\theta
+          \end{eqnarray*}}}
+    }
+  \end{itemize}
+\end{frame}
+
+
+
+\begin{frame}
+  \frametitle{Gravity potential}
+
+  \begin{itemize}
+  \item \cbl{Gravity potential of spherical shell} \\
+    \begin{itemize}
+    \item Integration of gravity potential $V_P$ \\[2mm]
+      \visible<2->{$\displaystyle V_P = 2 \pi G \rho \int_{r=R_i}^{R_o}
+        \int_{\theta=0}^\pi \frac{r^2
+          \sin\theta}{\sqrt{{r_P}^2 + r^2 - 2 r_P r \cos\theta}} dr d\theta$} \\[2mm]
+
+      \visible<3->{
+        \begin{tabbing}
+          ~~~~~\= \cbl{Case 1~:} $r_P > R_o$ ~~~~~~~~~~\= \cgr{$\displaystyle V_p =
+            \frac{4}{3} \pi G \rho \frac{{R_o}^3-{R_i}^3}{r_P} = \frac{G
+              M_{\text{shell}}}{r_P}$ } \\[2mm]
+          \> \cbl{Case 2~:} $r_P < R_i$ \> \cgr{$\displaystyle V_p = 2
+            \pi G \rho ({R_o}^2-{R_i}^2)$} \\[2mm]
+          \> \cbl{Case 3~:} $R_i < r_P < R_o$ \> \cgr{$\displaystyle
+            V_p = \frac{4}{3} \pi G \rho \frac{{r_P}^3-{R_i}^3}{r_P} + 2
+            \pi G \rho ({R_o}^2-{r_P}^2)$ }
+        \end{tabbing}
+
+      }
+
+    \end{itemize}
+  \end{itemize}
+\end{frame}
+
+
+
+\begin{frame}
+  \frametitle{Gravity potential}
+
+  \begin{itemize}
+  \item \cbl{Gravity potential of spherical shell} \\
+    \begin{itemize}
+    \item Integration of gravitational acceleration $\vec{a}_P$ \\[2mm]
+      \visible<2->{$a_x = a_y = 0$ and $\displaystyle a_z = \frac{\partial V}{\partial z} =
+        \frac{dV}{dr_P}$} \\[2mm]
+
+      \visible<3->{Yields \\[2mm]
+        \begin{tabbing}
+          ~~~~~\= \cbl{Case 1~:} $r_P > R_o$ ~~~~~~~~~~\= \cgr{$\displaystyle a_z =
+              -\frac{4}{3} \pi G \rho \frac{{R_o}^3-{R_i}^3}{{r_P}^2}$ } \\[2mm]
+          \> \cbl{Case 2~:} $r_P < R_i$ \> \cgr{$\displaystyle a_z = 0$}  \\[2mm]
+          \> \cbl{Case 3~:} $R_i < r_P < R_o$ \> \cgr{$\displaystyle a_z =
+              -\frac{4}{3} \pi G \rho \frac{{r_P}^3-{R_i}^3}{{r_P}^2}$ }
+        \end{tabbing}
+
+      }
+    \end{itemize}
+
+  \end{itemize}
+\end{frame}
+
+
+\begin{frame}
+  \frametitle{Gravity potential}
+
+  \begin{itemize}
+  \item \cbl{Gravity potential of spherical shell} \\
+    \begin{itemize}
+    \item Summary  \\[2mm]
+      \scriptsize{ \begin{tabular}[h]{|c|c|c|} \hline \rowcolor{black} &
+          \textbf{\color{white}$\mathbf{V =}$} &
+          \textbf{\color{white}$\mathbf{a_x=a_y=0 \quad a_z=}$} \\[2mm]\hline
+          $r_P<R_i$ & $2 \pi G \rho ({R_o}^2-{R_i}^2)$ & $0$ \\[2mm] \hline
+
+          $R_i<r_P<R_o$ & $\frac{4}{3} \pi G \rho \frac{{r_P}^3-{R_i}^3}{r_P} +
+          2 \pi G \rho ({R_o}^2-{r_P}^2)$ &
+          $-\frac{4}{3} \pi G \rho \frac{{r_P}^3-{R_i}^3}{{r_P}^2}$ \\[2mm]
+
+          \hline $R_o<r_P$ & $\frac{4}{3} \pi G \rho
+          \frac{{R_o}^3-{R_i}^3}{r_P} = \frac{G M_{\text{shell}}}{r_P}$ & $
+          -\frac{4}{3} \pi G \rho
+          \frac{{R_o}^3-{R_i}^3}{{r_P}^2} = - \frac{G M_{\text{shell}}}{{r_P}^2}$ \\[2mm]
+          \hline       
+        \end{tabular} \\[2mm]
+      }
+    \item <2->For $R_i \rightarrow 0$ \\[2mm]
+      \begin{displaymath}
+        \displaystyle \cgr{V =} \frac{G
+          \left(
+            \frac{4}{3} \pi \rho R^3
+          \right)}{r} = \cgr{\frac{GM}{r}} \quad\&\quad
+        \cgr{a_z} = - \frac{G
+          \left(
+            \frac{4}{3} \pi \rho R^3
+          \right)}{r^2} = \cgr{- \frac{GM}{r^2}}
+      \end{displaymath}
+    \item <4->Interpretation for $r_P<R_i$
+    \item <5->expression of $V$ or $a$ for \cbl{point mass}, \cbl{spherical
+        body} or \cbl{spherical shell} with uniform mass distribution in
+      point $P$ outside of volume are similar \uncover<6->{\pointer{}
+        \crd{measuring gravity does not allow to draw conclusions with regard
+          to internal mass distribution}}
+    \end{itemize}
+  \end{itemize}
+\end{frame}
+
+
+
+\subsection{Stokes}
+
+
+\begin{frame}
+  \frametitle{Theorem of Stokes}
+
+  \begin{itemize}
+  \item \cbl{Theorem of Stokes}
+    \begin{itemize}
+    \item Laplacian of gravity potential \cbl{$\Delta V = \nabla^2 V =
+      \frac{\partial^2 V}{\partial x^2} + \frac{\partial^2 V}{\partial y^2} +
+      \frac{\partial^2 V}{\partial z^2}$}
+    \item <2->Point outside of volume \cbl{$r_P > R_o$}
+      \begin{itemize}
+      \item with $V_P = G \int_{\mathcal V} \; \frac{\rho_Q}{l_{PQ}}
+        d{\mathcal
+          V}_Q$ \\
+        \uncover<2->{yields $\Delta V_P = \nabla^2 V_P = G \int_{\mathcal V}
+          \; \nabla^2 \left( \frac{1}{l_{PQ}} \right) \rho_Q d{\mathcal
+            V}_Q$}
+      \item <3->analysis of distance $l_{PQ}$ \uncover<3->{\pointer{}
+          \cgr{$\Delta V_P = \nabla^2 V_P = 0 \quad \ldots \quad r_P>R_o$}}
+      \item <4->Gravity potential is a \cgr{harmonic function} outside volume
+        $\cal{V}$
+      \end{itemize}
+    \item <5->Point inside of volume \cbl{$R_i \leq r_P \leq R_o$}
+        \visible<5->{\scalebox{0.5}{\input{./PHYSGEODESY/FIGS/stokes.pdf_t}}}
+        \begin{itemize}
+        \item <6->V$_p = V_{\mathcal V-\sigma} + V_\sigma = V_{\mathcal
+            V-\sigma} + 2 \pi G \rho_\sigma ( {{\mathcal R}_o}^2 -
+          \frac{1}{3} {r_P}^2)$
+        \item <7->Laplacian becomes~: \cgr{$\Delta V_P = \nabla^2 V_P =
+            -\frac{2}{3} \pi G \rho_\sigma \Delta ({r_P}^2) = \frac{-4}{3}
+            \pi G \rho_\sigma$}
+        \end{itemize}
+      
+    \end{itemize}
+
+  \end{itemize}
+\end{frame}
+
+
+\begin{frame}
+  \frametitle{Theorem of Stokes}
+
+  \begin{itemize}
+  \item \cbl{Theorem of Stokes}
+    \begin{itemize}
+    \item Discussion
+      \begin{itemize}
+      \item Summary
+        \begin{eqnarray*}
+          \cgr{\Delta V_P = \nabla^2 V_P = 0} &
+          \qquad \text{Equation of \textsc{Laplace} ($P$ outside  $\mathcal{V}$)} \\
+          \cgr{\Delta V_P = \nabla^2 V_P =  \frac{-4}{3} \pi G \rho_\sigma} &
+          \qquad \text{Equation of \textsc{Poisson} ($P$ belongs to $\mathcal{V}$)}
+        \end{eqnarray*}
+      \item <2->Interpretation of equation of Laplace \\
+        \pointer{} \emph{offers possibility to \cgr{calculate the gravity
+            potential} outside of the volume $\cal V$ by only measuring the
+          potential at the surface of the volume. \cgr{No internal knowledge}
+          about the mass distribution is needed}
+        \uncover<3->{
+          \begin{minipage}[h]{1.0\linewidth}
+            \begin{block}{\cyl{Theorem of Stokes}} A harmonic function $V$ is
+              \cgr{completely determined outside} the volume $\cal V$ by its
+              frontier values. An \crd{infinite number of internal mass
+                distributions} can all have $V$ as its outside potential
+            \end{block}
+          \end{minipage}
+        } 
+      \item <4->Interpretation of equation of Poisson \\
+        \pointer{} \emph{evaluation of gravity potential in a point that
+          belongs to the volume $\cal V$ implies that the \crd{internal mass
+            distribution} is known}
+      \end{itemize}
+    \end{itemize}
+  \end{itemize}
+\end{frame}
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+%%% Local Variables: 
+%%% mode: latex
+%%% TeX-master: "../as003slidesmaster"
+%%% eval: (ispell-change-dictionary "british")
+%%% eval: (flyspell-mode 1)
+%%% End: 

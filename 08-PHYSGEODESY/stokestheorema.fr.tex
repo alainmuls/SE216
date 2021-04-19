@@ -1,0 +1,541 @@
+\section{Le potentiel de gravitation et l'accélération d'une écorce
+  sphérique}
+\label{sec:gravitatie-schil}
+
+
+\subsection{Analyse de la distance $l_{PQ}$}
+\label{sec:Analyse-afstand}
+
+L'analyse de la fonction $1/l_{PQ}$ (figure~\vref{fig:forcegravite})
+permet d'obtenir une meilleure compréhension des propriétés de la
+force universelle de gravitation formulée par \textsc{Newton}. Dans le
+référentiel inertiel $\vec{e}_i=[\vec{e}_x \; \vec{e}_y \;
+\vec{e}_z]^T$ on a~:
+\begin{figure}[htbp]
+  \begin{center}
+    \scalebox{0.8}{\input{./08-PHYSGEODESY/FIGS/distanceanalyse.pdf_t}}
+    \caption{Analyse de la distance $l_{PQ}$}
+    \label{fig:forcegravite}
+  \end{center}
+\end{figure}
+\begin{eqnarray*}
+  l_{PQ} &=& \sqrt{\vec{l}_{PQ} . \vec{l}_{PQ}} =
+  \sqrt{(\vec{r}_P-\vec{r}_Q) (\vec{r}_P-\vec{r}_Q)} \\
+  &=& \sqrt{(x_P-x_Q)^2 + (y_P-y_Q)^2 + (z_P-z_Q)^2} \\
+  \frac{1}{l_{PQ}} &=& \frac{1}{\sqrt{(x_P-x_Q)^2 + (y_P-y_Q)^2 +
+      (z_P-z_Q)^2}} = \frac{1}{\sqrt{\sum_k \; {({x_P}^k -
+        {x_Q}^k)}^2}} \\
+\end{eqnarray*}
+Les dérivations partielles premières et secondes par rapport aux
+coordonnées\footnote{On introduit la notation d'\textsc{Einstein} pour
+  représenter les coordonnées d'un vecteur $\vec{x}=x^1 \vec{e}_1 +
+  x^2 \vec{e}_2 + x^3 \vec{e}_3 = x^k \vec{e}_k$. La spécificité de
+  cette notation est que la sommation se fait sur l'indice qui se
+  répète} donne~:
+
+\begin{eqnarray}
+  \label{eq:p-41}
+  \frac{\partial}{\partial x^k}
+  \left(
+    \frac{1}{l_{PQ}}
+  \right)  &=& - \frac{{x_P}^k - {x_Q}^k}{{l_{PQ}}^3} \\
+  \label{eq:p-ph-3}
+  \frac{\partial^2}{\partial x^k \partial x^j}
+  \left(
+    \frac{1}{l_{PQ}}
+  \right) &=& \frac{1}{{l_{PQ}}^5} \;
+  \left(
+    3 ({x_P}^k - {x_Q}^k) ({x_P}^j - {x_Q}^j) - \delta_{kj} {l_{PQ}}^2
+  \right)
+\end{eqnarray}
+où $\delta_{kj}$ est le symbole de \textsc{Kronecker}.
+
+
+
+\subsection{Le potentiel gravifique}
+\label{sec:potentiel-gravifique}
+
+
+\subsubsection{Le potentiel gravifique d'une masse ponctuelle}
+\label{sec:potent-grav-d'une}
+
+L'accélération gravifique $\vec{a}_P$ de la masse $m_P$ sous l'action
+de la force de gravité exercée par la masse $m_Q$ est obtenue en
+appliquant l'équation universelle~(\ref{eq:p-graviteit}) de la
+gravité~:
+\begin{displaymath}
+  \vec{a}_P = -G \frac{m_Q}{{l_{PQ}}^2} \vec{e}_{PQ}
+\end{displaymath}
+\noindent Le vecteur unitaire est
+$\vec{e}_{PQ}=\frac{\vec{x}_P-\vec{x}_Q}{l_{PQ}}$. La combinaison des
+deux équations précédentes donne~:
+
+\begin{equation}
+  \label{eq:p-40}
+  \vec{a}_P = -G \frac{m_Q}{{l_{PQ}}^3}
+  \left[
+    \begin{array}[h]{l}
+      x_P-x_Q \\ y_P-y_Q \\ z_P-z_Q
+    \end{array}
+  \right]
+\end{equation}
+
+Les équations~\vref{eq:p-41} et~\vref{eq:p-ph-3} permettent de
+vérifier que l'accélération gravifique $\vec{a}_P$ et, par application
+de la loi des forces~\vref{Newton2nd}, la force gravitationelle
+$\vec{F}$ satisfont l'équation~(\ref{eq:p-2}). Il en résulte que les
+champs des vecteurs $\vec{a}_P$ et $\vec{F}$ sont conservatifs et
+qu'ils peuvent être dérivés d'un potentiel scalaire $V$~:
+\begin{equation}
+  \label{eq:p-ph-4}
+  \vec{a}_P = \nabla V
+\end{equation}
+On démontre facilement que le potentiel scalaire donné par la
+fonction~:
+\begin{equation}
+  \label{eq:p-ph-5}
+  V = G \frac{m_Q}{l_{PQ}} + \text{C$^{\text{te}}$}
+\end{equation}
+satisfait à la relation~\ref{eq:p-ph-4}.
+
+\noindent $V$ est appelé le \textbf{potentiel gravifique} et est
+déterminé à une constante près, qui par convention générale est égale
+à zéro ($\text{C$^{\text{te}}$}=0$). Cette convention est logique
+puisqu'on n'observe que des différences de potentiel, et non pas le
+potentiel lui-mÃªme.
+
+
+\subsubsection{Le potentiel gravifique d'une masse de forme réelle}
+\label{sec:potent-grav-masseforme}
+
+Pour un corps de forme quelconque (figure~\vref{fig:potentielcorps}),
+par exemple la Terre, la masse volumique $\rho$ est définie par~:
+\begin{displaymath}
+  \rho_Q \equiv \lim_{\Delta {\mathcal V} \rightarrow 0} \; \frac{\Delta
+    m}{\Delta {\mathcal V}} = \frac{dm}{d{\mathcal V}}
+\end{displaymath}
+\begin{figure}[htbp]
+  \begin{center}
+    \scalebox{0.8}{\input{./08-PHYSGEODESY/FIGS/potentielshape.pdf_t}}
+    \caption{La gravité exercée par un corps aux dimensions finies}
+    \label{fig:potentielcorps}
+  \end{center}
+\end{figure}
+avec le volume élémentaire $d\mathcal V$ centré autour du point $Q$.
+La loi universelle de gravité de \textsc{Newton} s'écrit en fonction
+du potentiel gravifique comme~:
+\begin{equation}
+  \label{eq:p-ph-6}
+  V_P = G \int_{\mathcal V} \; \frac{\rho_Q}{l_{PQ}} d{\mathcal V}_Q
+\end{equation}
+où $P$ est le point pour lequel le potentiel gravifique est
+mesuré.L'accélération gravifique du point $P$ est donnée par~:
+\begin{equation}
+  \label{eq:p-ph-7}
+  \vec{a}_P = -G \int_{\mathcal V} \; \frac{\rho_Q}{{l_{PQ}}^3} \vec{l}_{PQ} d{\mathcal V}_Q
+\end{equation}
+où l'intégral représente l'intégral de volume prise sur le volume
+total $\mathcal{V}$ du corps ($\int_{\mathcal V} =
+\int\!\!\int\!\!\int_{\mathcal V}$) et le volume infiniment petit est
+déterminé par $dx_Q dy_Q dz_Q = d{\mathcal V}_Q$.
+
+
+\subsubsection{Le potentiel gravifique d'une écorce sphérique}
+\label{sec:Potent-grav-ecorce}
+
+En tenant compte de la symétrie parfaite d'une écorce sphérique
+(figure~\vref{fig:ecorcespher}), limitée par son rayon intérieur $R_i$
+et son rayon extérieur $R_o$ et de masse volumique $\rho$ constante,
+on peut évaluer le potentiel gravifique en un point $P$ sur l'axe $z$
+du système inertiel de référence $\vec{e}_i$~:
+\begin{figure}[htbp]
+  \begin{center}
+    \scalebox{0.8}{\input{PHYSGEODESY/FIGS/sphericalshell.pdf_t}}
+    \caption{Potentiel gravifique d'une écorce sphérique}
+    \label{fig:ecorcespher}
+  \end{center}
+\end{figure}
+
+L'expression des vecteurs positions $\vec{r}_P$ du point $P$ et du
+volume élémentaire $\vec{r}_Q = \vec{r}_{d \mathcal{V}}$ dans un
+référentiel sphérique $(r,\lambda,\theta= 90^\circ -\varphi)$ sont~:
+\begin{displaymath}
+  \vec{r}_P =
+  \left[
+    \begin{array}[h]{l}
+      0 \\ 0 \\ r_P
+    \end{array}
+  \right]
+  \qquad \text{et} \qquad
+  \vec{r}_Q = r_Q
+  \left[
+    \begin{array}[h]{c}
+      \sin\theta \cos\lambda \\
+      \sin\theta \sin\lambda \\
+      \cos\theta
+    \end{array}
+  \right]
+\end{displaymath}
+Ainsi, les composantes du vecteur $\vec{l}_{PQ}$ dans cette référence
+sphérique sont~:
+\begin{displaymath}
+  \vec{l}_{PQ} = \vec{r}_P - \vec{r}_Q =
+  \left[
+    \begin{array}[h]{l}
+      -r_Q \sin\theta \cos\lambda \\
+      -r_Q \sin\theta \sin\lambda \\
+      r_P - r_Q \cos\theta
+    \end{array}
+  \right]
+\end{displaymath}
+La distance entre les points $P$ et $Q$ est la norme $l_{PQ}$ du
+vecteur $\vec{l}_{PQ}$~:
+\begin{displaymath}
+  l_{PQ} = \sqrt{{r_P}^2 + {r_Q}^2 - 2 r_P r_Q \cos\theta}
+\end{displaymath}
+L'expression du volume élémentaire $d \mathcal{V}$ en fonction des
+coordonnées sphériques donne~:
+\begin{displaymath}
+  d{\mathcal V} = r_Q \sin\theta d\lambda \;\; r_Q d\theta \;\; dr =
+  {r_Q}^2 \sin\theta d\theta d\lambda dr
+\end{displaymath}
+Tandis que le potentiel gravifique~\vref{eq:p-ph-6} et
+l'accélération résultante~\vref{eq:p-ph-7} au point $P$ se calculent
+par\footnote{Pour simplifier la notation on ne reprend plus l'indice
+  du point $Q$}~:
+
+\begin{eqnarray*}
+  V_P &=& G \rho \int_{r=R_i}^{R_o} \int_{\lambda=0}^{2\pi} \int_{\theta=0}^{\pi}
+  \frac{r^2 \sin\theta}{\sqrt{{r_P}^2 + r^2 - 2 r_P r \cos\theta}}
+  dr d\lambda d\theta  \\
+  \vec{a}_P &=& - G \rho \int_{r=R_i}^{R_o} \int_{\lambda=0}^{2\pi} \int_{\theta=0}^{\pi}
+  \frac{r^2 \sin\theta}{
+    \left(
+      {r_P}^2 + r^2 - 2 r_P r \cos\theta
+    \right)^{3/2}}
+  \left[
+    \begin{array}[h]{l}
+      -r \sin\theta \cos\lambda \\
+      -r \sin\theta \sin\lambda \\
+      r_P - r \cos\theta
+    \end{array}
+  \right] dr d\lambda d\theta
+\end{eqnarray*}
+L'intégration du potentiel $V_P$ donne~:
+\begin{displaymath}
+  V_P = 2 \pi G \rho \int_{r=R_i}^{R_o} \int_{\theta=0}^\pi
+  \frac{r^2 \sin\theta}{\sqrt{{r_P}^2 + r^2 - 2 r_P r \cos\theta}}
+  dr d\theta  \\
+\end{displaymath}
+Posons $a={r_P}^2+r^2$, $b=2 r_P r$ et $x=\cos\theta \quad
+(dx=-\sin\theta d\theta)$~:
+\begin{eqnarray*}
+  V_P &=& 2 \pi G \rho \int_{R_i}^{R_o} r^2 dr
+  \int_{-1}^{+1} \frac{dx}{\sqrt{a-bx}} \\
+  \int_{-1}^{+1} \frac{dx}{\sqrt{a-bx}} &=&
+  \frac{-1}{b} \int_{-1}^{+1} \frac{d(a-bx)}{\sqrt{a-bx}} =
+  \frac{-2}{b} \int_{-1}^{+1} {d(\sqrt{a-bx})} \\
+  &=& \frac{-2}{b}
+  \left(
+    \sqrt{a-b} - \sqrt{a+b}
+  \right)
+  =  \frac{+2}{b}
+  \left(
+    \sqrt{a+b} - \sqrt{a-b}
+  \right)\\
+  &=& \frac{2}{2 r_P r}
+  \left(
+    \sqrt{{r_P}^2+r^2 + 2 r_P r} - \sqrt{{r_P}^2+r^2 - 2 r_P r}
+  \right) \\
+  &=& \frac{1}{r_P r}
+  \left(
+    (r_P+r)-
+    \left|
+      r_P-r
+    \right|
+  \right) \\
+\end{eqnarray*}
+
+Lorsque le point $P$ se trouve à l'extérieur de l'écorce sphérique
+($r_P > R_o$), on a pour tout point $Q$ de l'écorce sphérique que
+$r_P>r_Q=r$.  Si le point de calcul $P$ se trouve à l'intérieur de
+l'écorce sphérique ($r_P<R_i$) alors $r_P<r_Q=r$ pour chaque point $Q$
+de l'écorce.
+
+\begin{compactdesc}
+\item[Cas 1~:] $r_P>R_o$
+  \begin{eqnarray}
+    \nonumber
+    V_p &=& 2 \pi G \rho \int_{R_i}^{R_o} r^2 dr . \frac{1}{r_P r} 2r \\
+    \nonumber
+    &=& 4 \pi G \rho \int_{R_i}^{R_o} \frac{r^2}{r_P} dr \\
+    \nonumber
+    &=& \frac{4}{3} \pi G \rho \frac{1}{r_P} \int_{R_i}^{R_o} d(r^3) \\
+    \label{eq:p-ph-8}
+    V_p &=& \frac{4}{3} \pi G \rho \frac{{R_o}^3-{R_i}^3}{r_P} = \frac{G
+      M_{\text{écorce}}}{r_P}
+  \end{eqnarray}
+  La masse totale $M_{\text{écorce}}$ de l'écorce sphérique est
+  déterminée par $M_{\text{écorce}} = \frac{4}{3} \pi \rho
+  ({R_o}^3-{R_i}^3)$.
+\item[Cas 2~:] $r_P<R_i$
+  \begin{eqnarray}
+    \nonumber
+    V_p &=& 2 \pi G \rho \int_{R_i}^{R_o} r^2 dr . \frac{1}{r_P r} 2r_P \\
+    \nonumber
+    &=& 4 \pi G \rho \int_{R_i}^{R_o} r dr \\
+    \nonumber
+    &=& 2 \pi G \rho \int_{R_i}^{R_o} d(r^2) \\
+    \label{eq:p-ph-9}
+    V_p &=& 2 \pi G \rho ({R_o}^2-{R_i}^2)
+  \end{eqnarray}
+\item[Cas 3~:] $R_i<r_P<R_o$ \\
+  Le point de calcul $P$ se trouve dans le volume de l'écorce
+  sphérique. On considère que l'écorce sphérique est composée de 2
+  parties dont une se trouve à l'extérieur du point $P$ et l'autre à
+  l'intérieur. Le résultat est la combinaison des deux expressions
+  précédentes~:
+  \begin{equation}
+    \label{eq:p-ph-10}
+    V_p = \frac{4}{3} \pi G \rho \frac{{r_P}^3-{R_i}^3}{r_P}
+    +  2 \pi G \rho ({R_o}^2-{r_P}^2)
+  \end{equation}
+\end{compactdesc}
+
+L'examen de l'intégral de l'accélération gravifique~\vref{eq:p-ph-7}
+montre que les composantes $a_x=a_y=0$. La composante $a_z$ se calcule
+par $a_z = \frac{dV}{dz} = \frac{dV}{dr}$ (cfr.
+équation~\vref{eq:p-ph-4}).
+
+\begin{compactdesc}
+\item[Cas 1~:] $r_P > R_o$
+  \begin{equation}
+    \label{eq:p-11}
+    a_z = -\frac{4}{3} \pi G \rho \frac{{R_o}^3-{R_i}^3}{{r_P}^2}
+  \end{equation}
+\item[Cas 2~:] $r_P < R_i$
+  \begin{equation}
+    \label{eq:p-12}
+    a_z = 0
+  \end{equation}
+\item[Cas 3~:] $R_i < r_P < R_o$
+  \begin{equation}
+    \label{eq:p-13}
+    a_z = -\frac{4}{3} \pi G \rho \frac{{r_P}^3-{R_i}^3}{{r_P}^2}
+  \end{equation}
+\end{compactdesc}
+
+
+\paragraph{\underline{Résumé et discussion}} ~\\
+\label{sec:Resume}
+
+La table~\vref{tab:resumeVetA} regroupe les différentes formules
+déduites dans les paragraphes précédents~:
+
+\begin{longtable}{|c|c|c|}
+  \rowcolor{black} &
+  \textbf{\color{white}$\mathbf{V =}$} &
+  \textbf{\color{white}$\mathbf{a_x=a_y=0 \quad a_z=}$} \\\hline\hline
+  \endhead
+
+  \hline \multicolumn{3}{r}{{\scriptsize{Suite sur la page suivante}}} \\
+  \endfoot
+
+  \hline
+  \caption{Potentiel gravitationnel et accélération d'une écorce sphérique}
+  \label{tab:resumeVetA}
+  \endlastfoot
+
+  $r_P<R_i$ & $2 \pi G \rho ({R_o}^2-{R_i}^2)$ & $0$ \\ \hline
+
+  $R_i<r_P<R_o$ & $\frac{4}{3} \pi G \rho \frac{{r_P}^3-{R_i}^3}{r_P} + 2 \pi
+  G \rho ({R_o}^2-{r_P}^2)$ &
+  $-\frac{4}{3} \pi G \rho \frac{{r_P}^3-{R_i}^3}{{r_P}^2}$ \\
+
+  \hline $R_o<r_P$ & $\frac{4}{3} \pi G \rho \frac{{R_o}^3-{R_i}^3}{r_P} =
+  \frac{G M_{\text{shell}}}{r_P}$ & $ -\frac{4}{3} \pi G \rho
+  \frac{{R_o}^3-{R_i}^3}{{r_P}^2} = - \frac{G M_{\text{écorce}}}{{r_P}^2}$ \\
+  \hline
+
+\end{longtable}
+
+% VOOR MODIF VANUIT NL VERSIE (P.Fardeau, Jan 2009))
+% \begin{table}[h]
+%   \begin{center}
+%     \begin{tabular}[h]{|r|c|c|} \hline & \textbf{$V =$} &
+%       \textbf{$a_x=a_y=0 \quad a_z=$} \\ \hline $r_P<R_i$ & $2 \pi G
+%       \rho ({R_o}^2-{R_i}^2)$ & $0$ \\ \hline $R_i<r_P<R_o$ &
+%       $\frac{4}{3} \pi G \rho \frac{{r_P}^3-{R_i}^3}{r_P} + 2 \pi G
+%       \rho ({R_o}^2-{r_P}^2)$ & $-\frac{4}{3} \pi G \rho
+%       \frac{{r_P}^3-{R_i}^3}{{r_P}^2}$ \\ \hline $R_o<r_P$ &
+%       $\frac{4}{3} \pi G \rho \frac{{R_o}^3-{R_i}^3}{r_P} = \frac{G
+%         M_{\text{écorce}}}{r_P}$ & $ -\frac{4}{3} \pi G \rho
+%       \frac{{R_o}^3-{R_i}^3}{{r_P}^2} = - \frac{G
+%         M_{\text{écorce}}}{{r_P}^2}$ \\ \hline
+%     \end{tabular}
+%     \caption{Potentiel et accélération gravifique d'une écorce
+%       sphérique}
+%     \label{tab:resumeVetA}
+%   \end{center}
+\end{table}
+
+\begin{compactenum}
+\item Lorsque le rayon interne $R_i \rightarrow 0$ l'écorce sphérique
+  devient une sphère de rayon $R_o=R$ et l'accélération et le
+  potentiel gravifiques de la sphère sont donnés par~:
+  \begin{eqnarray}
+    \label{eq:p-14}
+    V &=& \frac{G
+      \left(
+        \frac{4}{3} \pi \rho R^3
+      \right)}{r} = \frac{GM}{r} \\
+    \label{eq:p-15}
+    a_z &=& - \frac{G
+      \left(
+        \frac{4}{3} \pi \rho R^3
+      \right)}{r^2} = - \frac{GM}{r^2}
+  \end{eqnarray}
+\item L'équation~\vref{eq:p-12} démontre qu'à l'intérieur d'une écorce
+  sphérique l'accélération gravifique est nulle~: \emph{on flotte!}
+  L'atmosphère terrestre peut être approximée par une écorce sphérique
+  de masse volumique $\rho_{\text{atm}}$ et ne contribue donc pas à
+  l'accélération gravitationelle sur la Terre.
+\item La comparaison des formules du potentiel gravifique et de
+  l'accélération gravifique pour une sphère de masse volumique
+  homogène (formules~\vref{eq:p-14} et~\vref{eq:p-15}), d'une écorce
+  sphérique dans un point extérieur à cette écorce
+  (formules~\vref{eq:p-ph-8} et~\vref{eq:p-11}) et d'une masse
+  ponctuelle (formules~\vref{eq:p-ph-5} et~\vref{eq:p-ph-4}) montre
+  que ces expression sont pareilles. Ceci veut dire que la mesure d'un
+  potentiel ou d'une accélération gravifique dans un point extérieur
+  ne permet pas de distinguer l'origine de ce potentiel.
+\end{compactenum}
+
+
+\section{Le théorème de \textsc{Stokes}}
+\label{sec:thorme-Stokes}
+
+Application de l'opérateur de \textsc{Laplace} $\Delta = \nabla^2$ au
+potentiel gravifique~\vref{eq:p-ph-6} au point de calcul $P$ donne~:
+\begin{equation}
+  \label{eq:p-42}
+  \Delta V = \nabla^2 V = \frac{\partial^2 V}{\partial x^2} +
+  \frac{\partial^2 V}{\partial y^2} + \frac{\partial^2 V}{\partial z^2}
+\end{equation}
+Dans l'expression du potentiel gravifique $V_P = G \int_{\mathcal V}
+\; \frac{\rho_Q}{l_{PQ}} d{\mathcal V}_Q$ la seule variable qui dépend
+de la position du point $P$ est la distance $l_{PQ}$, on obtient~:
+\begin{displaymath}
+  \Delta V_P = \nabla^2 V_P = G \int_{\mathcal V} \; \nabla^2
+  \left(
+    \frac{1}{l_{PQ}}
+  \right)
+  \rho_Q d{\mathcal V}_Q
+\end{displaymath}
+Le laplacien de la fonction $l_{PQ}$ est égal à zéro pour chaque point
+$P$ qui se trouve à l'extérieur du volume $\mathcal{V}$ de la masse
+attirante. On a~:
+\begin{equation}
+  \label{eq:p-16}
+  \Delta V_P = \nabla^2 V_P = 0 \qquad \text{pour} \qquad r_P>R_o
+\end{equation}
+On dit que le potentiel gravifique est une \emph{fonction harmonique}
+à l'extérieur du volume $\mathcal{V}$.
+
+Lorsque le point de calcul $P$ se trouve à l'intérieur du volume
+$\mathcal{V}$, le problème est plus complexe. Si le point $P$ est
+suffisamment distant du point $Q$, la solution est analogue à la
+précédente. Dans le cas où $P$ s'approche de $Q$, on divise le volume
+$\mathcal{V}$ de la masse attirante en une sphère infiniment petite
+$\sigma$ centré en $Q$ de masse volumique constante $\rho_{\sigma}$ et
+le volume restant$\mathcal{V}-\sigma$ (figure~\vref{fig:PinterV}).
+\begin{figure}[htbp]
+  \begin{center}
+    \scalebox{0.8}{\input{./08-PHYSGEODESY/FIGS/stokes.pdf_t}}
+    \caption{$P$ à l'intérieur de la masse $\mathcal V$}
+    \label{fig:PinterV}
+  \end{center}
+\end{figure}
+
+Le point de calcul $P$ se trouve à l'intérieur de la petite sphère
+$\sigma$. Le potentiel gravifique se compose de~:
+\begin{displaymath}
+  V_p = G \int_{\mathcal V-\sigma} \; \frac{\rho_{Q'}}{l_{PQ'}} d({\mathcal
+    V-\sigma}) +
+  G \rho_\sigma \int_{\sigma} \; \frac{1}{l_{PQ}} d{\sigma}_Q
+  = V_{\mathcal V-\sigma} + V_\sigma
+\end{displaymath}
+où $Q'$ est un point appartenant au volume restant
+$\mathcal{V}-\sigma$.
+
+\noindent Comme $P$ se trouve complètement à l'intérieur du volume
+$\mathcal{V} - \sigma$, on a que $V_{\mathcal{V}-\sigma} =
+\text{C$^{te}$}$, donc le laplacien de cette fonction constante vaut
+0.
+
+\noindent Pour le calcul du potentiel $V_\sigma$, on divise le volume
+$\sigma$ en une écorce sphérique extérieure au point $P$ de rayon
+extérieur $R_o = \mathcal{R}_o$ et de rayon intérieur $R_i=r_P$ et une
+sphère intérieure de rayon $r_P$. Le potentiel généré par le volume
+$\sigma$ correspond à~:
+\begin{displaymath}
+  V_\sigma = 2 \pi G \rho_\sigma ( {{\mathcal R}_o}^2 - {r_P}^2) + \frac{4}{3}
+  \pi G \rho_\sigma {r_P}^2 = 2 \pi G \rho_\sigma ( {{\mathcal R}_o}^2 - \frac{1}{3} {r_P}^2)
+\end{displaymath}
+L'application de l'opérateur de \textsc{Laplace} donne~:
+\begin{displaymath}
+  \Delta V_P = \nabla^2 V_P = -\frac{2}{3} \pi G \rho_\sigma \Delta
+  ({r_P}^2) = \frac{-4}{3} \pi G \rho_\sigma
+\end{displaymath}
+
+\noindent En résumé, la solution de l'équation
+différentiel~\vref{eq:p-42} est donnée par~:
+\begin{eqnarray}
+  \label{eq:p-17} \Delta V_P = \nabla^2 V_P = 0 &
+  \qquad \text{équation de \textsc{Laplace} ($P$ extérieur à $\mathcal{V}$)} \\
+  \label{eq:p-18}  \Delta V_P = \nabla^2 V_P =  \frac{-4}{3} \pi G \rho_\sigma &
+  \qquad \text{équation de \textsc{Poisson} ($P$ appartenant à $\mathcal{V}$)}
+\end{eqnarray}
+
+
+L'équation de \textsc{Laplace}~\vref{eq:p-17} est d'une importance
+capitale dans la géodésie physique. La résolution de cette équation
+combinée avec les conditions aux frontières appropriées permet de
+calculer le potentiel gravifique et ses dérivées à l'extérieur de la
+surface terrestre en se basant uniquement sur les valeurs déterminées
+sur cette surface terrestre. La connaissance de la distribution de
+masse à
+l'intérieur de la Terre n'est pas requise. \\
+L'équation de \textsc{Poisson}~\vref{eq:p-18}, valable pour des
+points à l'intérieur du volume montre par contre que sa résolution
+requiert la connaissance de la distribution de masse à l'intérieur de
+la
+Terre. \\
+Ces deux considérations sont réunies dans le théorème de
+\textsc{Stokes}.
+
+{\thefr{~ \\
+    \textbf{Théorème de \textsc{Stokes}~:} Une fonction $V$ harmonique
+    en dehors de $\mathcal{V}$ est uniquement déterminée par ces
+    valeurs aux frontières. Par contre, il existe une infinité de
+    distribution de masse, qui ont la fonction $V$ comme potentiel
+    extérieur.}}
+
+Si on connaît la distribution de masse à l'intérieur d'un corps, on
+peut calculer le champs gravitationel dans tout point extérieur ou
+intérieur au corps. Pour des corps de forme simple, comme la sphère,
+cette expression devient très simple. Le problème de la géodésie est
+que les géophysiciens ne connaissent pas la distribution de masse de
+la Terre. Ils essaient de faire le raisonnement inverse~: en fait, ils
+veulent dériver cette loi de distribution de masse de la terre de
+l'observation du champ de potentiel de la gravité dans des points à sa
+surface. Ces mesures forment cependant un réseau discret de points ce
+qui complique l'interprétation.
+
+
+%%% Local Variables:
+%%% mode: latex
+%%% TeX-master: "../as005master.fr"
+%%% eval: (ispell-change-dictionary "francais")
+%%% eval: (flyspell-mode 1)
+%%% End:

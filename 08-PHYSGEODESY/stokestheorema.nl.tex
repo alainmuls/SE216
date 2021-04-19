@@ -1,0 +1,521 @@
+
+
+\section{De gravitatiepotentiaal en versnelling van een bolvormige
+schil}
+\label{sec:gravitatie-schil}
+
+\subsection{Analyse van de afstand $l_{PQ}$}
+\label{sec:Analyse-afstand}
+
+De analyse van de functie $l_{PQ}$ (Figuur~\vref{fig:forcegravite}) laat toe
+een dieper inzicht te verwerven in de eigenschappen van de universele
+gravitatiekracht zoals door \textsc{Newton} geformuleerd.  In de inertiële
+referentie $\vec{e}_i=[\vec{e}_x \; \vec{e}_y \; \vec{e}_z]^T$ geldt~:
+\begin{figure}[htbp]
+  \begin{center}
+    \scalebox{0.9}{\input{./08-PHYSGEODESY/FIGS/distanceanalyse.pdf_t}}
+    \caption{Analyse van de afstand $l_{PQ}$}
+    \label{fig:forcegravite}
+  \end{center}
+\end{figure}
+\begin{eqnarray*}
+  l_{PQ} &=& \sqrt{\vec{l}_{PQ} . \vec{l}_{PQ}} =
+  \sqrt{(\vec{r}_P-\vec{r}_Q) (\vec{r}_P-\vec{r}_Q)} \\
+  &=& \sqrt{(x_P-x_Q)^2 + (y_P-y_Q)^2 + (z_P-z_Q)^2} \\
+  \frac{1}{l_{PQ}} &=& \frac{1}{\sqrt{(x_P-x_Q)^2 + (y_P-y_Q)^2 +
+      (z_P-z_Q)^2}} = \frac{1}{\sqrt{\sum_k \; {({x_P}^k -
+        {x_Q}^k)}^2}} \\
+\end{eqnarray*}
+De eerste en tweede partiële afgeleiden met betrekking tot de
+coördinaten\footnote{We introduceren de notatie volgens \textsc{Einstein} om
+  de coördinaten van een vector voor te stellen $\vec{x}=x^1 \vec{e}_1 + x^2
+  \vec{e}_2 + x^3 \vec{e}_3 = x^k \vec{e}_k$. De eigenheid van deze notatie
+  is dat impliciet verondersteld wordt dat de sommatie zich uitstrekt over de
+  herhalende index.} worden bepaald door~:
+\begin{eqnarray}
+  \label{eq:p-41}
+  \frac{\partial}{\partial x^k}
+  \left(
+    \frac{1}{l_{PQ}}
+  \right)  &=& - \frac{{x_P}^k - {x_Q}^k}{{l_{PQ}}^3} \\
+  \label{eq:p-ph-3}
+  \frac{\partial^2}{\partial x^k \partial x^j}
+  \left(
+    \frac{1}{l_{PQ}}
+  \right) &=& \frac{1}{{l_{PQ}}^5} \;
+  \left(
+    3 ({x_P}^k - {x_Q}^k) ({x_P}^j - {x_Q}^j) - \delta_{kj} {l_{PQ}}^2
+  \right)
+\end{eqnarray}
+waarbij $\delta_{kj}$ het symbool van \textsc{Kronecker} is.
+
+
+
+
+\subsection{De graviteitspotentiaal}
+\label{sec:potentiel-gravifique}
+
+
+\subsubsection{De graviteitspotentiaal van een puntmassa}
+\label{sec:potent-grav-d'une}
+
+De gravitationele versnelling $\vec{a}_P$ van de massa $m_P$ te wijten aan de
+gravitatiekracht uitgeoefend door een massa $m_Q$ wordt bekomen door
+toepassing van de universele gravitatiewet~(\ref{eq:p-graviteit})~:
+\begin{displaymath}
+  \vec{a}_P = -G \frac{m_Q}{{l_{PQ}}^2} \vec{e}_{PQ}
+\end{displaymath}
+\noindent De eenheidsvector is $\vec{e}_{PQ}=
+\frac{\vec{x}_P-\vec{x}_Q}{l_{PQ}}$. Door combinatie van beide voorgaande
+ver\-ge\-lij\-kin\-gen be\-komt men~:
+
+\begin{equation}
+  \label{eq:p-40}
+  \vec{a}_P = -G \frac{m_Q}{{l_{PQ}}^3}
+  \left[
+    \begin{array}[h]{l}
+      x_P-x_Q \\ y_P-y_Q \\ z_P-z_Q
+    \end{array}
+  \right]
+\end{equation}
+
+De vergelijkingen~\vref{eq:p-41} en~\vref{eq:p-ph-3} laten toe na te gaan
+dat de gravitatieversnelling $\vec{a}_P$ en, door toepassing van de wet der
+krachten~\vref{Newton2nd}, de gravitatiekracht $\vec{F}$ voldoen aan de
+vergelijking~(\ref{eq:p-2}). Bijgevolg zijn de vectorvelden $\vec{a}_P$ en
+$\vec{F}$ conservatief en kunnen deze vectorvelden afgeleid worden van een
+scalaire potentiaal $V$~:
+\begin{equation}
+  \label{eq:p-ph-4}
+  \vec{a}_P = \nabla V
+\end{equation}
+Het is eenvoudig een te tonen dat de scalaire potentiaalfunctie gegeven
+door~:
+\begin{equation}
+  \label{eq:p-ph-5}
+  V = G \frac{m_Q}{l_{PQ}} + \text{C$^{\text{te}}$}
+\end{equation}
+voldoet aan de vergelijking~(\ref{eq:p-ph-4}).
+
+\noindent $V$ wordt de \textbf{graviteitspotentiaal} genoemd en wordt op een
+constante na bepaald. Per conventie wordt deze constante gelijk aan nul
+gesteld ($\text{C$^{\text{te}}$}=0$). Deze conventie is logisch aangezien men
+enkel potentiaalverschillen waarneemt en niet de potentiaal zelf.
+
+
+
+
+\subsubsection{De graviteitspotentiaal van een massa met dimensies}
+\label{sec:potent-grav-masseforme}
+
+De massadichtheid $\rho$ in een punt $Q$ van een lichaam met willekeurige
+vorm (Figuur~\vref{fig:potentielcorps}), zoals bijvoorbeeld de Aarde, wordt
+gedefinieerd door~:
+\begin{displaymath}
+  \rho_Q \equiv \lim_{\Delta {\mathcal V} \rightarrow 0} \; \frac{\Delta
+    m}{\Delta {\mathcal V}} = \frac{dm}{d{\mathcal V}}
+\end{displaymath}
+\begin{figure}[htbp]
+  \begin{center}
+    \scalebox{0.9}{\input{./08-PHYSGEODESY/FIGS/potentielshape.pdf_t}}
+    \caption{De graviteit uitgeoefend door een lichaam met eindige dimensies}
+    \label{fig:potentielcorps}
+  \end{center}
+\end{figure}
+waarbij het elementaire volume $d\mathcal V$ gecentreerd is rond het punt $Q$
+waarin de massadichtheid bepaald wordt. De universele gravitatiewet van
+\textsc{Newton} wordt in functie van de graviteitspotentiaal bepaald door~:
+\begin{equation}
+  \label{eq:p-ph-6}
+  V_P = G \int_{\mathcal V} \; \frac{\rho_Q}{l_{PQ}} d{\mathcal V}_Q
+\end{equation}
+waarbij $P$ het punt is waarvoor de graviteitspotentiaal gemeten wordt. De
+gravitationele versnelling in het punt $P$ wordt gegeven door~:
+\begin{equation}
+  \label{eq:p-ph-7}
+  \vec{a}_P = -G \int_{\mathcal V} \; \frac{\rho_Q}{{l_{PQ}}^3} \vec{l}_{PQ} d{\mathcal V}_Q
+\end{equation}
+waarbij het integraalteken de volumeintegraal voorstelt over het volledige
+volume $\mathcal{V}$ van het lichaam ($\int_{\mathcal V} =
+\int\!\!\int\!\!\int_{\mathcal V}$) en het oneindig kleine volume bepaald
+wordt door $dx_Q dy_Q dz_Q = d{\mathcal V}_Q$.
+
+
+\subsubsection{De graviteitspotentiaal van een bolvormige schil}
+\label{sec:Potent-grav-ecorce}
+
+Door rekening te houden met de perfecte symmetrie van een bolvormige schil
+(Figuur~\vref{fig:ecorcespher}), begrensd door haar inwendige straal $R_i$ en
+haar uitwendige straal $R_o$ en met constante massadichtheid $\rho$, kan men
+de graviteitspotentiaal van een punt $P$ op de as $z$ van de inertiële
+referentie $\vec{e}_i$ evalueren.
+\begin{figure}[htbp]
+  \begin{center}
+    \scalebox{1.25}{\input{./08-PHYSGEODESY/FIGS/sphericalshell.pdf_t}}
+    \caption{De graviteitspotentiaal van een bolvormige schil}
+    \label{fig:ecorcespher}
+  \end{center}
+\end{figure}
+
+De uitdrukking van de liggingsvector $\vec{r}_P$ van het punt $P$ en van het
+elementaire volume $\vec{r}_Q = \vec{r}_{d \mathcal{V}}$ in een sferische
+referentie $(r,\lambda,\theta= 90^\circ - \varphi)$ zijn~:
+\begin{displaymath}
+  \vec{r}_P =
+  \left[
+    \begin{array}[h]{l}
+      0 \\ 0 \\ r_P
+    \end{array}
+  \right]
+  \qquad \text{en} \qquad
+  \vec{r}_Q = r_Q
+  \left[
+    \begin{array}[h]{c}
+      \sin\theta \cos\lambda \\
+      \sin\theta \sin\lambda \\
+      \cos\theta
+    \end{array}
+  \right]
+\end{displaymath}
+De componenten van de vector $\vec{l}_{PQ}$ in deze sferische referentie
+zijn~:
+\begin{displaymath}
+  \vec{l}_{PQ} = \vec{r}_P - \vec{r}_Q =
+  \left[
+    \begin{array}[h]{l}
+      -r_Q \sin\theta \cos\lambda \\
+      -r_Q \sin\theta \sin\lambda \\
+      r_P - r_Q \cos\theta
+    \end{array}
+  \right]
+\end{displaymath}
+De afstand tussen de punten $P$ en $Q$ is de norm $l_{PQ}$ van de vector
+$\vec{l}_{PQ}$~:
+\begin{displaymath}
+  l_{PQ} = \sqrt{{r_P}^2 + {r_Q}^2 - 2 r_P r_Q \cos\theta}
+\end{displaymath}
+De uitdrukking van het elementaire volume $d \mathcal{V}$ in functie van de
+sferische coördinaten geeft~:
+\begin{displaymath}
+  d{\mathcal V} = r_Q \sin\theta d\lambda \;\; r_Q d\theta \;\; dr =
+  {r_Q}^2 \sin\theta d\theta d\lambda dr
+\end{displaymath}
+terwijl de graviteitspotentiaal~\vref{eq:p-ph-6} en de hieruit
+voort\-ko\-men\-de ver\-snel\-ling~\vref{eq:p-ph-7} in het punt $P$
+berekend worden door\footnote{Om de notaties te vereenvoudigen laten we de
+  index van het punt $Q$ vallen.}~:
+\begin{eqnarray*}
+  V_P &=& G \rho \int_{r=R_i}^{R_o} \int_{\lambda=0}^{2\pi} \int_{\theta=0}^{\pi}
+  \frac{r^2 \sin\theta}{\sqrt{{r_P}^2 + r^2 - 2 r_P r \cos\theta}}
+  dr d\lambda d\theta  \\
+  \vec{a}_P &=& - G \rho \int_{r=R_i}^{R_o} \int_{\lambda=0}^{2\pi} \int_{\theta=0}^{\pi}
+  \frac{r^2 \sin\theta}{
+    \left(
+      {r_P}^2 + r^2 - 2 r_P r \cos\theta
+    \right)^{3/2}}
+  \left[
+    \begin{array}[h]{l}
+      -r \sin\theta \cos\lambda \\
+      -r \sin\theta \sin\lambda \\
+      r_P - r \cos\theta
+    \end{array}
+  \right] dr d\lambda d\theta
+\end{eqnarray*}
+De integratie van de potentiaal $V_P$ geeft~:
+\begin{displaymath}
+  V_P = 2 \pi G \rho \int_{r=R_i}^{R_o} \int_{\theta=0}^\pi
+  \frac{r^2 \sin\theta}{\sqrt{{r_P}^2 + r^2 - 2 r_P r \cos\theta}}
+  dr d\theta  \\
+\end{displaymath}
+Stelt men $a={r_P}^2+r^2$, $b=2 r_P r$ en $x=\cos\theta \quad (dx=-\sin\theta
+d\theta)$~:
+\begin{eqnarray*}
+  V_P &=& 2 \pi G \rho \int_{R_i}^{R_o} r^2 dr
+  \int_{-1}^{+1} \frac{dx}{\sqrt{a-bx}} \\
+  \int_{-1}^{+1} \frac{dx}{\sqrt{a-bx}} &=&
+  \frac{-1}{b} \int_{-1}^{+1} \frac{d(a-bx)}{\sqrt{a-bx}} =
+  \frac{-2}{b} \int_{-1}^{+1} {d(\sqrt{a-bx})} \\
+  &=& \frac{-2}{b}
+  \left(
+    \sqrt{a-b} - \sqrt{a+b}
+  \right)
+  =  \frac{+2}{b}
+  \left(
+    \sqrt{a+b} - \sqrt{a-b}
+  \right)\\
+  &=& \frac{2}{2 r_P r}
+  \left(
+    \sqrt{{r_P}^2+r^2 + 2 r_P r} - \sqrt{{r_P}^2+r^2 - 2 r_P r}
+  \right) \\
+  &=& \frac{1}{r_P r}
+  \left(
+    (r_P+r)-
+    \left|
+      r_P-r
+    \right|
+  \right) \\
+\end{eqnarray*}
+
+Wanneer het punt $P$ uitwendig is aan de bolvormige schil ($r_P > R_o$), dan
+geldt voor ieder punt $Q$ van de bolvormige schil dat $r_P > r_Q$. Wanneer
+het berekeningspunt $P$ inwendig is aan de schil ($r_P<R_i$) geldt $r_P <
+r_Q$ voor ieder punt $Q$ van de schil.
+\begin{compactdesc}
+\item[Mogelijkheid 1~:] $r_P>R_o$
+  \begin{eqnarray}
+    \nonumber
+    V_p &=& 2 \pi G \rho \int_{R_i}^{R_o} r^2 dr . \frac{1}{r_P r} 2r \\
+    \nonumber
+    &=& 4 \pi G \rho \int_{R_i}^{R_o} \frac{r^2}{r_P} dr \\
+    \nonumber
+    &=& \frac{4}{3} \pi G \rho \frac{1}{r_P} \int_{R_i}^{R_o} d(r^3) \\
+    \label{eq:p-ph-8}
+    V_p &=& \frac{4}{3} \pi G \rho \frac{{R_o}^3-{R_i}^3}{r_P} = \frac{G
+      M_{\text{shell}}}{r_P}
+  \end{eqnarray}
+  De totale massa $M_{\text{shell}}$ van de bolvormige schil wordt bepaald
+  door $M_{\text{shell}} = \frac{4}{3} \pi \rho ({R_o}^3-{R_i}^3)$.
+\item[Mogelijkheid 2~:] $r_P<R_i$
+  \begin{eqnarray}
+    \nonumber
+    V_p &=& 2 \pi G \rho \int_{R_i}^{R_o} r^2 dr . \frac{1}{r_P r} 2r_P \\
+    \nonumber
+    &=& 4 \pi G \rho \int_{R_i}^{R_o} r dr \\
+    \nonumber
+    &=& 2 \pi G \rho \int_{R_i}^{R_o} d(r^2) \\
+    \label{eq:p-ph-9}
+    V_p &=& 2 \pi G \rho ({R_o}^2-{R_i}^2)
+  \end{eqnarray}
+\item[Mogelijkheid 3~:] $R_i<r_P<R_o$ \\
+  Het berekeningspunt $P$ bevindt zich in het volume van de bolvormige
+  schil. We splitsen de schil op in twee gedeelten waarvan het ene deel
+  inwendig is aan het punt $P$ en het andere deel uitwendig is aan $P$. De
+  graviteitspotentiaal in $P$ is de resultante van de beide vorige
+  uitdrukkingen~:
+  \begin{equation}
+    \label{eq:p-ph-10}
+    V_p = \frac{4}{3} \pi G \rho \frac{{r_P}^3-{R_i}^3}{r_P}
+    +  2 \pi G \rho ({R_o}^2-{r_P}^2)
+  \end{equation}
+\end{compactdesc}
+
+Onderzoek van de integraal van de gravitationele
+versnelling~\vref{eq:p-ph-7} toont dat de componenten $a_x = a_y = 0$. De
+component $a_z$ wordt berekend volgens $a_z = \frac{\partial V}{\partial z} =
+\frac{dV}{dr_P}$ (zie vergelijking~\vref{eq:p-ph-4}).
+
+\begin{compactdesc}
+\item[Mogelijkheid 1~:] $r_P > R_o$
+  \begin{equation}
+    \label{eq:p-11}
+    a_z = -\frac{4}{3} \pi G \rho \frac{{R_o}^3-{R_i}^3}{{r_P}^2}
+  \end{equation}
+\item[Mogelijkheid 2~:] $r_P < R_i$
+  \begin{equation}
+    \label{eq:p-12}
+    a_z = 0
+  \end{equation}
+\item[Mogelijkheid 3~:] $R_i < r_P < R_o$
+  \begin{equation}
+    \label{eq:p-13}
+    a_z = -\frac{4}{3} \pi G \rho \frac{{r_P}^3-{R_i}^3}{{r_P}^2}
+  \end{equation}
+\end{compactdesc}
+
+
+\paragraph{\underline{Samenvatting en bespreking}} ~\\
+\label{sec:Resume}
+
+
+De tabel~\vref{tab:resumeVetA} groepeert de verschillende formules die werden
+afgeleid in de voorgaande paragrafen.
+\begin{longtable}{|c|c|c|}
+  \rowcolor{black} &
+  \textbf{\color{white}$\mathbf{V =}$} &
+  \textbf{\color{white}$\mathbf{a_x=a_y=0 \quad a_z=}$} \\\hline\hline
+  \endhead
+
+  \hline \multicolumn{3}{r}{{\scriptsize{Vervolg op volgende bladzijde}}} \\
+  \endfoot
+
+  \hline
+  \caption{Graviteitspotentiaal en versnelling van een bolvormige schil}
+  \label{tab:resumeVetA}
+  \endlastfoot
+
+  $r_P<R_i$ & $2 \pi G \rho ({R_o}^2-{R_i}^2)$ & $0$ \\ \hline
+
+  $R_i<r_P<R_o$ & $\frac{4}{3} \pi G \rho \frac{{r_P}^3-{R_i}^3}{r_P} + 2 \pi
+  G \rho ({R_o}^2-{r_P}^2)$ &
+  $-\frac{4}{3} \pi G \rho \frac{{r_P}^3-{R_i}^3}{{r_P}^2}$ \\
+
+  \hline $R_o<r_P$ & $\frac{4}{3} \pi G \rho \frac{{R_o}^3-{R_i}^3}{r_P} =
+  \frac{G M_{\text{shell}}}{r_P}$ & $ -\frac{4}{3} \pi G \rho
+  \frac{{R_o}^3-{R_i}^3}{{r_P}^2} = - \frac{G M_{\text{shell}}}{{r_P}^2}$ \\
+  \hline
+
+\end{longtable}
+
+\begin{compactenum}
+\item Wanneer de inwendige straal $R_i \rightarrow 0$ transformeert de
+  bolvormige schil zich in een bol met straal $R_o = R$ en de
+  graviteitspotentiaal en versnelling van de bol worden gegeven door~:
+  \begin{eqnarray}
+    \label{eq:p-14}
+    V &=& \frac{G
+      \left(
+        \frac{4}{3} \pi \rho R^3
+      \right)}{r} = \frac{GM}{r} \\
+    \label{eq:p-15}
+    a_z &=& - \frac{G
+      \left(
+        \frac{4}{3} \pi \rho R^3
+      \right)}{r^2} = - \frac{GM}{r^2}
+  \end{eqnarray}
+\item De vergelijking~\vref{eq:p-12} toont aan dat in het in\-wen\-di\-ge
+  van een bol\-vor\-mi\-ge schil de gravitationele versnelling nul is~:
+  \emph{men zweeft!} De aardse atmosfeer kan in eerste benadering beschouwd
+  worden als een bolvormige schil met massadichtheid $\rho_{\text{atm}}$ en
+  draagt dus niet bij tot de aardse gravitationele versnelling die wij
+  ondervinden.
+\item De vergelijking van de uitdrukkingen van de graviteitspotentiaal en de
+  valversnelling
+  \begin{compactitem}
+  \item voor een bol met homogene massaverdeling (formules~\vref{eq:p-14}
+    en~\vref{eq:p-15})~;
+  \item van een bolvormige schil in een punt uitwendig aan die schil
+    (formules~\vref{eq:p-ph-8} en~\vref{eq:p-11})~;
+  \item en van een puntmassa (formules~\vref{eq:p-ph-5}
+    en~\vref{eq:p-ph-4})~;
+  \end{compactitem}
+  toont dat deze uitdrukkingen gelijkaardig zijn. Dit betekent dat de
+  me\-ting van de gra\-vi\-teits\-po\-ten\-ti\-aal of de valversnelling in
+  een uitwendig punt niet toelaat een onderscheid te maken naar de oorsprong
+  van deze potentiaal toe.
+\end{compactenum}
+
+
+\section{Het theorema van \textsc{Stokes}}
+\label{sec:thorme-Stokes}
+
+De toepassing van de \textsc{Laplace} operator $\Delta = \nabla^2$ op de
+graviteitspotentiaal~\vref{eq:p-ph-6} in het punt $P$ geeft~:
+\begin{equation}
+  \label{eq:p-42}
+  \Delta V = \nabla^2 V = \frac{\partial^2 V}{\partial x^2} +
+  \frac{\partial^2 V}{\partial y^2} + \frac{\partial^2 V}{\partial z^2}
+\end{equation}
+In de uitdrukking van de graviteitspotentiaal $V_P = G \int_{\mathcal V} \;
+\frac{\rho_Q}{l_{PQ}} d{\mathcal V}_Q$ is de afstand $l_{PQ}$ de enige
+veranderlijke die afhangt van de positie van het punt $P$, waardoor~:
+\begin{displaymath}
+  \Delta V_P = \nabla^2 V_P = G \int_{\mathcal V} \; \nabla^2
+  \left(
+    \frac{1}{l_{PQ}}
+  \right)
+  \rho_Q d{\mathcal V}_Q
+\end{displaymath}
+De laplaciaan van de functie $\frac{1}{l_{PQ}}$ is gelijk aan nul voor ieder
+punt $P$ dat zich buiten het volume $\mathcal{V}$ van de aantrekkende massa
+bevindt. Er geldt~:
+\begin{equation}
+  \label{eq:p-16}
+  \Delta V_P = \nabla^2 V_P = 0 \qquad \text{voor} \qquad r_P>R_o
+\end{equation}
+Men zegt dat de graviteitspotentiaal een \emph{harmonische functie} is
+uitwendig aan het volume $\mathcal{V}$.
+
+De complexiteit neemt toe wanneer het berekeningspunt $P$ behoort tot het
+volume $\mathcal{V}$. Wanneer het punt $P$ voldoende verwijderd is van het
+punt $Q$ is de oplossing analoog aan het voorgaande. Wanneer echter $P$
+nadert tot $Q$ wordt het volume $\mathcal{V}$ van de aantrekkende massa
+opgedeeld in een oneindig kleine bol $\sigma$ gecentreerd in $Q$ met
+constante massadichtheid $\rho_{\sigma}$ en het resterende volume
+$\mathcal{V}-\sigma$ (Figure~\vref{fig:PinterV}).
+\begin{figure}[htbp]
+  \begin{center}
+    \scalebox{0.9}{\input{./08-PHYSGEODESY/FIGS/stokes.pdf_t}}
+    \caption{$P$ behorende tot het volume $\mathcal V$}
+    \label{fig:PinterV}
+  \end{center}
+\end{figure}
+Het berekeningspunt $P$ behoort tot de kleine bol $\sigma$. De
+graviteitspotentiaal is samengesteld uit~:
+\begin{displaymath}
+  V_p = G \int_{\mathcal V-\sigma} \; \frac{\rho_{Q'}}{l_{PQ'}} d({\mathcal
+    V-\sigma}) +
+  G \rho_\sigma \int_{\sigma} \; \frac{1}{l_{PQ}} d{\sigma}_Q
+  = V_{\mathcal V-\sigma} + V_\sigma
+\end{displaymath}
+waarbij $Q'$ een punt is behorende tot het restvolume $\mathcal{V}-\sigma$.
+
+\noindent Aangezien $P$ volledig inwendig is aan het volume $\mathcal{V} -
+\sigma$ geldt dat de potentiaal $V_{\mathcal{V}-\sigma} = \text{C$^{te}$}$
+zodat $\nabla^2 V_{\mathcal{V}-\sigma} = 0$.
+
+\noindent Voor de berekening van de potentiaal $V_{\sigma}$ delen we het
+volume $\sigma$ op in een voor $P$ uitwendige bolvormige schil met uitwendige
+straal $R_o = \mathcal{R}_o$ en inwendige straal $R_i = r_P$ en een inwendige
+bol met straal $r_P$. De potentiaal gegenereerd door het volume $\sigma$
+wordt bepaald door~:
+\begin{displaymath}
+  V_\sigma = 2 \pi G \rho_\sigma ( {{\mathcal R}_o}^2 - {r_P}^2) + \frac{4}{3}
+  \pi G \rho_\sigma {r_P}^2 = 2 \pi G \rho_\sigma ( {{\mathcal R}_o}^2 - \frac{1}{3} {r_P}^2)
+\end{displaymath}
+Toepassing van de operator van \textsc{Laplace} geeft~:
+\begin{displaymath}
+  \Delta V_P = \nabla^2 V_P = -\frac{2}{3} \pi G \rho_\sigma \Delta
+  ({r_P}^2) = \frac{-4}{3} \pi G \rho_\sigma
+\end{displaymath}
+
+\noindent Samengevat wordt de oplossing van de
+differentiaalvergelijking~\vref{eq:p-42} gegeven door~:
+\begin{eqnarray}
+  \label{eq:p-17} \Delta V_P = \nabla^2 V_P = 0 &
+  \qquad \text{vergelijking van \textsc{Laplace} ($P$ uitwendig aan $\mathcal{V}$)} \\
+  \label{eq:p-18}  \Delta V_P = \nabla^2 V_P =  \frac{-4}{3} \pi G \rho_\sigma &
+  \qquad \text{vergelijking van \textsc{Poisson} ($P$ behorende tot $\mathcal{V}$)}
+\end{eqnarray}
+
+De vergelijking van \textsc{Laplace}~\vref{eq:p-17} is zeer belangrijk voor
+de fysische geodesie. De oplossing van deze vergelijking tezamen met de
+gepaste randvoorwaarden laten toe de graviteitspotentiaal en haar afgeleiden
+te berekenen buiten het aardse oppervlak door enkel gebruik te maken van
+metingen bepaald op haar oppervlak. De kennis van de inwendige massaverdeling
+van de Aarde is niet vereist.
+
+De vergelijking van \textsc{Poisson}~\vref{eq:p-18}, geldig voor punten
+behorende tot het inwendige van het volume, daarentegen toont aan dat de
+berekening van de potentiaal in een intern punt vereist dat de massaverdeling
+van de Aarde gekend moet zijn.
+
+Deze beide bedenkingen worden verenigd in het theorema van \textsc{Stokes}.
+
+\begin{thenl}
+  \textbf{Theorema van \textsc{Stokes}~:} een harmonische functie $V$ wordt
+  buiten het volume $\mathcal{V}$ volledig bepaald door haar
+  grenswaarden. Daarentegen bestaan er een oneindig aantal massaverdelingen
+  die $V$ hebben als hun uitwendige potentiaal.
+\end{thenl}
+
+Wanneer men de inwendige massaverdeling van een lichaam kent, dan kan men het
+gravitatieveld berekenen in ieder punt uitwendig aan dit lichaam. Voor
+lichamen met een eenvoudige vorm, zoals de bol, is deze uitdrukking vrij
+eenvoudig. Het probleem van de geodesie is dat de geofysici de inwendige
+massaverdeling van de Aarde niet kennen. Zij trachten de redenering om te
+draaien~: inderdaad ze trachten de inwendige massaverdeling van de Aarde af
+te leiden uit de waarneming van het potentiaalveld van de graviteit aan haar
+oppervlak. Deze metingen vormen echter een discreet puntennet, wat de
+interpretatie verder bemoeilijkt.
+
+
+
+
+
+
+%%% Local Variables:
+%%% mode: latex
+%%% TeX-master: "../as003master.nl"
+%%% eval: (ispell-change-dictionary "nederlands")
+%%% eval: (flyspell-mode 1)
+%%% End:

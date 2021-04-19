@@ -1,0 +1,329 @@
+
+\section{Interprétation physique du développement en série}
+\label{sec:Fysische-interpr-serie}
+
+Le développement en série de la fonction de potentiel de la terre en fonction
+des coordonnées sphériques $(r,\lambda,\theta=90^{\circ}-\varphi)$ a été
+discuté dans les paragraphes précédents. Il mène à
+l'équation~\vref{eq:p-36} ou~\vref{eq:p-37}. Pour l'interprétation de ce
+développement en série, nous allons nous appuyer sur
+l'équation~\vref{eq:p-36} qui est reprise ci-dessous~:
+\begin{displaymath}
+  V(\theta,\lambda,r) = \frac{GM}{R} \sum_{n=0}^\infty \;
+  \left(
+    \frac{R}{r}
+  \right) ^{n+1} \; \sum_{m=0}^n \;
+  \left(
+    C_\nm \cos m\lambda + S_\nm \sin m\lambda
+  \right) P_\nm(\cos\theta)
+\end{displaymath}
+
+Le rang $n$ varie de $0 \rightarrow \infty$ tandis que l'ordre $m$ est
+compris dans l'intervalle $0 \rightarrow n$.
+
+Recherchons les potentiels partiels $V_{nm}$ obtenus pour des valeurs
+spécifiques du rang $n$ et de l'ordre~$m$.
+
+
+\begin{compactdesc}
+\item[Rang $n=0$, de sorte que l'ordre $m=0$] ~\\
+  Le potentiel partiel $V_{(n=0)(m=0)} = V_0$ est déterminé par~:
+  \begin{eqnarray*}
+    V_{0} &=& \frac{GM}{R} \frac{R}{r}
+    \left(
+      C_{00} \cos 0 \lambda + S_{00} \sin 0 \lambda
+    \right) P_{00} (\cos \theta) \\
+    &=& \frac{GM}{r} C_{00} P_{00}(\cos \theta)
+  \end{eqnarray*}
+  Le coefficient sphérique harmonique $C_{00} = C_0$ est calculé suivant~:
+  \begin{eqnarray*}
+    C_{00} = C_0 &=& \frac{1}{4\pi} \int_{\theta=0}^\pi \;
+    \int_{\lambda=0}^{2\pi} \; g(\theta)h(\lambda) \;\; \cos 0 \lambda \;\;
+    P_{00}(\cos\theta) \;\; \sin\theta \;\; d\lambda \;\; d\theta \\
+    &=& \frac{1}{4\pi}  \int_{\theta=0}^\pi \;
+    \int_{\lambda=0}^{2\pi} \; P_{00}(\cos\theta) \;\; \cos 0 \lambda \;\; \cos 0 \lambda \;\;
+    P_{00}(\cos\theta) \;\; \sin\theta \;\; d\lambda \;\; d\theta \\
+    &=& \frac{1}{4\pi}  \int_{\theta=0}^\pi \;
+    \int_{\lambda=0}^{2\pi} \; 1 \times 1 \times 1 \times 1 \;\;
+    \sin\theta \;\; d\lambda \;\; d\theta \\
+    &=& \frac{1}{4\pi}  \int_{\theta=0}^\pi \;  \sin\theta \;\; d\theta
+    \int_{\lambda=0}^{2\pi} \; d\lambda \\
+    &=& \frac{1}{4\pi} \times 2 \times 2\pi \\
+    &=& 1
+  \end{eqnarray*}
+  de sorte que le potentiel partiel $V_0$ est égal à~:
+  \begin{equation}
+    \label{eq:2}
+    V_0 = \frac{GM}{r}
+  \end{equation}
+  Les équations~\vref{eq:2}, \vref{eq:p-14} et~\vref{eq:p-ph-5} démontrent
+  que le potentiel partiel $V_0$ correspond au potentiel exercé par une
+  sphère ayant une densité homogène ou au potentiel qui existe entre deux
+  masses ponctuelles et est appelé le \textbf{potentiel central}. Il
+  correspond au potentiel qu'exerce une terre sphérique idéale ayant une
+  densité homogène sur une masse se trouvant dans son voisinage. Le gradient
+  de ce potentiel détermine l'accélération d'une masse ponctuelle soumise à
+  la force de gravitation de cette terre idéale.
+\item[Rang $n=1$, ordre $m=0,1$] ~\\
+  % De deelpotentiaal $V_{(n=1)(m=0,1)} = V_{1}$ wordt bepaald door~:
+  % \begin{eqnarray*}
+  %   V_1 &=& \frac{GM}{R} \frac{R}{r} \left[ C_{10} \cos 0\lambda
+  %     P_{10}(\cos\theta) + C_{11} \cos 1 \lambda P_{11}(\cos\theta)
+  %     + S_{11} \sin 1 \lambda P_{11}(\cos\theta)
+  %   \right] \\
+  %   &=& \frac{GM}{r} \left[ C_{10} \cos\theta + C_{11} \cos\lambda
+  %     \sin\theta + S_{11} \sin\lambda \sin\theta
+  %   \right] \\
+  %   &=& \frac{GM}{r^2} \left[ C_{10} r \cos\theta + C_{11} r
+  %     \cos\lambda \sin\theta + S_{11} r \sin\lambda \sin\theta
+  %   \right]
+  % \end{eqnarray*}
+  On peut démontrer que le potentiel partiel $V_{(n=1)(m=0,1)} = V_1$ se
+  ramène à~:
+  \begin{displaymath}
+    V_1 = \frac{G}{r} \int_{\mathcal{V}} \; \frac{r_Q}{r}
+    P_1(\cos\alpha)\;\; \rho d\mathcal{V} = \frac{G}{r^2} \int_{\mathcal{V}} \; r_Q
+    \cos\alpha \;\; \rho d\mathcal{V}
+  \end{displaymath}
+  avec $\alpha$ l'angle inclus entre les vecteurs position $\vec{r}$ et
+  $\vec{r}_Q$ des points $P$ (externe à la terre) et $Q$ (interne à la terre)
+  (figure~\ref{fig:geomPQ}).
+  \begin{figure}[htbp]
+    \centering \scalebox{0.8}{\input{./08-PHYSGEODESY/FIGS/partialpot1.pdf_t}}
+    \caption{La géométrie des points $P$ et $Q$}
+    \label{fig:geomPQ}
+  \end{figure}
+  Le produit scalaire des vecteurs position $\vec{r}$ et $\vec{r}_Q$ est
+  donné par~:
+  \begin{displaymath}
+    \vec{r} . \vec{r}_Q = r r_Q \cos\alpha = X X_Q + Y Y_Q + Z Z_Q
+  \end{displaymath}
+  de sorte que le potentiel partiel $V_1$ est calculé suivant~:
+  \begin{displaymath}
+    V_1 = \frac{G}{r^3}
+    \left[
+      X \int_{\mathcal{V}} \; X_Q \;\; \rho d \mathcal{V} +
+      Y \int_{\mathcal{V}} \; Y_Q \;\; \rho d \mathcal{V} +
+      Z \int_{\mathcal{V}} \; Z_Q \;\; \rho d \mathcal{V}
+    \right]
+  \end{displaymath}
+  Les intégrales ci-dessus déterminent les coordonnées du centre de masse de
+  la terre.  Si le système d'axes cartésiens $(X,Y,Z)$ est choisi de sorte
+  que son origine correspond au centre de masse de la terre, alors ces
+  intégrales sont égales à 0.  Cela implique qu'il n'existe pas de fonctions
+  sphériques de premier rang ($n=1~; C_{10}, C_{11}, S_{11}$) si l'origine du
+  système d'axes se trouve au centre de masse de la terre.
+
+  Lorsque le choix de l'origine du système d'axes correspond au centre de
+  masse de la terre, l'expression~\vref{eq:p-36} se ramène à~:
+  \begin{equation}
+    \label{eq:4}
+    V(\theta,\lambda,r) = \frac{GM}{R}
+    \left[
+      1 +  \sum_{n=2}^\infty \;\left(
+        \frac{R}{r}
+      \right) ^{n+1} \; \sum_{m=0}^n \;
+      \left(
+        C_\nm \cos m\lambda + S_\nm \sin m\lambda
+      \right) P_\nm(\cos\theta)
+    \right]
+  \end{equation}
+
+\end{compactdesc}
+
+
+
+\section{Interprétation géométrique et physique des coefficients harmoniques}
+\label{sec:Geom-en-fysische}
+
+
+\subsection{Interprétation géométrique des fonctions sphériques}
+\label{sec:Geom-interpr-sfer}
+
+Les fonctions $P_{nm}(\cos\theta) \cos (m\lambda)$ et $P_{nm}(\cos\theta)
+\sin (m\lambda)$ sont uniquement fonction de $(\lambda,\theta)$ du point $Q$
+interne à la terre. Ces fonctions sont appelées les \textbf{fonctions
+  sphériques de \textsc{Laplace}} ou \textbf{fonctions sphériques}. Elles
+caractérisent le comportement d'une fonction sur une sphère de rayon
+unitaire.
+\begin{compactdesc}
+\item[Les fonctions zonales] ~\\
+  Les fonctions zonales sont obtenues dans le cas particulier où l'ordre
+  $m=0$~:
+  \begin{displaymath}
+    P_{n0}(\cos\theta) \cos(0 \theta) = P_n (\cos\theta)
+  \end{displaymath}
+  Ces fonctions zonales sont indépendantes de la longitude $\lambda$.  Les
+  lignes où elles s'annulent, représentées sur une sphère de rayon unitaire,
+  correspondent aux cercles parallèles qui divisent la sphères en zones. Dans
+  le domaine où la colatitude $0 \leq \theta \leq \pi$, une fonction zonale
+  possède $n$ valeurs réelles où elle s'annule, de sorte que pour une valeur
+  paire du rang $n$, la sphère est divisée symétriquement par rapport à
+  l'équateur.  Pour une valeur impaire du rang $n$, la répartition est
+  asymétrique par rapport à l'équateur (figure~\vref{fig:zonaal}).
+  \begin{figure}[htbp]
+    \centering \scalebox{0.8}{\input{./08-PHYSGEODESY/FIGS/zonaal.pdf_t}}
+    \caption{Les fonctions sphériques zonales}
+    \label{fig:zonaal}
+  \end{figure}
+\item[Les fonctions tessérales] ~\\
+  Lorsque l'ordre $0 \neq m \neq n$, la dépendance par rapport à la longitude
+  est introduite dans les fonctions sphériques. Les polynômes de
+  \textsc{legendre} $P_{nm}(\cos\theta)$ présentent des zéros dans
+  l'intervalle de la colatitude $0 \leq \theta \leq \pi$ $(n-m)$, tandis que
+  dans l'intervalle de la longitude $0 \leq \lambda \leq 2\pi$, $(2m)$ zéros
+  apparaissent (figure~\ref{fig:tesseraal}).
+  \begin{figure}[htbp]
+    \centering \scalebox{0.8}{\input{./08-PHYSGEODESY/FIGS/tesseraal.pdf_t}}
+    \caption{Les fonctions sphériques tessérales}
+    \label{fig:tesseraal}
+  \end{figure}
+\item[Les fonctions sectorielles] ~\\
+  Pour $m=n$, les zéros disparaissent suivant la composante de latitude et la
+  terre est divisée en secteurs de signe changeant. Ces fonctions sont
+  appelées~: les \textbf{fonctions sphériques sectorielles}
+  (figure~\vref{fig:sectoraal}).
+  \begin{figure}[htbp]
+    \centering \scalebox{0.8}{\input{./08-PHYSGEODESY/FIGS/sectoraal.pdf_t}}
+    \caption{Les fonctions sphériques sectorielles}
+    \label{fig:sectoraal}
+  \end{figure}
+\end{compactdesc}
+
+
+
+\subsection{Interprétation physique des coefficients harmoniques}
+\label{sec:Fysische-interpr-har}
+
+Les coefficients harmoniques $C_{nm}$ et $S_{nm}$ sont déterminés par les
+intégrales sur la sphère et peuvent, pour des valeurs limitées du rang $n$,
+être interprétés physiquement.
+
+Pour $n=1, m=0,1$ il fut démontré au
+paragraphe~\vref{sec:Fysische-interpr-serie} que le potentiel partiel était
+nul si l'origine du système de référence se trouve au centre de masse de la
+terre. On peut démontrer que les coefficients harmoniques $C_{10}$, $C_{11}$
+et $S_{11}$ sont nuls si l'origine du système de référence choisi correspond
+à ce centre de masse.
+
+Pour $n=2, m=0,1,2$ on peut déterminer les expressions suivantes (exprimées
+dans un système d'axes cartésiens) pour les coefficients harmoniques~:
+\begin{eqnarray*}
+  C_{20} &=& \frac{1}{R^2 M} \int_{\mathcal{V}} \;
+  \left(
+    {Z_Q}^2 - \frac{{X_Q}^2+{Y_Q}^2}{2} \;\; \rho d\mathcal{V}
+  \right) \\
+  C_{21} &=&  \frac{1}{R^2 M} \int_{\mathcal{V}} \; X_Q Z_Q
+  \;\; \rho d\mathcal{V} \\
+  S_{21} &=& \frac{1}{R^2 M} \int_{\mathcal{V}} \; Y_Q Z_Q
+  \;\; \rho d\mathcal{V} \\
+  C_{22} &=& \frac{1}{4 R^2 M} \int_{\mathcal{V}} \;
+  \left(
+    {X_Q}^2 - {Y_Q}^2
+  \right)  \;\; \rho d\mathcal{V} \\
+  S_{22} &=& \frac{1}{2 R^2 M} \int_{\mathcal{V}} \; X_Q Y_Q
+  \;\; \rho d\mathcal{V}
+\end{eqnarray*}
+Dans ces expressions, on reconnaît d'un côté les moments d'inertie $A$, $B$
+et $C$ et de l'autre, les produits d'inertie $D$, $E$ et $F$ de la terre par
+rapport au système de référence choisi~:
+\begin{eqnarray*}
+  A &=& \int_{\mathcal{V}} \;
+  \left(
+    {Y_Q}^2 + {Z_Q}^2
+  \right) \;\; \rho d\mathcal{V} \\
+  B &=& \int_{\mathcal{V}} \;
+  \left(
+    {X_Q}^2 + {Z_Q}^2
+  \right) \;\; \rho d\mathcal{V} \\
+  C &=& \int_{\mathcal{V}} \;
+  \left(
+    {X_Q}^2 + {Y_Q}^2
+  \right) \;\; \rho d\mathcal{V} \\
+  D &=&  \int_{\mathcal{V}} \; Y_Q Z_Q \;\; \rho d\mathcal{V} \\
+  E &=&  \int_{\mathcal{V}} \; X_Q Z_Q \;\; \rho d\mathcal{V} \\
+  F &=&  \int_{\mathcal{V}} \; X_Q Y_Q \;\; \rho d\mathcal{V} \\
+\end{eqnarray*}
+L'axe $Z$ du système de référence correspond à l'axe de rotation moyen de la
+terre, qui (en négligeant le mouvement des pôles) correspond à un axe
+d'inertie principal de la terre. Par ce choix de l'orientation du système de
+référence, on a que $D=E=0$ et $C$ est le moment d'inertie principal autour
+de l'axe $Z$. On peut tenter d'appliquer un raisonnement analogue pour les
+axes $X$ et $Y$. Supposons que l'axe $X$ soit orienté de telle façon qu'il
+corresponde à un des deux axes d'inertie principaux (l'axe $Y$ correspondra à
+l'autre axe d'inertie principal), alors $A$ et $B$ deviennent les moments
+d'inertie principaux et $F=0$.  Étant donné cependant que l'orientation des
+axes d'inertie principaux dans le plan de l'équateur n'est pas connues,
+l'orientation de l'axe $X$ est choisie de telle sorte qu'il pointe vers le
+méridien supérieur de \textsc{Greenwich}.
+
+En utilisant l'expression des moments et produits d'inertie, on peut
+transformer les coefficients harmoniques en~:
+\begin{eqnarray*}
+  C_{20} &=& \frac{1}{R^2 M}
+  \left(
+    \frac{A+B}{2} -C
+  \right) \\
+  C_{21} = S_{21} &=& 0 \\
+  C_{22} &=& \frac{B-A}{4 R^2 M} \\
+  S_{22} &=& \frac{F}{2 R^2 M}
+\end{eqnarray*}
+Le coefficient $C_{20} = -J_2$ est appelé l'\textbf{aplatissemment dynamique}
+ou le \textbf{facteur d'ellipticité géopotentielle} et est responsable de la
+différence entre le moment d'inertie principal $C$ suivant l'axe $Z$ et la
+moyenne des moments d'inertie principaux $A$ et $B$ situés dans le plan de
+l'équateur. L'aplatissement aux pôles représente la plus grande déviation de
+la forme réelle de la terre par rapport à une sphère. Elle s'exprime par une
+valeur de l'aplatissement dynamique $J_2$ qui est d'un ordre trois fois
+supérieur aux valeurs des coefficients harmoniques qui suivent.
+
+
+
+\section{Un modèle géopotentiel de la terre}
+\label{sec:Een-geop-aarde}
+
+Le potentiel $V(\theta,\lambda,r)$ déterminé par l'expression~\vref{eq:3} se
+base sur le calcul des coefficients harmoniques $C_{nm}$ et S$_{nm}$. Les
+fonctions sphériques peuvent être interprétées comme des fonctions ayant une
+fréquence croissante (donc de longueur d'onde décroissante). La plus petite
+longueur d'onde du modèle choisi est déterminée par le rang $n$ du modèle~:
+un modèle du potentiel qui est complètement connu jusqu'au rang
+$n_{\text{max}}$ modélise des longueurs d'ondes jusqu'à
+$180^{\circ}/n_{\text{max}}$.  Par exemple, un modèle utilisé pour le calcul
+d'orbites de satellites qui est complet jusqu'au rang $n_{\text{max}} = 36$
+ne peut modéliser aucun effet dont la longueur d'onde est plus petite que
+$5^{\circ}$, ce qui correspond à environ 500~km.
+
+Jusqu'à récemment, les meilleurs modèles du potentiel étaient rédigés à
+l'\textsc{Ohio State University}. Ces modèles étaient appelés OSUxx (xx
+indique l'année d'édition). Par exemple, le modèle géopotentiel OSU91 est
+complet jusqu'au rang 360 et peut modéliser des effets jusqu'à $0,5^{\circ}$
+ou 50~km et est précis pour la détermination du géoïde global jusqu'à 1 à
+2~m.
+
+OSU91 est actuellement amélioré par le modèle EGM96 (\textsc{Earth
+  Geopotential Model 1996}), développé par la NIMA (\textsc{National Imaging
+  and Mapping Agency}) et la NASA. Ce modèle est également complet jusqu'au
+rang 360, mais utilise des données et des développements plus récents.
+
+La figure~\vref{fig:geodeEGM96} montre la hauteur du géoïde $N$ pour le
+géoïde global, calculée à l'aide du modèle EGM de la terre.
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=.8\textwidth{}]{./08-PHYSGEODESY/FIGS/geoidEGM96}
+  % \scalebox{0.8}{\input{./08-PHYSGEODESY/FIGS/geoideEGM96.pdf_t}}
+  \caption{Le géoïde dérivé du modèle géopotentiel de la terre EGM96}
+  \label{fig:geodeEGM96}
+\end{figure}
+
+
+
+
+
+
+%%% Local Variables:
+%%% mode: latex
+%%% TeX-master: "../as003master.fr"
+%%% eval: (ispell-change-dictionary "francais")
+%%% eval: (flyspell-mode 1)
+%%% End:

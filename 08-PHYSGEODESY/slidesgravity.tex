@@ -1,0 +1,460 @@
+
+\subsection{Series expansion}
+
+
+\begin{frame}
+  \frametitle{Series expansion of Earth's gravity potential}
+
+  \begin{itemize}
+  \item \cbl{Gravity potential of Earth} 
+    \begin{itemize}
+    \item Solution for equation of Laplace
+      \begin{itemize}
+      \item Laplace \pointer{} $\Delta V_P = \nabla^2 V_P = \frac{\partial^2
+          V}{\partial x^2} + \frac{\partial^2 V}{\partial y^2} +
+        \frac{\partial^2 V}{\partial z^2} = 0$
+      \item <2->geographic coordinates \cgr{$\left( \lambda, \theta =
+            \degprint{90} - \varphi, h \right)$}
+        \begin{displaymath}
+          r^2 \frac{\partial^2 V}{\partial r^2} + 2 r \frac{\partial
+            V}{\partial r} + \frac{\partial^2 V}{\partial \theta^2} +
+          \cot\theta \frac{\partial V}{\partial \theta} + \frac{1}{\sin^2
+            \theta} \frac{\partial^2 V}{\partial \lambda^2} = 0
+        \end{displaymath}
+      \item <3->Propose a potential function of the form
+        \cgr{$V(\theta,\lambda,r) = Y(\theta,\lambda) f(r)$} \\
+        \visible<4->{ \begin{displaymath} Y (r^2 f'' + 2rf' ) + f \left(
+              \frac{\partial^2 Y}{\partial\theta^2} + \cot\theta
+              \frac{\partial Y}{\partial\theta} + \frac{1}{\sin^2 \theta}
+              \frac{\partial^2 Y}{\partial \lambda^2} \right) = 0
+          \end{displaymath}}
+        \visible<5->{
+          \cbl{\begin{displaymath}
+              \frac{1}{f} (r^2 f'' + 2rf' ) = -\frac{1}{Y}
+              \left(
+                \frac{\partial^2 Y}{\partial\theta^2} +
+                \cot\theta \frac{\partial Y}{\partial\theta} + \frac{1}{\sin^2
+                  \theta} \frac{\partial^2 Y}{\partial \lambda^2}
+              \right)
+            \end{displaymath} }}
+      \item <6-> \crd{strict separation} of variables $\left( \lambda, \theta
+        \right) \Leftrightarrow r$ \\
+        \visible<7->{\pointer{} each member must be a strict constant, e.g. \cgr{$n
+            \left( n+1 \right)$}}
+      \end{itemize}
+
+    \end{itemize}
+  \end{itemize}
+\end{frame}
+
+
+
+\begin{frame}
+  \frametitle{Series expansion of Earth's gravity potential}
+
+  \begin{itemize}
+  \item \cbl{Gravity potential of Earth} 
+    \begin{itemize}
+    \item Solution for equation of Laplace
+      \begin{itemize}
+      \item solution for  \cbl{$r^2 f'' + 2rf' - n(n+1)f = 0$} \\
+        \visible<2->{
+          \begin{center}
+            \cgr{$ f_1(r) = a r^n \qquad \text{of} \qquad f_2(r) = b
+              r^{-(n+1)}$}
+          \end{center}
+        }
+      \item <3->solution for \cbl{$\frac{\partial^2 Y}{\partial\theta^2} +
+          \cot\theta \frac{\partial Y}{\partial\theta} + \frac{1}{\sin^2
+            \theta} \frac{\partial^2 Y}{\partial \lambda^2} + n(n+1) Y = 0$} \\
+        \visible<4->{
+          \begin{tabbing}
+            \pointer{} \= partial derivatives separated for variables $\left(
+              \theta, \lambda \right)$ \\[1mm]
+            \> propose \cbl{$Y(\theta,\lambda)=g(\theta) h(\lambda)$} \\[1mm]
+            \> transforms to \= $h(g''+\cot\theta g') + \frac{g}{\sin^2 \theta}
+            h'' + n(n+1)gh = 0$ \\[1mm]
+            \>  \> \cgr{$\frac{\sin\theta}{g}
+              \left(
+                \sin\theta g'' + \cos\theta g' + n(n+1)\sin\theta g
+              \right) = -\frac{h''}{h}$} \\[1mm]
+            \> strict variable separation~: both members constant and equal
+            to \cgr{$m^2$} \\[1mm]
+            \visible<5->{\pointer{} \> solution for $ h'' + m^2 h = 0$ \\[1mm]
+              \> \>  \cgr{$h_1(\lambda) = \cos
+                m\lambda$} or \cgr{$h_2(\lambda) =
+                \sin m\lambda$} \\[1mm]
+            }
+            \visible<6->{\pointer{} \> solution for $ \sin\theta g'' + \cos\theta g' + 
+              \left(
+                n(n+1)\sin\theta - m^2 \sin^{-1}\theta 
+              \right) g = 0$ \\[1mm]
+              \> \> associated Legendre polynomials \cgr{$g(\theta) =
+                P_\nm(\cos\theta)$}
+            }
+          \end{tabbing}
+        }
+      \item <7->For potential problems~: $0 \leq n < \infty$ \& $0 \leq m
+        \leq n$ \\[1mm]
+        \cgr{$n$ \ldots{} degree \qquad{} $m$ \ldots{} order}
+      \end{itemize}
+    \end{itemize}
+  \end{itemize}
+\end{frame}
+
+
+
+
+
+
+\begin{frame}
+  \frametitle{Series expansion of Earth's gravity potential}
+
+  \begin{itemize}
+  \item \cbl{Gravity potential of Earth} 
+    \begin{itemize}
+    \item Summary
+      \begin{itemize}
+      \item distance function
+        \begin{displaymath}
+          f_1(r) = a r^n \qquad \text{or} \qquad f_2(r) = b r^{-(n+1)}
+        \end{displaymath}
+      \item harmonic surface functions of Legendre
+        \begin{displaymath}
+          Y_\nm(\theta,\lambda) =
+          \left\{
+            \begin{array}[h]{l}
+              P_\nm(\cos\theta) \; \sin m\lambda \\
+              P_\nm(\cos\theta) \; \cos m\lambda 
+            \end{array}
+          \right.
+        \end{displaymath}
+      \item <2->Potential function becomes~:
+        \begin{displaymath}
+          \cgr{V(\theta,\lambda,r) = \sum_{n=0}^\infty \; r^n \; \sum_{m=0}^n \;
+            \left(
+              a_\nm \cos m\lambda + b_\nm \sin m\lambda
+            \right) P_\nm(\cos\theta)}
+        \end{displaymath}
+        and
+        \begin{displaymath}
+          \cgr{V(\theta,\lambda,r) = \sum_{n=0}^\infty \; r^{-(n+1)} \; \sum_{m=0}^n \;
+            \left(
+              a_\nm \cos m\lambda + b_\nm \sin m\lambda
+            \right) P_\nm(\cos\theta)}
+        \end{displaymath}
+        with $a_\nm$ and $b_\nm$ arbitrary constants
+      \end{itemize}
+    \end{itemize}
+  \end{itemize}
+\end{frame}
+
+
+
+\begin{frame}
+  \frametitle{Series expansion of Earth's gravity potential}
+
+  \begin{itemize}
+  \item \cbl{Gravity potential of Earth} 
+    \begin{itemize}
+    \item Series expansion of gravity potential \scriptsize{
+        \begin{eqnarray*}
+%           a_{nm} &=& C_{nm} \times \frac{GM}{R} \times R^{n+1} \\
+%           b_{nm} &=& S_{nm} \times \frac{GM}{R} \times R^{n+1} \\
+          C_\nm &=& \frac{1}{4\pi} \int_{\theta=0}^\pi \;
+          \int_{\lambda=0}^{2\pi} \; f(\theta,\lambda) \;\; \cos m\lambda \;\;
+          P_\nm(\cos\theta) \;\; \sin\theta d\lambda \;\; d\theta \\
+          S_\nm &=& \frac{1}{4\pi} \int_{\theta=0}^\pi \;
+          \int_{\lambda=0}^{2\pi} \; f(\theta,\lambda) \;\; \sin m\lambda \;\;
+          P_\nm(\cos\theta) \;\; \sin\theta d\lambda \;\; d\theta \\
+          \cgr{V(\theta,\lambda,r)} &=& \cgr{\frac{GM}{R} \sum_{n=0}^\infty \;
+            \left(
+              \frac{R}{r}
+            \right)^{(n+1)} \; \sum_{m=0}^n \;
+            \left(
+              C_\nm \cos m\lambda + S_\nm \sin m\lambda
+            \right) P_\nm(\cos\theta)}
+        \end{eqnarray*}
+        with degree \cgr{$n \in \left[ 0 \rightarrow \infty \right[$} and
+        order \cgr{$m \in \left[ 0 \rightarrow n \right[$}}
+    \end{itemize}
+  \end{itemize}
+\end{frame}
+
+
+
+\section{Interpretation}
+
+\subsection{Physical}
+
+
+\begin{frame}
+  \frametitle{Series expansion of Earth's gravity potential}
+
+  \begin{itemize}
+  \item \cbl{Physical interpretation of $V(\theta,\lambda,r)$}
+    \begin{itemize}
+    \item Earth's gravity potential expression \scriptsize{ \begin{displaymath}
+          \cgr{V(\theta,\lambda,r) = \frac{GM}{R} \sum_{n=0}^\infty \; \left(
+              \frac{R}{r} \right) ^{n+1} \; \sum_{m=0}^n \; \left( C_\nm \cos
+              m\lambda + S_\nm \sin m\lambda \right) P_\nm(\cos\theta) }
+        \end{displaymath}
+      }
+    \item Analysis of sub-potentials $V_{nm}$
+      \begin{itemize}
+      \item <2->\cbl{Degree $n=0$ \pointer{} order $m=0$} \\
+        \begin{tabbing}
+          Sub-\=potential \scriptsize{$V_{0} = \frac{GM}{R} \frac{R}{r}
+            \left(
+              C_{00} \cos 0 \lambda + S_{00} \sin 0 \lambda
+            \right) P_{00} (\cos \theta) 
+            = \frac{GM}{r} C_{00} P_{00}(\cos \theta)$} \\[1mm]
+          \visible<3->{\>$\cdot$ calculation of $P_{00}(\cos \theta)$}  \visible<4->{\pointer{}
+            \cgr{$P_{00}(\cos \theta) = 1$}} \\[1mm]
+          \visible<4->{\>$\cdot$ calculation of $C_{00}$} \visible<5->{\pointer{}
+            \cgr{$C_{00} = 1$}} \\[1mm]
+          \visible<6->{\>$\cdot$ \cgr{V$_0 =  \frac{GM}{r}$}} \\[1mm]
+          \visible<7->{Conclusion~: $V_0$ is potential of \\[1mm]
+            \> $\cdot$  \cgr{spherical body with (symmetric) homogeneous mass
+              distribution} \\[1mm] 
+            \> $\cdot$   \cgr{point mass $M$}}
+        \end{tabbing}
+      \end{itemize}
+    \end{itemize}
+  \end{itemize}
+\end{frame}
+
+
+
+\begin{frame}
+  \frametitle{Series expansion of Earth's gravity potential}
+
+  \begin{itemize}
+  \item \cbl{Physical interpretation of $V(\theta,\lambda,r)$}
+    \begin{itemize}
+    \item Analysis of sub-potentials $V_{nm}$
+      \begin{itemize}
+      \item <2->\cbl{Degree $n=1$ \pointer{} order $m=0,1$} \\
+        \begin{tabbing}
+          Sub-\=potential \scriptsize{$V_{(n=1)(m=0,1)} = V_1$} \\[1mm]
+          \> $V_1 = \displaystyle \frac{G}{r} \int_{\mathcal{V}} \; \frac{r_Q}{r}
+          P_1(\cos\alpha)\;\; \rho d\mathcal{V} = \frac{G}{r^2} \int_{\mathcal{V}} \; r_Q
+          \cos\alpha \;\; \rho d\mathcal{V}$ \\[1mm]
+          \> $\cdot$ geometry of points $P$ and $Q$ \\[1mm]
+          \setlength{\MiniPageLeft}{0.3\linewidth}
+          \setlength{\MiniPageRight}{\linewidth}
+          \addtolength{\MiniPageRight}{-\MiniPageLeft}
+          \begin{minipage}{\MiniPageLeft}
+            \visible<2->{\hspace*{-12mm}\scalebox{0.4}{\input{./PHYSGEODESY/FIGS/partialpot1.pdf_t}}}
+          \end{minipage}%
+          \begin{minipage}{\MiniPageRight}
+            \visible<3->{$ \vec{r} \cdot \vec{r}_Q = r r_Q \cos\alpha = X X_Q
+              + Y Y_Q + Z Z_Q$} \\[1mm]
+            \visible<4->{$V_1 = \frac{G}{r^3} \left[ X \int_{\mathcal{V}} X_Q
+                \rho d \mathcal{V} + Y \int_{\mathcal{V}} Y_Q \rho d
+                \mathcal{V} + Z \int_{\mathcal{V}} Z_Q \rho d \mathcal{V}
+              \right]$} \\[1mm]
+            \visible<5->{\cgr{$\int_{\mathcal{V}} X_Q d \mathcal{V} = X_G$}
+              idem for $ \left\{ Y_G, Z_G \right\}$}
+          \end{minipage} \\[1mm]
+          \visible<6->{Conclusion~: \cgr{no sub-potential for $n=1$
+              $m=0,1$}} \\[1mm]
+          \visible<6->{ \>  \cgr{if center of axis corresponds with gravity
+              center $X_G = Y_G = Z_G = 0$}}
+        \end{tabbing}
+      \end{itemize}
+    \end{itemize}
+  \end{itemize}
+\end{frame}
+
+
+\subsection{Geometric}
+
+
+\begin{frame}
+  \frametitle{Series expansion of Earth's gravity potential}
+
+  \begin{itemize}
+  \item \cbl{Geometric interpretation of spherical functions}
+    \begin{itemize}
+    \item Spherical functions of Laplace
+      \begin{itemize}
+      \item functions $P_{nm}(\cos\theta) \cos (m\lambda)$ and
+        $P_{nm}(\cos\theta) \sin (m\lambda)$ only depend from
+        $(\lambda,\theta)_Q \left( Q \in \cal V \right)$
+      \item characterise behaviour on unity sphere
+      \item <2->\cgr{Zonal spherical functions} when \cgr{order $m=0$} \\
+          $\cdot$ $P_{n0}(\cos\theta) \cos(0 \theta) = P_n (\cos\theta)$ \\
+        \uncover<3->{
+          $\cdot$ independent of longitude $\lambda$ \\
+          $\cdot$ $n$ real zeros in co-latitude range $0 \leq \theta \leq \pi$ }
+      \end{itemize}
+      \visible<4->{\scalebox{0.5}{\input{./PHYSGEODESY/FIGS/zonaal.pdf_t}}} 
+    \end{itemize}
+  \end{itemize}
+\end{frame}
+
+
+
+
+\begin{frame}
+  \frametitle{Series expansion of Earth's gravity potential}
+
+  \begin{itemize}
+  \item \cbl{Geometric interpretation of spherical functions}
+    \begin{itemize}
+    \item Spherical functions of Laplace
+      \begin{itemize}
+      \item \cgr{Tesseral spherical functions} when \cbl{$0 \neq m \neq n$}
+        \\
+        \uncover<2->{$\cdot$ $n-m$ zeros in co-latitude range $0 \leq \theta
+          \leq \pi$ \\
+          $\cdot$ $2m$ zeros in longitude range $0 \leq \lambda \leq 2\pi$}
+      \end{itemize}
+      \visible<3->{\scalebox{0.7}{\input{./PHYSGEODESY/FIGS/tesseraal.pdf_t}}}
+    \end{itemize}
+  \end{itemize}
+\end{frame}
+
+
+
+\begin{frame}
+  \frametitle{Series expansion of Earth's gravity potential}
+
+  \begin{itemize}
+  \item \cbl{Geometric interpretation of spherical functions}
+    \begin{itemize}
+    \item Spherical functions of Laplace
+      \begin{itemize}
+      \item \cgr{sectoral spherical functions} when \cgr{$m=n$} \\
+        \visible<2->{$\cdot$ no zeros in co-latitude range $0 \leq \theta
+          \leq \pi$ \\
+          $\cdot$ $2m$ zeros in longitude range $0 \leq \lambda \leq 2\pi$}
+      \end{itemize}
+      \visible<3->{\scalebox{0.7}{\input{./PHYSGEODESY/FIGS/sectoraal.pdf_t}}}
+    \end{itemize}
+  \end{itemize}
+\end{frame}
+
+
+\subsection{Physical}
+
+
+\begin{frame}
+  \frametitle{Series expansion of Earth's gravity potential}
+
+  \begin{itemize}
+  \item \cbl{Physical interpretation of harmonic coefficients}
+    \begin{itemize}
+    \item Harmonic coefficients $C_{nm}$ and $S_{nm}$
+    \item <2->$n=1$, $m=0,1$ \uncover<3->{\pointer{} \cgr{$C_{10} = C_{11} =
+          S_{11} = 0$ if $X_G = Y_G = Z_G = 0$}}
+    \item <4->$n=2$, $m=0, 1, 2$ \visible<5->{
+        \begin{displaymath}
+          \begin{array}[h]{ll}
+            C_{20} = \frac{1}{R^2 M} \int_{\mathcal{V}} \;
+            \left(
+              {Z_Q}^2 - \frac{{X_Q}^2+{Y_Q}^2}{2} \;\; \rho d\mathcal{V}
+            \right) \\
+            C_{21} =  \frac{1}{R^2 M} \int_{\mathcal{V}} \; X_Q Z_Q
+            \;\; \rho d\mathcal{V} &
+            S_{21} = \frac{1}{R^2 M} \int_{\mathcal{V}} \; Y_Q Z_Q
+            \;\; \rho d\mathcal{V} \\
+            C_{22} = \frac{1}{4 R^2 M} \int_{\mathcal{V}} \;
+            \left(
+              {X_Q}^2 - {Y_Q}^2
+            \right)  \;\; \rho d\mathcal{V} &
+            S_{22} = \frac{1}{2 R^2 M} \int_{\mathcal{V}} \; X_Q Y_Q
+            \;\; \rho d\mathcal{V}
+
+          \end{array}
+        \end{displaymath}
+      } \visible<6->{Inertia moments of body $\cal V$
+        \begin{displaymath}
+          \begin{array}[h]{lll}
+            A = \int_{\mathcal{V}} \;
+            \left(
+              {Y_Q}^2 + {Z_Q}^2
+            \right) \;\; \rho d\mathcal{V} & ~ &
+            D =  \int_{\mathcal{V}} \; Y_Q Z_Q \;\; \rho d\mathcal{V} \\
+            B = \int_{\mathcal{V}} \;
+            \left(
+              {X_Q}^2 + {Z_Q}^2
+            \right) \;\; \rho d\mathcal{V} & ~ &
+            E =  \int_{\mathcal{V}} \; X_Q Z_Q \;\; \rho d\mathcal{V} \\
+            C = \int_{\mathcal{V}} \;
+            \left(
+              {X_Q}^2 + {Y_Q}^2
+            \right) \;\; \rho d\mathcal{V} & ~ &
+            
+            F =  \int_{\mathcal{V}} \; X_Q Y_Q \;\; \rho d\mathcal{V} \\
+          \end{array}
+        \end{displaymath}
+      }
+    \end{itemize}
+  \end{itemize}
+\end{frame}
+
+
+
+\begin{frame}
+  \frametitle{Series expansion of Earth's gravity potential}
+
+  \begin{itemize}
+  \item \cbl{Physical interpretation of harmonic coefficients}
+    \begin{itemize}
+    \item Harmonic coefficients $C_{nm}$ and $S_{nm}$
+    \item $n=2$, $m=0, 1, 2$
+      \visible<2->{$Z$-axis along principal inertia axis \\
+        $\cdot$ $D=E=0$ \\
+        $\cdot$ $C$ is principal inertia moment} \visible<3->{
+        \begin{displaymath}
+          \begin{array}[h]{ll}
+            C_{20} = \displaystyle\frac{1}{R^2 M}
+            \left(
+              \frac{A+B}{2} -C
+            \right) &
+            C_{21} = S_{21} = 0 \\
+            ~& ~ \\
+            C_{22} = \displaystyle\frac{B-A}{4 R^2 M} &
+            S_{22} = \displaystyle\frac{F}{2 R^2 M}
+
+          \end{array}
+        \end{displaymath}
+      } \visible<4->{$\cdot$ $C_{20} = -J_2$ \ldots{} \cgr{dynamic flattening
+          of the earth}}
+    \end{itemize}
+  \end{itemize}
+\end{frame}
+
+
+
+
+\section{Geopotential model}
+
+\subsection{EGM96}
+
+\begin{frame}
+  \frametitle{Geopotential model of the Earth}
+
+  \begin{center}
+    \includegraphics[width=.8\linewidth]{./PHYSGEODESY/FIGS/geoidEGM96}    
+  \end{center}
+\end{frame}
+
+
+
+
+
+
+
+
+
+
+
+%%% Local Variables: 
+%%% mode: latex
+%%% TeX-master: "../as003slidesmaster"
+%%% eval: (ispell-change-dictionary "british")
+%%% eval: (flyspell-mode 1)
+%%% End: 

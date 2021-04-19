@@ -1,0 +1,323 @@
+
+\section{Fysische interpretatie  van de serieontwikkeling}
+\label{sec:Fysische-interpr-serie}
+
+De reeksontwikkeling van de potentiaalfunctie van de aarde in functie van de
+sferische coördinaten $(r,\lambda,\theta=90^{\circ}-\varphi)$ werd in de
+vorige paragraaf besproken. Er werd aangetoond dat deze reeksontwikkeling
+leidt tot de vergelijking~(\ref{eq:p-36}) of~\vref{eq:p-37}. Voor de
+interpretatie van deze reeksontwikkeling zullen we verder steunen op de
+vergelijking~\vref{eq:p-36} die hier hernomen wordt~:
+\begin{displaymath}
+  V(\theta,\lambda,r) = \frac{GM}{R} \sum_{n=0}^\infty \;
+  \left(
+    \frac{R}{r}
+  \right) ^{n+1} \; \sum_{m=0}^n \;
+  \left(
+    C_\nm \cos m\lambda + S_\nm \sin m\lambda
+  \right) P_\nm(\cos\theta)
+\end{displaymath}
+
+De graad $n$ varieert van $0 \rightarrow \infty$ terwijl de orde $m$ begrepen
+is in het interval $0 \rightarrow n$.
+
+Onderzoeken we de deelpotentialen $V_{nm}$ bekomen voor specifieke waarden
+van de graad $n$ en de orde $m$.
+
+\begin{compactdesc}
+\item[Graad $n=0$, zodat de orde $m=0$] ~\\
+  De deelpotentiaal $V_{(n=0)(m=0)} = V_0$ wordt bepaald door~:
+  \begin{eqnarray*}
+    V_{0} &=& \frac{GM}{R} \frac{R}{r}
+    \left(
+      C_{00} \cos 0 \lambda + S_{00} \sin 0 \lambda
+    \right) P_{00} (\cos \theta) \\
+    &=& \frac{GM}{r} C_{00} P_{00}(\cos \theta)
+  \end{eqnarray*}
+  De sferische harmonische coëfficiënt $C_{00} = C_0$ wordt berekend
+  volgens~:
+  \begin{eqnarray*}
+    C_{00} = C_0 &=& \frac{1}{4\pi} \int_{\theta=0}^\pi \;
+    \int_{\lambda=0}^{2\pi} \; g(\theta)h(\lambda) \;\; \cos 0 \lambda \;\;
+    P_{00}(\cos\theta) \;\; \sin\theta \;\; d\lambda \;\; d\theta \\
+    &=& \frac{1}{4\pi}  \int_{\theta=0}^\pi \;
+    \int_{\lambda=0}^{2\pi} \; P_{00}(\cos\theta) \;\; \cos 0 \lambda \;\; \cos 0 \lambda \;\;
+    P_{00}(\cos\theta) \;\; \sin\theta \;\; d\lambda \;\; d\theta \\
+    &=& \frac{1}{4\pi}  \int_{\theta=0}^\pi \;
+    \int_{\lambda=0}^{2\pi} \; 1 \times 1 \times 1 \times 1 \;\;
+    \sin\theta \;\; d\lambda \;\; d\theta \\
+    &=& \frac{1}{4\pi}  \int_{\theta=0}^\pi \;  \sin\theta \;\; d\theta
+    \int_{\lambda=0}^{2\pi} \; d\lambda \\
+    &=& \frac{1}{4\pi} \times 2 \times 2\pi \\
+    &=& 1
+  \end{eqnarray*}
+  zodat de deelpotentiaal $V_0$ gelijk wordt aan~:
+  \begin{equation}
+    \label{eq:2}
+    V_0 = \frac{GM}{r}
+  \end{equation}
+  De vergelijkingen~(\ref{eq:2}), (\ref{eq:p-14}) en~(\ref{eq:p-ph-5}) tonen
+  aan dat de deelpotentiaal $V_0$ overeenstemt met de potentiaal uitgeoefend
+  door een bol met homogene massaverdeling of de potentiaal die bestaat
+  tussen twee puntmassa's en wordt de \textbf{centrale potentiaal}
+  genoemd. Zij stemt overeen met de potentiaal die een ideale sferische aarde
+  met homogene massadensiteit uitoefent op een massa in haar nabijheid. De
+  gradiënt van deze potentiaal bepaalt de versnelling van een puntmassa
+  onderworpen aan de gravitatiekracht van deze ideale aarde.
+\item[Graad $n=1$, orde $m=0,1$] ~\\
+  % De deelpotentiaal $V_{(n=1)(m=0,1)} = V_{1}$ wordt bepaald door~:
+  % \begin{eqnarray*}
+  %   V_1 &=& \frac{GM}{R} \frac{R}{r} \left[ C_{10} \cos 0\lambda
+  %     P_{10}(\cos\theta) + C_{11} \cos 1 \lambda P_{11}(\cos\theta)
+  %     + S_{11} \sin 1 \lambda P_{11}(\cos\theta)
+  %   \right] \\
+  %   &=& \frac{GM}{r} \left[ C_{10} \cos\theta + C_{11} \cos\lambda
+  %     \sin\theta + S_{11} \sin\lambda \sin\theta
+  %   \right] \\
+  %   &=& \frac{GM}{r^2} \left[ C_{10} r \cos\theta + C_{11} r
+  %     \cos\lambda \sin\theta + S_{11} r \sin\lambda \sin\theta
+  %   \right]
+  % \end{eqnarray*}
+  Men kan aantonen dat de deelpotentiaal $V_{(n=1)(m=0,1)} = V_1$ zich
+  herleidt tot~:
+  \begin{displaymath}
+    V_1 = \frac{G}{r} \int_{\mathcal{V}} \; \frac{r_Q}{r}
+    P_1(\cos\alpha)\;\; \rho d\mathcal{V} = \frac{G}{r^2} \int_{\mathcal{V}} \; r_Q
+    \cos\alpha \;\; \rho d\mathcal{V}
+  \end{displaymath}
+  met $\alpha$ de hoek ingesloten tussen de liggingsvectoren $\vec{r}$ en
+  $\vec{r}_Q$ van de punten $P$ (extern aan de aarde) en $Q$ (intern aan de
+  aarde) (Figuur~\ref{fig:geomPQ}).
+  \begin{figure}[htbp]
+    \centering \scalebox{0.9}{\input{./08-PHYSGEODESY/FIGS/partialpot1.pdf_t}}
+    \caption{De geometrie van de punten $P$ en $Q$}
+    \label{fig:geomPQ}
+  \end{figure}
+  Het interne product van de liggingsvectoren $\vec{r}$ en $\vec{r}_Q$ wordt
+  gegeven door~:
+  \begin{displaymath}
+    \vec{r} . \vec{r}_Q = r r_Q \cos\alpha = X X_Q + Y Y_Q + Z Z_Q
+  \end{displaymath}
+  zodat de deelpotentiaal $V_1$ berekend wordt volgens~:
+  \begin{displaymath}
+    V_1 = \frac{G}{r^3}
+    \left[
+      X \int_{\mathcal{V}} \; X_Q \;\; \rho d \mathcal{V} +
+      Y \int_{\mathcal{V}} \; Y_Q \;\; \rho d \mathcal{V} +
+      Z \int_{\mathcal{V}} \; Z_Q \;\; \rho d \mathcal{V}
+    \right]
+  \end{displaymath}
+  De bovenstaande integralen bepalen de coördinaten van het massacentrum van
+  de aarde.  Wanneer het cartesisch assenstelsel $(X,Y,Z)$ gekozen wordt
+  zodat haar oorsprong samenvalt met het massacentrum van de aarde, dan zijn
+  deze integralen gelijk aan 0.  Dit houdt in dat er geen sferische functies
+  van de eerste graad ($n=1~; C_{10}, C_{11}, S_{11}$) bestaan wanneer de
+  oorsprong van het assenstelsel gelegen is in het massacentrum van de aarde.
+
+  Wanneer de keuze van de oorsprong van het assenstelsel samenvalt met het
+  massacentrum van de aarde, herleidt de uitdrukking~\vref{eq:p-36} zich
+  tot~:
+  \begin{equation}
+    \label{eq:4}
+    V(\theta,\lambda,r) = \frac{GM}{R}
+    \left[
+      1 +  \sum_{n=2}^\infty \;\left(
+        \frac{R}{r}
+      \right) ^{n+1} \; \sum_{m=0}^n \;
+      \left(
+        C_\nm \cos m\lambda + S_\nm \sin m\lambda
+      \right) P_\nm(\cos\theta)
+    \right]
+  \end{equation}
+\end{compactdesc}
+
+
+\section{Geometrische en fysische interpretatie van de harmonische
+  coëfficiënten}
+\label{sec:Geom-en-fysische}
+
+
+\subsection{Geometrische interpretatie van de sferische functies}
+\label{sec:Geom-interpr-sfer}
+
+De functies $P_{nm}(\cos\theta) \cos (m\lambda)$ en $P_{nm}(\cos\theta) \sin
+(m\lambda)$ zijn enkel functie van $(\lambda,\theta)$ van het punt $Q$ intern
+aan de aarde. Deze functies worden de \textbf{boloppervlakte functies van
+  \textsc{Laplace}} of \textbf{sferische functies} genoemd. Ze karakteriseren
+het gedrag van een functie op een bol met eenheidstraal.
+\begin{compactdesc}
+\item[De zonale bolfuncties] ~\\
+  De zonale bolfuncties worden bekomen in het bijzondere geval dat de orde
+  $m=0$ is~:
+  \begin{displaymath}
+    P_{n0}(\cos\theta) \cos(0 \theta) = P_n (\cos\theta)
+  \end{displaymath}
+  Deze zonale functies zijn onafhankelijk van de lengte $\lambda$. De
+  nullijnen van deze functies voorgesteld op een bol meet eenheidstraal
+  stemmen overeen met parallelcirkels die de bol verdelen in een aantal
+  zones. In het bereik van de co-breedte $0 \leq \theta \leq \pi$ bezit een
+  zonale bolfunctie $n$ reële nulpunten, zodat voor een even waarde van de
+  graad $n$ de bol symmetrisch opgedeeld wordt ten opzichte van de evenaar,
+  terwijl voor een oneven waarde van de graad $n$ de verdeling asymmetrisch
+  is ten opzichte van de evenaar (Figuur~\ref{fig:zonaal}).
+  \begin{figure}[htbp]
+    \centering \scalebox{0.9}{\input{./08-PHYSGEODESY/FIGS/zonaal.pdf_t}}
+    \caption{De zonale sferische functies}
+    \label{fig:zonaal}
+  \end{figure}
+\item[De tesserale bolfuncties] ~\\
+  Wanneer de orde $0 \neq m \neq n$ wordt de afhankelijkheid naar de
+  lengteligging ingevoerd in de sferische functies. De \textsc{legendre}
+  veeltermen $P_{nm}(\cos\theta)$ vertonen in het interval van de co-breedte
+  $0 \leq \theta \leq \pi$ $(n-m)$ nulpunten, terwijl in het interval van de
+  lengte $0 \leq \lambda \leq 2\pi$ er $(2m)$ nulpunten voorkomen
+  (Figuur~\ref{fig:tesseraal}).
+  \begin{figure}[htbp]
+    \centering \scalebox{0.9}{\input{./08-PHYSGEODESY/FIGS/tesseraal.pdf_t}}
+    \caption{De tesserale sferische functies}
+    \label{fig:tesseraal}
+  \end{figure}
+\item[De sectorale bolfuncties] ~\\
+  Voor $m=n$ verdwijnen de nulpunten volgens de breedtecomponent en wordt de
+  aarde verdeeld in sectoren met wisselend teken, deze functies worden de
+  \textbf{sectorale sferische functies} genoemd (Figuur~\ref{fig:sectoraal}).
+  \begin{figure}[htbp]
+    \centering \scalebox{0.9}{\input{./08-PHYSGEODESY/FIGS/sectoraal.pdf_t}}
+    \caption{De sectorale sferische functies}
+    \label{fig:sectoraal}
+  \end{figure}
+\end{compactdesc}
+
+
+\subsection{Fysische interpretatie van de harmonische coëfficiënten}
+\label{sec:Fysische-interpr-har}
+
+De harmonische coëfficiënten $C_{nm}$ en $S_{nm}$ worden bepaald door de
+integralen op de bol en kunnen voor een beperkte waarde van de graad $n$
+fysisch geïnterpreteerd worden.
+
+Voor $n=1, m=0,1$ werd in Sectie~\ref{sec:Fysische-interpr-serie} aangetoond
+dat de deelpotentiaal gelijk nul wordt wanneer de oorsprong van het
+referentiesysteem samenvalt met het massacentrum van de aarde. Men kan
+aantonen dat de harmonische coëfficiënten $C_{10}$, $C_{11}$ en $S_{11}$
+gelijk nul zijn wanneer de oorsprong van het gekozen referentiestelsel
+gelegen is in dit massacentrum.
+
+Voor $n=2, m=0,1,2$ kan men, uitgedrukt in een cartesisch assenstelsel de
+volgende uitdrukkingen bepalen voor de harmonische coëfficiënten~:
+\begin{eqnarray*}
+  C_{20} &=& \frac{1}{R^2 M} \int_{\mathcal{V}} \;
+  \left(
+    {Z_Q}^2 - \frac{{X_Q}^2+{Y_Q}^2}{2} \;\; \rho d\mathcal{V}
+  \right) \\
+  C_{21} &=&  \frac{1}{R^2 M} \int_{\mathcal{V}} \; X_Q Z_Q
+  \;\; \rho d\mathcal{V} \\
+  S_{21} &=& \frac{1}{R^2 M} \int_{\mathcal{V}} \; Y_Q Z_Q
+  \;\; \rho d\mathcal{V} \\
+  C_{22} &=& \frac{1}{4 R^2 M} \int_{\mathcal{V}} \;
+  \left(
+    {X_Q}^2 - {Y_Q}^2
+  \right)  \;\; \rho d\mathcal{V} \\
+  S_{22} &=& \frac{1}{2 R^2 M} \int_{\mathcal{V}} \; X_Q Y_Q
+  \;\; \rho d\mathcal{V}
+\end{eqnarray*}
+In deze uitdrukkingen herkennen we enerzijds de traagheidsmomenten $A$, $B$
+en $C$ en anderzijds de traagheidsprodukten $D$, $E$ en $F$ van de aarde
+terug met betrekking tot het gekozen referentiestelsel~:
+\begin{eqnarray*}
+  A &=& \int_{\mathcal{V}} \;
+  \left(
+    {Y_Q}^2 + {Z_Q}^2
+  \right) \;\; \rho d\mathcal{V} \\
+  B &=& \int_{\mathcal{V}} \;
+  \left(
+    {X_Q}^2 + {Z_Q}^2
+  \right) \;\; \rho d\mathcal{V} \\
+  C &=& \int_{\mathcal{V}} \;
+  \left(
+    {X_Q}^2 + {Y_Q}^2
+  \right) \;\; \rho d\mathcal{V} \\
+  D &=&  \int_{\mathcal{V}} \; Y_Q Z_Q \;\; \rho d\mathcal{V} \\
+  E &=&  \int_{\mathcal{V}} \; X_Q Z_Q \;\; \rho d\mathcal{V} \\
+  F &=&  \int_{\mathcal{V}} \; X_Q Y_Q \;\; \rho d\mathcal{V} \\
+\end{eqnarray*}
+Der $Z$-as van het referentiestelsel valt samen met de gemiddelde rotatieas
+van de aarde, die -- bij verwaarlozing van de poolbeweging) -- met een
+hoofdtraagheidsas van de aarde samenvalt. Door deze keuze van de oriëntatie
+van het referentiestelsel geldt dat $D=E=0$ en $C$ is het
+hoofdtraagheidsmoment rond de $Z$-as. Men kan trachten een analoge redenering
+voor de assen $X$ en $Y$ door te voeren. Veronderstel dat de $X$-as zodanig
+georiënteerd wordt dat ze samenvalt met een van de twee hoofdtraagheidsassen
+($Y$-as zal dan samenvallen met de andere hoofdtraagheidsas), dan worden $A$
+en $B$ hoofdtraagheidsmomenten en $F=0$. Aangezien echter de ligging van de
+hoofdtraagheidsassen in het evenaarsvlak niet gekend is, wordt de oriëntatie
+van de $X$-as gekozen zodat ze wijst naar de bovenmeridiaan van
+\textsc{Greenwich}.
+
+Gebruik makend van de uitdrukking voor de traagheidsmomenten en -produkten,
+kunnen de harmonische coëfficiënten omgevormd worden tot~:
+\begin{eqnarray*}
+  C_{20} &=& \frac{1}{R^2 M}
+  \left(
+    \frac{A+B}{2} -C
+  \right) \\
+  C_{21} = S_{21} &=& 0 \\
+  C_{22} &=& \frac{B-A}{4 R^2 M} \\
+  S_{22} &=& \frac{F}{2 R^2 M}
+\end{eqnarray*}
+De coëfficiënt $C_{20} = -J_2$ wordt de \textbf{dynamische afplatting}
+genoemd en is een maat voor het verschil tussen het hoofdtraagheidsmoment $C$
+volgens de $Z$-as en het gemiddelde van de hoofdtraagheidsmomenten $A$ en $B$
+gelegen in het evenaarsvlak. De afvlakking aan de polen stelt de stelt de
+grootste afwijking voor van de reële vorm van de aarde ten opzichte van de
+bolsymmetrie. Zij uit zich in een waarde van de dynamische afplatting $J_2$
+die drie orden groter is dan de waarden van de volgende harmonische
+coëfficiënten.
+
+
+
+\section{Een geopotentiaalmodel voor de aarde}
+\label{sec:Een-geop-aarde}
+
+De potentiaal $V(\theta,\lambda,r)$ bepaald door uitdrukking~(\ref{eq:3})
+steunt op de berekening van de harmonische coëfficiënten $C_{nm}$ en
+S$_{nm}$. De sferische functies kunnen geïnterpreteerd worden als functies
+met stijgende frequentie (dus dalende golflengte). De kleinste golflengte van
+het gekozen model wordt bepaald door de graad $n$ van het model~: een
+potentiaalmodel dat volledig genoemd wordt tot graad $n_{\text{max}}$
+modelleert golflengten tot $180^{\circ}/n_{\text{max}}$. Bijvoorbeeld, een
+model voor de berekening van satellietorbieten dat volledig is tot graad
+$n_{\text{max}} = 36$ kan geen effecten modelleren waarvan de golflengte
+kleiner is dan $5^{\circ}$ wat overeenstemt met ongeveer 500~km.
+
+Tot recentelijk werden de beste potentiaalmodellen opgesteld aan de
+\textsc{Ohio State University}, deze modellen werden de OSUxx (xx duidt de
+jaargang aan) genoemd, bvb. het OSU91 geo-potentiaal model is compleet tot
+graad 360 en kan effecten modelleren tot $0^{\circ},5$ of 50~km en is
+nauwkeurig voor de bepaling van een globale geoïde tot 1 2~m.
+
+OSU91 is actueel verbeterd door het EGM96 model (\textsc{Earth Geopotential
+  Model 1996} ontwikkeld door het NIMA (\textsc{National Imaging and Mapping
+  Agency}) en de NASA). Dit model is eveneens compleet tot graad 360, maar
+maakt gebruik van meer recente data en ontwikkelingen.
+
+Figuur~\ref{fig:geodeEGM96} toont de geoïdehoogte $N$ voor de globale geoïde
+berekend aan de hand van het EGM model van de aarde.
+\begin{figure}[!h]
+  \centering
+  \includegraphics[width=\linewidth]{./08-PHYSGEODESY/FIGS/geoidEGM96}
+  % geoid.EGM96.050: 72dpi, width=16.97cm, height=13.05cm, bb=0 0 481
+  % 370
+  \caption{De geoïde afgeleid uit het EGM96 geo-potentiaalmodel van de aarde}
+  \label{fig:geodeEGM96}
+\end{figure}
+
+
+
+
+%%% Local Variables:
+%%% mode: latex
+%%% TeX-master: "../as003master.nl"
+%%% eval: (ispell-change-dictionary "nederlands")
+%%% eval: (flyspell-mode 1)
+%%% End:

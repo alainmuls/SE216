@@ -1,0 +1,462 @@
+
+\section{Développement en série du champ de gravité terrestre}
+\label{sec:Reeksontwikkeling-V}
+
+Les paragraphes précédents démontrent que lorsque la répartition de masse
+d'un corps est connue, nous sommes capable de décrire le champ de gravité
+aussi bien à l'extérieur qu'à l'intérieur de ce corps. En réalité, on ne
+connaît cependant pas la répartition interne de la masse d'un corps comme la
+terre. Et de plus, les géologues désirent déduire la répartition de sa masse
+à partir de mesures du potentiel de la gravité terrestre à sa surface. Le
+théorème de \textsc{Stokes} (Par~\vref{sec:thorme-Stokes}) nous apprend que
+le champ de potentiel à l'extérieur du corps peut être déterminé à l'aide de
+mesures effectuées à sa surface.  On peut également apprendre de ce théorème
+que plusieurs répartitions
+massiques internes peuvent mener à un même potentiel gravitationnel (externe). \\
+Les mesures géologiques effectuées à la surface terrestre sont discrètes par
+définition, ce qui introduit une incertitude
+supplémentaire pour la détermination de la fonction de masse volumique interne. \\
+Dans les paragraphes suivants, on va retravailler une solution pour
+l'équation de \textsc{Laplace}~\vref{eq:p-17} qui est valable à l'extérieur
+du corps considéré. Cette solution développe le potentiel gravitationnel de
+la terre suivant une série de \textbf{fonctions sphériques orthogonales
+  harmoniques}. Cette représentation permet une interprétation physique d'un
+certain nombre de ses éléments.
+
+
+\subsection{La solution de l'équation de \textsc{Laplace}}
+\label{sec:oplossing-verg-Laplace}
+
+A l'extérieur de la répartition massique, le potentiel de gravitation est une
+fonction harmonique, exprimée par la relation~\vref{eq:p-17}
+\begin{displaymath}
+  \Delta V_P = \nabla^2 V_P = \frac{\partial^2 V}{\partial x^2} +
+  \frac{\partial^2 V}{\partial y^2} + \frac{\partial^2 V}{\partial
+    z^2} = 0
+\end{displaymath}
+La transformation de cette expression vers le système des coordonnées
+géographiques sphériques donne~:
+\begin{equation}
+  \label{eq:p-19}
+  r^2 \frac{\partial^2 V}{\partial r^2} + 2 r \frac{\partial
+    V}{\partial r} + \frac{\partial^2 V}{\partial \theta^2} +
+  \cot\theta \frac{\partial V}{\partial \theta} +
+  \frac{1}{\sin^2 \theta} \frac{\partial^2 V}{\partial \lambda^2} = 0
+\end{equation}
+\begin{tabular}[h]{llcl}
+  avec~: & $\theta$ & $\ldots$ & la colatitude \\
+  & $\lambda$ & $\ldots$ & la longitude \\
+  & $r$ & $\ldots$ & la distance géocentrique \\
+\end{tabular}
+
+Comme solution de l'équation de \textsc{Laplace}, nous proposons la fonction
+potentiel $V(\theta,\lambda,r) = Y(\theta,\lambda) f(r)$.
+L'équation~\vref{eq:p-19} se ramène à\footnote{Les accents $'$ et $''$
+  représentent respectivement la première et deuxième dérivée de la fonction
+  par rapport à son argument}~:
+\begin{eqnarray}
+  \nonumber &~& Y (r^2 f'' + 2rf' ) + f
+  \left(
+    \frac{\partial^2 Y}{\partial\theta^2} +
+    \cot\theta \frac{\partial Y}{\partial\theta} + \frac{1}{\sin^2
+      \theta} \frac{\partial^2 Y}{\partial \lambda^2}
+  \right) = 0 \\
+  \label{eq:p-20} &~& \frac{1}{f} (r^2 f'' + 2rf' ) = -\frac{1}{Y}
+  \left(
+    \frac{\partial^2 Y}{\partial\theta^2} +
+    \cot\theta \frac{\partial Y}{\partial\theta} + \frac{1}{\sin^2
+      \theta} \frac{\partial^2 Y}{\partial \lambda^2}
+  \right)
+\end{eqnarray}
+Le membre de gauche de l'équation~\vref{eq:p-20} est uniquement dépendant de
+la distance géocentrique $r$, de sorte que le membre de droite peut
+uniquement être une constante, par exemple $n(n+1)$. la solution de
+l'équation différentielle de deuxième ordre
+\begin{displaymath}
+  r^2 f'' + 2rf' - n(n+1)f = 0
+\end{displaymath}
+donne~:
+\begin{equation}
+  \label{eq:p-22}
+  f_1(r) = a r^n \qquad \text{ou} \qquad f_2(r) = b r^{-(n+1)}
+\end{equation}
+
+\noindent Le membre de droite de l'équation~\vref{eq:p-20} devient~:
+\begin{equation}
+  \label{eq:p-25}
+  \frac{\partial^2 Y}{\partial\theta^2} +
+  \cot\theta \frac{\partial Y}{\partial\theta} + \frac{1}{\sin^2
+    \theta} \frac{\partial^2 Y}{\partial \lambda^2} + n(n+1) Y = 0
+\end{equation}
+Les dérivées partielles sont scindées suivant les variables
+$(\theta,\lambda)$ de sorte que l'on peut poser que
+$Y(\theta,\lambda)=g(\theta) h(\lambda)$. Après calculs, on obtient~:
+\begin{displaymath}
+  h(g''+\cot\theta g') + \frac{g}{\sin^2 \theta} h'' + n(n+1)gh = 0
+\end{displaymath}
+La multiplication par $\frac{\sin^2 \theta}{g}$ fournit~:
+\begin{displaymath}
+  \frac{\sin\theta}{g}
+  \left(
+    \sin\theta g'' + \cos\theta g' + n(n+1)\sin\theta g
+  \right) = -\frac{h''}{h}
+\end{displaymath}
+Un raisonnement analogue démontre que les deux membres sont constants~: nous
+posons qu'ils sont égaux à $m^2$. Le membre de droite devient~:
+\begin{equation}
+  \label{eq:p-21}
+  h'' + m^2 h = 0
+\end{equation}
+et correspond à l'équation différentielle d'un pendule harmonique dont les
+solutions sont données par~:
+\begin{equation}
+  \label{eq:p-23}
+  h_1(\lambda) = \cos m\lambda \qquad \text{ou} \qquad h_2(\lambda) =
+  \sin m\lambda
+\end{equation}
+
+\noindent On peut démontrer que pour des problèmes de potentiel $n$ et $m$
+sont des entiers positifs tels que $0 \leq n < \infty$
+et $0 \leq m \leq n$, où $n$ est appelé le \textbf{rang} et $m$ l'\textbf{ordre}. \\
+Le membre de gauche mène à l'équation différentielle~:
+\begin{equation}
+  \label{eq:p-24}
+  \sin\theta g'' + \cos\theta g' +
+  \left(
+    n(n+1)\sin\theta - m^2 \sin^{-1}\theta
+  \right) g = 0
+\end{equation}
+La solution de cette équation différentielle détermine les \emph{polynomes
+  associés de Legendre de rang $n$ et d'ordre $m$}~:
+\begin{displaymath}
+  g(\theta) = P_\nm(\cos\theta)
+\end{displaymath}
+
+\noindent Les solutions de l'équation~\vref{eq:p-25} sont appelées les
+\emph{fonctions harmoniques de surface de \textsc{Legendre}}~:
+\begin{equation}
+  \label{eq:p-26}
+  Y_\nm(\theta,\lambda) =
+  \left\{
+    \begin{array}[h]{l}
+      P_\nm(\cos\theta) \; \sin m\lambda \\
+      P_\nm(\cos\theta) \; \cos m\lambda
+    \end{array}
+  \right.
+\end{equation}
+
+\noindent La solution complète de l'équation de
+\textsc{Laplace}~\vref{eq:p-19} est la combinaison des solutions
+particulières~:
+\begin{equation}
+  \label{eq:p-27}
+  V(\theta,\lambda,r) = \sum_{n=0}^\infty \; r^n \; \sum_{m=0}^n \;
+  \left(
+    a_\nm \cos m\lambda + b_\nm \sin m\lambda
+  \right) P_\nm(\cos\theta)
+\end{equation}
+et
+\begin{equation}
+  \label{eq:p-28}
+  V(\theta,\lambda,r) = \sum_{n=0}^\infty \; r^{-(n+1)} \; \sum_{m=0}^n \;
+  \left(
+    a_\nm \cos m\lambda + b_\nm \sin m\lambda
+  \right) P_\nm(\cos\theta)
+\end{equation}
+où $a_\nm$ et $b_\nm$ sont (provisoirement) des constantes quelconques.
+
+Étant donné d'une part que la fonction~\vref{eq:p-27} diverge pour $r
+\rightarrow \infty$, elle est exclusivement utilisée pour la représentation
+de la fonction de potentiel dans le vide interne d'une répartition de masse
+déterminée. D'autre part, la fonction~\vref{eq:p-28} diverge pour $r
+\rightarrow 0$ et cette fonction est utilisée pour la représentation du
+potentiel à l'extérieur d'une répartition de masse. Cette dernière fonction
+est utilisée pour la représentation du potentiel du champ de gravitation
+terrestre.
+
+
+L'unité de l'expression~\vref{eq:p-28} du potentiel gravifique est $\left[
+  \text{m}^2/\text{s}^2 \right]$. Nous allons retravailler l'expression
+précédente en effectuant un réarrangement des constantes d'intégration
+$a_{nm}$ et $b_{nm}$. Nous allons ici expliciter l'unité du potentiel à
+l'aide du terme $\frac{GM}{R}$ (avec $M$ la masse de la terre et $R$ son
+rayon moyen). Nous allons ensuite faire apparaître dans l'expression d'autres
+termes sans unités. Nous obtenons~:
+\begin{eqnarray}
+  \nonumber a_{nm} &=& C_{nm} \times \frac{GM}{R} \times R^{n+1} \\
+  \nonumber b_{nm} &=& S_{nm} \times \frac{GM}{R} \times R^{n+1} \\
+  \label{eq:3}
+  V(\theta,\lambda,r) &=& \frac{GM}{R} \sum_{n=0}^\infty \;
+  \left(
+    \frac{R}{r}
+  \right)^{(n+1)} \; \sum_{m=0}^n \;
+  \left(
+    C_\nm \cos m\lambda + S_\nm \sin m\lambda
+  \right) P_\nm(\cos\theta)
+\end{eqnarray}
+Les coefficients $C_{nm}$ et $S_{nm}$ sont adimensionnels.
+
+
+\subsection{La représentation duale d'une fonction}
+\label{sec:Duale-voorstelling-functie}
+
+Un vecteur $\vec{a}$ est souvent représenté dans un espace 3-dimensionnel par
+ses composants $(a_x,a_y,a_z)$ par rapport à 3 vecteurs de base linéaires et
+indépendants\footnote{La plupart du temps, on choisit un système d'axes
+  orthogonaux dont la norme des vecteurs de base est unitaire. Le produit
+  interne entre les vecteurs unitaires est $\vec{e}_i.\vec{e}_j =
+  <\vec{e}_i,\vec{e}_j> = \delta_{ij}$, où $\delta_{ij}$ est le symbole de
+  Kronecker.}  $(\vec{e}_x,\vec{e}_y,\vec{e}_z)$. Le produit interne (ou
+scalaire) est représenté par $\vec{a}.\vec{b} = <\vec{a},\vec{b}>$. Les
+composants $(a_x,a_y,a_z)$ sont appelés la \textbf{représentation duale} du
+vecteur $\vec{a}$.
+
+D'une façon analogue, une fonction périodique $f(x)$ de période $T$ peut être
+représentée au moyen d'un développement en série de \textsc{Fourier} avec les
+coefficients ~:
+\begin{eqnarray*}
+  A_n &=& \frac{2}{T} \int_{-T/2}^{T/2} \; f(x) \cos
+  \left(
+    \frac{n 2 \pi}{T} x
+  \right)dx \qquad n=0,1,2,\ldots \\
+  B_n &=& \frac{2}{T} \int_{-T/2}^{T/2} \; f(x) \sin
+  \left(
+    \frac{n 2 \pi}{T} x
+  \right)dx \qquad n=1,2,\ldots
+\end{eqnarray*}
+Le développement en série de Fourier pour $f(x)$ est~:
+\begin{displaymath}
+  f(x) = \frac{A_0}{2} + \sum_{n=1}^\infty
+  \left(
+    A_n \cos \frac{n2\pi}{T} x + B_n \sin \frac{n2\pi}{T} x
+  \right)
+\end{displaymath}
+Par analogie avec la représentation vectorielle, la base orthogonale (pas
+ortho\underline{normale}) est représentée pour les fonctions $\cos
+\frac{n2\pi}{T} x$ et $\sin \frac{n2\pi}{T} x$. La généralisation de la
+notion de ``\emph{produit interne}'' mène aux formules~:
+\begin{eqnarray*}
+  \int_{-T/2}^{T/2} \; \cos\frac{n2\pi}{T}x \; \cos\frac{m2\pi}{T}x \;
+  dx &=&
+  <\cos\frac{n2\pi}{T}x \; , \; \cos\frac{m2\pi}{T}x> \; = \; \frac{T}{2}
+  \delta_\nm \\
+  \int_{-T/2}^{T/2} \; \sin\frac{n2\pi}{T}x \; \sin\frac{m2\pi}{T}x \;
+  dx &=&
+  <\sin\frac{n2\pi}{T}x \; , \; \sin\frac{m2\pi}{T}x> \; = \; \frac{T}{2}
+  \delta_\nm \\
+  \int_{-T/2}^{T/2} \; \cos\frac{n2\pi}{T}x \; \sin\frac{m2\pi}{T}x \;
+  dx &=&
+  <\cos\frac{n2\pi}{T}x \; , \; \sin\frac{m2\pi}{T}x> \; = \; 0
+\end{eqnarray*}
+pour $n$ et $m$ non nuls simultanément. Pour $n=m=0$, le produit interne
+(unique) devient
+\begin{displaymath}
+  \int_{-T/2}^{T/2} \; \cos 0\frac{2\pi}{T}x \; \cos 0\frac{2\pi}{T}x = T
+\end{displaymath}
+Les coefficients $A_n$ et $B_n$ sont appelés la représentation duale de la
+fonction $f(x)$.
+
+Le développement en série de Fourier de la fonction périodique $f(x)$ peut
+être vu comme la fonction décrite sur une cercle de rayon
+$R=\frac{2\pi}{T}$. On peut donc s'attendre à ce qu'une représentation
+analogue existe pour une fonction donnée sur une sphère, comme les fonctions
+sphériques de surface $Y_\nm(\theta,\lambda)$.
+
+La fonction $f(\theta,\lambda)$ donnée sur la sphère de rayon $R$ peut être
+développée suivant un set infini de coefficients $A_\nm$ et $B_\nm$ de rang
+$n$ et d'ordre $m$ où~:
+\begin{eqnarray}
+  \label{eq:p-29}
+  A_\nm &=& \frac{1}{4\pi} \int_{\theta=0}^\pi \;
+  \int_{\lambda=0}^{2\pi} \; f(\theta,\lambda) \;\; \cos m\lambda \;\;
+  P_\nm(\cos\theta) \;\; \sin\theta d\lambda \;\; d\theta \\
+  \nonumber
+  B_\nm &=& \frac{1}{4\pi} \int_{\theta=0}^\pi \;
+  \int_{\lambda=0}^{2\pi} \; f(\theta,\lambda) \;\; \sin m\lambda \;\;
+  P_\nm(\cos\theta) \;\; \sin\theta d\lambda \;\; d\theta
+\end{eqnarray}
+La double intégrale sur la sphère unitaire $\sigma(O,R=1)$ d'une fonction $g$
+est représentée en abrégé par~:
+\begin{displaymath}
+  \int_{\theta=0}^\pi \; \int_{\lambda=0}^{2\pi} \; g \sin\theta
+  d\lambda d\theta = \int_\sigma \; g d\sigma
+\end{displaymath}
+L'ensemble infini de coefficients $A_\nm$ et $B_\nm$ décrit complètement la
+fonction $f(\theta,\lambda)$ et en forme la \textbf{représentation duale}. La
+fonction est décrite par~:
+\begin{equation}
+  \label{eq:p-30}
+  f(\theta,\lambda) = \sum_{n=0}^\infty \; \sum_{m=0}^n \;
+  \left(
+    A_\nm \cos m\lambda + B_\nm \sin m\lambda
+  \right) P_\nm(\cos\theta)
+\end{equation}
+L'expression peut être vérifiée en tenant compte de la propriété
+d'orthogonalité (voir équation~\vref{eq:p-31}) de la base qui est formée dans
+ce cas ci par les fonctions harmoniques sphériques~:
+\begin{equation}
+  \label{eq:p-31}
+  \int_\sigma \; P_\nm(\cos\theta) P_{kl}(\cos\theta) \;
+  \left\{
+    \begin{array}[h]{l}
+      \cos m\lambda \cos l\lambda \\
+      \sin m\lambda \sin l\lambda \\
+      \cos m\lambda \sin l\lambda \\
+      \sin m\lambda \cos l\lambda
+    \end{array}
+  \right. d\sigma =
+  \left\{
+    \begin{array}[h]{l}
+      \frac{4\pi}{{H_\nm}^2} \delta_{nk} \delta_{ml} \\
+      \frac{4\pi}{{H_\nm}^2} \delta_{nk} \delta_{ml} \\
+      0 \\
+      0
+    \end{array}
+  \right.
+\end{equation}
+Les intégrales ci-dessus peuvent être vues comme une généralisation de la
+notion de produit interne entre les vecteurs de base qui décrivent l'espace
+dans lequel la fonction sphérique $f(\theta,\lambda)$ est décrite. Le facteur
+de normalisation $H_\nm$ dans le membre de droite est défini par~:
+\begin{equation}
+  \label{eq:p-32}
+  H_\nm = \;
+  \left\{
+    \begin{array}[h]{lll}
+      \sqrt{2n+1} & \ldots & m=0 \\
+      \sqrt{2(2n+1)\frac{(n-m)!}{(n+m)!}} & \ldots & m \neq 0
+    \end{array}
+  \right.
+\end{equation}
+
+La représentation duale d'une grandeur (vecteur, fonction sur un cercle ou
+fonction sur une sphère) est déterminée par un développement en série et un
+set de coefficients. Ces coefficient peuvent être considérés comme les
+amplitudes spectrales observées pour le rang $n$ et l'ordre $m$ des vecteurs
+de base linéaires indépendants du développement en série.
+
+\begin{exfr}
+  Les fonctions $P_\nm(\cos\theta)\cos m\lambda$ et
+    $P_\nm(\cos\theta)\sin m\lambda$ représentent pour de grandes valeurs du
+    rang $n$ et de l'ordre $m$ des hautes fréquences (ou courtes longueurs
+    d'onde), comme il peut l'être établi à partir des fonctions sinus et
+    cosinus concernées. Cela signifie que le manque dans le développement en
+    série d'une (grande) valeur déterminée du rang $n$ correspond à une
+    élimination de courtes longueurs d'onde dans la représentation duale de
+    la fonction $f(\theta,\lambda)$. Cela correspond donc à un filtre passe
+    bas. Si l'apport de ces longueurs d'onde courtes est suffisamment petit
+    (ce qui est à prévoir dans le cas du potentiel de gravité de la terre),
+    alors l'erreur commise par omission peut rester plus petite que la valeur
+    de l'erreur de mesure.
+\end{exfr}
+
+
+La représentation duale de la fonction sphérique $f(\theta,\lambda)$ offre un
+certain nombre d'avantages. Ainsi, elle permet simplement de déterminer les
+dérivées de la fonction pour une valeur quelconque de $n$ et $m$. Elle est
+cependant limitée à la description de la fonction sur une surface
+sphérique. Pour décrire la fonction à l'extérieur de cette surface, il faut
+de plus que $f(\theta,\lambda)$ soit une fonction harmonique en dehors de la
+surface. Suivant le théorème de \textsc{Stokes}
+(paragraphe~\vref{sec:thorme-Stokes}), le potentiel de gravitation de la
+terre satisfait à cette condition. La fonction $f(\theta,\lambda)$ devient la
+condition aux limites pour la résolution de l'équation de
+\textsc{Laplace}~\vref{eq:p-19}. Cette condition aux limites, combinée à la
+solution de l'équation différentielle de \textsc{Laplace}, est suffisante
+pour décrire le potentiel de gravitation dans l'espace à l'extérieur de la
+répartition de masse considérée. Ceci est traité dans le paragraphe suivant.
+
+
+\subsection{La représentation duale du potentiel de gravitation}
+\label{sec:duale-voorstelling-gravpot}
+
+La comparaison de la représentation duale d'une fonction $f(\theta,\lambda)$
+déterminée sur une sphère $S(0,R)$ (équation~\vref{eq:p-30}) avec la solution
+de l'équation de \textsc{laplace}~\vref{eq:3} permet d'identifier les
+coefficients suivants~:
+\begin{equation}
+  \label{eq:p-33}
+  A_\nm = C_\nm \qquad \text{et} \qquad B_\nm = S_\nm
+\end{equation}
+Il est fait référence à cette expression~\vref{eq:p-36} comme la solution
+du \emph{first boundary problem} ou \emph{Problème de \textsc{Dirichlet}}.
+
+
+L'expression du potentiel gravifique terrestre se ramène à~:
+\begin{equation}
+  \label{eq:p-36}
+  V(\theta,\lambda,r) = \frac{GM}{R} \sum_{n=0}^\infty \;
+  \left(
+    \frac{R}{r}
+  \right) ^{n+1} \; \sum_{m=0}^n \;
+  \left(
+    C_\nm \cos m\lambda + S_\nm \sin m\lambda
+  \right) P_\nm(\cos\theta)
+\end{equation}
+Il est d'usage d'introduire les fonctions sphériques harmoniques normalisées
+$\bar{P}_\nm(\cos\theta) = H_\nm P_\nm(\cos\theta)$ et les coefficients
+normalisés $\bar{C}_\nm = {H_\nm}^{-1} C_\nm$ et $\bar{S}_\nm = {H_\nm}^{-1}
+S_\nm$.
+
+\noindent La représentation duale du potentiel gravifique terrestre devient~:
+\begin{eqnarray}
+  \label{eq:p-37}
+  V(\theta,\lambda,r) &=& \frac{GM}{r} \sum_{n=0}^\infty \;
+  \left(
+    \frac{R}{r}
+  \right)^{n+1} \; \sum_{m=0}^n \;
+  \left(
+    \bar{C}_\nm \cos m\lambda + \bar{S}_\nm \sin m\lambda
+  \right) \bar{P}_\nm(\cos\theta) \\
+  \label{eq:p-38}
+  \left.
+    \begin{array}[h]{r}
+      \bar{C}_\nm \\
+      \bar{S}_\nm
+    \end{array}
+  \right\} &=& \frac{R}{GM 4\pi} \int_\sigma \; Y(\theta,\lambda)
+  \bar{P}_\nm(\cos\theta)
+  \left\{
+    \begin{array}[h]{l}
+      \cos m\lambda \\
+      \sin m\lambda
+    \end{array}
+  \right. d\sigma
+\end{eqnarray}
+La condition d'orthogonalité pour les vecteurs de base normalisés est~:
+\begin{equation}
+  \label{eq:p-39}
+  \int_\sigma \; \bar{P}_\nm(\cos\theta) \bar{P}_{kl}(\cos\theta) \;
+  \left\{
+    \begin{array}[h]{l}
+      \cos m\lambda \cos l\lambda \\
+      \sin m\lambda \sin l\lambda \\
+      \cos m\lambda \sin l\lambda \\
+      \sin m\lambda \cos l\lambda
+    \end{array}
+  \right. d\sigma =
+  \left\{
+    \begin{array}[h]{l}
+      4\pi \delta_{nk} \delta_{ml} \\
+      4\pi \delta_{nk} \delta_{ml} \\
+      0 \\
+      0
+    \end{array}
+  \right.
+\end{equation}
+
+\noindent L'équation~\vref{eq:p-37} est la représentation duale ou spectrale
+du potentiel gravifique terrestre sur la surface $S$ et à l'extérieur.  Les
+coefficients adimensionnels $\bar{C}_\nm$ et $\bar{S}_\nm$ sont dérivés du
+problème des conditions aux limites pour la fonction donnée
+$f(\theta,\lambda)$ au moyen de l'équation~\vref{eq:p-38}. Ce résultat est en
+concordance avec le théorème de \textsc{Stokes}.
+
+
+
+
+
+%%% Local Variables:
+%%% mode: latex
+%%% TeX-master: "../as003master.fr"
+%%% End:

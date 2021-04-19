@@ -1,0 +1,23 @@
+
+%%% subdir PHYSGEODESY
+
+\chapter{La géodésie physique}
+\label{sec:Fysische-Geodesie}
+
+\minitoc
+
+
+\input{./PHYSGEODESY/gravitatiekracht.fr}
+\input{./PHYSGEODESY/stokestheorema.fr}
+\input{./PHYSGEODESY/seriesexpansion.fr}
+\input{./PHYSGEODESY/interpretatie.fr}
+
+%% CHECK THIS !!!!
+\clearpage{}
+\input{./PHYSGEODESY/legendre.fr}
+
+
+%%% Local Variables: 
+%%% mode: latex
+%%% TeX-master: "../as003master.fr"
+%%% End: 

@@ -1,0 +1,410 @@
+
+\section{De mechanica volgens Newton}
+\label{sec:NewtonMechanica}
+
+Door te steunen op de nauwkeurige studie en de empirische wetten van de
+planetaire orbieten van \textsc{Johannes Kepler}, slaagt \textsc{Isaac
+  Newton} erin een uniforme theorie van mechanica en gravitatie uit te
+werken. Zijn studie publiceerde hij in 1687 in zijn \emph{``Philosophiae
+  Naturalis Principa Mathematica''}. Deze studie vormt heden nog steeds de
+hoeksteen van de mechanica. In zijn theorie steunt \textsc{Newton} op de
+noties \textbf{3-dimensionele inertiële ruimte} en de \textbf{puntmassa}.
+
+
+
+\subsection{De hoekstenen van de Newtoniaanse mechanica}
+\label{sec:hoekstenen-Newt-mech}
+
+
+\subsubsection{De Euclidische, iniertiële en relativistische ruimte}
+\label{sec:Eucl-Galel-relat}
+
+Een \textbf{Euclidische ruimte} wordt opgebouwd door een 3-rechthoekig
+assenstelsel met gelijk lengten in alle 3 richtingen.  De ruimte is homogeen
+en isotroop.
+
+Een \textbf{iniertiële ruimte} is een euclidische ruimte die een uniforme
+niet versnelde beweging ondergaat. De tijd is een absoluut gegeven, uniform
+voortschrijdend en niet gestoord door enig fenomeen dat zich voordoet in de
+ruimtelijke dimensies. In een inertiële ruimte heeft daardoor de verplaatsing
+van een klok, met of zonder veranderlijke snelheid, geen enkele invloed op de
+gang van deze klok.  De verplaatsing van een voorwerp verandert enkel de
+positie van dit voorwerp, terwijl de vorm onveranderd blijft. Newton
+formuleerde impliciet zijn mechanica in een inertiële ruimte.
+
+In een \textbf{relativistische ruimte} is de tijd geen absoluut gegeven meer
+en bestaat er een interactie tussen de tijds- en ruimtedimensies. \\ Deze
+afhankelijkheid werd proefondervinderlijk aangetoond. Zo stelde men een
+afwijking vast van grootte $10^{-12}$ in de gang van een atoomklok die aan
+boord van een vliegtuig op grote hoogte zich met een snelheid van 900 km/hr
+verplaatste. Astronomische waarnemingen, gebaseerd op de voortplanting van
+lichtsignalen, tonen aan dat deze elektromagnetische golven afbuigen in de
+nabijheid van een zwaar lichaam. Bij de waarnemingen van een ster werd
+vastgesteld dat de som van de waargenomen interne hoeken van een driehoek met
+een bedrag van $1''$ tot $2''$ afweek van $180^\circ$. Deze afwijking is het
+gevolg van de gravitationele kracht uitgeoefend door het zware lichaam. Bij
+de conceptie van het \GPS (GPS) werd rekening gehouden met de algemene
+relativiteit voor de instelling van de basisfrequentie van de atoomklokken
+aan boord van de satelliet. Om een nominale frequentie van 10,23~MHz te
+bekomen, werd de frequentie ingesteld met een offset van $4.10^{-8}$~Hz.  \\
+In een relativistische ruimte houdt men rekening met de invloed van de
+snelheid (\emph{beperkte relativiteitstheorie}) en van de gravitatie
+(\emph{veralgemeende graviteit}) op de tijdscomponent. De berekening van een
+afstand tussen 2 punten, of de bepaling van een transformatie tussen
+referentiesystemen, vergt de introductie van de dimensie tijd in deze
+uitdrukkingen. Zo wordt de afstand in een relativistische ruimte bepaald
+door~:
+\begin{displaymath}
+  dl^2 = dx^2+dy^2+dz^2-(c.dt)^2 = (dx^2+dy^2+dz^2) + i^{2} (c.dt)^2
+\end{displaymath}
+
+
+\subsubsection{De puntmassa}
+\label{sec:puntmassa}
+
+De tweede basisentiteit waarop Newton zijn theorie steunde is de
+\textbf{puntmassa} die een massa $m$ bezit maar zonder dimensies is. \\
+De resultaten van de Newtoniaanse theorie gelden strikt genomen enkel voor
+deze puntmassa, maar kunnen vrij eenvoudig uitgebreid worden naar lichamen
+met een perfecte symmetrie zoals een bol met een uniforme massaverdeling of
+een bol opgebouwd uit concentrische lagen met een constante massadichtheid.
+
+
+\subsection{De mechanica volgens Newton}
+\label{sec:mech-volg-Newt}
+
+De positie van een punt op het tijdstip $t$ ten opzichte van een oorsprong
+$O$ wordt aangeduid door de vector $\vec{x}(t)$. De vectoriële snelheid
+$\vec{v}(t)$ en versnelling $\vec{a}(t)$ worden bekomen door~:
+\begin{eqnarray*}
+  \vec{v}(t) &=& \lim_{\Delta t \rightarrow 0} \frac{(\vec{x}+\Delta
+    \vec{x})-\vec{x}}{(t+\Delta t)-t} = \frac{d\vec{x}}{dt} \\
+  \vec{a}(t) &=& \lim_{\Delta t \rightarrow 0} \frac{(\vec{v}+\Delta
+    \vec{v})-\vec{v}}{(t+\Delta t)-t} = \frac{d\vec{v}}{dt}
+\end{eqnarray*}
+
+
+\noindent \textsc{Newton} introduceerde het begrip \emph{hoeveelheid
+  beweging} $\vec{p}$ van een voorwerp met massa $m$~:
+\begin{displaymath}
+  \vec{p}=m\vec{v}
+\end{displaymath}
+
+\noindent De eerste wet van de mechanica van \textsc{Newton} is de
+inertiewet.
+
+\begin{wetnl}
+  \textbf{De eerste wet van de Mechanica} \\
+  de snelheid van een puntmassa blijft constant, in grootte en in richting,
+  zolang geen enkele uitwendige kracht op deze puntmassa wordt uitgeoefend.
+\end{wetnl}
+
+Deze wet kan ook uitgedrukt worden door \emph{een puntmassa behoudt haar
+  evenwichtstoestand of zijn toestand van uniforme rechtlijnige beweging
+  zolang er geen enkele kracht op deze puntmassa wordt
+  toegepast.} 
+
+
+
+De klassieke formulering van de eerste wet van \textsc{Newton} is $\vec{v} =
+\text{C$^{\text{te}}$}$. De moderne formulering van deze wet houdt rekening
+met een mogelijke verandering van de massa van het voorwerp (bijvoorbeeld een
+raket) en wordt uitgedrukt door~:
+\begin{equation}
+  \label{eq:p-Newton1}
+  \frac{d\vec{p}}{dt} = \vec{0}
+\end{equation}
+Een eenvoudige afleiding geeft $m \frac{d\vec{v}}{dt} + \frac{dm}{dt} \vec{v}
+= \vec{0}$ zodat we voor een constante massa de klassieke formulering terug
+vinden~:
+\begin{equation}
+  \label{Newton1st}
+  m \vec{a} = \vec{0} \qquad \qquad \text{geen krachten, constante
+    massa}
+\end{equation}
+
+\noindent De tweede wet van \textsc{Newton} ligt impliciet vervat in zijn
+eerste wet door de bijzin \emph{zolang er geen enkele kracht op deze
+  puntmassa wordt toegepast}. De toepassing van een kracht op de puntmassa
+zal een verandering van de grootte of richting van de snelheidsvector
+veroorzaken die uitgedrukt wordt door het bestaan van een
+versnellingsvector. Deze tweede wet introduceert het begrip kracht~:
+
+\begin{wetnl}
+  \textbf{De tweede wet van de Mechanica} \\
+  de versnelling meegegeven aan een puntmassa is proportioneel aan en werkt
+  in de richting van de toegepaste kracht en is omgekeerd evenredig met haar
+  massa.
+\end{wetnl}
+
+De klassieke formulering van deze wet luidt $\vec{F} = m \vec{a}$.  Wanneer
+meerdere krachten inwerken op de puntmassa, dan wordt de resulterende
+versnelling gelijk gesteld aan de versnelling die bekomen wordt door de
+toepassing van één enkele kracht die de vectoriële resultante is van de
+verschillende krachten die inwerken op de puntmassa. Deze klassieke
+formulering veronderstelt dat de massa constant is. De hedendaagse
+formulering van deze wet houdt rekening met een mogelijke variabiliteit van
+de massa~:
+\begin{equation}
+  \label{Newton2nd}
+  \vec{F} = \frac{d\vec{p}}{dt}
+\end{equation}
+
+\noindent Aan de voorgaande klassieke formulering, verbond \textsc{Newton}
+het begrip van \emph{inertiemassa} die de weerstand voorstelt die ieder
+lichaam biedt aan iedere verandering van haar actuele toestand.  Wanneer men
+een gelijke kracht toepast op twee verschillende massa's, dan zal het
+massiever lichaam haar snelheid minder uitgesproken laten veranderen dan het
+minder massieve lichaam.
+
+\begin{vertbar}
+  Wanneer de bijzondere relativiteitstheorie in rekening wordt gebracht,
+  geldt~:
+  \begin{eqnarray*}
+    \vec{F} =  \frac{d\vec{p}}{dt} =  \frac{d\vec{m \vec{v}}}{dt}
+    &=& m \frac{d \vec{v}}{dt} + \frac{dm}{dt} \vec{v} \\
+    &=& m \frac{d \vec{v}}{dt} + \frac{1}{c^2}\frac{dE}{dt}  \vec{v} \\
+    &=& m \frac{d \vec{v}}{dt} + \frac{\vec{F} \centerdot \vec{v}}{c^2}
+    \vec{v}
+  \end{eqnarray*}
+\end{vertbar}
+
+
+\noindent De derde wet van \textsc{Newton} vervolledigt de theorie van de
+mechanica~:
+
+\begin{wetnl}
+  \textbf{De derde wet van de Mechanica} \\
+  de wet van \emph{Actie en Reactie} stelt dat voor iedere kracht die wordt
+  uitgeoefend op een puntmassa er een andere kracht bestaat die gelijk is in
+  grootte en tegengesteld is van teken aan deze kracht.
+\end{wetnl}
+
+\noindent De moderne formulering van deze derde wet wordt aangeduid door
+\emph{het behoud van de hoeveelheid beweging}. Beschouwt men hiertoe een
+gesloten systeem gevormd door 2 puntmassa's\footnote{De redenering kan zonder
+  problemen uitgebreid worden naar een stelsel bestaande uit $n$
+  puntmassa's.}. De totale hoeveelheid beweging van dit gesloten systeem is
+$\vec{p}_{tot}=\vec{p}_1 + \vec{p}_2 = \text{C$^{\text{te}}$}$ in afwezigheid
+van iedere uitwendige kracht aan dit systeem. Voor twee onderscheiden
+tijdstippen $t$ en $t'$ geldt~:
+\begin{eqnarray*}
+  \vec{p}_1 + \vec{p}_2 &=& \vec{p'}_1 + \vec{p'}_2 \\
+  \frac{\Delta \vec{p}_1}{\Delta t} &=& - \frac{\Delta \vec{p}_2}{\Delta t}
+\end{eqnarray*}
+Voor een oneindig klein tijdsinterval $\Delta t$ bekomt men de klassieke
+derde wet van \textsc{Newton}~:
+\begin{equation}
+  \label{Newton3rd}
+  \vec{F}_1 = - \vec{F}_2
+\end{equation}
+
+
+\subsection{Behoud van energie}
+\label{sec:Behoud-energie}
+
+De arbeid $W$ door een kracht $\vec{F}$ uitgeoefend op een puntmassa $m$ dat
+zich verplaatst van het punt $1$ naar het punt $2$ wordt gedefinieerd door~:
+\begin{equation}
+  \label{eq:p-1}
+  W_{12} = \int_1^2 \; \vec{F} \centerdot d\vec{r}
+\end{equation}
+Gebruik makend van de krachtenwet~\vref{Newton2nd} en $d\vec{r}=\vec{v}dt$
+bekomt men bij een constante massa $m$~:
+\begin{eqnarray}
+  W_{12} = \nonumber{} \int_1^2 \; \vec{F} \centerdot d\vec{r} &=& m \int_1^2 \;
+  \frac{d\vec{v}}{dt} \centerdot \vec{v} dt = \frac{m}{2} \int_1^2 \;
+  \frac{d}{dt}
+  \left(
+    \vec{v}^2
+  \right) dt \\
+  \label{eq-phs1:1} &=& \frac{m}{2}
+  \left(
+    {v_2}^2 - {v_1}^2
+  \right) = E_{c,2} - E_{c,1}
+\end{eqnarray}
+Wanneer het krachtenveld dat inwerkt op de massa $m$ conservatief is (dit wil
+zeggen dat er geen wrijvingskrachten of dissipatieve krachten aanwezig zijn)
+is de arbeid over een gesloten kromme gelijk aan nul
+(Figuur~\vref{fig:conservatieFveld}). De arbeid geleverd om de massa $m$ te
+verplaatsen van $1$ naar $2$ is identiek aan de arbeid om de massa $m$ van
+$2$ naar $1$ te verplaatsen of, anders gesteld, de arbeid geleverd door de
+kracht $\vec{F}$ is onafhankelijk van de gevolgde weg.
+\begin{figure}[htbp]
+  \begin{center}
+    \scalebox{0.9}{\input{./PHYSGEODESY/FIGS/arbeid.pdf_t}}
+    \caption{Conservatief krachtenveld}
+    \label{fig:conservatieFveld}
+  \end{center}
+\end{figure}
+Volgens het theorema van Stokes geldt voor een conservatief krachtenveld
+$\vec{F}$~:
+\begin{equation}
+  \label{eq:p-2}
+  \nabla \times \vec{F} = \vec{0} =
+  \begin{array}[h]{|ccc|}
+    \vec{u}_x & \vec{u}_y & \vec{u}_z \\
+    \frac{\partial}{\partial x} & \frac{\partial}{\partial y} &
+    \frac{\partial}{\partial z} \\
+    F_x & F_y & F_z
+  \end{array}
+\end{equation}
+Aan deze voorwaarde wordt voldaan wanneer de kracht $\vec{F}$ de gradiënt is
+van een scalaire functie~:
+\begin{equation}
+  \label{eq:p-3}
+  \vec{F} = \nabla V
+\end{equation}
+De scalaire functie $V$ wordt de potentiaal genoemd. Door combinatie van de
+vergelijkingen~\vref{eq:p-3} en~\vref{eq:p-1} bekomt men~:
+\begin{displaymath}
+  W_{12} = \int_1^2 \; \nabla V \centerdot d\vec{r} = \int_1^2 \; dV = V_2 - V_1
+\end{displaymath}
+Bovenstaande vergelijking toont aan dat de arbeid $W_{12}$ uitgeoefend door
+de kracht $\vec{F}$ gelijk is aan het potentiaalverschil tussen het vertrek-
+en eindpunt. Gecombineerd met vergelijking~\vref{eq-phs1:1} geeft dit de
+\textbf{wet van behoud van energie}~:
+\begin{displaymath}
+  dE_c = dV
+\end{displaymath}
+wat na integratie \emph{de eerste integraal van de energie} bepaalt~:
+\begin{equation}
+  \label{eq:p-47}
+  E_c - V = E
+\end{equation}
+waarin $E$ de totale energie van het massaelement voorstelt, die in een
+conservatief krachtenveld een constante is.
+
+Vergelijking~\vref{eq:p-47} kan ook geschreven worden onder de vorm~:
+\begin{displaymath}
+  E_c + E_p = E
+\end{displaymath}
+waarin $E_p = -V$ de potentiële energie van het massaelement
+is. \\
+Het is belangrijk op te merken dat in de fysica een andere tekenconventie
+wordt aangenomen voor de scalaire potentiaal functie, namelijk
+$\vec{F}=-\nabla E_p$. Volgens deze conventie is de potentiaal oneindig op een
+oneindige afstand. In de hemelmechanica (Hoofdstuk~\vref{sec:ruimtegeodesie})
+neemt men de conventie aan dat de energie nul is op oneindig, wat
+geïnterpreteerd wordt als het \emph{vrij zijn} of het \emph{niet gebonden
+  zijn} van het massaelement door de gravitatiekracht van een aantrekkend
+lichaam wanneer dit massaelement zich op een voldoende grote afstand van de
+aantrekkende massa bevindt.
+
+
+\subsection{Formulering van de universele gravitatiewet volgens Newton}
+\label{sec:Form-univ-grav}
+
+\textsc{Kepler} vermoedde reeds dat er een universele kracht diende te
+bestaan die de planeten op hun baan rond de Zon hield. Hij kende deze kracht
+echter toe aan de magnetische aantrekking uitgeoefend door de Zon.
+\textsc{Newton} ontdekte de universele wet van de graviteit en paste ze eerst
+toe op de beweging van de maan. Hierna slaagde hij erin de orbitale beweging
+van de planeten te beschrijven.
+
+Beschouw een puntmassa $m$ dat een cirkelvormige beweging beschrijft op een
+afstand $l$ van een niet nader bepaalde centrale kracht.  Omwille van redenen
+van symmetrie, is de snelheid $v$ van de puntmassa $m$ constant in grootte
+maar verandert haar richting voortdurend. Deze variatie van snelheid brengt
+een versnelling met zich mee, de \textbf{middelpuntvliegende versnelling}. Op
+het tijdstip $t$ is de snelheid van het lichaam $\vec{v}$, een oneindig klein
+interval $\Delta t$ later heeft het lichaam de hoek $\Delta\theta$ afgelegd
+en bedraagt de snelheid $\vec{v'}=\vec{v}+\Delta\vec{v}$
+(Figuur~\vref{fig:middelpuntvliegend}). De grootte van de snelheden $\vec{v}$
+en $\vec{v'}$ bedraagt $v$.  De trigonometrie toont dat~:
+\begin{figure}[htbp]
+  \begin{center}
+    \scalebox{0.9}{\input{./PHYSGEODESY/FIGS/gravitatienewton.pdf_t}}
+    \caption{Afleiding van de gravitatiekracht volgens Newton}
+    \label{fig:middelpuntvliegend}
+  \end{center}
+\end{figure}
+\begin{displaymath}
+  \Delta\theta = \frac{s}{l} = \frac{v \Delta t}{l}
+\end{displaymath}
+en~:
+\begin{displaymath}
+  \Delta\theta = \frac{\Delta v}{v}
+\end{displaymath}
+waarbij de lengte $s$ van de boog in de limiet $\Delta t \rightarrow 0$
+overeenstemt met de lengte van de koorde. De versnelling heeft als grootte~:
+\begin{displaymath}
+  a = \lim_{\Delta t \rightarrow 0} \frac{\Delta v}{\Delta t} = \frac{v^2}{l}
+\end{displaymath}
+Zij wijst naar het middelpunt van de cirkelvormige baan.\\
+De grootte van de kracht uitgeoefend op de puntmassa $m$ bedraagt~:
+\begin{equation}
+  \label{eq:p-centrifugaalkracht}
+  F_{\text{cent}} = ma = \frac{mv^2}{l}
+\end{equation}
+
+\noindent De snelheid van de puntmassa kan uitgedrukt worden in functie van
+haar siderale periode $T$~:
+\begin{displaymath}
+  v = \frac{2\pi l}{T}
+\end{displaymath}
+De derde wet van \textsc{Kepler} (Sectie~\ref{sec:Veralg-derde-wet}) verbindt
+deze siderale periode met de halve grote as, of straal in het geval van een
+cirkelvormig orbiet door de betrekking~:
+\begin{displaymath}
+  T^2=kl^3
+\end{displaymath}
+waarbij $k$ de proportionaliteitsfactor is. Door substitutie van beide
+bovenstaande vergelijkingen in vergelijking~\vref{eq:p-centrifugaalkracht}
+bekomen we~:
+\begin{displaymath}
+  F_{\text{cent}} = \frac{4\pi^2 m}{kl^2}
+\end{displaymath}
+Deze uitdrukking toont dat \emph{de kracht die de puntmassa op haar
+  cirkelvormig orbiet behoudt omgekeerd evenredig is met het kwadraat van de
+  straal $l$} en \emph{rechtstreeks evenredig is met haar massa
+  $m$}. \\
+Volgens de derde wet van Newton (actie-reactie) zal het lichaam in het
+centrum met massa $M$ een kracht ondergaan gelijk in grootte en van
+tegengesteld teken. Deze kracht dient echter rechtstreeks evenredig te
+zijn met de massa $M$ van het centrale lichaam.\\
+Door het herdefiniëren van de constante $k$ bekomt men dat de wederzijds
+uitgeoefende gravitationele kracht rechtstreeks evenredig is met het product
+van de beide massa's en omgekeerd evenredig is met het kwadraat van de
+afstand. De kracht werkt volgens de lijn die de beide puntmassa's
+verbindt. Men bekomt de \textbf{universele gravitatiewet van Newton}~:
+\begin{equation}
+  \label{eq:p-graviteit}
+  F_{\text{grav}} = \frac{GMm}{l^2}
+\end{equation}
+
+%%% B ALAIN
+\begin{wetnl}
+  \textbf{De gravitatiewet van \textsc{Newton}} \\
+  iedere (punt)massa in het universum oefent op ieder andere (punt)massa een
+  aantrekkingskracht uit die rechtstreeks evenredig is met het product van
+  beide massa's en die omgekeerd evenredig is met het kwadraat van de afstand
+  tussen de beide (punt)massa's.
+\end{wetnl}
+
+
+\noindent $G$ is de universele graviteitsconstante en bedraagt~:
+\begin{displaymath}
+  G = \numprint[\cubic{\meter}\per\kilo\gram\square{\second}]{6.672e-11}
+\end{displaymath}
+
+
+\begin{opmnl}
+  Deze redenering kan uitgebreid worden naar perfect symmetrische lichamen
+  zoals een bol met een uniforme massaverdeling of een bol met concentrische
+  lagen van uniforme massadichtheid.
+\end{opmnl} 
+
+\begin{opmnl}
+  De universele graviteitsconstante is waarschijnlijk de fundamentele
+  fysische constante met de grootste onzekerheid aangezien haar waarde
+  slechts tot op 3 decimalen gekend is.
+\end{opmnl}
+
+
+ 
+
+%%% Local Variables:
+%%% mode: latex
+%%% TeX-master: "../as003master.nl"
+%%% End:

@@ -1,0 +1,87 @@
+
+
+\section{De veeltermen van \textsc{Legendre}}
+\label{sec:veeltermenlegendre}
+
+
+
+\begin{defnl}
+  \textbf{De veeltermen van \textsc{Legendre}} ~\\
+  De veeltermen van \textsc{Legendre} $P_n(x)$ zijn de oplossing van de
+  differentiaalvergelijking~:
+  \begin{displaymath}
+    \left(
+      1 - x^2
+    \right) y'' - 2 x y' + n(n+1) = 0
+  \end{displaymath}
+  Zij worden berekend aan de hand van de recurrentieformule~:
+  \begin{displaymath}
+    (n+1) P_{n+1}(x) - (2n+1) x P_n(x) + n P_{n-1}(x) = 0
+  \end{displaymath}
+  met als aanvangswaarden $P_0(x)=1$ en $P_1(x)=x$.
+\end{defnl}
+
+\begin{defnl}
+  \textbf{De geassocieerde veeltermen van \textsc{Legendre}} ~\\
+    De geassocieerde veeltermen van \textsc{Legendre} van graad $n$ en orde
+    $m$ $P_{nm}(x)$ zijn de oplossing van de differentiaalvergelijking~:
+    \begin{displaymath}
+      (1-x^2) y'' - 2 x y' +
+      \left[
+        n(n+1) - \frac{m^2}{1-x^2}
+      \right] y = 0
+    \end{displaymath}
+    Zij worden berekend aan de hand van de recurrentieformule~:
+    \begin{eqnarray*}
+      (n+1-m) P_{(n+1)m}(x) - (2n+1) x P_{nm}(x) + (n+m)P_{(n-1)m}(x) &=& 0 \\
+      P_{n(m+2)}(x) - \frac{2(m+1)x}{\sqrt{1-x^2}} P_{n(m+1)}(x) +(n-m)(n+m+1) &=& 0 \\
+    \end{eqnarray*}
+    waarbij de startwaarden bepaald worden door $P_{n0}(x)=P_n(x)$ en
+    $P_{nm}(x)= 0 \ldots m>n$
+
+\end{defnl}
+
+ 
+
+Tabel~\ref{tab:legendreveeltermen} herneemt de waarden voor de
+(geassocieerde) veeltermen van \textsc{Legendre} voor lagere graad en orde.
+\begin{longtable}{|c|c|c|l|}
+
+  \rowcolor{black} \color{white}$\mathbf{P_{nm}}$ &
+  \color{white}$\mathbf{P_{nm}(x)}$ &
+  \color{white}$\mathbf{P_{nm}}(\cos\Psi)$ & \color{white}\textbf{Opmerking}
+  \\\hline
+  \endhead
+
+  \hline \multicolumn{4}{r}{{\scriptsize{Vervolg op volgende bladzijde}}} \\
+  \endfoot
+
+  \hline
+  \caption{De veeltermen en de geassocieerde veeltermen van Legendre}
+  \endlastfoot
+
+  $P_{00}$ & $1$ & $1$ & $= P_0$ \\ \hline
+  $P_{10}$ & $x$ & $\cos\Psi$ & $= P_1$ \\
+  $P_{11}$ & $\sqrt{1-x^2}$ & $\sin\Psi$ & \\ \hline $P_{20}$ & $\frac{1}{2}
+  ( 3 x^2 - 1 )$ & $\frac{1}{2} (3 \cos^2
+  \Psi - 1)$ & = P$_2$ \\
+  $P_{21}$ & $3 x \sqrt{1-x^2}$ & $3 \cos\Psi \sin\Psi$ & \\
+  $P_{22}$ & $3 ( 1-x^2)$ & $3 \sin^2 \Psi$ & \\ \hline $P_{30}$ &
+  $\frac{1}{2} x (5 x^2 - 3)$ & $\frac{1}{2} \cos \Psi
+  (5 \cos^2 \Psi - 3)$ & $= P_3$ \\
+  $P_{31}$ & $\frac{3}{2} (5x^2-1)\sqrt{1-x^2}$ & $\frac{3}{2}
+  (5 \cos^2 \Psi - 1) \sin\Psi$ & \\
+  $P_{32}$ & $15 x (1-x^2)$ & $15 \cos\Psi \sin^2 \Psi$ & \\
+  $P_{33}$ & $15 (1-x^2)^{\frac{3}{2}}$ & $15 \sin^3 \Psi$ & 
+  \label{tab:legendreveeltermen}
+\end{longtable}
+
+
+
+
+%%% Local Variables:
+%%% mode: latex
+%%% TeX-master: "../as003master.nl"
+%%% eval: (ispell-change-dictionary "nederlands")
+%%% eval: (flyspell-mode 1)
+%%% End:
