@@ -31,6 +31,12 @@
 \usepackage{booktabs}
 \usepackage{graphicx}
 
+\usepackage{silence}
+
+\WarningFilter{minitoc(hints)}{W0023}
+\WarningFilter{minitoc(hints)}{W0028}
+\WarningFilter{minitoc(hints)}{W0030}
+
 % % have vref not generate a fatal warning
 % % \refwarning
 \graphicspath{ %
@@ -70,14 +76,14 @@
 
 \input{./SE115ng-titlepage.nl} %% Te verwerken hoofdstukken
 
-\include{./01-METROLOGY/metrology-master.nl}
-\include{./02-BOLDRIEHOEK/boldriehoekmaster.nl}
-\include{./03-REFSYSTEMS/refsystmaster.nl}
-\include{./04-GEODMODELS/geodmodels-master}
-\include{./05-3DREFSYSTEMS/3Drefsystems-master.nl}
+% \include{./01-METROLOGY/metrology-master.nl}
+% \include{./02-BOLDRIEHOEK/boldriehoekmaster.nl}
+% \include{./03-REFSYSTEMS/refsystmaster.nl}
+% \include{./04-GEODMODELS/geodmodels-master}
+% \include{./05-3DREFSYSTEMS/3Drefsystems-master.nl}
 \include{./06-MAPPROJ/cartomaster}
-\include{./07-KEPLER/kepler-master.nl}
-\include{./08-PHYSGEODESY/physgeod-master.nl}
+% \include{./07-KEPLER/kepler-master.nl}
+% \include{./08-PHYSGEODESY/physgeod-master.nl}
 
 
 % \appendix{}

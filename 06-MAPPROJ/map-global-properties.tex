@@ -12,7 +12,7 @@ The global properties of a projection relate to the geometrical relationship of 
 \subsubsection{Cylindrical projection} % (fold)
 \label{ssub:cylindrical_projection}
 
-The  cylindrical projection  corresponds to projecting the earth's surface onto a cylinder tangent to the equator as if from a light source at earth's center. The cylinder is then cut along one of its generating lines, which correspond to the projected meridians, and unrolled into a flat map (Figures~\ref{fig:proj-cyl-1} and \ref{fig:proj-cyl-2}).  On cylindrical projections places of similar latitude appear at the same height.  This projection is widely used for navigation charts, because any straight line on a direct cylindrical projection map is a line of constant true bearing that enables a navigator to plot a straight-line course.
+The  cylindrical projection  corresponds to projecting the earth's surface onto a cylinder tangent to the equator as if from a light source at earth's center. The cylinder is then cut along one of its generating lines, which correspond to the projected meridians, and unrolled into a flat map (Figure~\ref{fig:proj-cylinder}).  On cylindrical projections places of similar latitude appear at the same height.  This projection is widely used for navigation charts, because any straight line on a direct cylindrical projection map is a line of constant true bearing that enables a navigator to plot a straight-line course.
 
 Cylindrical projections are usually used for world maps or regional / national maps of Equatorial areas, such as Papua New Guinea.
 
@@ -29,36 +29,25 @@ The meridians and the parallel circles are both projected as parallel lines whic
 \end{equation}
 with $n$ a constant.
 
-\begin{figure}[!htbp]
-	\centering
-	\includegraphics[width=0.95\textwidth]{./06-MAPPROJ/FIGS/cylindrical1.png}
-	\caption{Projection onto the cylinder}
-	\label{fig:proj-cyl-1}
-\end{figure}
 
 \begin{figure}[!htbp]
 	\centering
-	\includegraphics[width=0.95\textwidth]{./06-MAPPROJ/FIGS/cylindrical.png}
+	\scalebox{0.8}{\input{./06-MAPPROJ/FIGS/cylindrical-parts.pdf_t}}
 	\caption{Projection onto the cylinder}
-	\label{fig:proj-cyl-02}
+	\label{fig:proj-cylinder}
 \end{figure}
-\end{document}
 
-\begin{figure}[!htbp]
-	\centering
-	\includegraphics[width=0.65\textwidth]{./06-MAPPROJ/FIGS/cylindrical.png}
-	\caption{Projection onto the map}
-	\label{fig:proj-cyl-2}
-\end{figure}
+
+
 
 These projections usually:
-\begin{itemize}
+\begin{compactitem}
 	\item are rectangular or oval shaped, but this projection technique is very variable in its shape
 	\item have lines of longitude and latitude at right-angles to each other
 	\item have distortions increasing away from the central circular line (the `touch point of the cylinder')
 	\item have very small distortions along the central circular line (the `touch point of the cylinder')
 	\item show shapes correctly, but size is distorted.
-\end{itemize}
+\end{compactitem}
 
 
 Another consideration is whether the projected shape is tangent to the mapped surface --
@@ -173,6 +162,7 @@ The global properties of azimuthal projections are~:
 	\right.
 \end{equation}
 
+\end{document}
 
 Figure~\ref{fig:antartica} shows an azimuthal projection of Antarctica.
 \begin{figure}[!htbp]
@@ -183,29 +173,20 @@ Figure~\ref{fig:antartica} shows an azimuthal projection of Antarctica.
 \end{figure}
 
 
-
 \subsubsection{Multiple Standard Parallels or Central Meridians}
 
 As mentioned in previous paragraphs, one very common variation is to have more than one `touch point of the auxiliary surface' to the earth, i.e. two or more Standard Parallels (or Central Meridians).  The areas near the Standard Parallel (Central Meridian) have less distortion than those further away from the `touch point of the auxiliary surface'.  By having two Standard Parallels (Central Meridians) the distortion levels across the map are kept to a minimum and increase the overall accuracy of the map.
 
-Consider figure~\ref{fig:standard-parallel-1} which illustrates how distance away from the 'touch point of the auxiliary surface' results in distortions. Figure~\ref{fig:standard-parallel-2} projects the same surface using 2 standard parallels crossing the earth's surface.  Across the whole line the distance to the surface of the Earth is much less and therefore distortions are less.
-
+Consider figure~\ref{fig:standard-parallel} which illustrates how distance away from the 'touch point of the auxiliary surface' results in distortions. The same figure projects the same surface using 2 standard parallels crossing the earth's surface.  Across the whole line the distance to the surface of the Earth is much less and therefore distortions are less.
 
 \begin{figure}[!htbp]
-    \begin{subfigure}[t]{0.5\textwidth}
-        \centering
-		\includegraphics[width=.95\textwidth]{./06-MAPPROJ/FIGS/standard-parallel-1.jpg}
-		\caption{1 standard parallels}
-		\label{fig:standard-parallel-1}
-    \end{subfigure}
-    ~
-    \begin{subfigure}[t]{0.5\textwidth}
-        \centering
-		\includegraphics[width=.95\textwidth]{./06-MAPPROJ/FIGS/standard-parallel-2.jpg}
-		\caption{2 standard parallels}
-		\label{fig:standard-parallel-2}
-    \end{subfigure}
+	\centering
+	\scalebox{0.8}{\input{./06-MAPPROJ/FIGS/cylindrical-parts.pdf_t}}
+	\caption{Standard parallels}
+	\label{fig:standard-parallel}
 \end{figure}
+
+
 
 
 
@@ -269,6 +250,7 @@ The \textbf{aspect} of a map projection describes how the developable auxiliary 
 \label{sub:property_triangle_of_map_projections}
 
 Combining the global properties with the aspect of a projection and the location of the projection point lead to property triangle of map projections (Figure~\ref{fig:property-triangle}).
+
 \begin{figure}[!htbp]
 	\centering
 	\includegraphics[width=0.55\textwidth]{./06-MAPPROJ/FIGS/map-projections-triangle.png}
