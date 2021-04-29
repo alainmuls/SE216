@@ -12,19 +12,20 @@ The global properties of a projection relate to the geometrical relationship of 
 \subsubsection{Cylindrical projection} % (fold)
 \label{ssub:cylindrical_projection}
 
-The  cylindrical projection  corresponds to projecting the earth's surface onto a cylinder tangent to the equator as if from a light source at earth's center. The cylinder is then cut along one of its generating lines, which correspond to the projected meridians, and unrolled into a flat map (Figures~\ref{fig:projection-cylinder-1} and \ref{fig:projection-cylinder-2}).  On cylindrical projections places of similar latitude appear at the same height.  This projection is widely used for navigation charts, because any straight line on a direct cylindrical projection map is a line of constant true bearing that enables a navigator to plot a straight-line course.
+The  cylindrical projection  corresponds to projecting the earth's surface onto a cylinder tangent to the equator as if from a light source at earth's center. The cylinder is then cut along one of its generating lines, which correspond to the projected meridians, and unrolled into a flat map (Figures~\ref{fig:proj-cyl-1} and \ref{fig:proj-cyl-2}).  On cylindrical projections places of similar latitude appear at the same height.  This projection is widely used for navigation charts, because any straight line on a direct cylindrical projection map is a line of constant true bearing that enables a navigator to plot a straight-line course.
 
 Cylindrical projections are usually used for world maps or regional / national maps of Equatorial areas, such as Papua New Guinea.
 
 The meridians and the parallel circles are both projected as parallel lines which are mutually perpendicular. The distance between the projected meridians is proportional to the distance between the meridians on the earth, while the distance between successive parallel circles increases away from the equator.
+
 \begin{equation}
 	\left\{
-	\label{eq:cylindrical-projection}
 		\begin{array}{lcl}
 		    E = f_1(\lambda) & \rightarrow & dE = n \times d\lambda \\
 		    N = f_2(\varphi) & \rightarrow & dN = \displaystyle\frac{df_2}{d\varphi}
 		\end{array}
 	\right.
+	\label{eq:cylindrical-projection}
 \end{equation}
 with $n$ a constant.
 
@@ -32,14 +33,22 @@ with $n$ a constant.
 	\centering
 	\includegraphics[width=0.95\textwidth]{./06-MAPPROJ/FIGS/cylindrical1.png}
 	\caption{Projection onto the cylinder}
-	\label{fig:projection-cylinder-1}
+	\label{fig:proj-cyl-1}
 \end{figure}
 
 \begin{figure}[!htbp]
 	\centering
-	\includegraphics[width=0.65\textwidth]{./06-MAPPROJ/FIGS/cylindrical.jpg}
+	\includegraphics[width=0.95\textwidth]{./06-MAPPROJ/FIGS/cylindrical.png}
+	\caption{Projection onto the cylinder}
+	\label{fig:proj-cyl-02}
+\end{figure}
+\end{document}
+
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=0.65\textwidth]{./06-MAPPROJ/FIGS/cylindrical.png}
 	\caption{Projection onto the map}
-	\label{fig:projection-cylinder-2}
+	\label{fig:proj-cyl-2}
 \end{figure}
 
 These projections usually:
@@ -181,7 +190,6 @@ As mentioned in previous paragraphs, one very common variation is to have more t
 
 Consider figure~\ref{fig:standard-parallel-1} which illustrates how distance away from the 'touch point of the auxiliary surface' results in distortions. Figure~\ref{fig:standard-parallel-2} projects the same surface using 2 standard parallels crossing the earth's surface.  Across the whole line the distance to the surface of the Earth is much less and therefore distortions are less.
 
-\end{document}
 
 \begin{figure}[!htbp]
     \begin{subfigure}[t]{0.5\textwidth}
