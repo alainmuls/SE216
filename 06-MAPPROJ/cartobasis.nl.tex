@@ -1,0 +1,766 @@
+
+\section{Bedenkingen bij de 3D positie van een punt}
+\label{sec:3Dpositie}
+
+De driedimensionale vorm van het topografische oppervlak van de Aarde
+wordt bepaald door voor ieder punt $M"$ van dit oppervlak~:
+\begin{compactenum}
+\item de geodetisch geografische coördinaten $(\lambda,\varphi)$ te
+  bepalen van het overeenstemmende punt $M$ op het mathematische model
+  van de Aarde, de \textbf{omwentelingsellipsoïde}~;
+\item de ortometrische hoogte $H$ te meten boven het fysische model
+  van de Aarde, de \textbf{geoïde}.
+\end{compactenum}
+
+Sinds de opkomst van ruimte-geodetische technieken\footnote{Het GPS
+  systeem meet rechtstreekse de ellipsoïdale hoogte $h$ volgens de
+  richting van de normaal $n$ op de ellipsoïde.} zou men kunnen
+argumenteren dat deze praktische definitie\footnote{Zij stemt overeen
+  met wat er klassiek wordt toegepast in de topografie en wordt
+  daardoor ook wel aangeduid door de term \emph{klassieke 3D positie}}
+van de drie-dimensionele positie van een punt kan vervangen worden
+door de geodetische 3D positie van het punt, waarbij de ellipsoïdale
+hoogte $h$ de ortometrische hoogte $H$ vervangt. Merken we echter op
+dat de ruimtegeodesie de ellipsoïdale hoogte bepaalt als de
+rechtlijnige hoogte gemeten volgens de normaal op de ellipsoïde.
+
+De overgang van de \emph{klassieke}, in de praktijk toegepaste,
+definitie van de 3D positie naar de \emph{ruimtegebaseerde}
+theoretische bepaling stuit echter op een aantal praktische
+problemen. Het is immers niet doenbaar om de verwezenlijkingen uit het
+verleden\footnote{De huidige kaarten, de geografische
+  informatiesystemen, de kadastrale en landmeetkundige opmetingen
+  baseren zich op de klassieke 3D positie van een punt gelegen op het
+  topografische oppervlak} zomaar overboord te gooien. Bovendien
+steunt de ellipsoïdale hoogte op een zuiver wiskundig model van de
+Aarde waardoor ze geen samenhang vertoont met de fysische
+realiteit. Zo is het mogelijk dat water vloeit van een lagere
+ellipsoïdale hoogte naar een hogere ellipsoïdale hoogte. Om de
+samenhang tussen de klassieke en de ruimtegebaseerde 3D positie van
+een punt te behouden, dient de hoogte van de geoïde $N$ bepaald te
+worden. Actueel zetten de diverse Nationale Geografische Instituten
+meetcampagnes op die de bepaling van deze waarde van $N$ op het
+nationale grondgebied beogen.
+\begin{figure}[htbp]
+  \begin{center}
+    \scalebox{0.8}{\input{./03-INDICATORS/FIGS/geodet_oppervl.pdf_t}}
+    \caption{De klassieke en ruimtegeodetische 3D positie van een
+      punt}
+    \label{fig:3DKlassiekvsRuimteGeod}
+  \end{center}
+\end{figure}
+
+
+
+\section{Kaartprojecties}
+\label{sec:kaartprojecties}
+
+
+\subsection{Introductie}
+\label{sec:Introductie}
+
+In de wiskunde spreekt men van een \emph{afbeelding} wanneer elementen
+van de ene ruimte, het \emph{origineel} genoemd, volgens een bepaald
+voorschrift worden toegevoegd aan elementen van een tweede ruimte, het
+\emph{beeld} of de \emph{afbeelding} genoemd. De dimensie van de
+ruimtes zijn niet beperkt. \\
+Kaartprojecties zijn wiskundig op te vatten als afbeeldingen waarbij
+het origineel een \emph{omwentelingsellipsoïde} of een \emph{bol} is
+en het beeld een \emph{(kaart)vlak} is. De wiskundige afbeelding
+gaat van ${\cal R}^2 \rightarrow {\cal R}^2$. \\
+Als men kleine gebieden in kaart moet brengen dan is het dikwijls
+voldoende de Aarde lokaal als een vlak te beschouwen waardoor een
+\emph{ge\-lijk\-vor\-mi\-ge afbeelding} mogelijk is. Als de te
+karteren zone uitgestrekter is, moet de vorm van de Aarde benaderd
+worden door een bol of een omwentelingsellipsoïde en dan is een
+gelijkvormige afbeelding niet meer mogelijk. De afwijkingen van de
+gelijkvormigheid noemt men \emph{vervorming}.
+
+Een cartografische afbeelding van de Aarde of van een lokaal gebied
+bepaalt de grafische transformatie van een ellipsoïdeoppervlak (of
+boloppervlak) of een gedeelte ervan naar een plat vlak. De vorm van
+het te karteren ellipsoïdale oppervlak wordt gegeven door de
+coördinaten $(\lambda,\varphi)$ van de punten op dit oppervlak.
+
+Een cartografische projectie (Figuur~\vref{fig:kaartproj}) definieert
+de vlakke coördinaten $(x,y)$ door de volgende analytische functies~:
+\begin{equation}
+  \label{eq:c-cartoAnalFie}
+  x = f_1 ( \lambda,\varphi \; ; \; a,e ) \qquad \mbox{en} \qquad  y =
+  f_2 ( \lambda,\varphi \; ; \; a,e )
+\end{equation}
+\begin{figure}[htbp]
+  \begin{center}
+    \scalebox{0.8}{\input{CARTOGRAPHY/FIGS/cartoproj.pdf_t}}
+    \caption{De kaartprojectie}
+    \label{fig:kaartproj}
+  \end{center}
+\end{figure}
+
+
+%%% begin alain numprint gebruiken
+Kaartprojecties worden zowel in de cartografie als in de geodesie
+toegepast, echter met een verschillende doelstelling~:
+\begin{compactenum}
+\item In de cartografie gaat het erom de onderlinge ligging van punten
+  op het aardoppervlak volgens een bepaald voorschrift \emph{grafisch}
+  weer te geven. De grafische voorstelling of de \emph{kaart} is het
+  uiteindelijke doel, terwijl het numerieke bestand van
+  kaartcoördinaten $(x,y)$ slechts een tussenproduct is. Zo is het
+  aantal beduidende cijfers voor $(x,y)$ beïnvloed door de schaal van
+  de kaart en de tekennauwkeurigheid. Algemeen wordt een maximale
+  tekennauwkeurigheid van \numprint[\milli\meter]{0.1} aangehouden die
+  correspondeert met \numprint[\meter]{100} in het terrein voor een
+  schaal 1:\numprint{1000000} of \numprint[\meter]{0.1} bij een schaal
+  1:\numprint{1000}. In de cartografie kan men meestal de bol aannemen
+  als model voor de Aarde~;
+\item In de geodesie ligt de nadruk op het \emph{numeriek bestand
+    kaartcoördinaten} dat verkregen wordt uit de coördinaten
+  $(\lambda, \varphi)$ op de omwentelingsellipsoïde. Dit laatste
+  bestand is zelf het resultaat van de verwerking van een bestand
+  metingen, dat de onderlinge relatie tussen terrestrische punten
+  weergeeft. Al deze bestanden dienen zonder verlies van informatie in
+  elkander omgerekend te worden. Indien de hoek- en afstandmetingen in
+  het terrein werden uitgevoerd met een relatieve nauwkeurigheid van
+  \numprint{1e-6}, dan dient men de coördinaten op de
+  omwentelingsellipsoïde, respectievelijk op de kaart, vast te leggen
+  met een nauwkeurigheid van \numprint['']{0.0001} en enkele mm
+  respectievelijk.
+\end{compactenum}
+%%% end alain
+
+De bijlage~\vref{sec:Cart-proj-app} toont een aantal voorbeelden van
+kaartprojecties en laten toe de eigenschappen vermeld in de volgende
+paragrafen te toetsen.
+
+
+\subsection{Indeling van de projectiesystemen}
+\label{sec:cartoindeling}
+
+
+\subsubsection{Classificatie volgens globale kenmerken}
+\label{sec:Klassificatie-globaal}
+
+
+De globale kenmerken van een projectie hebben betrekking op de
+meetkundige eigenschappen van de twee bundels krommen in de kaart die
+de beelden zijn van de bundels meridianen en parallelen. Als men op
+een (atlas)kaart deze beide bundels afgebeeld zijn, kan men reeds
+bepalen welk soort projectiesysteem gebruikt is. In de volgende
+paragraaf worden de verschillende globale klassen behandeld, de
+volgende conventies worden aangenomen~:
+\begin{compactitem}
+\item $(\lambda,\varphi=90^\circ-\phi)$ stellen de geodetisch
+  geografische coördinaten ($\phi$ is de co-breedte) voor op het
+  origineel (bol of omwentelingsellipsoïde)~;
+\item $(x,y)$ en $(\rho,\theta)$ stellen respectievelijk de
+  rechthoekige en de poolcoördinaten in het kaart\-vlak voor.
+\end{compactitem}
+
+
+\noindent Men onderscheidt de volgende soorten projecties
+(Figuren~\vref{fig:cilinderprojectie}
+tot~\vref{fig:stereoprojectie})~:
+
+%%% begin alain
+\newpage
+%%% and alain
+
+\begin{compactenum}
+\item indien de meridianen door evenwijdige rechten voorgesteld worden
+  en de parallelen door rechten loodrecht op de eerste, heet de
+  afbeelding \textbf{(\emph{echte}) cilinderprojectie} of
+  \textbf{cilindrische projectie}
+  (Figuur~\vref{fig:cilinderprojectie}). \\
+  De cilinderprojectie wordt voorgesteld door~:
+  %%% begin alain
+  \begin{equation}
+    \label{eq:c-1}
+    y = f_1(\varphi) \qquad x=f_2(\lambda) = n \times \lambda
+  \end{equation}
+  met $n$ een constante~;
+  %%% end alain
+
+\begin{figure}[!ht]
+  \centering \subfigure{\includegraphics[width=.6\linewidth]
+    {CARTOGRAPHY/FIGS/cylindrical1}} \\
+  \subfigure{\includegraphics[width=.4\linewidth]
+    {CARTOGRAPHY/FIGS/cylindrical2}}
+  \caption{De echte cilinderprojectie}
+  \label{fig:cilinderprojectie}
+\end{figure}
+
+\newpage \aspol{
+\item indien de parallelcirkels door evenwijdige rechten voorgesteld
+  worden en de meridianen door willekeurige krommen, dan heet de
+  projectie \textbf{pseudo-cilindrisch} of \textbf{\emph{onechte}
+    cilinderprojectie} voorgesteld door~:
+  \begin{equation}
+    \label{eq:c-2}
+    y = f_1(\varphi) \qquad x=f_2(\lambda,\varphi)
+  \end{equation}
+  Eén meridiaan (de standaardmeridiaan) wordt als een rechte
+  afgebeeld. De beelden van de overige meridianen zijn symmetrisch ten
+  opzichte van deze standaardmeridiaan~; }
+\item indien de meridianen door samenlopende rechten worden
+  voorgesteld en de parallelcirkels door concentrische cirkels waarvan
+  het gemeenschappelijke centrum samenvalt met de snijlijn der
+  meridiaanbeelden, dan heet de projectie een \textbf{(\emph{echte})
+    kegelprojectie of conische projectie}
+  (Figuur~\vref{fig:conischprojectie}).  \\
+  Deze projectie wordt voorgesteld door~:
+  \begin{equation}
+    \label{eq:c-3}
+    \rho = f_1(\varphi) \qquad \theta = f_2(\lambda) = n \times \lambda
+  \end{equation}
+  met $n$ een constante~;
+
+\begin{figure}[!ht]
+  \centering \subfigure{\includegraphics[width=.6\linewidth]
+    {CARTOGRAPHY/FIGS/conic1}} \\
+  \subfigure{\includegraphics[width=.6\linewidth]
+    {CARTOGRAPHY/FIGS/conic2}}
+  \caption{De echte conische projectie}
+  \label{fig:conischprojectie}
+\end{figure}
+
+\aspol{
+\item indien de meridianen door willekeurige lijnen worden voorgesteld
+  en de parallelcirkels door concentrische cirkels dan spreekt men van
+  een \textbf{pseudoconische projectie} of van een
+  \textbf{\emph{onechte} kegelprojectie} voorgesteld door~:
+  \begin{equation}
+    \label{eq:c-4}
+    \rho = f_1(\varphi) \qquad \theta = f_2(\varphi,\lambda)
+  \end{equation}
+}
+
+\item indien de afbeelding zodanig is dat de hoeken tussen de beelden
+  van de meridianen op de kaart gelijk zijn aan de overeenkomstige
+  hoeken tussen de meridianen op het origineel, dan spreekt men van
+  een \textbf{azimutale projectie}
+  (Figuur~\vref{fig:stereoprojectie}).  \\
+  Deze kan worden voorgesteld door~:
+  \begin{equation}
+    \label{eq:c-5}
+    \rho = f_1(\varphi) \qquad \theta = f_2(\lambda) =  \lambda
+  \end{equation}
+
+\begin{figure}[!ht]
+  \centering \subfigure{\includegraphics[width=.4\linewidth]
+    {./CARTOGRAPHY/FIGS/stereographic1}} \quad
+  \subfigure{\includegraphics[width=.55\linewidth]
+    {./CARTOGRAPHY/FIGS/stereographic2}} \\
+  \subfigure{\includegraphics[width=.7\linewidth]
+    {./CARTOGRAPHY/FIGS/stereographic3}}
+  \caption{De azimutale projectie}
+  \label{fig:stereoprojectie}
+\end{figure}
+
+De azimutale projecties worden verder onderverdeeld volgens hun
+geometrische eigenschappen die bepaald worden door de keuze van het
+projectiepunt (Figuur~\vref{fig:azimutaleprojectie}). Men onderscheidt
+\begin{figure}[htbp]
+  \begin{center}
+    \scalebox{0.8}{\input{CARTOGRAPHY/FIGS/geometrischclas.pdf_t}}
+    \caption{De azimutale projecties}
+    \label{fig:azimutaleprojectie}
+  \end{center}
+\end{figure}
+de orthografische, stereografische en gnonomische projectie.  \aspol{
+\item indien de parallelcirkels door niet-concentrische cirkels
+  voorgesteld worden waarvan de middelpunten op eenzelfde rechte
+  liggen die de afbeelding is van een meridiaan, dan spreekt men van
+  een \textbf{polyconische projectie}. Als bovendien de meridianen
+  worden afgebeeld als cirkels dan wordt de afbeelding
+  \textbf{circulair} genoemd.  }
+\end{compactenum}
+\clearpage
+
+\noindent De bovenstaande benamingen gebruikt in de classificatie van
+de projecties volgens de globale kenmerken steunt op het gebruikte
+hulpoppervlak. Dit hulpoppervlak, een kegel, cilinder of vlak, dient
+als tussenstap voor de projectie en wordt vervolgens uitgeslagen
+(\emph{ontwikkeld}) in het vlak. Merken we verder op dat de azimutale
+en cilinderprojectie op te vatten zijn als bijzondere kegelprojecties,
+waarbij de kegel ontaard in een raakvlak, respectievelijk een
+cilinder. De raakparallel van de kegel verschuift dan naar de pool,
+respectievelijk de evenaar.
+
+%%% begin alain
+\subsubsection{Classificatie volgens het aspect van de projectie}
+\label{sec:aspectprojectie}
+%%% end alain
+
+Men spreekt verder nog van het \textbf{aspect} van de kaartprojectie
+dat samenhangt met de \textbf{afbeeldingsas} (dit is
+\begin{inparaenum}[(a)]
+\item de as van de kegel of de cilinder, of
+\item de normaal op het raakvlak
+\end{inparaenum}
+) ten opzichte van de rotatieas van de Aarde.
+\begin{figure}[htbp]
+  \begin{center}
+    \scalebox{0.8}{\input{./CARTOGRAPHY/FIGS/aspectprojectie.pdf_t}}
+    \caption{Het aspect van een kaartprojectie}
+    \label{fig:aspectprojectie}
+  \end{center}
+\end{figure}
+De doorsnijding van de afbeeldingsas met de bol (of
+omwentelingsellipsoïde) wordt de \textbf{pseudo-pool} van de projectie
+genoemd. Ten opzichte van de pseudo-pool kunnen we de~:
+\begin{compactitem}
+\item de \textbf{pseudomeridianen} definiëren, gevormd door de
+  grootcirkels doorheen de pseudopolen~;
+\item de \textbf{pseudoparallelen} die de kleine cirkels zijn die
+  orthogonaal op de pseudomeridianen staan.
+\end{compactitem}
+De ermee overeenstemmende coördinaten zijn de pseudo-lengte
+$\overline{\lambda}$ en de pseudo-breedte $\overline{\varphi}$. \\
+Men onderscheidt~:
+\begin{compactenum}
+\item de \textbf{directe}, \textbf{rechtstreekse} of \textbf{polaire}
+  projectie als de pseudopool de noordpool $P$ of de zuidpool $P'$
+  is~;
+\item de \textbf{tranverse} of \textbf{transversale} projectie wanneer
+  de pseudopool gelegen is op de evenaar~;
+\item de \textbf{scheve} of de \textbf{schuine} projectie wanneer de
+  pseudopool willekeurig gelegen is.
+\end{compactenum}
+
+
+\subsubsection{Classificatie volgens lokale kenmerken}
+\label{sec:Klassificatie-lokaal}
+
+Voor de geodeet is de classificatie volgens lokale kenmerken
+belangrijker dan deze volgens de globale kenmerken. Deze rangschikking
+is gebaseerd op de \emph{kwaliteit} van de projectie in een lokaal
+punt of een lokale zone. \\
+Een afbeelding tussen oppervlakken met een verschillende kromtegraad
+(bol of omwentelingsellipsoïde versus de vlakke kaart) gaat steeds
+gepaard met vervormingen. Volgens de aard van deze vervormingen
+onderscheidt men de volgende soorten projectiesystemen~:
+\begin{compactenum}
+\item \textbf{conform} (ortogonaal, orthomorf of hoekgetrouw) wanneer
+  de hoeken bewaard worden~;
+\item \textbf{equivalent} wanneer de oppervlakten bewaard blijven~;
+\item \textbf{equidistant} wanneer de projectie volgens een
+  voorkeursrichting lengtegetrouw is~;
+\item \textbf{afylactisch} wanneer een compromis tussen conformiteit
+  en equivalentie aangegaan wordt. Bij deze projectiemethoden tracht
+  men de gelijktijdig de hoek- en oppervlaktevervormingen te
+  minimaliseren.
+\end{compactenum}
+
+Bij een conforme projectie gaan de hoeken tussen elk tweetal krommen
+bij de projectie onveranderd over en in elk punt is de
+\textbf{elementaire vergroting} in alle richtingen gelijk. De
+elementaire vergroting is de lengteverhouding tussen twee
+\textbf{corresponderende lijnelementen}
+(Sectie~\vref{sec:banad-theor-vervorming}) in de beide beelden.
+
+
+\section{De benaderde theorie van de vervormingen}
+\label{sec:banad-theor-vervorming}
+
+Bij de afbeelding van het ene oppervlak, het \emph{origineel}, op het
+andere oppervlak, het \emph{beeld}, wordt het begrip
+\textbf{correspondentie} gebruikt (Figuur~\vref{fig:correspondentie}).
+\begin{figure}[htbp]
+  \begin{center}
+    \scalebox{0.8}{\input{./CARTOGRAPHY/FIGS/correspondentie.pdf_t}}
+    \caption{Corresponderende elementen}
+    \label{fig:correspondentie}
+  \end{center}
+\end{figure}
+Twee oppervlakken heten corresponderend wanneer met elk punt van het
+ene, een punt van het andere overeenkomt. Men noemt deze punten
+\emph{corresponderende punten}, wanneer de afbeelding bijectief en
+continu is. Dit betekent dat als twee punten van het origineel elkaar
+naderen, de corresponderende punten in het beeld
+elkaar ook naderen en vice versa. \\
+Twee krommen heten corresponderend wanneer zij opgebouwd zij uit
+corresponderende punten, terwijl twee raaklijnen corresponderend zijn
+wanneer zij de raaklijn zijn aan corresponderende krommen in
+corresponderende punten.
+
+Het niet gelijk zijn van corresponderende elementen (hoek, lengte,
+oppervlakte) wordt de \textbf{vervorming van die elementen}
+genoemd. Een fundamenteel begrip voor de studie van de vervormingen is
+de \textbf{elementaire vergroting}.
+
+Beschouw twee corresponderende krommen en daarop twee punten $M$ en
+$N$ in het origineel en de corresponderende punten $M_p$ en $N_p$ in
+het beeld. Zij $s$ en $s_p$ de respectievelijke lengten van
+$\overline{MN}$ en $\overline{M_pN_p}$. Men definieert de
+\textbf{elementaire vergroting} of de \textbf{lineaire modulus $m$}
+als~:
+\begin{equation}
+  \label{eq:c-6}
+  m = \lim_{s \rightarrow 0} \; \frac{s_p}{s} \quad \Rightarrow \quad
+  m = \frac{ds_p}{ds}
+\end{equation}
+
+In het algemeen is de elementaire vergroting $m$ afhankelijk van de
+plaats van het punt $M$ en de richting van het lijnelement $ds$. De
+\textbf{lineaire vervorming} $\epsilon$ in een punt wordt gedefinieerd
+door~:
+\begin{equation}
+  \label{eq:c-46}
+  \epsilon = \frac{ds_P-ds}{ds} = m - 1
+\end{equation}
+
+Nemen we nu op beide oppervlakken twee gesloten willekeurige
+corresponderende krommen $\Gamma$ en $\Gamma_p$. Laten we nu
+gelijktijdig alle punten van de kromme $\Gamma$ naderen tot een
+inwendig punt $O$, dan naderen wegens de continuïteit van de afbeelding
+alle corresponderende punten van $\Gamma_p$ naar het punt $O_p$. De
+verhouding van de door beide krommen ingesloten oppervlakten $S$ en
+$S_p$ nadert nu een limiet welke de oppervlaktemodulus $\mu$ genoemd
+wordt. Er geldt dus~:
+\begin{equation}
+  \label{eq:c-oppmodulus}
+  \mu = \lim _{S \rightarrow 0} \frac{S_p}{S} \quad \mbox{of} \quad
+  \mu = \frac{dS_p}{dS}
+\end{equation}
+
+De studie van de vervorming is onder andere gebaseerd op het lemma van
+\textsc{Tissot}~:
+
+{\lemnl{~
+    \begin{compactdesc}
+    \item [Lemma van \textsc{Tissot}~:] in twee corresponderende punten
+      bestaan minstens twee paar corresponderende raaklijnen, aan
+      corresponderende krommen, die loodrecht op elkaar staan.
+    \end{compactdesc}
+  }}
+
+Het bewijs kan door de volgende redenering gestaafd worden
+(Figuur~\vref{fig:lemmatissot}).
+\begin{figure}[htbp]
+  \begin{center}
+    \scalebox{0.8}{\input{CARTOGRAPHY/FIGS/lemmatissot.pdf_t}}
+    \caption{Het lemma van \textsc{Tissot}}
+    \label{fig:lemmatissot}
+  \end{center}
+\end{figure}
+Men beschouwt in een punt $M$ van het origineel drie eenheidsvectoren
+$\vec{t}_1$, $\vec{t}_2$ en $\vec{t}_3$ langs raaklijnen aan krommen
+die onderling een rechte hoek vormen. De corresponderende vectoren
+$\vec{t}_{1P}$, $\vec{t}_{2P}$ en $\vec{t}_{3P}$ aan de
+corresponderende raaklijnen van de corresponderende krommen op de
+afbeelding zijn zodanig gelegen dat $\vec{t}_{1P}$ en $\vec{t}_{3P}$
+tegengesteld gericht zijn. Laat nu de rechte hoek
+$\widehat{\vec{t}_1\vec{t}_2}$ in zijn vlak draaien om het punt $M$
+tot hij samenvalt met de hoek $\widehat{\vec{t}_2\vec{t}_3}$. De
+corresponderende hoek $\widehat{\vec{t}_{1P}\vec{t}_{2P}}$ ondergaat
+tegelijk en op continue wijze een draaiing die hem op de hoek
+$\widehat{\vec{t}_{2P}\vec{t}_{3P}}$ brengt. Indien voor de beweging
+de hoek $\widehat{\vec{t}_{1P}\vec{t}_{2P}}$ stomp was, dan wordt hij
+na de beweging scherp, en omgekeerd. Tijdens de beweging heeft hij dus
+ergens een stand ingenomen waarbij hij recht was.
+
+\textsc{Tissot} formuleerde dit volgens~: \\
+\emph{Quel que soit le système de projection, il y a, en tout
+  point de l'une des surfaces, deux tangentes perpendiculaires entre
+  elles, telles que les directions qui leur correspondent sur l'autre
+  surface se coupent aussi à angle droit.}
+
+Uit dit lemma van \textsc{Tissot} volgt ook dat er bij iedere
+afbeelding twee corresponderende orthogonale bundels krommen bestaan.
+De raaklijnen in ieder punt aan deze krommen heten de
+\textbf{hoofdrichtingen} van de afbeelding en de lineaire moduli in
+deze richtingen worden de \textbf{hoofdmoduli} $m_1$ en $m_2$
+genoemd. De krommen zelf worden de \textbf{hoofdvergrotingskrommen}
+van de betreffende afbeelding genoemd.
+
+
+\subsection{Verband tussen de lineaire modulus en de hoofdmoduli in
+  een punt}
+\label{sec:Verb-tuss-line}
+
+Beschouw een kromme waarvan de raaklijn een hoek $\alpha$ insluit met
+de eerste hoofdrichting. Met behulp van de corresponderende
+differentiaalbeelden (Figuur~\vref{fig:lineairemodulus}) kunnen de
+volgende betrekkingen afgeleid worden~:
+\begin{figure}[htbp]
+  \begin{center}
+    \scalebox{0.9}{\input{CARTOGRAPHY/FIGS/lineairevergroting.pdf_t}}
+    \caption{Verband tussen de lineaire modulus en de hoofdmoduli}
+    \label{fig:lineairemodulus}
+  \end{center}
+\end{figure}
+\begin{eqnarray}
+  \nonumber m_1 &=& \frac{{MQ}_p}{MQ} = \frac{ds_p \cos\alpha_p}{ds
+    \cos\alpha} = m \frac{\cos\alpha_p}{\cos\alpha} \\
+  \label{eq:c-linmod1} \frac{1}{m_1} &=& \frac{1}{m}
+  \frac{\cos\alpha}{\cos\alpha_p} \\
+  \nonumber m_2 &=& \frac{{MR}_p}{MR} = \frac{ds_p \sin\alpha_p}{ds
+    \sin\alpha} = m \frac{\sin\alpha_p}{\sin\alpha} \\
+  \label{eq:c-linmod2} \frac{1}{m_2} &=& \frac{1}{m}
+  \frac{\sin\alpha}{\sin\alpha_p}
+\end{eqnarray}
+Uit de bovenstaande vergelijkingen volgt~:
+\begin{eqnarray}
+  \label{eq:c-45} m^2 &=& {m_1}^2 \cos^2 \alpha + {m_2}^2 \sin^2 \alpha \\
+  \label{eq:c-7}
+  \frac{1}{m^2} &=& \frac{1}{{m_1}^2} \cos^2 \alpha_p + \frac{1}{{m_2}^2}
+  \sin^2 \alpha_p
+\end{eqnarray}
+De vergelijking van een ellips in poolcoördinaten $(\rho,\gamma)$ is~:
+\begin{displaymath}
+  \frac{1}{\rho^2} = \frac{1}{b^2} \cos^2 \gamma + \frac{1}{a^2}
+  \sin^2 \gamma
+\end{displaymath}
+Bij interpretatie van $(m,\alpha)$ als poolcoördinaten stelt de
+vergelijking~(\vref{eq:c-7}) een ellips voor met halve assen $m_1$ en
+$m_2$ bepaald in het beeld. De vergelijking~(\vref{eq:c-45}) is de
+vergelijking van een cirkel wanneer $m = m_1 = m_2$. De lokale
+eigenschap van de vervormingen geïntroduceerd door cartografische
+projecties worden onderzocht lokaal rond het projectiepunt
+$M$. Stellen we daarom voorop dat we de projectie van een cirkel met
+eenheidsstraal gecentreerd in het projectiepunt onderzoeken zodat $m = m_1
+= m_2 = 1$ op het origineel. Dit leidt tot de definitie van de
+\textbf{indicatrix van Tissot}.
+
+
+{\defnl{De \textbf{indicatrix van \textsc{Tissot} is de
+      ellips~(\vref{eq:c-7}) die op te vatten is als de affiene
+      afbeelding van een eenheidscirkel en wordt de indicatrix van
+      \textsc{Tissot} genoemd.}}}
+
+De indicatrix van \textsc{Tissot}, ook de \emph{afbeeldingsellips}
+genoemd, karakteriseert de afbeelding en geeft een inzicht in de wijze
+van vervorming. Naast de lineaire vervorming, kan men ook de
+hoekvervorming en de oppervlaktevervorming uit deze indicatrix
+afleiden.
+
+\begin{figure}[htbp]
+  \begin{center}
+    \scalebox{0.8}{\input{CARTOGRAPHY/FIGS/tissot2.pdf_t}}
+    \caption{De vervormingen volgens de indicatrix van
+      \textsc{Tissot}}
+    \label{fig:indicatrix}
+  \end{center}
+\end{figure}
+
+Uit vergelijkingen~(\vref{eq:c-linmod1}) en~(\vref{eq:c-linmod2}) en
+figuur~\vref{fig:indicatrix} kan men de volgende formules afleiden~:
+\begin{eqnarray}
+  \nonumber \frac{\tan\alpha_p}{\tan\alpha} &=& \frac{m_2}{m_1} \\
+  \nonumber \frac{\sin \alpha_p \cos \alpha}{\cos \alpha_p \sin\alpha}
+  &=& \frac{m_2}{m_1} \\
+  \nonumber \frac{\sin\alpha_p \cos\alpha - \cos\alpha_p
+    \sin\alpha}{\sin\alpha_p \cos\alpha + \cos\alpha_p \sin\alpha} =
+  \frac{\sin(\alpha_p-\alpha)}{\sin(\alpha_p+\alpha)} &=&
+  \frac{m_2 - m_1}{m_2 + m_1} \\
+  \nonumber \sin (\alpha_p - \alpha) &=& \frac{m_2-m_1}{m_2+m_1}
+  \sin(\alpha_p + \alpha) \\
+  \nonumber \alpha_p &=& \alpha + \Delta\alpha \\
+  \label{eq:c-hoekvervorming} \sin(\Delta\alpha) &=&
+  \frac{m_2-m_1}{m_2+m_1} \sin(2\alpha+\Delta\alpha)
+\end{eqnarray}
+De vergelijking~(\vref{eq:c-hoekvervorming}) is een niet lineaire
+goniometrische vergelijking in $\Delta\alpha$. Voor kleine waarden van
+deze hoek geldt de benaderde oplossing~:
+\begin{equation}
+  \label{eq:c-hoekverv}
+  \Delta\alpha = \frac{m_2-m_1}{m_2+m_1} \sin (2\alpha)
+\end{equation}
+
+De oppervlaktemodulus $\mu$ wordt bekomen door de oppervlakte van de
+indicatrix van Tissot te delen door de oppervlakte van de
+corresponderende eenheidscirkel in het origineel~:
+\begin{equation}
+  \label{eq:c-1oppmodulus}
+  \mu = \frac{\pi m_1 m_2}{\pi} = m_1 m_2
+\end{equation}
+
+Men mag niet uit het oog verliezen dat $m_1$, $m_2$ en $\mu$
+grootheden zijn die gebonden zijn aan een punt en dus scalaire
+functies zijn van de coördinaten van dit punt. Voor de berekening van
+de eindige grootheden dienen de voorgaande formules geïntegreerd te
+worden.
+
+De lokale kenmerken van een kaartprojectie kunnen met behulp van de
+voorgaande wiskundige afleidingen vertaald worden naar de indicatrix
+van \textsc{Tissot} toe~:
+\begin{compactdesc}
+\item[conforme projecties] hebben als kenmerk $m_1=m_2$, de indicatrix
+  is een cirkel. De elementaire vergroting is onafhankelijk van de
+  richting. De hoeken gaan bij de afbeelding ongewijzigd over~;
+\item[equivalente projecties] hebben als kenmerk $m_1m_2 =
+  C^{te}$. Het oppervlak van de indicatrix is in ieder punt van de
+  afbeelding even groot. Het oppervlakte getrouwe karakter blijft ook
+  bewaard voor eindige oppervlakken, omdat oppervlakten de integralen
+  zijn van de oneindig kleine oppervlakteelementen~;
+\item[equidistante projecties] hebben als kenmerk dat voor specifieke
+  krommen $m=1$ is voor de raaklijn in ieder punt van de kromme.
+\end{compactdesc}
+Een kaartprojectie kan niet gelijktijdig conform en equivalent zijn
+omdat dan voor alle punten zou moeten gelden $m_1=m_2=1$. Dit stemt
+overeen met een gelijkvormige afbeelding en deze is alleen mogelijk
+bij ontwikkelbare oppervlakken zoals de kegel of de cilinder, maar
+niet voor de niet ontwikkelbare oppervlakken zoals de bol en de
+(omwentelings)ellipsoïde.
+
+\subsection{Toepassing op conforme kaartprojecties}
+
+\subsubsection{De algemene conforme kegelprojectie}
+\label{sec:conformkegel}
+
+In deze paragraaf stellen we ons tot doel de algemene vorm af te
+leiden van de projectievergelijking voor een willekeurige conforme
+kegelprojectie waarbij de kegel rakend is aan de bol met straal $R$.
+De algemene gedaante van de parametervergelijking van een
+kegelprojectie wordt afgeleid uit de samenhang van de beelden van de
+meridianen en parallelcirkels in het beeld. De meridianen worden
+geprojecteerd in een bundel samenlopende rechten terwijl de
+parallelcirkels voorgesteld worden door concentrische cirkels waarvan
+het gemeenschappelijke middelpunt het snijpunt van de meridiaanbeelden
+is. De algemene kenmerken van de kegelprojectie leiden tot
+(Sectie~\vref{sec:Klassificatie-globaal} en
+Figuur~\vref{fig:conischprojectie})~:
+\begin{equation}
+  \label{eq:c-koniekalg}
+  \rho = f_1(\varphi) \qquad\qquad \Delta\theta = n \Delta\lambda
+\end{equation}
+waarin $n$ een constante is en $\varphi$ de breedte voorstelt. \\
+
+Aangezien in het origineel de parallelcirkels en meridianen onderling
+loodrecht zijn en dit in het beeld eveneens het geval is, vallen de
+parallelcirkels en de meridianen samen met de
+hoofdvergrotingskrommen. Weerhouden we de meridianen als eerste
+hoofdvergrotingskromme langswaar de lineaire modulus $m_1$ wordt
+berekend.  Linearisatie van de
+afbeeldingsformule~(\vref{eq:c-koniekalg}) geeft~:
+\begin{equation}
+  \label{eq:c-koniekalglin}
+  d\rho = \frac{\partial f_1}{\partial \varphi}d\varphi \qquad\qquad
+  d\theta = n d\lambda
+\end{equation}
+De hoofdmoduli worden respectievelijk berekend volgens de meridiaan en
+de parallel~:
+\begin{eqnarray}
+  \label{eq:c-m1koniek} m_1 &=&
+  \left.
+    \frac{ds_p}{ds}
+  \right|_1 = -\frac{d\rho}{R d\varphi} =
+  -\frac{1}{R} \frac{d\rho}{d\varphi} \\
+  \label{eq:c-m2koniek} m_2 &=&
+  \left.
+    \frac{ds_p}{ds}
+  \right|_2 = \frac{\rho d\theta}{R \cos \varphi d\lambda} = \frac{\rho n
+    d\lambda}{R \cos\varphi d\lambda} = \frac{\rho n}{R \cos\varphi}
+\end{eqnarray}
+De projectie is conform wanneer in ieder punt geldt dat $m_1=m_2$~:
+\begin{eqnarray*}
+  -\frac{1}{R} \frac{d\rho}{d\varphi} &=& \frac{\rho n}{R
+    \cos\varphi} \\
+  \frac{d\rho}{\rho} &=& -n \frac{d\varphi}{\cos\varphi}
+\end{eqnarray*}
+Na integratie bekomt men~:
+\begin{equation}
+  \label{eq:c-confkoniekvwde}
+  \ln \rho = -n \ln
+  \left[ \tan
+    \left( \frac{\pi}{2} + \frac{\varphi}{2} \right)
+  \right] + \ln K
+\end{equation}
+waarin $K$ een constante is. De algemene afbeeldingsformules voor de
+verzameling conforme kegelprojecties worden dus~:
+\begin{equation}
+  \label{eq:c-kanconfalgvgl}
+  \left\{
+    \begin{array}[h]{l}
+      \rho = K
+      \left[ \tan
+        \left( \frac{\pi}{2} + \frac{\varphi}{2} \right)
+      \right]^{-n} = K  \left[ \tan
+        \left( \frac{\pi}{2} - \frac{\varphi}{2} \right)
+      \right]^{n}\\ \\
+      \theta = n (\lambda - \lambda_{0})
+    \end{array}
+  \right.
+\end{equation}
+met $\lambda_0$ de lengte van de centrale meridiaan. De elementaire
+vergroting wordt berekend volgens~:
+\begin{equation}
+  \label{elm_m_algkoniekconf}
+  m = \frac{Kn}{R} \frac{
+    \left(
+      \tan \frac{\phi}{2}
+    \right)^n}{\sin\phi}
+\end{equation}
+$m$ is dus uitsluitend een functie van de co-breedte $\phi$.
+
+
+
+
+\subsubsection{De algemene cylindrische projectie}
+\label{sec:conformcylinder}
+
+Deze paragraaf beschrijft de algemene projectievergelijking voor een
+cilindrische conforme projectie waarbij de cilinder rakend is aan de
+aardbol met straal $R$ volgens de evenaar, zodat het aspect van de
+projectie direct is. De algemene kenmerken van deze projectie
+(Sectie~\vref{sec:Klassificatie-globaal} en
+Figuur~\ref{fig:cilinderprojectie}) toont aan dat de meridianen en de
+parallelen de hoofdvergrotingskrommen van de projectie vormen. De
+hoofdmoduli worden berekend volgens respectievelijk de meridiaan en de
+parallel.
+
+De algemene kenmerken bepalen het verband~:
+\begin{eqnarray}
+  \nonumber
+  Y = f_1(\varphi) &\qquad\qquad& \Delta X = n \Delta\lambda \\
+  \label{eq:algcilinder}
+  dY = \frac{\partial f_1}{\partial\varphi} d\varphi &\qquad\qquad& dX = n
+  d\lambda
+\end{eqnarray}
+De hoofdmoduli worden bepaald door~:
+\begin{eqnarray}
+  \label{eq:c-m1cyl} m_1 &=&
+  \left.
+    \frac{ds_p}{ds}
+  \right|_1 =\frac{dY}{R d\varphi} \\
+  \label{eq:c-m2cyl} m_2 &=&
+  \left.
+    \frac{ds_p}{ds}
+  \right|_2 =\frac{dX}{R \cos\varphi d\lambda}
+\end{eqnarray}
+
+De projectie is conform wanneer in ieder punt geldt dat $m_1=m_2$~:
+\begin{eqnarray*}
+  \frac{dY}{R d\varphi} &=& \frac{dX}{R \cos\varphi d\lambda} = \frac{n
+    d\lambda}{R \cos\varphi d\lambda} \\
+  dY &=& n \frac{d\varphi}{\cos\varphi}
+\end{eqnarray*}
+
+Na integratie bekomt men~:
+\begin{equation}
+  \label{eq:c-confcylvwde}
+  Y = n \ln\left( \frac{\pi}{4} - \frac{\varphi}{2} \right) + C
+\end{equation}
+met $C$ een integratieconstante.
+
+De algemene afbeeldingsformules voor de verzameling conforme
+cilinderprojecties worden dus~:
+\begin{equation}
+  \label{eq:c-cylconfalgvgl}
+  \left\{
+    \begin{array}[h]{l}
+      Y = n \ln\left( \frac{\pi}{4} - \frac{\varphi}{2} \right) + C\\ \\
+      X = n\left( \lambda - \lambda_0 \right)
+    \end{array}
+  \right.
+\end{equation}
+
+
+
+%%% Local Variables:
+%%% mode: latex
+%%% TeX-master: "../as005master.nl"
+%%% eval: (ispell-change-dictionary "nederlands")
+%%% eval: (flyspell-mode 1)
+%%% End:

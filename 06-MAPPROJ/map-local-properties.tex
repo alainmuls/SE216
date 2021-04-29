@@ -1,0 +1,165 @@
+
+
+\subsection{Local properties of a map projection} % (fold)
+\label{sub:local_properties_of_a_map_projection}
+
+For the geodesic, the classification according to local properties is more important than those according to the global properties. This classification is based on the quality of the projection in the infinite small surrounding of a  point.
+
+The application between surfaces with different degrees of curvature (sphere or revolution ellipsoid  versus a flat map) is accompanied by deformations. According to the nature of these deformations the following types of projection systems are distinguished~:
+\begin{itemize}
+	\item \textbf{conformal} (orthogonal or orthomorphic) when the angles are preserved,
+	\item \textbf{equivalent} when the areas are preserved,
+	\item \textbf{equidistant} when the projection according to a preferred direction is true to length.
+	% \item \textbf{aphylactic} is a compromise between conform and equivalent, trying to minimise both angular and surface deformations simultaneously.
+\end{itemize}
+
+\subsubsection{Definitions of distortions} % (fold)
+\label{ssub:definitions_of_distortions}
+
+
+The notion  \textbf{correspondence} is used when performing an application from one surface, called the \textbf{original}, to another surface, indicated by the \textbf{image} (Figure~\ref{fig:correspondance}).
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.785\textwidth]{./06-MAPPROJ/FIGS/correspondentie.eps}
+	\caption{Corresponding elements}
+	\label{fig:correspondance}
+\end{figure}
+Corresponding elements\footnote{The corresponding elements are indicated by the same letter, for the element on the image side the underscore $_P$ is added to indicate that this a projected or mapped element.} are points, lines or line segments, curves, surfaces, angles, tangents, \ldots{}. The application is such that a point $N$ on the original corresponds with exactly 1 point $N_P$ on the image. A line is built up from adjoining points, the corresponding line in the image is built up of the adjoining corresponding points in the image. This principle can be repeated for each corresponding element. As a consequence when a surface $S$ on the original converges to a point $O$, than the corresponding surface $S_P$ converges to the corresponding point $O_P$.
+
+Taking into account the scale of the projection, corresponding elements such as lengths, angles and surfaces are not equal between the original and the image. This is called the \textbf{deformation of elements}. We distinguish~:
+\begin{itemize}
+	\item the \textbf{linear modulus} or \textbf{elementary magnification} $m$ which is the ratio between corresponding infinitely short lengths $ds$ and $ds_P$~:
+	\begin{equation}
+		\label{eq:linear-deformation}
+		m = \lim_{s \rightarrow 0} \frac{s_P}{s} = \frac{ds_P}{ds}
+	\end{equation}
+	from which the \textbf{linear distortion} $\epsilon = m -1$ is derived~:
+	\begin{displaymath}
+		\epsilon = \frac{ds_P-ds}{ds} = m - 1
+	\end{displaymath}
+
+	\item the \textbf{surface modulus} $\mu$ which is the ratio between corresponding infinitely small surfaces $S$ and $S_P$~:
+	\begin{equation}
+		\label{eq:surface-modulus}
+		\mu = \lim_{S \rightarrow 0} \frac{S_P}{S} = \frac{dS_P}{dS}
+	\end{equation}
+
+	\item the \textbf{angular distortion} $\Delta \alpha$ which is the difference between corresponding angles $\alpha$ and $\alpha_P$~:
+	\begin{equation}
+		\label{eq:angular-distortion}
+		\Delta \alpha = \alpha_P - \alpha
+	\end{equation}
+\end{itemize}
+
+\subsubsection{The indicatrix of Tissot} % (fold)
+\label{ssub:the_indicatrix_of_tissot}
+
+
+\begin{description}
+	\item[Tissot's lemme] ~
+
+		The determination of the deformations is based on Tissot's lemme which states that \emph{\textbf{in each pair of corresponding points there exists at least a pair of corresponding curves which preserve perpendicularity}}.
+
+		Figure~\ref{fig:tissot-lemme} shows in an intuitive manner that Tissot's lemme is true.
+		\begin{figure}[!htbp]
+			\centering
+			\includegraphics[width=0.8\textwidth]{./06-MAPPROJ/FIGS/lemmatissot.eps}
+			\caption{Tissot's lemme}
+			\label{fig:tissot-lemme}
+		\end{figure}
+		In point $M$ we select randomly 2 curves $\Gamma_1$ and $\Gamma_2$ which are perpendicular. We define 3 tangent vectors $\vec{t}_1$, $\vec{t}_2$ and $\vec{t}_3$ respectively to the curve $\Gamma_1$, the curve $\Gamma_2$ and again the curve $\Gamma_1$ but in opposite direction from $\vec{t}_1$. Due to the continuity of a map projection the tangents $\vec{t}_1$ and $\vec{t}_3$ include an angle of \degprint{180}. Since $\vec{t}_2$ is tangent to the second curve $\Gamma_2$ which is perpendicular to $\Gamma_1$, it follows that $\vec{t}_2 \perp \vec{t}_1$ and $\vec{t}_2 \perp \vec{t}_3$.
+
+		The randomly chosen curves are projected onto their corresponding curves $\Gamma_{P,1}$ and $\Gamma_{P,2}$ which are not perpendicular. The projected tangent vectors $\vec{t}_{P,1}$, $\vec{t}_{P,2}$  and $\vec{t}_{P,3}$ have following properties~:
+		\begin{itemize}
+			\item $\vec{t}_{P,1}$ and $\vec{t}_{P,3}$ maintain their included angle of \degprint{180} since they are the tangent vectors in opposite directions to the same curve $\Gamma_1$,
+
+			\item $\vec{t}_{P,2}$ is no longer perpendicular to $\vec{t}_{P,1}$ and $\vec{t}_{P,2}$. The angle $\widehat{\vec{t}_{P,1}, \vec{t}_{P,2}}$ is either obtuse or acute, while the inverse is true for the angle $\widehat{\vec{t}_{P,2}, \vec{t}_{P,3}}$.
+		\end{itemize}
+		On the original we let the angle $\widehat{\vec{t}_{1}, \vec{t}_{2}}$ rotate until it coincides with $\widehat{\vec{t}_{2}, \vec{t}_{3}}$. Due to the continuity the corresponding angle $\widehat{\vec{t}_{P,1}, \vec{t}_{P,2}}$ will rotate until it coincides with the corresponding angle $\widehat{\vec{t}_{P,2}, \vec{t}_{P,3}}$. This means that the projected angle varies from being obtuse (or acute) to acute (or obtuse) in a continuous way, so that at some point the projected angles $\widehat{\vec{t}_{P,1}, \vec{t}_{P,2}}$ and $\widehat{\vec{t}_{P,2}, \vec{t}_{P,3}}$ are both equal to \degprint{90}\footnote{This corresponds to the green position on figure~\ref{fig:tissot-lemme}}.
+
+		The curves to which the respective vectors are tangent thus maintain their perpendicularity during the projection.
+
+		This is valid in each point $M$ so that we can conclude that we can identify two bundle of curves which are perpendicular on the original and maintain their perpendicularity after projection. The tangent lines to these curves are called the \textbf{principal directions} and the linear moduli along these principal directions are the \textbf{principal moduli} $m_1$ and $m_2$.
+
+	\item[Relation between the linear modulus and the principal moduli] ~
+
+		The linear modulus $m$ is defined along the direction indicated by the angle $\alpha$ while the principal moduli $m_1$ and $m_2$ are measured along the principal orthogonal directions. Figure~\ref{fig:linear-modulus-relation} shows the relationship between $m$ along a random direction $\alpha$ and $m_1$ and $m_2$.
+		\begin{figure}[!htbp]
+			\centering
+			\includegraphics[width=0.65\textwidth]{./06-MAPPROJ/FIGS/lineairevergroting.eps}
+			\caption{Determination of the linear modulus $m$}
+			\label{fig:linear-modulus-relation}
+		\end{figure}
+		It can be demonstrated that we obtain~:
+		\begin{equation}
+			% m^2 &=& {m_1}^2 \cos^2 \alpha + {m_2}^2 \sin^2 \alpha \\
+			\label{eq:tissot-polar-ellips}
+			\frac{1}{m^2} = \frac{1}{{m_1}^2} \cos^2 \alpha_P + \frac{1}{{m_2}^2} \sin^2 \alpha_P
+		\end{equation}
+		Equation~\ref{eq:tissot-polar-ellips} has as variable the projected angle$\alpha_P$ and is determined on the obtained image.
+
+		On the original a unit circle is obtained  by rotating  the infinitely small distance $ds$, taken as unity distance , for all angles $\alpha \in [\degprint{0} \ldots{} \degprint{180}]$. For each direction $\alpha$, the equation~\ref{eq:tissot-polar-ellips} is valid onto the image in the direction of the projected angle $\alpha_P$.
+
+		The equation of an ellipse expressed in polar coordinates $\left( \rho, \theta \right)$ is given by~:
+		\begin{displaymath}
+			\frac{1}{\rho^2} = \frac{1}{a^2} \cos^2 \theta + \frac{1}{b^2} \sin^2 \theta
+		\end{displaymath}
+		which corresponds to the equation~\ref{eq:tissot-polar-ellips} where $\left( m, \alpha_P \right)$ are the polar coordinates while $\left( m_1, m_2 \right)$ represent the semi-major and semi-minor axis of the projected ellipse.
+
+	\item[Tissot's indicatrix] ~
+
+		\textbf{The indicatrix of Tissot (IT) is the projected ellipse in the image that is the corresponding element of a unit circle on the original}.
+
+		Figure~\ref{fig:tissot-indicatrix} displays in blue the unit circle on the image and the construction of the indicatrix of Tissot (in red) on the image.
+		\begin{figure}[!htbp]
+			\centering
+			\includegraphics[width=0.8\textwidth]{./06-MAPPROJ/FIGS/tissot2.eps}
+			\caption{Tissot's indicatrix (TI)}
+			\label{fig:tissot-indicatrix}
+		\end{figure}
+
+
+	\item[Tissot's indicatrix and local properties of a map projection] ~
+
+		From figure~\ref{fig:linear-modulus-relation} one obtains~:
+		\[
+			\left.
+				\begin{array}{rcl}
+					\tan\alpha &=& \frac{NQ}{MQ} \\
+					\tan\alpha_P &=& \frac{N_P Q_P}{M_P Q_P} \\
+				\end{array}
+			\right\} \Rightarrow
+			\frac{\tan\alpha_P}{\tan\alpha} = \frac{\frac{N_P Q_P}{M_P Q_P}}{\frac{NQ}{MQ}} = \frac{N_P Q_P}{M_P Q_P} \times \frac{MQ}{NQ} = \frac{m_2}{m_1}
+		\]
+		which leads to~:
+		\begin{eqnarray*}
+			\frac{\tan\alpha_p}{\tan\alpha} &=& \frac{m_2}{m_1} \\
+			\frac{\sin \alpha_p \cos \alpha}{\cos \alpha_p \sin\alpha}
+			&=& \frac{m_2}{m_1} \\
+			\frac{\sin\alpha_p \cos\alpha - \cos\alpha_p \sin\alpha}{\sin\alpha_p \cos\alpha + \cos\alpha_p \sin\alpha} =
+			\frac{\sin(\alpha_p-\alpha)}{\sin(\alpha_p+\alpha)} &=& \frac{m_2 - m_1}{m_2 + m_1} \\
+			\sin (\alpha_p - \alpha) &=& \frac{m_2-m_1}{m_2+m_1} \sin(\alpha_p + \alpha)
+		\end{eqnarray*}
+		Since the angular deformation is defined by $\Delta\alpha = \alpha_p - \alpha$ and $\Delta \alpha$ is always kept small, we get~:
+		\begin{eqnarray}
+			\nonumber \sin(\Delta\alpha) &=& \frac{m_2-m_1}{m_2+m_1} \sin(2\alpha + \Delta\alpha) \\
+			\label{eq:angular-modulus}
+			\Delta\alpha &=& \frac{m_2-m_1}{m_2+m_1} \sin(2\alpha)
+		\end{eqnarray}
+
+		Since Tissot's indicatrix is the projection of the unity circle on the original the surface modulus $\mu$ is obtained by~:
+		\begin{equation}
+			\label{eq:surface-modulus}
+			\mu = \frac{\pi m_1 m_2}{\pi} = m_1 m_2
+		\end{equation}
+
+		The equations \ref{eq:tissot-polar-ellips}, \ref{eq:angular-modulus} and \ref{eq:surface-modulus} can be visually translated to characteristics of the Tissot indicatrix.
+		\begin{enumerate}
+			\item \textbf{Conformal projections} conserve the angles, such that $\Delta\alpha = 0 \ldots \forall \alpha$. This is only possible when $m_1 = m_2$. The indicatrix of Tissot is a \textbf{circle} in all points.
+
+			\item \textbf{Equivalent projections} conserve the surfaces, taking into account the scale of the map, such that $\mu = \text{C}^{\text{te}}$ in all points. This is only possible when $\pi m_1  m_2 = \text{C}^{\text{te}}$. The indicatrix of Tissot has the \textbf{same surface} in all points.
+
+			\item \textbf{Equidistant projections}, along the preferred direction characterised by $\alpha_{\text{preferred}}$, have the \textbf{same length along this direction} on the indicatrix of Tissot.
+		\end{enumerate}
+
+\end{description}

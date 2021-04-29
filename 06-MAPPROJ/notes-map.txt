@@ -1,0 +1,65 @@
+
+What is a military map?
+
+In order to understand the difference between a normal map and a military map one should understand basic geography and cartography.
+
+Map is a 2D plane or a 2D paper which depicts the 3D objects of the real world. Inorder to portray a 3D in 2D plane, we have to do some sacrifices, one main thing is the 3D perception or depth perception, which is a natural thing for our human beings. But, 2D representation of these 3D objects had helped us a lot to navigate through our world for milleniums.
+
+Now, the way in which the 3D objects are represented in the 2D using several mathematical models called datums and projections. over the period of several centuries, many mathematicians and cartographers have come up with more accurate datums and projection models.
+
+General definitions of these are:
+
+        Datum - The Earth is shaped like a flattened sphere. This shape is called an ellipsoid. A datum is a model of the earth that is used in mapping. The datum consists of a series of numbers that define the shape and size of the ellipsoid and it's orientation in space. A datum is chosen to give the best possible fit to the true shape of the Earth.
+        Projections - The Earth is curved and maps are flat. The process of flattening out the Earth onto a flat piece of paper or computer screen is a mathematical process called a projection. No matter how you try, the resulting maps always have distortions. There are four types of distortions that map makers consider
+
+        Conformality - are the shapes of the map features accurate
+        Distance - are the distances measured on the map accurate
+        Area - are the areas represented on the map proportional to their true area on the Earth
+        Direction - are directions between points on the map accurately represented
+
+    Source: What is a Datum and a Projection?
+
+Now, as the above two things, Datum and Projections got introduced, it is now the matter of choosing the best datum and projection with minimal distortions or errors. As the 4 mentioned criterias, Conformality, Distance, Area and Direction, which people need all these criterias to be fullfilled with high accuracy, precision and less error? Does a common people need very high accurate maps? for example, A common topographic maps (even military also uses topographic maps) have the level of fullfilling these criterias to minimum. Maps sold to the common people are not shown all the features and elements. Because those are not needed for common people.
+
+But for military or for any armed forces, they need more transparent and open. so, the first major difference between normal topographic map and a military map is, it shows more features and sensitive areas like army bases, or any other secret locations which are never shown in civilian version of topographic maps.
+
+Then comes the accuracy and precision. ofcourse, Armed forces work with precision. I think we don’t want our missiles to attack some other place rather than the needed enemy war base or our surgical strike teams getting into some wrong location due to some error in the projections right? So, the military maps uses more accurate projections and datum to reduce the errors and increase accuracy and precisions for the above mentioned 4 criterias.
+
+Next comes the gridding, generally the topographic maps are gridded to triangulate the points in the real world using the Latitude and Longitude values. Normal topographic maps uses the normal Lat/Long grids over their maps, But the military maps uses more accurate gridded maps, which helps in high precision triangualtions. So, Adding high accuracy datum and projection with extra gridded details to help in triangualtion, means more precise locating, measuring of the points and places.
+
+Military Gridded Maps:
+
+Image Source: Map Information and Selection, 1st Battalion 6th Infantry, US Army, Vietnam
+
+Normal Topographic maps:
+
+Image source: 082J11 - KANANASKIS LAKES - Topographic Map
+
+Another important difference is the contour lines and its accuracy. The military maps has high accurate contour lines depicting the terrain’s profile in more accurate manner than the normal civilian maps.
+
+Now as per India’s national mapping policy designed by the Department of Science and Technology, which governs the Survey of India, they have seperated the maps as 3 types:
+
+1. Topographic maps - These were the maps generated before the new guidelines changes happened during 2005 in the National Mapping policy. These have been stopped printing sice 2005 and only archives are maintained. These were the maps in Everest Datum [1] and Polyconic Projections [1].
+
+2. Open Series Maps (OSM) - These were the new maps developed after the new National Mapping policy changes happened in 2005. These maps uses WGS-1984 Datum [1] and UTM Projection [1]. These maps are all on sale in the Survey of India counters and online purchase for the citizens of India. These maps are mapped in 3 different scales, 1:250,000, 1:50,000 and 1:25,000
+
+3. Defence Series Maps (DSM - not to get confused with DSM, digital surface model) - These are the high precision maps as I explained above. These maps uses WGS-1984 Datum [1] and LCC projection [1]. These are strictly provided only to the armed forces and never to the civilians.
+
+
+
+
+Different Types of Maps Explained
+
+The map of choice for land navigators is the 1:50,000-scale military topographic map. It is important, however, to know how to use the many other products available from the NGA as well. When operating in foreign places, you may discover that NGA map products have not yet been produced to cover your particular area of operations, or they may not be available to your unit when you require them. Therefore, you must be prepared to use maps produced by foreign governments that may or may not meet the standards for accuracy set by NGA. These maps often use symbols that resemble those found on NGA maps but which have completely different meanings. There may be other times when you must operate with any map you can obtain. This might be a commercially produced map run off on a copy machine at higher headquarters. In Grenada, many of our troops used a British tourist map.
+
+Planimetric Map. A planimetric map presents only the horizontal positions for the features represented. It is distinguished from a topographic map by the omission of relief, normally represented by contour lines. Sometimes, it is called a line map.
+
+Topographic Map. A topographic map portrays terrain features in a measurable way, as well as the horizontal positions of the features represented. The vertical positions, or relief, are normally represented by contour lines on military topographic maps. On maps showing relief, the elevations and contours are measured from a specific vertical datum plane, usually mean sea level.
+
+Photomap. A photomap is a reproduction of an aerial photograph upon which grid lines, marginal data, place names, route numbers, important elevations, boundaries, and approximate scale and direction have been added.
+
+Joint Operations Graphics. Joint operations graphics are based on the format of standard 1:250,000 medium-scale military topographic maps, but they contain additional information needed in joint air-ground operations. Along the north and east edges of the graphic, detail is extended beyond the standard map sheet to provide overlap with adjacent sheets. These maps are produced both in ground and air formats. Each version is identified in the lower margin as either joint operations graphic (air) or joint operations graphic (ground). The topographic information is identical on both, but the ground version shows elevations and contour in meters and the air version shows them in feet. Layer (elevation) tinting and relief shading are added as an aid to interpolating relief. Both versions emphasize airlanding facilities (shown in purple), but the air version has additional symbols to identify aids and obstructions to air navigation.
+
+Foreign Maps. Foreign maps have been compiled by nations other than our own. When they must be used, the marginal information and grids are changed to conform to our standards, if time permits. The scales may differ from our maps, but they do express the ratio of map distance to ground distance and can be used in the same way. The legend must be used since the map symbols almost always differ from ours. Because the accuracy of foreign maps varies considerably, they are usually evaluated in regard to established accuracy standards before they are issued to our troops.
+
+

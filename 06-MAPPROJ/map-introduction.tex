@@ -1,0 +1,99 @@
+\section{Introduction to map projections} % (fold)
+\label{sec:introduction_to_map_projections}
+
+
+In mathematics one speaks of an ``application'' or ``function'' when elements of one space, named the ``original'', are added to elements of a second space, called the ``image'' or ``destination''. The dimensions of the involved spaces are not limited.
+
+Map projections can be interpreted mathematically as applications  in which the original is either a revolution ellipsoid or a sphere and the image is a (map) plane. The mathematical application goes from ${\cal{R}}^{2} \rightarrow {\cal{R}}^{2}$.
+
+If one has to map small areas then it is often sufficient to locally consider the earth as a plane obtaining a similarity image without deformations. If the  zone to map is more extensive, the shape of the earth must be approximated by a sphere or a revolution  ellipsoid resulting in a distorted image~: distances, angles and surfaces undergo deformations and are not correctly represented on the image or map.
+
+A cartographic image of the earth or of a local area determines the graphic application of an ellipsoid surface (or spherical surface) or part of it to a flat plane. The shape of the  surface to be mapped is given by the ellipsoidal or spherical coordinates $\left( \lambda, \varphi \right)$ of the points on this surface.
+
+A cartographic projection (Figure~\ref{fig:map-projection}) defines the plane coordinates $\left( x \equiv E, y \equiv N \right)$\footnote{It is preferable to specify the mapped coordinates by $\left( E, N\right)$ since for some projections, the $x$-axis is oriented towards $N$.}  by the following analytic functions~:
+\begin{equation}
+	\left\{
+		\begin{array}{l}
+			x \equiv E = f_{1} \left( \lambda, \varphi, a, e \right) \\
+			y \equiv N = f_{2} \left( \lambda, \varphi, a, e \right) \\
+		\end{array}
+	\right.
+	\label{eq:map-equations}
+\end{equation}
+\begin{figure}[htbp]
+	\centering
+	\scalebox{0.95}{\input{./06-MAPPROJ/FIGS/cartoproj.pdf_t}}
+	\caption{The map projection}
+	\label{fig:map-projection}
+\end{figure}
+
+
+Comprehensive handle of thematic layers allows to overlay, show or hide map features such as height contour lines, cities, roads, context, \ldots{}, allowing to going from a very simple to a very complex and realistic mapping experience (Figure~\ref{fig:map-layers}).
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=.95\textwidth]{./06-MAPPROJ/FIGS/icon-maps-layers2.png}
+	\caption{Adding layers to a map projection}
+	\label{fig:map-layers}
+\end{figure}
+Specific layers on military topographic maps are the height lines, soil usage, coordinate systems and grids, \ldots{}. During operations the location of platoons, companies, headquarters or communication lines are added in a separate (operational) layer(s).
+
+
+
+\section{Unwrapping the sphere or ellipsoid to a plane} % (fold)
+\label{sec:unwrapping_the_sphere_to_a_plane}
+
+Mapmakers have developed hundreds of map projections, over several thousand years. Three large families of map projection, plus several smaller ones, are generally acknowledged. These are based on the types of geometric shapes that are used to transfer features from a sphere or ellipsoid to a plane~\cite{map-families}. Map projections are based on developable surfaces, and the three traditional families consist of cylinders, cones, and planes. They are used to classify the majority of projections. Which developable surface to use for a projection depends on what region is to be mapped, its geographical extent, and the geometric properties that areas, boundaries, and routes need to have, given the purpose of the map.
+
+The systematic transformation of the latitudes and longitudes of locations from the surface of the globe into locations on a plane is needed to ``\emph{flatten}'' the mathematical model of the earth. All projections of a sphere or ellipsoid on a plane necessarily distort the surface in some way and to some extent, because the sphere and the ellipsoid are \textbf{non developable surfaces}.
+
+A \textbf{developable surface} is a surface that can be unfolded or unrolled into a plane or
+sheet without stretching, tearing or shrinking the obtained image. The cylinder, cone and the plane are such developable surfaces and are used in an intermediate step as auxiliary or intermediate surface in map projections. Depending on the chosen developable surface, the map projection~\ref{eq:map-equations} can not be performed in a single step. The projection onto the developable surfaces cone or plane introduce polar coordinates (Figure~\ref{fig:polar-coordinates}) as intermediate stage~:
+\begin{displaymath}
+	\begin{array}{ll}
+		\text{stage 1: geographic to polar coordinates:} & \left( \lambda, \varphi \right) \rightarrow \left( \rho, \theta \right) \\
+		\text{stage 2: polar to cartesian map coordinates:} & \left( \rho, \theta \right) \rightarrow \left( E, N \right)
+	\end{array}
+\end{displaymath}
+
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=0.75\textwidth]{./06-MAPPROJ/FIGS/cartorefsyst.eps}
+	\caption{Using polar coordinates as intermediate step}
+	\label{fig:polar-coordinates}
+\end{figure}
+
+
+\section{Classification of projection systems} % (fold)
+\label{sec:classification_of_projection_systems}
+
+
+Map projections are classified according to~:
+\begin{enumerate}
+	\item \textbf{Global properties} \newline{}
+	The mathematical model of the earth, be it the simple spherical model or the more realistic revolution ellipsoid, are non developable surfaces. These surfaces cannot be stretched out on a plane without distortions. To overcome this problem the earth is first projected onto a developable surface which can be opened along a line and laid out onto a plane. The global properties of a map projections are based on the selected auxiliary surface  and (mostly) examine the relative orientation of meridian and parallel lines after the projection.
+
+	The most often used auxiliary surfaces are~:
+	\begin{enumerate}
+		\item \textbf{cylinder} (cylindrical projection)
+		\item \textbf{cone} (conic projection)
+		\item \textbf{plane} (azimuthal projection).
+	\end{enumerate}
+
+	\item \textbf{Local properties} \newline{}
+	The projection of a non developable surfaces onto a plane is inherently accompanied by distortions of directions or angles, surfaces and distances. Some map projections conserve either one of these deformations, meaning that the value on the terrain correspond with the value measured on the map if the map scale is taken into account~:
+	\begin{enumerate}
+		\item \textbf{conformal} projections conserve the directions or angles,
+		\item \textbf{equal-area} projections conserve the surfaces,
+		\item \textbf{equidistant} projections conserve the distances\footnote{Equidistant projections only conserve the distances along a preferred direction.}.
+	\end{enumerate}
+
+	\item \textbf{Aspect of the projection} \newline{}
+	The aspect of a projection is determined by the orientation of the auxiliary surface with regard to the rotation axis $PP'$ of the earth.
+	\begin{enumerate}
+		\item \textbf{direct} if the axis coincides with the rotation axis $PP'$,
+		\item \textbf{transverse} if the axis is perpendicular to the rotation axis	$PP'$
+		\item \textbf{oblique} in all other cases.
+	\end{enumerate}
+\end{enumerate}
+
+
