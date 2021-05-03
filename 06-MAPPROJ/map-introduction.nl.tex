@@ -1,0 +1,102 @@
+\section{Inleiding tot kaartprojecties} % (fold)
+\label{sec:introduction_to_map_projections}
+
+
+In de wiskunde spreekt men van een ``afbeelding'' of ``functie'' wanneer elementen van een ruimte, het ``origineel'' genaamd, worden toegevoegd aan elementen van een tweede ruimte, de ``afbeelding'' of ``bestemming'. De dimensies van de betrokken ruimtes zijn niet beperkt.
+
+Kaartprojecties kunnen wiskundig worden geïnterpreteerd als toepassingen waarin het origineel een (omwentelings-)ellipsoïde of een bol is en de afbeelding een (kaart) vlak is. De wiskundige afbeelding gaat van ${\cal {R}} ^ {2} \rightarrow {\cal {R}} ^ {2}$.
+
+Als men kleine gebieden in kaart moet brengen, is het vaak voldoende om de aarde plaatselijk te beschouwen als een vlak zodat een beeld  zonder vervormingen verkregen wordt. Als de te karteren zone uitgebreider is, moet de vorm van de aarde worden benaderd door een bol of een omwentelingsellipsoïde, wat resulteert in een vertekend beeld~: afstanden, hoeken en oppervlakken ondergaan vervormingen en worden niet correct weergegeven op de afbeelding of kaart.
+
+Een cartografisch beeld van de aarde of van een lokaal gebied wordt bepaald door de grafische afbeelding van een ellipsoïdaal (of bolvormig) oppervlak of een deel ervan op een plat vlak. De vorm van het in kaart te brengen oppervlak wordt gegeven door de ellipsoïdale of bolvormige coördinaten $\left (\lambda, \varphi \right) $ van de punten op dit oppervlak.
+
+
+Een cartografisch projectie (Figuur~\ref{fig:map-projection}) definieert de vlakke coördinaten $\left( x \equiv E, y \equiv N \right)$\footnote{Bij voorkeur worden de vlakke kaartcoördinaten aangeduid door $\left( E, N\right)$, voor sommige projecties stelt de  $x$-as de richting van het noorden $N$ voor wat voor verwarring kan zorgen.}  door de volgende analytische functie~:
+\begin{equation}
+	\left\{
+		\begin{array}{l}
+			x \equiv E = f_{1} \left( \lambda, \varphi, a, e \right) \\
+			y \equiv N = f_{2} \left( \lambda, \varphi, a, e \right) \\
+		\end{array}
+	\right.
+	\label{eq:map-equations}
+\end{equation}
+\begin{figure}[htbp]
+	\centering
+	\scalebox{0.95}{\input{./06-MAPPROJ/FIGS/cartoproj.pdf_t}}
+	\caption{De kaartprojectie}
+	\label{fig:map-projection}
+\end{figure}
+
+
+Door superpositie van thematische lagen worden  kenmerken zoals hoogtelijnen, steden, wegen, context, \ldots{}  over elkaar gelegd, weergegeven of verborgen, waardoor het mogelijk wordt om van een zeer eenvoudige naar een zeer complexe en realistische kaartervaring te gaan (Figuur~\ref{fig:map-layers}).
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=.95\textwidth]{./06-MAPPROJ/FIGS/icon-maps-layers2.png}
+	\caption{Thematische lagen}
+	\label{fig:map-layers}
+\end{figure}
+Specifieke lagen op militaire topografische kaarten zijn de hoogtelijnen, bodemgebruik, coördinatensystemen en rasters, \ldots{}. Tijdens operaties worden de locatie van pelotons, companies, headquarters of communicatielijnen toegevoegd in een aparte (operationele) laag of lagen.
+
+\section{Ontwikkeling van een ellipsoïde of bol tot een vlak} % (fold)
+\label{sec:unwrapping_the_sphere_to_a_plane}
+
+Cartografen hebben honderden kaartprojecties ontwikkeld gedurende honderden jaren. Drie grote families van kaartprojecties, alsook enkele minder verspreide, worden algemeen erkend. Deze zijn gebaseerd op de soorten geometrische vormen die worden gebruikt om objecten van een bol of ellipsoïde naar een vlak over te brengen~\cite{map-families}. Kaartprojecties zijn gebaseerd op ontwikkelbare oppervlakken en de drie traditionele families baseren zich op cilinders, kegels en vlakken. Ze worden gebruikt om de meeste projecties te classificeren. Welk ontwikkelbaar oppervlak voor een projectie moet worden gebruikt, hangt af van welk gebied in kaart wordt gebracht, de geografische omvang ervan en de geometrische eigenschappen die gebieden, grenzen en routes moeten hebben, gelet op het doel van de kaart.
+
+De systematische transformatie van de breedtegraden en lengtegraden van locaties vanaf het aardoppervlak naar locaties op een vlak is nodig om het wiskundige model van de aarde te ``\emph{afvlakken}''. Alle projecties van een bol of ellipsoïde op een vlak vervormen noodzakelijkerwijs het oppervlak op de een of andere manier en in zekere mate, omdat de bol en de ellipsoïde \textbf{niet ontwikkelbare oppervlakken} zijn.
+
+Een \textbf{ontwikkelbaar oppervlak} is een oppervlak dat kan worden uitgevouwen of uitgerold tot een vlak zonder het verkregen beeld uit te rekken, te scheuren of te verkleinen. De cilinder, kegel en het vlak zijn zulke ontwikkelbare oppervlakken en worden in een tussenstap gebruikt als hulp- of tussenoppervlak bij kaartprojecties. Afhankelijk van het gekozen ontwikkelbare oppervlak, kan de kaartprojectie~\ref{eq:map-equations} niet in een enkele stap worden uitgevoerd. De projectie op de ontwikkelbare oppervlakken kegel of vlak verloopt via een tussenstap waarbij poolcoördinaten (Figuur~\ref{fig:polar-coordinates}) gebruikt worden~:
+
+\begin{displaymath}
+	\begin{array}{ll}
+		\text{Stap 1: geografische naar polaire coördinaten:} & \left( \lambda, \varphi \right) \rightarrow \left( \rho, \theta \right) \\
+		\text{Stap 2: polaire naar kaartcoördinaten:} & \left( \rho, \theta \right) \rightarrow \left( E, N \right)
+	\end{array}
+\end{displaymath}
+
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=0.75\textwidth]{./06-MAPPROJ/FIGS/cartorefsyst.eps}
+	\caption{Polaire coördinaten als tussenstap}
+	\label{fig:polar-coordinates}
+\end{figure}
+
+
+\section{Classificatie van projectiesystemen} % (fold)
+\label{sec:classification_of_projection_systems}
+
+Kaartprojecties worden geklasseerd volgens~:
+\begin{enumerate}
+	\item \textbf{Globale eigenschappen} \newline{}
+		Het wiskundige model van de aarde, of het nu het eenvoudige bolvormige model is of de meer realistische omwentelingsellipsoïde, zijn niet-ontwikkelbare oppervlakken. Deze oppervlakken kunnen niet zonder vervormingen in een vlak worden geprojecteerd. Om dit probleem op te lossen, wordt de aarde eerst geprojecteerd op een ontwikkelbaar oppervlak dat langs een genererende lijn kan worden geopend en op een vlak kan worden gelegd. De globale eigenschappen van een kaartprojectie zijn gebaseerd op het geselecteerde hulpoppervlak en onderzoeken (meestal) de relatieve oriëntatie van meridiaan- en parallellen na de projectie.
+
+		De meest gebruikte hulpvlakken zijn~;
+		\begin{enumerate}[a.]
+			\item \textbf{cylinder} (cilindrische projectie)
+			\item \textbf{kegel} (conische	 projectie)
+			\item \textbf{vlak} (azimuthale projectie).
+		\end{enumerate}
+
+	\item \textbf{Lokale eigenschappen} \newline{}
+		De projectie van een niet ontwikkelbaar oppervlak op een vlak gaat inherent gepaard met vervormingen van richtingen of hoeken, oppervlakken en afstanden. Sommige kaartprojecties behouden een van deze vervormingen, wat betekent dat de waarde op het terrein overeenkomt met de waarde gemeten op de kaart als de kaartschaal in aanmerking wordt genomen ~:
+		\begin {enumerate}
+			\item \textbf{conform} projecties behouden de richtingen of hoeken,
+			\item \textbf{equivalent of \emph{equal-area}} projecties behouden de oppervlakken,
+			\item \textbf{equidistant} projecties behouden de afstanden \footnote{Equidistante projectes behouden  de afstanden alleen langs een voorkeursrichting.}.
+		\end {enumerate}
+
+	\item \textbf{Aspect van de projectie} \newline{}
+		Het aspect van een projectie wordt bepaald door de oriëntatie van de as van het hulpoppervlak ten opzichte van de rotatieas $PP'$ van de aarde.
+		\begin {enumerate}
+			\item \textbf{direct} als de as samenvalt met de rotatieas $PP'$,
+			\item \textbf{transversaal} als de as loodrecht op de rotatieas $PP'$ staat
+			\item \textbf{scheef (of schuin)} in alle andere gevallen.
+		\end {enumerate}
+\end{enumerate}
+
+\end{document}
+
+
+
+
+
