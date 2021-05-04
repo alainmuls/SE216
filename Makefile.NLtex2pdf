@@ -17,7 +17,8 @@ MASTERTEX=$(PROJNAME).tex
 # should always be the "all" rule, so that "make" and "make all" are identical.
 all: $(PDFFILE)
 
-DEP=$(shell find . -name "*.sty" -o -name "*.jpg" -o -name "*.png" -o -name "*.fig"  -o -name "*.eps" -o -name "*.nl.tex"  -o -name "*.bib")
+# DEP=$(shell find . -name "*.sty" -o -name "*.jpg" -o -name "*.png" -o -name "*.fig"  -o -name "*.eps" -o -name "*.nl.tex"  -o -name "*.bib")
+DEP=$(shell find .  -name "*.nl.tex" -o -name "*.bib" -o -name "*.fig" -o -name "*.sty")
 # DEP=$(shell find . -name "*.sty"   -o -name "*.bib")
 
 # MAIN LATEXMK RULE
@@ -30,8 +31,8 @@ DEP=$(shell find . -name "*.sty" -o -name "*.jpg" -o -name "*.png" -o -name "*.f
 # missing file reference and interactively asking you for an alternative.
 
 # $(PDFFILE): $(MASTERTEX) $(DEP)
-$(PDFFILE): $(MASTERTEX)
-	latexmk -pdf -output-directory=$(OUTDIR) -pdflatex="pdflatex -interactive=nonstopmode" -use-make $<
+$(PDFFILE): $(DEP)
+	latexmk -pdf -output-directory=$(OUTDIR) -pdflatex="pdflatex -interactive=nonstopmode" -use-make $(MASTERTEX)
 	cp $(OUTDIR)/$(PDFFILE) .
 
 cleanall:

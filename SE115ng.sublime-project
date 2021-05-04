@@ -61,4 +61,8 @@
         //         "shell_cmd": "cd ~/Documents/CURSUSSEN/SE115ng; make -f Makefile handout"
         // },
     ],
+    "settings": {
+		"buildview.enabled": true,
+		"buildview.scroll": "top"
+	}
 }
