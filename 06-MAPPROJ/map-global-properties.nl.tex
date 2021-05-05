@@ -160,8 +160,8 @@ De globale eigenschappen van kaartprojecteis is functies van het gebruikte hulpo
 		\begin{figure}[!htbp]
 			\centering
 			\includegraphics[width=0.85\textwidth]{./06-MAPPROJ/FIGS/antartica.jpg}
-			% \caption{Azimuthal projection of Antarctica}
-			% \label{fig:antartica}
+			\caption{Azimuthale projectie van Antarctica}
+			\label{fig:antartica}
 		\end{figure}
 
 	\end{description}
@@ -169,3 +169,77 @@ De globale eigenschappen van kaartprojecteis is functies van het gebruikte hulpo
 
 \subsection{Meerdere standaard parallellen of centrale meridianen}
 
+Zoals vermeld in voorgaande paragrafen, is een veel voorkomende variatie het hebben van meer dan één `contactpunt van het hulpoppervlak' met  de aarde, dit impliceert twee of meer standaardparallellen (of centrale meridianen). De gebieden nabij de standaardparallel (centrale meridiaan) hebben minder vervorming dan die verder weg van het `aanraakpunt van het hulpoppervlak'. Door twee standaardparallellen (centrale meridianen) te hebben, worden de vervormingsniveaus op de kaart tot een minimum in absolute waarde beperkt en wordt de algehele nauwkeurigheid van de kaart vergroot.
+
+Figuur~\ref{fig:standard-parallel}  illustreert hoe de afstand vanaf het 'raakpunt van het hulpoppervlak' tot meer of minder vervorming leidt. Dezelfde figuur projecteert hetzelfde oppervlak met behulp van 2 standaardparallellen die het aardoppervlak snijden. Over de hele lijn is de afstand tot het aardoppervlak veel kleiner en daardoor ook minder vervormingen.
+\begin{figure}[!htbp]
+	\centering
+	\scalebox{0.8}{\input{./06-MAPPROJ/FIGS/cylindrical-parts.pdf_t}}
+	\caption{Standaard parallellen}
+	\label{fig:standard-parallel}
+\end{figure}
+
+Figuur~\ref{fig:comparison-tangent-secant} toont een vergelijking van rakende (\emph{tangent}) en snijdende (\emph{secant}) cilindrische, conische en azimuthale kaartprojecties met standaardparallellen in rood weergegeven.
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=0.85\textwidth]{./06-MAPPROJ/FIGS/map-tangent-secant.png}
+	\caption{Vergelijking van rakende (\emph{tangent}) en snijdende (\emph{secant}) projecties}
+	\label{fig:comparison-tangent-secant}
+\end{figure}
+
+Als voorbeeld nemen we een snijdende kegelvormige projectie volgens twee standaardparallellen.
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=0.65\textwidth]{./06-MAPPROJ/FIGS/standard-parallels-cone.jpg}
+	\caption{Conische snijdende projectie}
+	\label{fig:conic-secant}
+\end{figure}
+
+Bij de keuze van de standaardparallellen is aangewezen om ze ongeveer 1/4 tot 1/3 van de rand van de kaart te kiezen, dit minimaliseert de (absolute) vervorming over de kaart. In het geval van een kaart van Australië die zich  uitstrekt van ongeveer \hdegprint{S}{10} tot \hdegprint{S}{45} zijn de meest gebruikte standaardparallellen \hdegprint{S}{18} en \hdegprint{S}{36}.
+
+Figuur~\ref{fig:australia} stelt twee kaarten voor die beide dezelfde kegelprojectie gebruiken. De eerste gebruikt slechts één standaardparallel en de tweede gebruikt twee standaardparallellen. Het verschil tussen de beide projecties is groot, voor andere projecties (zoals de conforme conische Lambert (Lambert Conformal Conic) projectie) is het verschil niet zo dramatisch.
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=0.95\textwidth]{./06-MAPPROJ/FIGS/australia-standard-parallel.png}
+	\caption{Kegelprojecties van Australië}
+	\label{fig:australia}
+\end{figure}
+
+De figuur~\ref{fig:map-families} geeft een overzicht ban de 3 belangrijkste globale kenmerken van kaartprojecties.
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=0.75\textwidth]{./06-MAPPROJ/FIGS/projection-families-tr.png}
+	\caption{Families van kaartprojecties}
+	\label{fig:map-families}
+\end{figure}
+
+\subsection{Het aspect van een projectie}
+\label{ssec:aspect-projection}
+
+Het \textbf{aspect} van een kaartprojectie beschrijft hoe het ontwikkelbare hulpoppervlak georiënteerd is ten opzichte van de aarde (Figuur~\ref{fig:aspect-projectie}). Het aspect is~:
+\begin {itemize}
+\item \textbf{direct} of \textbf{normal} als de as van het hulpvlak samenvalt met de rotatieas $PP'$,
+\item \textbf{transversaal} als de as van het hulpvlak loodrecht staat op de rotatieas $PP'$ en dus in het equatoriale vlak ligt,
+\item \textbf{oblique} voor alle andere oriëntaties.
+\end {itemize}
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=0.70\textwidth]{./06-MAPPROJ/FIGS/aspect-projection.jpg}
+	\caption{Het aspect van een kaartprojecties}
+	\label{fig:aspect-projection}
+\end{figure}
+
+
+\subsection{Eigenschapsdriehoek van kaartprojecties} % (fold)
+\label{sub:property_triangle_of_map_projections}
+
+
+Het combineren van de globale eigenschappen met het aspect van een projectie en de locatie van het projectiepunt leidt tot de eigenschapsdriehoek van kaartprojecties (Figuur~\ref{fig:eigenschap-driehoek}).
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=0.75\textwidth]{./06-MAPPROJ/FIGS/map-projections-triangle.png}
+	\caption{Eigenschapsdriehoek van kaartprojecties}
+	\label{fig:property-triangle}
+\end{figure}
+
+\clearpage
