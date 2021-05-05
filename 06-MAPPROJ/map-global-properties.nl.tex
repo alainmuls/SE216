@@ -10,7 +10,7 @@ De globale eigenschappen van een projectie hebben betrekking op de geometrische 
 \item $(E, N)$ en $(\rho, \theta)$ vertegenwoordigen de cartesische en polaire coördinaten  verkregen na projectie.
 \end{compactitem}
 
-
+De globale eigenschappen van kaartprojecteis is functies van het gebruikte hulpoppervlak~:
 \begin{description}
 	\item[Cilindrische projecties] ~
 
@@ -48,44 +48,43 @@ De globale eigenschappen van een projectie hebben betrekking op de geometrische 
 		\end{compactitem}
 
 
-		Een andere overweging is of de cilinder de te projecteren zone raakt (\emph{tangent}), of snijdend (\emph{secant}) is zodat de cilinder de te projecteren zone door deze snijding deze zone in verschillende delen opsplitst.
+		Een andere overweging is of de cilinder de te projecteren zone raakt (\emph{tangent}), of snijdend (\emph{secant}) is zodat de cilinder de te projecteren zone door deze snijding deze zone in verschillende delen opsplitst (Figuur~\ref{fig:projection-tangent-secant}).
 		\begin{figure}[!htbp]
 			\centering
 			\includegraphics[width=0.85\linewidth]{./06-MAPPROJ/FIGS/cylindrical-projection-tangent-secant.png}
-			% \caption{Rakende (\emph{tangent}) en snijdende (\emph{secant}) cilindrische projecties}
-			% \label{fig:projection-tangent-secant}
+			\caption{Rakende (\emph{tangent}) en snijdende (\emph{secant}) cilindrische projecties}
+			\label{fig:projection-tangent-secant}
 		\end{figure}
 
 		Een van de variaties van cilindrische projecties is de Transverse Mercator, waarbij de cilinder de aarde  niet raakt langs de evenaar maar langs een gekozen meridiaan, een behandeling die voordelen heeft bij het tekenen van kaarten die lang zijn in de noord-zuid richting. De Transverse Mercator projectie wordt over de hele wereld veel gebruikt en werkt vooral goed voor het in kaart brengen van gebieden die kleiner zijn dan een paar graden in de lengterichting, zoals een staat of provincie.
 
-		De Transverse Mercator is een herziening van de standaard Mercator projectie waarbij de cilinder longitudinaal langs een meridiaan loopt in plaats van langs de evenaar. Deze conforme projectie behoudt niet de ware richting (vooral duidelijk op grote schaal), maar deze vervorming kan worden geminimaliseerd door de centrale meridiaan in het te projecteren te plaatsen~; daartoe werd het Universal Transverse Mercator (UTM) ingevoerd die de aarde volgens de lengtegraad opdeelt in verschillende zones elk met hun eigen centrale meridiaan.
+		De Transverse Mercator is een herziening van de standaard Mercator projectie waarbij de cilinder longitudinaal langs een meridiaan loopt in plaats van langs de evenaar. Deze conforme projectie behoudt niet de ware richting (vooral duidelijk op grote schaal), maar deze vervorming kan worden geminimaliseerd door de centrale meridiaan in het te projecteren te plaatsen~; daartoe werd het Universal Transverse Mercator (UTM) ingevoerd die de aarde volgens de lengtegraad opdeelt in verschillende zones elk met hun eigen centrale meridiaan (Figuur~\ref{fig:transverse-mercator}).
 		\begin{figure}[!htbp]
 			\centering
 			\includegraphics[width=0.65\textwidth]{./06-MAPPROJ/FIGS/transverse-mercator-1zone.png}
-			% \caption{Transversale Mercator-projectie. Het kaartcentrum bevindt zich op \hdegprint{E}{0}, \hdegprint{N}{0}. Linkerrand is nabij \hdegprint{W}{85}, rechterrand is nabij \hdegprint{E}{85}. Bron: Lars H. Rohwedder.}
-			% \label{fig:transverse-mercator}
+			\caption{Transversale Mercator-projectie. Het kaartcentrum bevindt zich op \hdegprint{E}{0}, \hdegprint{N}{0}. Linkerrand is nabij \hdegprint{W}{3}, rechterrand is nabij \hdegprint{E}{3}. Bron: Lars H. Rohwedder.}
+			\label{fig:transverse-mercator}
 		\end{figure}
 
 	\item[Conische projecties] ~
 
 		Een conische of kegelprojectie wordt bekomen door de projectie van de ellipsoïde of  wereldbol op een kegel. Voor het normale aspect ligt de top of het hoogste punt van de kegel op de poolas $PP'$ van de aarde. Kegelvormige projecties geven vaak minder vervorming op middelhoge en hoge breedtegraden dan cilindrische projecties en worden meestal gebruikt voor regionale / nationale kaarten van gebieden op gemiddelde breedtegraden, zoals België.
 
-		De kegel wordt vervolgens opengesneden langs een van de genererende rechten die overeenkomen met de geprojecteerde meridianen, en uitgerold tot een platte kaart.
-		 % (Figuren~\ref{fig:conic-projection-1} en \ref{fig:conic-projection-2}).
+		De kegel wordt vervolgens opengesneden langs een van de genererende rechten die overeenkomen met de geprojecteerde meridianen, en uitgerold tot een platte kaart. (Figuren~\ref{fig:conic-projection-1} en \ref{fig:conic-projection-2}).
 
 		\begin{figure}[!htbp]
 			\centering
 			\includegraphics[width=0.85\textwidth]{./06-MAPPROJ/FIGS/conic1.png}
-			% \caption{Projection onto a cone}
-			% \label{fig:conic-projection-1}
+			\caption{Projectie op de kegel}
+			\label{fig:conic-projection-1}
 		\end{figure}
 
 
 		\begin{figure}[!htbp]
 			\centering
 			\includegraphics[width=0.85\textwidth]{./06-MAPPROJ/FIGS/conic2.png}
-			% \caption{Projection onto a map}
-			% \label{fig:conic-projection-2}
+			\caption{Projectie op de kaart}
+			\label{fig:conic-projection-2}
 		\end{figure}
 
 
@@ -119,22 +118,22 @@ De globale eigenschappen van een projectie hebben betrekking op de geometrische 
 			\begin{figure}[!htbp]
 				\centering
 				\includegraphics[width=0.57\textwidth]{./06-MAPPROJ/FIGS/Orthographic-Projection.png}
-				% \caption{Orthographic azimuthal projection}
-				% \label{fig:orthographic}
+				\caption{Orthografische azimuthale projectie}
+				\label{fig:orthographic}
 			\end{figure}
 			\item \textbf{stereografisch}: projectie centrum ligt op de tegenovergestelde kant van het raakpunt van het vlak
 			\begin{figure}[!htbp]
 				\centering
 				\includegraphics[width=0.57\textwidth]{./06-MAPPROJ/FIGS/Stereographic-Projection.png}
-				% \caption{Stereographic azimuthal projection}
-				% \label{fig:stereographic}
+				\caption{Stereografisch azimuthale projectie}
+				\label{fig:stereographic}
 			\end{figure}
 			\item \textbf{gnomonisch}: projectie centrum ligt in het centrum van de aarde
 			\begin{figure}[!htbp]
 				\centering
 				\includegraphics[width=0.57\textwidth]{./06-MAPPROJ/FIGS/Gnomonic-Projection.png}
-				% \caption{Gnomonic azimuthal projection}
-				% \label{fig:gnomonic}
+				\caption{Gnomonische azimuthale projectie}
+				\label{fig:gnomonic}
 			\end{figure}
 		\end{itemize}
 
@@ -165,112 +164,8 @@ De globale eigenschappen van een projectie hebben betrekking op de geometrische 
 			% \label{fig:antartica}
 		\end{figure}
 
-\end{description}
-
-\end{document}
+	\end{description}
 
 
+\subsection{Meerdere standaard parallellen of centrale meridianen}
 
-\subsubsection{Azimuthal projections}
-
-
-
-These projections:
-\begin{itemize}
-	\item have distortions increasing away from the central point,
-	\item have very small distortions near the centre point (the `touch point of the plane'),
-	\item compass direction is only correct from the centre point to another feature, not between other features,
-	\item are not usually used near the equator, because other projections better represent the features in this area.
-\end{itemize}
-
-The global properties of azimuthal projections are~:
-
-\end{document}
-
-
-\subsubsection{Multiple Standard Parallels or Central Meridians}
-
-As mentioned in previous paragraphs, one very common variation is to have more than one `touch point of the auxiliary surface' to the earth, i.e. two or more Standard Parallels (or Central Meridians).  The areas near the Standard Parallel (Central Meridian) have less distortion than those further away from the `touch point of the auxiliary surface'.  By having two Standard Parallels (Central Meridians) the distortion levels across the map are kept to a minimum and increase the overall accuracy of the map.
-
-Consider figure~\ref{fig:standard-parallel} which illustrates how distance away from the 'touch point of the auxiliary surface' results in distortions. The same figure projects the same surface using 2 standard parallels crossing the earth's surface.  Across the whole line the distance to the surface of the Earth is much less and therefore distortions are less.
-
-\begin{figure}[!htbp]
-	\centering
-	\scalebox{0.8}{\input{./06-MAPPROJ/FIGS/cylindrical-parts.pdf_t}}
-	\caption{Standard parallels}
-	\label{fig:standard-parallel}
-\end{figure}
-
-
-
-
-
-Figure~\ref{fig:comparison-tangent-secant} gives a comparison of tangent and secant cylindrical, conic and azimuthal map projections with standard parallels shown in red.
-\begin{figure}[!htbp]
-	\centering
-	\includegraphics[width=0.85\textwidth]{./06-MAPPROJ/FIGS/map-tangent-secant.png}
-	\caption{Comparison of tangent versus secant projections}
-	\label{fig:comparison-tangent-secant}
-\end{figure}
-
-
-Using a conic projection as an example, the cone slices through the earth, thereby touching the surface of the Earth in two places and creating two Standard Parallels.
-\begin{figure}[!htbp]
-	\centering
-	\includegraphics[width=0.65\textwidth]{./06-MAPPROJ/FIGS/standard-parallels-cone.jpg}
-	\caption{Conic secant projection}
-	\label{fig:conic-secant}
-\end{figure}
-
-
-When placing the Standard Parallels, it is best to have them about 1/4 to 1/3 of the way in from the edge of the map  this minimises the distortion across the map.  For example, in the case of a map of Australia which extends from about \hdegprint{S}{10} to \hdegprint{S}{45} the Standard Parallels most commonly used are \hdegprint{S}{18} and \hdegprint{S}{36}.
-
-Figure~\ref{fig:australia} represents  two maps both use the same Conic Projection.  The first uses only one Standard Parallel and the second uses two Standard Parallels.  With this projection the difference between the two is dramatic; with others (such as the Lambert Conformal Conic) the difference is not as dramatic.
-\begin{figure}[!htbp]
-	\centering
-	\includegraphics[width=0.95\textwidth]{./06-MAPPROJ/FIGS/australia-standard-parallel.png}
-	\caption{Conic projections of Australia}
-	\label{fig:australia}
-\end{figure}
-
-
-
-Figure~\ref{fig:map-families} gives an overview of the 3 main global properties of maps projections.
-\begin{figure}[!htbp]
-	\centering
-	\includegraphics[width=0.75\textwidth]{./06-MAPPROJ/FIGS/projection-families-tr.png}
-	\caption{Map projection families}
-	\label{fig:map-families}
-\end{figure}
-
-
-\subsection{The aspect of a projection}
-\label{ssec:aspect-projection}
-
-The \textbf{aspect} of a map projection describes how the developable auxiliary surface is oriented relative to the earth (Figure~\ref{fig:aspect-projection}). The aspect is~:
-\begin{itemize}
-	\item \textbf{direct} or \textbf{normal} when the axis of the auxiliary surface coincides with the rotation axis $PP'$,
-	\item \textbf{transverse}  when the axis of the auxiliary surface is perpendicular to the rotation axis $PP'$, thus lying in the equatorial plane,
-	\item \textbf{oblique} for all other orientations.
-\end{itemize}
-\begin{figure}[!htbp]
-	\centering
-	\includegraphics[width=0.70\textwidth]{./06-MAPPROJ/FIGS/aspect-projection.jpg}
-	\caption{The aspect of a map projection}
-	\label{fig:aspect-projection}
-\end{figure}
-
-
-\subsection{Property triangle of map projections} % (fold)
-\label{sub:property_triangle_of_map_projections}
-
-Combining the global properties with the aspect of a projection and the location of the projection point lead to property triangle of map projections (Figure~\ref{fig:property-triangle}).
-
-\begin{figure}[!htbp]
-	\centering
-	\includegraphics[width=0.55\textwidth]{./06-MAPPROJ/FIGS/map-projections-triangle.png}
-	\caption{Property triangle of map projections}
-	\label{fig:property-triangle}
-\end{figure}
-
-\clearpage
