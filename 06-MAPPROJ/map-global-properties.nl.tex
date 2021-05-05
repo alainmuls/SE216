@@ -19,14 +19,7 @@ De globale eigenschappen van een projectie hebben betrekking op de geometrische 
 
 		Cilindrische projecties worden meestal gebruikt voor wereldkaarten of regionale of nationale kaarten van equatoriale gebieden, zoals Papoea-Nieuw-Guinea.
 
-		\begin{figure}[!htbp]
-			\centering
-			\includegraphics[width=0.8\textwidth]{./06-MAPPROJ/FIGS/cylindrical-parts.png}
-			\caption{Cilindrische projectie}
-			\label{fig:proj-cylinder}
-		\end{figure}
-
-		De meridianen en de parallel cirkels worden beide geprojecteerd als evenwijdige lijnen die onderling loodrecht op elkaar staan. De afstand tussen de geprojecteerde meridianen is evenredig met de afstand tussen de meridianen op aarde, terwijl de afstand tussen opeenvolgende parallelcirkels toeneemt vanaf de evenaar. De globale eigenschappen worden uitgedrukt volgens vergelijking~\ref{eq:cylindrical-projection}:
+		De meridianen en de parallel cirkels worden beide geprojecteerd als evenwijdige lijnen die onderling loodrecht op elkaar staan (Figuur~\ref{fig:proj-cylinder}). De afstand tussen de geprojecteerde meridianen is evenredig met de afstand tussen de meridianen op aarde, terwijl de afstand tussen opeenvolgende parallelcirkels toeneemt vanaf de evenaar. De globale eigenschappen worden uitgedrukt volgens vergelijking~\ref{eq:cylindrical-projection}:
 		\begin{equation}
 			\left\{
 				\begin{array}{lcl}
@@ -38,129 +31,148 @@ De globale eigenschappen van een projectie hebben betrekking op de geometrische 
 		\end{equation}
 		met $n$ een constante.
 
-		enezcnzekjc zc zec
+		\begin{figure}[!htbp]
+			\centering
+			\includegraphics[width=0.8\textwidth]{./06-MAPPROJ/FIGS/cylindrical-parts.png}
+			\caption{Cilindrische projectie}
+			\label{fig:proj-cylinder}
+		\end{figure}
+
+		Deze projecties zijn meestal:
+		\begin{compactitem}
+			\item zijn rechthoekig (of soms ovaal) van vorm
+			\item hebben lijnen van lengte- en breedtegraad die loodrecht op elkaar staan
+			\item hebben vervormingen die toenemen weg van de centrale cirkelvormige lijn (het `aanraakpunt van de cilinder')
+			\item heeft zeer kleine vervormingen langs de centrale cirkelvormige lijn (het `aanraakpunt van de cilinder')
+		\item geeft vormen correct weer, maar de grootte is vervormd.
+		\end{compactitem}
+
+
+		Een andere overweging is of de cilinder de te projecteren zone raakt (\emph{tangent}), of snijdend (\emph{secant}) is zodat de cilinder de te projecteren zone door deze snijding deze zone in verschillende delen opsplitst.
+		\begin{figure}[!htbp]
+			\centering
+			\includegraphics[width=0.85\linewidth]{./06-MAPPROJ/FIGS/cylindrical-projection-tangent-secant.png}
+			% \caption{Rakende (\emph{tangent}) en snijdende (\emph{secant}) cilindrische projecties}
+			% \label{fig:projection-tangent-secant}
+		\end{figure}
+
+		Een van de variaties van cilindrische projecties is de Transverse Mercator, waarbij de cilinder de aarde  niet raakt langs de evenaar maar langs een gekozen meridiaan, een behandeling die voordelen heeft bij het tekenen van kaarten die lang zijn in de noord-zuid richting. De Transverse Mercator projectie wordt over de hele wereld veel gebruikt en werkt vooral goed voor het in kaart brengen van gebieden die kleiner zijn dan een paar graden in de lengterichting, zoals een staat of provincie.
+
+		De Transverse Mercator is een herziening van de standaard Mercator projectie waarbij de cilinder longitudinaal langs een meridiaan loopt in plaats van langs de evenaar. Deze conforme projectie behoudt niet de ware richting (vooral duidelijk op grote schaal), maar deze vervorming kan worden geminimaliseerd door de centrale meridiaan in het te projecteren te plaatsen~; daartoe werd het Universal Transverse Mercator (UTM) ingevoerd die de aarde volgens de lengtegraad opdeelt in verschillende zones elk met hun eigen centrale meridiaan.
+		\begin{figure}[!htbp]
+			\centering
+			\includegraphics[width=0.65\textwidth]{./06-MAPPROJ/FIGS/transverse-mercator-1zone.png}
+			% \caption{Transversale Mercator-projectie. Het kaartcentrum bevindt zich op \hdegprint{E}{0}, \hdegprint{N}{0}. Linkerrand is nabij \hdegprint{W}{85}, rechterrand is nabij \hdegprint{E}{85}. Bron: Lars H. Rohwedder.}
+			% \label{fig:transverse-mercator}
+		\end{figure}
+
+	\item[Conische projecties] ~
+
+		Een conische of kegelprojectie wordt bekomen door de projectie van de ellipsoïde of  wereldbol op een kegel. Voor het normale aspect ligt de top of het hoogste punt van de kegel op de poolas $PP'$ van de aarde. Kegelvormige projecties geven vaak minder vervorming op middelhoge en hoge breedtegraden dan cilindrische projecties en worden meestal gebruikt voor regionale / nationale kaarten van gebieden op gemiddelde breedtegraden, zoals België.
+
+		De kegel wordt vervolgens opengesneden langs een van de genererende rechten die overeenkomen met de geprojecteerde meridianen, en uitgerold tot een platte kaart.
+		 % (Figuren~\ref{fig:conic-projection-1} en \ref{fig:conic-projection-2}).
+
+		\begin{figure}[!htbp]
+			\centering
+			\includegraphics[width=0.85\textwidth]{./06-MAPPROJ/FIGS/conic1.png}
+			% \caption{Projection onto a cone}
+			% \label{fig:conic-projection-1}
+		\end{figure}
+
+
+		\begin{figure}[!htbp]
+			\centering
+			\includegraphics[width=0.85\textwidth]{./06-MAPPROJ/FIGS/conic2.png}
+			% \caption{Projection onto a map}
+			% \label{fig:conic-projection-2}
+		\end{figure}
+
+
+		De globale eigenschappen van een conische projectie zijn~:
+		\begin{displaymath}
+			% \label{eq:conic-properties}
+			\left\{
+		        \begin{array}{lcl}
+		            \theta = f_2(\lambda) & \rightarrow & d\theta = n \times d\lambda \\
+		            \rho = f_1(\varphi) & \rightarrow & d\rho = \displaystyle\frac{df_1}{d\varphi}
+		        \end{array}
+		    \right.
+		\end{displaymath}
+
+
+		Deze projecties:
+		\begin{itemize}
+			\item zijn waaiervormig en worden gebruikt om grote gebieden in kaart te brengen
+			\item hebben vervormingen die weglopen van de centrale cirkelvormige lijn (de `raaklijn van de kegel')
+			\item heeft zeer kleine vervormingen langs de centrale cirkelvormige lijn (de `raaklijn van de kegel')
+			\item vormen worden correct weergegeven, maar de grootte is vervormd
+		\end{itemize}
+
+		Als de kegel de aarde raakt op slechts één bepaalde breedtegraad, wordt dit \emph{rakend (tangent)} genoemd. Indien kleiner gemaakt, zal de kegel de aarde twee keer doorsnijden, in welk geval het \emph{snijdend (secant)} wordt genoemd. De breedtegraad (of lijnen) waar de kegel de aarde raakt (snijdt) wordt(en) de standaardparallel(s) genoemd.
+
+	\item[Azimuthale projecties] ~
+
+		Een azimuthale projectie is gebaseerd op een vlak als hulpoppervlak dat de aarde raakt op een punt dat gewoonlijk een pool is ($P$ of $P'$). De azimuthale projectie maakt gebruik van een veranderend projectiepunt van waaruit delen van de aarde op het vlak worden geprojecteerd. De locatie van dit projectiepunt ten opzichte van het gekozen vlak definieert een sub-classificatie van deze azimuthale projecties~:
+		\begin{itemize}
+			\item \textbf{orthografisch}: projectie centrum ligt op oneindig
+			\begin{figure}[!htbp]
+				\centering
+				\includegraphics[width=0.57\textwidth]{./06-MAPPROJ/FIGS/Orthographic-Projection.png}
+				% \caption{Orthographic azimuthal projection}
+				% \label{fig:orthographic}
+			\end{figure}
+			\item \textbf{stereografisch}: projectie centrum ligt op de tegenovergestelde kant van het raakpunt van het vlak
+			\begin{figure}[!htbp]
+				\centering
+				\includegraphics[width=0.57\textwidth]{./06-MAPPROJ/FIGS/Stereographic-Projection.png}
+				% \caption{Stereographic azimuthal projection}
+				% \label{fig:stereographic}
+			\end{figure}
+			\item \textbf{gnomonisch}: projectie centrum ligt in het centrum van de aarde
+			\begin{figure}[!htbp]
+				\centering
+				\includegraphics[width=0.57\textwidth]{./06-MAPPROJ/FIGS/Gnomonic-Projection.png}
+				% \caption{Gnomonic azimuthal projection}
+				% \label{fig:gnomonic}
+			\end{figure}
+		\end{itemize}
+
+		De globale eigenschappen van azimuthale projecties zijn ~:
+		\begin{displaymath}
+			% \label{eq:azimuthal-global}
+			\left\{
+			    \begin{array}{lcl}
+			        \rho = f_1(\varphi) & \rightarrow & d\rho = \displaystyle\frac{df_1}{d\varphi} \\
+			        \theta = f_2(\lambda) & \rightarrow & d\theta = \displaystyle\frac{df_2}{d\lambda}
+			    \end{array}
+			\right.
+		\end{displaymath}
+
+		Deze projecties:
+		\begin{itemize}
+			\item hebben vervormingen die weg van het centrale punt toenemen,
+			\item heeft zeer kleine vervormingen nabij het middelpunt (het `aanraakpunt van het vlak'),
+			\item kompasrichting is alleen correct vanaf het middelpunt naar een ander merkpunt, niet tussen andere merkpunten,
+			\item worden meestal niet gebruikt in de buurt van de evenaar, omdat andere projecties de kenmerken in dit gebied beter weergeven.
+		\end{itemize}
+
+		De volgende figuur toont een azimuthale projectie van Antarctica.
+		\begin{figure}[!htbp]
+			\centering
+			\includegraphics[width=0.85\textwidth]{./06-MAPPROJ/FIGS/antartica.jpg}
+			% \caption{Azimuthal projection of Antarctica}
+			% \label{fig:antartica}
+		\end{figure}
+
 \end{description}
 
 \end{document}
 
-\begin{figure}[!htbp]
-	\centering
-	\scalebox{0.8}{\input{./06-MAPPROJ/FIGS/cylindrical-parts.pdf_t}}
-	\caption{De cilindrische projectie}
-	\label{fig:proj-cylinder}
-\end{figure}
 
-
-The  cylindrical projection  corresponds to projecting the earth's surface onto a cylinder tangent to the equator as if from a light source at earth's center. The cylinder is then cut along one of its generating lines, which correspond to the projected meridians, and unrolled into a flat map (Figure~\ref{fig:proj-cylinder}).  On cylindrical projections places of similar latitude appear at the same height.  This projection is widely used for navigation charts, because any straight line on a direct cylindrical projection map is a line of constant true bearing that enables a navigator to plot a straight-line course.
-
-Cylindrical projections are usually used for world maps or regional / national maps of Equatorial areas, such as Papua New Guinea.
-
-The meridians and the parallel circles are both projected as parallel lines which are mutually perpendicular. The distance between the projected meridians is proportional to the distance between the meridians on the earth, while the distance between successive parallel circles increases away from the equator.
-
-
-
-
-These projections usually:
-\begin{compactitem}
-	\item are rectangular or oval shaped, but this projection technique is very variable in its shape
-	\item have lines of longitude and latitude at right-angles to each other
-	\item have distortions increasing away from the central circular line (the `touch point of the cylinder')
-	\item have very small distortions along the central circular line (the `touch point of the cylinder')
-	\item show shapes correctly, but size is distorted.
-\end{compactitem}
-
-
-Another consideration is whether the projected shape is tangent to the mapped surface --
-touching each other, or secant -- the mapped surface is sliced by the projected shape - as
-depicted in Figure~\ref{fig:projection-tangent-secant}.
-\begin{figure}[!htbp]
-	\centering
-	\includegraphics[width=0.95\textwidth]{./06-MAPPROJ/FIGS/cylindrical-projection-tangent-secant.png}
-	\caption{Tangent and secant cylindrical projection}
-	\label{fig:projection-tangent-secant}
-\end{figure}
-
-Among the variations of cylindrical projections is the Transverse Mercator, in which the cylinder is tangent to the earth not along the equator but along a chosen meridian, a treatment that has advantages in drawing maps that are long in the north-south direction. The Transverse Mercator projection is widely used around the world and works especially well for mapping areas smaller than a few degrees longitudinally, such as a state or county.  The Transverse Mercator is a revision to the standard Mercator projection in which the cylinder is longitudinally along a meridian instead of the equator.  This conformal projection does not maintain true direction (especially evident at large scales) but this distortion can be minimized by placing the central meridian at the region of interest; this is why the Universal Transverse Mercator (UTM) coordinate system uses zones that each have their own central meridian.
-\begin{figure}[!htbp]
-	\centering
-	\includegraphics[width=0.65\textwidth]{./06-MAPPROJ/FIGS/Transverse_Mercator.png}
-	\caption{Transversal Mercator projection. Map center is at \hdegprint{E}{0}, \hdegprint{N}{0}. Left border is near \hdegprint{W}{85}, right border is near \hdegprint{E}{85}. Source: Lars H. Rohwedder.}
-	\label{fig:transverse-mercator}
-\end{figure}
-
-
-
-\subsubsection{Conical projection} % (fold)
-\label{ssub:conical_projection}
-
-A conic projection is derived from the projection of the globe onto a cone placed over it. For the normal aspect, the apex or top point of the cone lies on the polar axis $PP'$ of the earth.  Conic projections often achieve less distortion at mid- and high latitudes than cylindrical projections and are usually used for regional / national maps of mid-latitude areas, such as Belgium.
-
-The cone is then cut along one of its generating lines which correspond to its projected meridians, and unrolled into a flat map (Figures~\ref{fig:conic-projection-1} and \ref{fig:conic-projection-2}).
-
-\begin{figure}[!htbp]
-	\centering
-	\includegraphics[width=0.95\textwidth]{./06-MAPPROJ/FIGS/conic1.png}
-	\caption{Projection onto a cone}
-	\label{fig:conic-projection-1}
-\end{figure}
-
-
-\begin{figure}[!htbp]
-	\centering
-	\includegraphics[width=0.95\textwidth]{./06-MAPPROJ/FIGS/conic2.png}
-	\caption{Projection onto a map}
-	\label{fig:conic-projection-2}
-\end{figure}
-
-Conical projections usually have lines of longitude fanning out from each other and have lines of latitude as open concentric circles. The angle $\theta$ between the projected meridians is proportional to the longitude difference between the meridians, while the radius $\rho$ of the projected parallels is dependant on the latitude difference calculated from the tangent (or secant) parallel.
-
-\begin{equation}
-	\label{eq:conic-properties}
-	\left\{
-        \begin{array}{lcl}
-            \theta = f_2(\lambda) & \rightarrow & d\theta = n \times d\lambda \\
-            \rho = f_1(\varphi) & \rightarrow & d\rho = \displaystyle\frac{df_1}{d\varphi}
-        \end{array}
-    \right.
-\end{equation}
-
-These projections:
-\begin{itemize}
-	\item are fan shaped when used to map large areas
-	\item have distortions increasing away from the central circular line (the `touch point of the cone')
-	\item have very small distortions along the central circular line (the `touch point of the cone')
-	\item shapes are shown correctly, but size is distorted
-\end{itemize}
-
-If the cone touches the earth at just one particular parallel of latitude, it is called tangent. If made smaller, the cone will intersect the earth twice, in which case it is called secant.
-The line (or lines) of latitude where the cone touches the Earth is (are) called Standard Parallel(s).
 
 \subsubsection{Azimuthal projections}
 
-This projection is based on a plane as auxiliary surface touching the earth at a point usually a pole ($P$or $P'$). The azimuthal  projection uses a projection point from which parts of the earth are projected on the plane. The location of this projection point relative to the chosen plane defines a sub-classification of these azimuthal projections~:
-\begin{itemize}
-	\item \textbf{orthographic}: projection point is at infinity (Figure~\ref{fig:orthographic}),
-	\begin{figure}[!htbp]
-		\centering
-		\includegraphics[width=0.57\textwidth]{./06-MAPPROJ/FIGS/Orthographic-Projection.png}
-		\caption{Orthographic azimuthal projection}
-		\label{fig:orthographic}
-	\end{figure}
-	\item \textbf{stereographic}: projection point is at opposite side of plane (Figure~\ref{fig:stereographic}),
-	\begin{figure}[!htbp]
-		\centering
-		\includegraphics[width=0.57\textwidth]{./06-MAPPROJ/FIGS/Stereographic-Projection.png}
-		\caption{Stereographic azimuthal projection}
-		\label{fig:stereographic}
-	\end{figure}
-	\item \textbf{gnomonic}: projection point is at center of earth  (Figure~\ref{fig:gnomonic}).
-	\begin{figure}[!htbp]
-		\centering
-		\includegraphics[width=0.57\textwidth]{./06-MAPPROJ/FIGS/Gnomonic-Projection.png}
-		\caption{Gnomonic azimuthal projection}
-		\label{fig:gnomonic}
-	\end{figure}
-\end{itemize}
 
 
 These projections:
@@ -172,25 +184,8 @@ These projections:
 \end{itemize}
 
 The global properties of azimuthal projections are~:
-\begin{equation}
-	\label{eq:azimuthal-global}
-	\left\{
-	    \begin{array}{lcl}
-	        \rho = f_1(\varphi) & \rightarrow & d\rho = \displaystyle\frac{df_1}{d\varphi} \\
-	        \theta = f_2(\lambda) & \rightarrow & d\theta = \displaystyle\frac{df_2}{d\lambda}
-	    \end{array}
-	\right.
-\end{equation}
 
 \end{document}
-
-Figure~\ref{fig:antartica} shows an azimuthal projection of Antarctica.
-\begin{figure}[!htbp]
-	\centering
-	\includegraphics[width=0.85\textwidth]{./06-MAPPROJ/FIGS/antartica.jpg}
-	\caption{Azimuthal projection of Antarctica}
-	\label{fig:antartica}
-\end{figure}
 
 
 \subsubsection{Multiple Standard Parallels or Central Meridians}
