@@ -30,23 +30,23 @@ Overeenkomstige elementen \footnote{De overeenkomstige elementen worden aangegev
 
 Rekening houdend met de schaal van de projectie, zijn overeenkomstige elementen zoals lengtes, hoeken en oppervlakken niet gelijk tussen het origineel en het beeld. Dit wordt de \textbf{vervorming van elementen} genoemd. We onderscheiden~:
 \begin{compactenum}
-	\item de \textbf{lineaire modulus} of \textbf{elementaire vergroting} $m$ is de verhouding tussen corresponderende oneindig korte lengtes $ds$ en $ds_P$ ~:
+	\item de \textbf{lineaire modulus} of \textbf{elementaire vergroting}$m$ is de verhouding tussen corresponderende oneindig korte lengtes $ds$ en $ds_P$~:
 	\begin{equation}
 		\label{eq:linear-deformation}
 		m = \lim_{s \rightarrow 0} \frac{s_P}{s} = \frac{ds_P}{ds}
 	\end{equation}
-	waarvan de \textbf{lineaire vervorming} $\epsilon = m -1$ is afgeleid~:
+	waarvan de \textbf{lineaire vervorming}$\epsilon = m -1$ is afgeleid~:
 	\begin{displaymath}
 		\epsilon = \frac{ds_P-ds}{ds} = m - 1
 	\end{displaymath}
 
-	\item de \textbf{oppervlakte modulus} $\mu$ is de verhouding tussen corresponderende oneindig kleine oppervlakken $S$ en $S_P$ ~:
+	\item de \textbf{oppervlakte modulus}$\mu$ is de verhouding tussen corresponderende oneindig kleine oppervlakken $S$ en $S_P$~:
 	\begin{equation}
 		\label{eq:surface-modulus}
 		\mu = \lim_{S \rightarrow 0} \frac{S_P}{S} = \frac{dS_P}{dS}
 	\end{equation}
 
-	\item de \textbf{hoekvervorming} $\Delta \alpha$ is het verschil tussen de corresponderende hoeken $\alpha$ en $\alpha_P$ ~:
+	\item de \textbf{hoekvervorming}$\Delta \alpha$ is het verschil tussen de corresponderende hoeken $\alpha$ en $\alpha_P$~:
 	\begin{equation}
 		\label{eq:angular-distortion}
 		\Delta \alpha = \alpha_P - \alpha
@@ -60,16 +60,107 @@ Rekening houdend met de schaal van de projectie, zijn overeenkomstige elementen 
 \begin{description}
 	\item[Het lemma van Tissot] ~
 
-	De bepaling van de vervormingen is gebaseerd op het lemma van Tissot dat stelt dat \emph{\textbf{in elk paar corresponderende punten er tenminste een paar corresponderende krommen bestaat die onderling loodrecht zijn zowel op het origineel als in het beeld}}.
+		De bepaling van de vervormingen is gebaseerd op het lemma van Tissot dat stelt dat \emph{\textbf{in elk paar corresponderende punten er tenminste een paar corresponderende krommen bestaat die onderling loodrecht zijn zowel op het origineel als in het beeld}}.
 
-	Figuur~\ref{fig:tissot-lemme} toont op een intuïtieve manier aan dat het lemma van Tissot klopt.
-	\begin{figure}[!htbp]
-		\centering
-		\includegraphics[width=0.8\textwidth]{./06-MAPPROJ/FIGS/lemmatissot.eps}
-		\caption{Het lemma van Tissot}
-		\label{fig:tissot-lemme}
-	\end{figure}
+		Figuur~\ref{fig:tissot-lemme} toont op een intuïtieve manier aan dat het lemma van Tissot klopt.
+		\begin{figure}[!htbp]
+			\centering
+			\includegraphics[width=0.8\textwidth]{./06-MAPPROJ/FIGS/lemmatissot.eps}
+			\caption{Het lemma van Tissot}
+			\label{fig:tissot-lemme}
+		\end{figure}
 
-	In punt $M$ selecteren we willekeurig 2 krommen $\Gamma_1$ en $\Gamma_2$ die onderling loodrecht zijn. We definiëren 3 tangensvectoren $\vec{t}_1$, $\vec{t}_2$ en $\vec{t}_3$ respectievelijk voor de curve $\Gamma_1$, de curve $\Gamma_2$ en nogmaals de curve $\Gamma_1$ maar in tegengestelde richting van $\vec{t}_1$. Vanwege de continuïteit van een kaartprojectie is de hoek tussen de raaklijnen $\vec{t}_1$ en $\vec{t}_3$  \degprint{180}. Aangezien $\vec{t}_2$ raakt aan de tweede curve $\Gamma_2$ die loodrecht staat op $\Gamma_1$, volgt hieruit dat $\vec{t}_2 \perp \vec{t}_1$ en $\vec{t}_2 \perp \vec{t}_3$.
+		In punt $M$ selecteren we willekeurig 2 krommen $\Gamma_1$ en $\Gamma_2$ die onderling loodrecht zijn. We definiëren 3 tangensvectoren $\vec{t}_1$, $\vec{t}_2$ en $\vec{t}_3$ respectievelijk voor de curve $\Gamma_1$, de curve $\Gamma_2$ en nogmaals de curve $\Gamma_1$ maar in tegengestelde richting van $\vec{t}_1$. Vanwege de continuïteit van een kaartprojectie is de hoek tussen de raaklijnen $\vec{t}_1$ en $\vec{t}_3$  \degprint{180}. Aangezien $\vec{t}_2$ raakt aan de tweede curve $\Gamma_2$ die loodrecht staat op $\Gamma_1$, volgt hieruit dat $\vec{t}_2 \perp \vec{t}_1$ en $\vec{t}_2 \perp \vec{t}_3$.
+
+		De willekeurig gekozen krommen worden geprojecteerd op hun corresponderende krommen $\Gamma_{P,1}$ en $\Gamma_{P,2}$ die niet loodrecht staan. De geprojecteerde tangensvectoren $\vec{t}_{P,1}$, $\vec{t}_{P,2}$ en $\vec{t}_{P,3}$ hebben de volgende eigenschappen~:
+		\begin{compactitem}
+			\item $\vec{t}_{P,1}$ en $\vec{t}_{P,3}$ behouden hun ingesloten hoek van \degprint{180} aangezien ze de raakvectoren zijn in tegengestelde richtingen aan de zelfde kromme $\Gamma_1$,
+
+			\item $\vec{t}_{P,2}$ staat niet langer loodrecht op $\vec{t}_{P,1}$ en $\vec{t}_{P,3}$. De hoek $\widehat{\vec{t}_{P,1}, \vec{t}_{P,2}}$ is stomp of scherp, terwijl het omgekeerde waar is voor de hoek $\widehat{\vec{t}_{P,2}, \vec{t}_{P,3}}$.
+		\end{compactitem}
+		Op het origineel laten we de hoek $\widehat{\vec{t}_{1}, \vec{t}_{2}}$ draaien totdat deze samenvalt met $\widehat{\vec{t}_{2} , \vec{t}_{3}}$. Vanwege de continuïteit zal de corresponderende hoek $\widehat{\vec{t}_{P,1}, \vec{t}_{P,2}}$ draaien totdat deze samenvalt met de corresponderende hoek $\widehat{\vec{t}_{P,2}, \vec{t}_{P,3}}$. Dit betekent dat de geprojecteerde hoek continu varieert van stomp (of scherp) tot scherp (of stomp), zodat de geprojecteerde hoeken op een gegeven moment $\widehat{\vec{t}_{P,1}, \vec{t}_{P,2}}$ en $\widehat{\vec{t}_{P,2}, \vec{t}_{P,3}}$ beide gelijk aan \degprint{90} zijn \footnote{Dit komt overeen met de groene positie op figuur~\ref{fig:tissot-lemme}}. De krommen waaraan deze respectievelijke vectoren raken, behouden dus hun loodrecht zijn tijdens de projectie.
+
+		Dit is geldig in elk punt $M$ zodat we kunnen concluderen dat we twee bundels krommen kunnen identificeren die loodrecht zijn op het origineel en hun loodrechtheid behouden na projectie. De raaklijnen aan deze krommen worden de \textbf{hoofdrichtingen} genoemd en de lineaire moduli langs deze hoofdrichtingen zijn de \textbf{hoofdmoduli} $m_1$ en $m_2$.
+
+	\item[Verband tussen de lineaire modulus en de hoofdmoduli] ~
+
+		De lineaire modulus $m$ wordt gedefinieerd langs de richting die wordt aangegeven door de hoek $\alpha$, terwijl de hoofdmoduli $m_1$ en $m_2$ worden gemeten langs de orthogonale hoofdrichtingen. Figuur~\ref{fig:linear-modulus-relation} toont de relatie tussen $m$ langs een willekeurige richting $\alpha$ en $m_1$ en $m_2$.
+		\begin{figure}[!htbp]
+			\centering
+			\includegraphics[width=0.65\textwidth]{./06-MAPPROJ/FIGS/lineairevergroting.eps}
+			\caption{Bepaling van de lineaire modulus $m$}
+			\label{fig:linear-modulus-relation}
+		\end{figure}
+		Men kan aantonen dat~:
+		\begin{equation}
+			% m^2 &=& {m_1}^2 \cos^2 \alpha + {m_2}^2 \sin^2 \alpha \\
+			\label{eq:tissot-polar-ellips}
+			\frac{1}{m^2} = \frac{1}{{m_1}^2} \cos^2 \alpha_P + \frac{1}{{m_2}^2} \sin^2 \alpha_P
+		\end{equation}
+		Vergelijking~\ref{eq:tissot-polar-ellips} heeft als variabele de geprojecteerde hoek $\alpha_P$ en wordt aldus bepaald op het  beeld.
+
+		Op het origineel wordt een eenheidscirkel verkregen door de oneindig kleine afstand $ds$, genomen als eenheidsafstand, te roteren voor alle hoeken $\alpha \in [\degprint{0} \ldots{} \degprint{180}] $. Voor elke richting $\alpha$ is de vergelijking~\ref{eq:tissot-polar-ellips} geldig op het beeld in de richting van de geprojecteerde hoek $\alpha_P $.
+
+		De vergelijking van een ellips uitgedrukt in poolcoördinaten $\left(\rho, \theta \right)$ wordt gegeven door~:
+		\begin{displaymath}
+			\frac{1}{\rho^2} = \frac{1}{a^2} \cos^2 \theta + \frac{1}{b^2} \sin^2 \theta
+		\end{displaymath}
+		die overeenkomt met de vergelijking~\ref{eq:tissot-polar-ellips} waar $\left(m, \alpha_P \right)$ de poolcoördinaten zijn, terwijl $\left(m_1, m_2 \right)$ de semi-grote en semi-kleine as van de geprojecteerde ellips voorstellen.
+
+	\item[De indicatrix van Tissot] ~
+
+		\textbf{De indicatrix van Tissot (IT) is de geprojecteerde ellips in de afbeelding die het corresponderende element is van een eenheidscirkel op het origineel}.
+
+		Figuur~\ref{fig:tissot-indicatrix} toont in blauw de eenheidscirkel op de afbeelding en de constructie van de indicatrix van Tissot (in rood) op de afbeelding.
+		\begin{figure}[!htbp]
+			\centering
+			\includegraphics[width=0.8\textwidth]{./06-MAPPROJ/FIGS/tissot2.eps}
+			\caption{De indicatrix van Tissot (IT)}
+			\label{fig:tissot-indicatrix}
+		\end{figure}
+
+	\item[Tissot's indicatrix en de lokale eigenschappen van een kaartprojectie] ~
+
+		Figuur~\ref{fig:linear-modulus-relation} toont dat~:
+		\[
+			\left.
+				\begin{array}{rcl}
+					\tan\alpha &=& \frac{NQ}{MQ} \\
+					\tan\alpha_P &=& \frac{N_P Q_P}{M_P Q_P} \\
+				\end{array}
+			\right\} \Rightarrow
+			\frac{\tan\alpha_P}{\tan\alpha} = \frac{\frac{N_P Q_P}{M_P Q_P}}{\frac{NQ}{MQ}} = \frac{N_P Q_P}{M_P Q_P} \times \frac{MQ}{NQ} = \frac{m_2}{m_1}
+		\]
+		waaruit we afleiden~:
+		\begin{eqnarray*}
+			\frac{\tan\alpha_p}{\tan\alpha} &=& \frac{m_2}{m_1} \\
+			\frac{\sin \alpha_p \cos \alpha}{\cos \alpha_p \sin\alpha}
+			&=& \frac{m_2}{m_1} \\
+			\frac{\sin\alpha_p \cos\alpha - \cos\alpha_p \sin\alpha}{\sin\alpha_p \cos\alpha + \cos\alpha_p \sin\alpha} =
+			\frac{\sin(\alpha_p-\alpha)}{\sin(\alpha_p+\alpha)} &=& \frac{m_2 - m_1}{m_2 + m_1} \\
+			\sin (\alpha_p - \alpha) &=& \frac{m_2-m_1}{m_2+m_1} \sin(\alpha_p + \alpha)
+		\end{eqnarray*}
+		Aangezien de hoekvervorming gedefinieerd is door $\Delta\alpha = \alpha_p - \alpha$ en $\Delta \alpha$ altijd klein wordt gehouden, bekomen we~:
+		\begin{eqnarray}
+			\nonumber \sin(\Delta\alpha) &=& \frac{m_2-m_1}{m_2+m_1} \sin(2\alpha + \Delta\alpha) \\
+			\label{eq:angular-modulus}
+			\Delta\alpha &=& \frac{m_2-m_1}{m_2+m_1} \sin(2\alpha)
+		\end{eqnarray}
+
+		Aangezien de indicatrix van Tissot de projectie is van de eenheidscirkel op het origineel, wordt de oppervlaktemodulus $\mu$ verkregen door~:
+		\begin{equation}
+			\label{eq:surface-modulus}
+			\mu = \frac{\pi m_1 m_2}{\pi} = m_1 m_2
+		\end{equation}
+
+		De vergelijkingen \ref{eq:tissot-polar-ellips}, \ref{eq:angular-modulus} en \ref{eq:surface-modulus} kunnen visueel worden vertaald naar kenmerken van de Tissot indicatrix.
+
+		\begin{compactenum}
+			\item \textbf{Conformal projections} behouden de hoeken, zodat $\Delta \alpha = \degprint{0} \ldots \forall \alpha $. Dit is alleen mogelijk als $ m_1 = m_2 $. De indicatrix van Tissot is in alle punten een \textbf{cirkel}.
+
+			\item \textbf{Equivalente projecties} conserveren de oppervlakken, rekening houdend met de schaal van de kaart, zodat $\mu = \text{C}^{\text{te}}$ in alle punten. Dit is alleen mogelijk als $\pi m_1 m_2 = \text{C}^{\text{te}} $. De indicatrix van Tissot heeft in alle punten \textbf{dezelfde oppervlakte}.
+
+			\item \textbf{Equidistante projecties}, langs de voorkeursrichting gekenmerkt door $\alpha_{\text{voorkeur}}$, hebben de \textbf{dezelfde lengte in deze richting} op de indicatrix van Tissot.
+		\end{compactenum}
 
 \end{description}
