@@ -84,6 +84,8 @@ $${\mathcal{R}}_3(\alpha) = \left[
         maximaal 3 elementaire rotaties (functie van behandeld probleem)
         $$\vec{x}'''_P = {\mathcal{R}}_1(\alpha) {\mathcal{R}}_2(\beta) {\mathcal{R}}_3(\gamma) \vec{x}_P = {\mathcal{R}}(\alpha,\beta,\gamma) \vec{x}_P$$
 
+        niet noodzakelijk rotaties rond alle 3 assen!
+
         . . .
 
     + indien \alert{niet rechtstreekse systemen}

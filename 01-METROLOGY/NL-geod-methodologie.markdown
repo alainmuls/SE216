@@ -53,13 +53,13 @@
     + __\alert{Meten} is het uitdrukken van een waargenomen grootheid in een \alert{getal op een meetschaal}__ \newline
         De gemeten waarde is nooit gelijk aan de \alert{exacte waarde} van de grootheid, iedere meting heeft een \alert{meetfout}
     + De \alert{fouten} in de metrologie:
-        * de \alert{grove} fouten \dotfill{te elimineren} \newline
+        * de \alert{grove} fouten \dotfill{\darkgreen{te elimineren}} \newline
             &rarr; noteren $\alpha = \gmsprint{212}{75}{69.0}$ \newline
             &rarr; maar gemeten waarde $\alpha = \gmsprint{212}{07}{56.9}$ 
-        * de \alert{systematische} fouten \dotfill{functie van de kwaliteit} \newline
+        * de \alert{systematische} fouten \dotfill{\darkgreen{functie van de kwaliteit}} \newline
             &rarr; te karakteriseren door \alert{mathematisch model}, door \alert{andere meettechniek}, ... \newline
             &rarr; "opbrengst" te vergelijken met de te behalen nauwkeurigheid
-        * de \alert{accidentele} of \alert{residuele} fouten \dotfill{mathematisch model} \newline
+        * de \alert{accidentele} of \alert{residuele} fouten \dotfill{\darkgreen{mathematisch model}} \newline
             &rarr; stemmen overeen met de \alert{variabiliteit} die men vaststelt in een reeks metingen
             
 
@@ -69,23 +69,23 @@
     + De begrippen \alert{precisie} en \alert{nauwkeurigheid}
         * \alert{precisie} (van een meettechniek) is de mate van overeenstemming van een reeks meetresultaten  \newline
             &rarr; interpretatie door histogram  \newline
-            &rarr; heeft betrekking op de spreiding van de gemeten waarden uit een serie metingen
+            &rarr; heeft betrekking op de \darkgreen{spreiding} van de gemeten waarden uit een serie metingen
         * \alert{Nauwkeurigheid} is de  graad van overeenstemming van een gemeten of berekende hoeveelheid met haar ware of exacte waarde \newline
-            &rarr; reproduceerbaarheid, of hoe goed eenzelfde uitkomst wordt gehaald \newline
-            &rarr; hoe groot is de afwijking tussen de gemeten en ware of exacte waarde
+            &rarr; \darkgreen{reproduceerbaarheid}, of hoe goed eenzelfde uitkomst wordt gehaald \newline
+            &rarr; hoe groot is de \darkgreen{afwijking} tussen de gemeten en ware of exacte waarde
 
 
 ## Het onderwerp van de Geodesie
 
 - __De (Geodetische) Metrologie__
     + De begrippen \alert{precisie} en \alert{nauwkeurigheid}
-        ![](./01-METROLOGY/FIGS/accuracy-and-precision.png ""){width=60%}
+        ![](./01-METROLOGY/FIGS/accuracy-precision.png ""){width=80%}
 
 ## Het onderwerp van de Geodesie
 
 - __De (Geodetische) Metrologie__
     + De begrippen \alert{precisie} en \alert{nauwkeurigheid}
-        ![](./01-METROLOGY/FIGS/schietschijf-kort.png "")
+        ![](./01-METROLOGY/FIGS/schietschijf2.png "")
 
 ## Het onderwerp van de Geodesie
 

@@ -8,10 +8,10 @@
     
     . . .
 
-    + __radiaal__ [-] \dotfill{$\in [0 \ldots 2 \pi[$}
-    + __zestigdelige__ of __tiendelige graad__ [$\degree$] \dotfill{$\in [\degprint{0} \ldots \degprint{360}[$}
-    + (decimale) __gon__  [$\gon$] \dotfill{$\in [\gonprint{0} \ldots \gonprint{400}[$}
-    + __zestigdelige__ of __tiendelige uur__ [$\hour$] \dotfill{$\in [\hrprint{0} \ldots \hrprint{24}[$}
+    + \darkgreen{radiaal} [-] \dotfill{$\in [0 \ldots 2 \pi[$}
+    + \darkgreen{zestigdelige} of \darkgreen{tiendelige graad} [$\degree$] \dotfill{$\in [\degprint{0} \ldots \degprint{360}[$}
+    + (decimale) \darkgreen{gon}  [$\gon$] \dotfill{$\in [\gonprint{0} \ldots \gonprint{400}[$}
+    + \darkgreen{zestigdelige} of \darkgreen{tiendelige uur} [$\hour$] \dotfill{$\in [\hrprint{0} \ldots \hrprint{24}[$}
     + Conversie:
         $$\begin{array}{rllll}
                 \alpha &=& \radprint{4.2564629} & &   \\
@@ -138,12 +138,12 @@ $$\left\{\begin{array} [!ht]{lll}
     . . .
 
     + eigen positie vast verbonden  met  aarde \newline
-        &rarr; __terrestrische__ of __geografische referentie__
+        &rarr; \darkgreen{terrestrische} of \darkgreen{geografische referentie}
     + positie van sterren / hemellichamen \newline
-        &rarr; __inertiële referentie__ 
+        &rarr; \darkgreen{inertiële referentie} 
     + waarnemingen  naar sterren betrokken op  lokale verticaal \newline
-        &rarr; __lokale referentiesysteem__ of __horizontale systeem__
+        &rarr; \darkgreen{lokale referentiesysteem} of \darkgreen{horizontale systeem}
     + datering van  metingen \newline
-        &rarr; __tijdreferentie__
+        &rarr; \darkgreen{tijdreferentie}
 
 
