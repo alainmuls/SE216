@@ -3,12 +3,12 @@
 # check on what system we are compiling and set vars accordingly
 PANDOC=/usr/bin/pandoc
 PDFLATEX=/usr/bin/pdflatex
-PDFNUP=/home/amuls/bin/pdfnup
+PDFNUP=~/bin/pdfnup
 PDF-PRESENTER-CONSOLE=/usr/bin/pdf-presenter-console
-TABLENOS=/home/amuls/.local/bin/pandoc-tablenos
-FIGNOS=/home/amuls/.local/bin/pandoc-fignos
-COLFILTER=/home/amuls/.local/bin/columnfilter.py
-THEOREMFILTER=/home/amuls/.local/bin/pandoc-theorem-exe
+TABLENOS=~/.local/bin/pandoc-tablenos
+FIGNOS=~/.local/bin/pandoc-fignos
+COLFILTER=~/.local/bin/columnfilter.py
+THEOREMFILTER=~/.local/bin/pandoc-theorem-exe
 CP=/bin/cp
 
 HANDOUT=90-HANDOUTS

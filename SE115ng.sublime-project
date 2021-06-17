@@ -35,7 +35,7 @@
 				"auto",
 				".svn"
 			],
-			"path": "/home/amuls/Documents/CURSUSSEN/SE115ng"
+			"path": "~/Documents/CURSUSSEN/SE115ng"
 		}
 	],
    "build_systems":
@@ -47,6 +47,14 @@
         {
                 "name": "NL: clean course PDF",
                 "shell_cmd": "make -C ~/Documents/CURSUSSEN/SE115ng -f Makefile.NLtex2pdf cleanall"
+        },
+        {
+                "name": "FR: create course PDF",
+                "shell_cmd": "make -C ~/Documents/CURSUSSEN/SE115ng -f Makefile.FRtex2pdf"
+        },
+        {
+                "name": "FR: clean course PDF",
+                "shell_cmd": "make -C ~/Documents/CURSUSSEN/SE115ng -f Makefile.FRtex2pdf cleanall"
         },
         // {
         //         "name": "SE115ng: clean course PDF",
