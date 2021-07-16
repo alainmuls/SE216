@@ -104,3 +104,36 @@
 - __Het belangrijkste hemellichaam is de zon $\odot$__
 
     \centering ![](./03-REFSYSTEMS/FIGS/SunOnCelestialSphere.png ""){width=70%}
+
+## De jaarlijkse beweging van de zon \darkblue{(INFO)}
+
+- __De seizoenen__
+
+\centering ![](./03-REFSYSTEMS/FIGS/seasons-tr.png "")
+
+
+## De jaarlijkse beweging van de zon \darkblue{(INFO)}
+
+- __De seizoenen__
+
+\centering ![](./03-REFSYSTEMS/FIGS/seasons1-tr.png ""){width=50%}
+
+
+## De jaarlijkse beweging van de zon \darkblue{(INFO)}
+
+- __De seizoenen__
+
+\centering ![](./03-REFSYSTEMS/FIGS/seasons2-tr.png "")
+
+## De jaarlijkse beweging van de zon \darkblue{(INFO)}
+
+- __De seizoenen__
+
+\centering ![](./03-REFSYSTEMS/FIGS/seasons3-tr.png ""){width=50%}
+
+
+## De jaarlijkse beweging van de zon \darkblue{(INFO)}
+
+- __De seizoenen__
+
+\centering ![](./03-REFSYSTEMS/FIGS/seasons5-tr.png ""){width=50%}
