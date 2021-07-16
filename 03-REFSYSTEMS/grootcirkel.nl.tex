@@ -286,7 +286,7 @@ Het lengteverschil tussen de meridianen doorheen de punten $M$ en $N$ (en door d
 \begin{eqnarray*}
 	s_{MN} &=& R_\oplus \times \Delta\lambda \\
 	s_{CD} &=& R_{//} \times \Delta\lambda \\
-	&=& R_\oplus \cos\varphi \times \Delta\lambda \\
+	&=& R_\oplus \cos\varphi \times \Delta\lambda
 \end{eqnarray*}
 Het verschil in afstand is dus functie van de breedteligging en de lengte wordt geschaald door de factor $\cos\varphi$ op een bolvormige aarde.
 
@@ -295,7 +295,7 @@ Het verschil in afstand is dus functie van de breedteligging en de lengte wordt 
 % 	\sigma(\varphi) = \frac{ \left( 1-e^2 \right) \sec\varphi}{1-e^2 \sin^2\varphi}
 % \end{displaymath}
 
-Beschouwen we op de hemelsfeer met straal $R_\oplus$ een loxodroom vanaf een vertrekpunt $M$ tot het eindpunt $N$ volgens het azimut $A'$. De figuur~\ref{fig:lengteloxodroom} stelt een oneindig klein segment van deze loxodroom voor gelegen tussen de tussenpunten $P$ en $Q$ waarvan de coördinaten bepaald zijn door~:
+Beschouwen we op de hemelsfeer met straal $R_\oplus$ een loxodroom vanaf een vertrekpunt $M$ tot het eindpunt $N$ volgens het azimut $A$. De figuur~\ref{fig:lengteloxodroom} stelt een oneindig klein segment van deze loxodroom voor gelegen tussen de tussenpunten $P$ en $Q$ waarvan de coördinaten bepaald zijn door~:
 \begin{displaymath}
 	P(\lambda,\varphi) \qquad Q(\lambda+d\lambda,\varphi+d\varphi)
 \end{displaymath}
@@ -328,10 +328,10 @@ Na integratie, rekening houdend met het constant zijn van het azimut $A$, bekomt
 \end{equation}
 
 
-De elementaire afstand $ds$ volgens de loxodroom tussen de punten $P$ en $Q$ wordt berekend in de gearceerde rechthoekige driehoek op figuur~\ref{fig:lengteloxodroom}. De integratie tussen het beginpunt $M$ en eNndpunt $N$ van de loxodroom leidt tot de volgende vergelijking~:
+De elementaire afstand $ds_{PQ}$ volgens de loxodroom tussen de punten $P$ en $Q$ wordt berekend in de gearceerde rechthoekige driehoek op figuur~\ref{fig:lengteloxodroom}. De integratie tussen het beginpunt $M$ en eindpunt $N$ van de loxodroom leidt tot de volgende vergelijking~:
 \begin{eqnarray}
-	\nonumber ds &=& \frac{ds_m}{\cos A} = \frac{R_\oplus d\varphi}{\cos A} \\
-	\nonumber s_{MN} &=& \int_M^B ds = \int_M^B \frac{R_\oplus d\varphi}{\cos A} = \frac{R_\oplus}{\cos A} \int_M^B d\varphi \\
+	\nonumber ds_{PQ} &=& \frac{ds_m}{\cos A} = \frac{R_\oplus d\varphi}{\cos A} \\
+	\nonumber s_{MN} &=& \int_M^B ds_{PQ} = \int_M^B \frac{R_\oplus d\varphi}{\cos A} = \frac{R_\oplus}{\cos A} \int_M^B d\varphi \\
 	\label{eq:6} s_{MN} &=& \frac{R_\oplus}{\cos A} \left| \varphi_N - \varphi_M \right|
 \end{eqnarray}
 
@@ -347,7 +347,7 @@ Het bepalen van de rechtstreekse loxodroom tussen $M$ en $N$ verloopt volgens~:
 	In de formule~(\ref{eq:6}) nemen we de absolute waarde van het breedteverschil, aangezien een afstand steeds positief is en we niet a priori weten of de breedte van het vertrekpunt groter of kleiner is dan de breedte van het eindpunt.
 \end{opmnl}
 \begin{opmnl}
-	Voor het bekomen van de vergelijking voor de afstand van de loxodroom, hebben we tijdens de afleidingen hiertoe gedeeld door enerzijds $\tan A$ en $\cos A$. We moeten dus de bijzondere gevallen $ A = \pm \degprint{90}$ (de loxodroom loopt volgens een parallel) en $ A = \degprint{0}$ of \degprint{180} (de loxodroom loopt volgens een meridiaan) apart behandelen. In het eerste geval wordt de afstand gegeven door vergelijking~(\ref{eq:gc-8}), in het tweede geval wordt de afstand bepaald door vergelijking~(\ref{eq:gc-7}).
+	Voor het bekomen van de vergelijking voor de afstand van de loxodroom, hebben we tijdens de afleidingen hiertoe gedeeld door enerzijds $\tan A$ en $\cos A$. We moeten dus de bijzondere gevallen $ A = \pm \degprint{90}$ (de loxodroom loopt volgens een parallel) en $A = \degprint{0}$ of \degprint{180} (de loxodroom loopt volgens een meridiaan) apart behandelen. In het eerste geval wordt de afstand gegeven door vergelijking~(\ref{eq:gc-8}), in het tweede geval wordt de afstand bepaald door vergelijking~(\ref{eq:gc-7}).
 \end{opmnl}
 
 % \asssmw{
