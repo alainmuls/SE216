@@ -6,7 +6,7 @@
 
      . . .
 
-     + \alert{centrum $A$} valt samen met de oorsprong van de geocentrische hemelsfeer
+     + \alert{oorsprong $A$} valt samen met de oorsprong van de geocentrische hemelsfeer
      + \alert{as $a$} is een georiënteerde rechte  die het middelpunt $A$ bevat
      + \alert{referentievlak $\beta$} is het vlak loodrecht op de as $a$ dat het middelpunt $A$ bevat 
         * snijpunt tussen referentievlak - geocentrische hemelsfeer is \darkgreen{primaire cirkel}
@@ -20,7 +20,7 @@
 - __Coördinaten van punt $M$__
      + punt $M$ &rarr; radiaal geprojecteerd op de geocentrische hemelsfeer op $M_P$
      + definieer via $M_P$ een half-vlak, vergelijkbaar met het oorsprong (half-)vlak
-         * snijdt met de geocentrische hemelsfeer een halfcirkel analoog aan de \alert{secundaire (halve) cirkel} 
+         * snijdt met de geocentrische hemelsfeer een \darkgreen{halfcirkel} analoog aan de \alert{secundaire (halve) cirkel} 
          * richting van punt $M$ wordt bepaald door 2 coördinaten \newline
              &rarr; \darkgreen{coördinaat $u$} gemeten op de primaire cirkel vanaf het oorsprong (half-)vlak $\alpha$ tot het halve vlak dat door $M_P$ gaat volgens de gekozen rotatiezin \newline
              &rarr; \darkgreen{coördinaat $v$} gemeten op de secundaire (halve) cirkel vanaf het referentievlak $\beta$ tot het projectiepunt $M_P$ volgens de kortste boog.
@@ -40,7 +40,7 @@
      + de meting van \darkgreen{hoogte} boven zeeniveau,
      + \darkgreen{navigeer} van punt $A$ naar punt $B$,
      + de \darkgreen{positie} of \darkgreen{baan} van een hemellichaam, of
-     + voer \darkgreen{time} metingen uit op basis van astronomische verschijnselen
+     + voer \darkgreen{tijdsmetingen} uit op basis van astronomische verschijnselen
 - __4 belangrijkste sferische richtingsindicatoren__
 
      . . .
@@ -56,12 +56,12 @@
 
     . . .
 
-    + \alert{centrum $A$} $\doteq$ geocentrum van de aarde $G_\oplus$
+    + \alert{oorsprong $A$} $\doteq$ geocentrum van de aarde $G_\oplus$
     + \alert{as $a$} $\doteq$ rotatie-as $PP'$, positieve oriëntatie richting $P$
     + \alert{referentievlak $\beta$} $\doteq$ evenaarsvlak \newline
-        &rarr; \alert{primaire cirkel} $\doteq$ evenaar
+        &rarr; \darkgreen{primaire cirkel} $\doteq$ evenaar
     + \alert{oorsprong (half)vlak $\alpha$} $\doteq$ bovenmeridiaanvlak van GR \newline
-        &rarr; \alert{secundaire (halve) cirkel} $\doteq$ bovenmeridiaan van GR, ook bekend als de \emph{prime meridiaan}
+        &rarr; \darkgreen{secundaire (halve) cirkel} $\doteq$ bovenmeridiaan van GR, ook bekend als de \emph{prime meridiaan}
     + \alert{rotatiezin $\circlearrowleft$} $\doteq$ direct (van GR richting Oost $E$)
 
 ## richtingsindicator van __geografische coördinaten__
@@ -72,6 +72,9 @@
         * Lengtegraden met behulp van halfrond van waarnemer $M$ \newline
             &rarr; $\lambda \in \left[ \hdegprint{E}{0} \ldots \hdegprint{E}{180} \right]$ \dotfill{positieve waarden} \newline
             &rarr; $\lambda \in \left[ \hdegprint{W}{0} \ldots \hdegprint{W}{180} \right]$ \dotfill{negatieve waarden}
+
+            . . .
+
     + __\darkgreen{breedte (latitude) $\boldmath{\varphi}$}__ gemeten op de bovenmeridiaan van de waarnemer $M$ van de evenaar tot het projectiepunt $M_P$ volgens de kortste boog.
         * $\varphi \in \left[ -\degprint{90} \ldots +\degprint{90} \right]$ \dotfill{$P' \rightarrow P$}
         * Breedtegradenwaarden met halfrond van waarnemer $M$ \newline
@@ -83,3 +86,160 @@
 ## richtingsindicator van __geografische coördinaten__
 
 \centering ![](./03-REFSYSTEMS/FIGS/geodgeografischecoord.eps ""){breedte=80%}
+
+## Richtingsindicator van de  __uranografische coördinaten__
+
+- __Componenten__
+
+     . . .
+
+    + \alert{Oorsprong $A$} $\doteq$ geocentrum van de aarde $G_\oplus$
+    + \alert{as $a$} $\doteq$ rotatie-as $PP'$, positieve oriëntatie richting $P$
+    + \alert{referentievlak $\beta$} $\doteq$ equatoriaal vlak \newline
+        &rarr; \darkgreen{primaire cirkel} $\doteq$ evenaar
+    + \alert{oorsprong (half-)vlak $\alpha$} $\doteq$ half uurvlak van het lente-equinox $\gamma$ \newline
+        &rarr; \darkgreen{secundaire (halve) cirkel} $\doteq$ halve uurcirkel van het lente-equinox $\gamma$
+    + \alert{rotatiezin $\circlearrowleft$} $\doteq$ direct (van lente-equinox $\gamma$ richting Oost $E$) 
+
+## Richtingsindicator van __uranografische coördinaten__
+
+- __Coördinaten__
+    + __\darkgreen{rechte klimming (right ascension) $\boldmath{\alpha}$}__ gemeten op de evenaar vanaf de lente-equinox tot de (half)uurcirkel van hemellichaam $\star$ in directe zin.
+        * $\alpha \in \left[ \degprint{0} \ldots \degprint{360} \right]$.
+        * $\alpha$ kan ook worden vervangen door zijn complement, de __\darkgreen{Sidereal Hour Angle $\boldmath{\SHA = \degprint{360} - \alpha}$}__ \newline
+            &rarr; $\SHA \in \left[ \hrprint{0} \ldots \hrprint{24} \right]$ en wordt tegen de klok in of indirect gemeten.
+
+            . . .
+
+    + __\darkgreen{declinatie (declination) $\boldmath{\delta}$}__ gemeten op de halve uurcirkel van het hemellichaam $\star$ van de evenaar tot het projectiepunt $\star_P$ volgens de kortste boog.
+        * $\delta \in \left[ -\degprint{90} \ldots +\degprint{90} \right]$ \dotfill{$P' \rightarrow P$}
+        * declinatie $\delta$ waarden met halfrond van $\star$ \newline
+            &rarr; $\delta \in \left[ \hdegprint{N}{0} \ldots \hdegprint{N}{90} \right]$ \dotfill{positieve waarden} \newline
+            &rarr; $\delta \in \left[ \hdegprint{S}{0} \ldots \hdegprint{S}{90} \right]$ \dotfill{negatieve waarden}
+        * Declinatie $\delta$ kan ook worden vervangen door zijn complement, de __\darkgreen{polaire afstand (polar distance) $\boldmath{\delta' = \degprint{90} - \delta}$}__ \newline
+            &rarr; $\delta' \in \left[ \degprint{0} \ldots \degprint{180} \right]$ \dotfill{$P \rightarrow P'$}
+
+## Richtingsindicator van __uranografische coördinaten__
+
+\centering ![](./03-REFSYSTEMS/FIGS/uranografischecoord.eps ""){breedte=80%}
+
+## Richtingsindicator van __uurcoördinaten__
+
+- __Componenten__
+
+     . . .
+
+     + \alert{Oorsprong $A$} $\doteq$ geocentrum van de aarde $G_\oplus$
+     + \alert{as $a$} $\doteq$ rotatie-as $PP'$, positieve oriëntatie richting $P$
+     + \alert{referentievlak $\beta$} $\doteq$ equatoriaal vlak \newline
+         &rarr; \darkgreen{primaire cirkel} $\doteq$ evenaar
+     + \alert{oorsprong (half)vlak $\alpha$} $\doteq$ bovenste meridiaanvlak van de waarnemer $M$ \newline
+         &rarr; \darkgreen{secundaire (halve) cirkel} $\doteq$ bovenste meridiaan van de waarnemer $M$
+     + \alert{rotatiezin $\circlearrowleft$} $\doteq$ indirect (van bovenste meridiaan $M$ richting West $W$)
+
+## Richtingsindicator van __uurcoördinaten__
+
+- __Coördinaten__
+    + __\darkgreen{Lokale uurhoek (Local Hour Angle) $\boldmath{\LHA}$}__ gemeten op de evenaar vanaf de bovenste meridiaan van de waarnemer $M$ tot de halfuurcirkel van het hemellichaam $\star$ in indirecte zin
+        * $\LHA \in \left[ \hrprint{0} \ldots \hrprint{24} \right]$
+        * Wanneer de waarnemer $M$ zich op de nulmeridiaan of de bovenste meridiaan van GR &rarr; de gemeten hoek heet de __\darkgreen{Greenwich Hour Angle $\boldmath{\GHA}$}__
+
+        . . .
+
+    + __\darkgreen{declinatie (declination) $\boldmath{\delta}$}__ gemeten op de halve uurcirkel van het hemellichaam $\star$ van de evenaar tot het projectiepunt $\star_P$ volgend op de kortste boog.
+        * $\delta \in \left[ -\degprint{90} \ldots +\degprint{90} \right]$ \dotfill{$P' \rightarrow P$}
+        * declinatie $\delta$ waarden met halfrond van $\star$ \newline
+            &rarr; $\delta \in \left[ \hdegprint{N}{0} \ldots \hdegprint{N}{90} \right]$ \dotfill{positieve waarden} \newline
+            &rarr; $\delta \in \left[ \hdegprint{S}{0} \ldots \hdegprint{S}{90} \right]$ \dotfill{negatieve waarden}
+        * Declinatie $\delta$ kan ook worden vervangen door zijn complement, de __\darkgreen{polaire afstand (polar distance) $\boldmath{\delta' = \degprint{90} - \delta}$}__ \newline
+            &rarr; $\delta' \in \left[ \degprint{0} \ldots \degprint{180} \right]$ \dotfill{$P \rightarrow P'$}
+
+## Richtingsindicator van __uurcoördinaten__
+
+\centering ![](./03-REFSYSTEMS/FIGS/uurcoord.eps "")
+
+
+## Richtingsindicator van __horizontale coördinaten__
+
+- __Componenten__
+
+     . . .
+
+     + \alert{Oorsprong $A$} $\doteq$ geocentrum van de aarde $G_\oplus$
+     + \alert{as $a$} $\doteq$ de verticale $ZZ'$, positieve oriëntatie naar het zenit $Z$
+     + \alert{referentievlak $\beta$} $\doteq$ het (geocentrische) horizontale vlak \newline
+         &rarr; \darkgreen{primaire cirkel} $\doteq$ de (geocentrische) horizon
+     + \alert{oorsprong (half-)vlak $\alpha$} $\doteq$ noordelijk meridiaanvlak van waarnemer $M$ \newline
+         &rarr; \darkgreen{secundaire (halve) cirkel} $\doteq$ noordelijke meridiaan van $M$
+     + \alert{rotatiezin $\circlearrowleft$} $\doteq$ indirect (van noordelijke meridiaan $M$ richting West $W$)
+     
+
+## Richtingsindicator van __horizontale coördinaten__
+
+- __Coördinaten__
+    + __\darkgreen{Azimut (azimuth) $\boldmath{A}$}__ gemeten aan de horizon vanaf de noordelijke meridiaan tot de halve cirkel van het hemellichaam $\star$ in indirecte zin
+        * $A \in \left[ \degprint{0} \ldots \degprint{360} \right]$
+        * $A$ uitgedrukt in een halfrond, gedeeld door het noordelijk meridiaanvlak van de waarnemer, waarin het hemellichaam $\star$ zich bevindt \newline
+            &rarr; $A \in \left[ \hdegprint{E}{0} \ldots \hdegprint{E}{180} \right]$ \dotfill{positieve waarden} \newline
+            &rarr; $A \in \left[ \hdegprint{W}{0} \ldots \hdegprint{W}{180} \right]$ \dotfill{negatieve waarden}
+
+            . . .
+
+    + __\darkgreen{hoogte (of hoogtehoek, height(angle))  $\boldmath{h}$}__ gemeten op de halve uurcirkel van het hemellichaam $\star$ vanaf de horizon tot het projectiepunt $\star_P$ van het volgende hemellichaam de kortste boog
+        * $h \in \left[ -\degprint{90} \ldots +\degprint{90} \right]$ \dotfill{$Z' \rightarrow Z$}
+        * $h$ kan ook worden vervangen door zijn complement, de __\darkgreen{zenitale afstand (zenithal distance) $\boldmath{z} = \degprint{90} - h$}__ \newline
+            &rarr; $z \in \left[ \degprint{0} \ldots \degprint{180} \right]$ \dotfill{$Z \rightarrow Z'$}
+
+## Richtingsindicator van __horizontale coördinaten__
+
+\centering ![](./03-REFSYSTEMS/FIGS/horizontalecoord.eps "")
+ 
+## Richtingsindicator van __ecliptische coördinaten__ \darkblue{(INFO)}
+
+- __Componenten__
+
+    . . .
+
+    + \alert{Oorsprong $A$} $\doteq$ geocentrum van de aarde $G_\oplus$
+    + \alert{as $a$} $\doteq$ lijn van de ecliptische polen $'\Pi \Pi'$ positief georiënteerd naar de ecliptische noordpool $\Pi$
+    + \alert{referentievlak $\beta$} $\doteq$ is het vlak van de ecliptica \newline
+         &rarr; \darkgreen{primaire cirkel} $\doteq$ de ecliptica
+    + \alert{oorsprong (half-)vlak $\alpha$} $\doteq$ het vlak dat begrensd wordt door de ecliptische poollijn $'\Pi \Pi'$ en het lenteequinox $\gamma$ bevat \newline
+         &rarr; \darkgreen{secundaire (halve) cirkel} $\doteq$ snijlijn van $\alpha$ met de hemelsfeer
+    + \alert{rotatiezin $\circlearrowleft$} $\doteq$ direct
+
+## Richtingsindicator van __ecliptische coördinaten__ \darkblue{(INFO)}
+
+- __Coördinaten__
+    + \darkgreen{ecliptische lengte (ecliptic longitude) $\Lambda$} gemeten op de ecliptica vanaf het lenteequinox tot het vlak begrensd door de poollijn van de ecliptica $'\Pi \Pi'$ dat de ster $\star$ bevat. De ecliptische lengte wordt in rechtstreekse zin geteld en varieert tussen $\left[ \degprint{0} \ldots \degprint{360} \right]$
+    + \darkgreen{ecliptische breedte (ecliptic latitude) $\Phi$} gemeten op het vlak begrensd door de poollijn van de ecliptica $\Pi \Pi'$ vanaf de ecliptica volgens het kortste boogsegment. Zij varieert tussen $\left[ \degprint{0} \ldots +\degprint{90} \right]$ naar de noordelijke ecliptische pool $\Pi$ toe en van $\left[ \degprint{0} \ldots -\degprint{90} \right]$ naar de zuidelijke ecliptische pool $\Pi'$ toe.
+
+
+## Richtingsindicator van __ecliptische coördinaten__ \darkblue{(INFO)}
+
+\centering ![](./03-REFSYSTEMS/FIGS/ecliptischecoord.eps "")
+
+
+## Belang van de sferische richtingsindicatoren
+
+- __Equatoriale systemen__ \burntorange{\dotfill{as $PP'$}}
+
+    . . .
+
+    + \darkgreen{geografische coördinaten} \burntorange{\dotfill{$(\lambda, \varphi)$}}
+        * vast verbonden met de aarde
+        * vastleggen van richtingen van waarnemer
+    + \darkgreen{uranografische coördinaten} \burntorange{\dotfill{$(\alpha, \delta)$}}
+        * onafhankelijk van dagelijkse beweging van de aarde
+        * vastleggen van hemellichamen (sterrencatalogi, efemeriden, ...)
+    + \darkgreen{uurcoördinaten} \burntorange{\dotfill{$(\LHA, \delta)$}}
+        * tijdsmeting door dagelijkse rotatiebeweging van de aarde
+- __Horizontale systemen__ \burntorange{\dotfill{as $ZZ'$}}
+
+    . . .
+
+    + \darkgreen{horizontale coördinaten} \burntorange{\dotfill{$(A,h)$}}
+        * lokale verticaal en horizon als referentie
+        * rechtstreeks toegankelijk voor de waarnemer
+        * "in station brengen" van waarnemingsinstrumenten door primaire as op te lijnen met $ZZ'$
+
