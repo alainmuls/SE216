@@ -25,7 +25,7 @@
 
 - __Opdrachten van de Geodesie__
     1. bepalen van een \alert{3D netwerk van punten} op globaal, regionaal of lokaal niveau en het \alert{verband} tussen deze referenties rekening houdend met de variaties in functie van de \alert{tijd}
-    1. bepalen van het \alert{potentiaalveld} van de graviteit van de Aarde en functies van deze potentiaal (bvb. de geoïde)
+    1. bepalen van het \alert{potentiaalveld} van de graviteit van de Aarde en functies afgeleid van deze potentiaal (bvb. de geoïde)
     1. uitvoeren van de metingen en de modellering van \alert{geodynamische fenomenen} (bvb. de beweging van de polen, platentektoniek, ...)
 
 
@@ -47,4 +47,4 @@
 
             . . .
 
-            ![](./01-METROLOGY/FIGS/gravity-ellipsoids.jpg "Optional title"){width=60%}
+            ![](./01-METROLOGY/FIGS/gravity-ellipsoids.jpg ""){width=70%}

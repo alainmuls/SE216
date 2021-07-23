@@ -3,6 +3,7 @@ author: "Alain Muls (version \\today)"
 title: "Military Geodesy"
 institute: "RMA -- CISS"
 subtitle: "SE115"
+lang: en
 header-includes:
     \usepackage{eqnarray}
     \usepackage{numprint}

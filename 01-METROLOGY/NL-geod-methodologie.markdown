@@ -22,8 +22,7 @@
 - __De (Geodetische) Metrologie__
     + Een \alert{meting} is:
         * middel om  bepaalde \alert{informatie over de realiteit} te bekomen
-        * projectie van de werkelijkheid  in een \alert{serie van codes}
-        * projectie van de realiteit volgens een \alert{meetschaal}
+        * projectie van de werkelijkheid  in een \alert{serie van codes} die een \alert{meetschaal} vormen
         * De \alert{meetschalen} \newline
         &rarr; de \alert{nominale} schaal \newline
         &rarr; de \alert{ordinale} schaal \newline
@@ -50,12 +49,12 @@
 ## Het onderwerp van de Geodesie
 
 - __De (Geodetische) Metrologie__
-    + __\alert{Meten} is het uitdrukken van een waargenomen grootheid in een \alert{getal op een meetschaal}__ \newline
-        De gemeten waarde is nooit gelijk aan de \alert{exacte waarde} van de grootheid, iedere meting heeft een \alert{meetfout}
+    + __\alert{Meten} is het uitdrukken van een waargenomen grootheid in een \alert{code of getal op een meetschaal}__
+        * De gemeten waarde is nooit gelijk aan de \alert{exacte waarde} van de grootheid, iedere meting bezit een \alert{meetfout}
     + De \alert{fouten} in de metrologie:
         * de \alert{grove} fouten \dotfill{\darkgreen{te elimineren}} \newline
-            &rarr; noteren $\alpha = \gmsprint{212}{75}{69.0}$ \newline
-            &rarr; maar gemeten waarde $\alpha = \gmsprint{212}{07}{56.9}$ 
+            &rarr; noteren $\alpha = \dmsprint{212}{45}{39.0}$ \newline
+            &rarr; maar gemeten waarde $\alpha = \dmsprint{212}{04}{53.9}$ 
         * de \alert{systematische} fouten \dotfill{\darkgreen{functie van de kwaliteit}} \newline
             &rarr; te karakteriseren door \alert{mathematisch model}, door \alert{andere meettechniek}, ... \newline
             &rarr; "opbrengst" te vergelijken met de te behalen nauwkeurigheid
@@ -91,11 +90,11 @@
 
 - __De (Geodetische) Metrologie__
     + De begrippen \alert{precisie} en \alert{nauwkeurigheid}
-        * als histogram  $n \rightarrow \infty$ een \alert{normale verdeling} is dan  \newline
+        * als histogram  (aantal metingen $n \rightarrow \infty$) een \alert{normale verdeling} $f(x) = \frac{1}{\sigma \sqrt{2 \pi}} \exp{\left[ \frac{-1}{2} \left( \frac{x - \mu}{\sigma} \right)^2 \right] }$ is dan  \newline
             &rarr; stemt de \alert{precisie} overeen met de parameter \alert{$\sigma$}  \newline
             &rarr; de wiskundige verwachting \alert{$\mu$} stemt overeen met het \alert{meest waarschijnlijke meetresultaat}
-        * praktisch beperkt aantal metingen $(x)_i \quad i = 1 \ldots n$  \newline
+        * praktisch beperkt aantal metingen $(x)_i \quad i = 1 \ldots n \ll 30$  \newline
             &rarr; \alert{rekenkundige gemiddelde $\bar x$} is de beste schatter van de wiskundige verwachting $\mu$ 
                 $$\bar x \doteq \frac{1}{n} \sum_{i=1}^n (x)_i$$ \newline
-            &rarr; \alert{de grootheid $s^2$} s de \alert{beste schatter van de variantie} $\sigma^2$ 
+            &rarr; \alert{de grootheid $s^2$} is de \alert{beste schatter van de variantie} $\sigma^2$ 
                 $$s^2 \doteq \frac{\sum_{i=1}^n \left[ (x)_i - \bar x \right] ^2 }{n-1}$$

@@ -1,6 +1,6 @@
-# 01-METROLOGY à la Géodésie
+# Introduction à la Géodésie
 
-## L'objet de la Géodésie
+## L'objet de la Géodésie \dotfill{Pour info}
 
 \begin{block}{\color{yellow}{Définitions classiques selon Helmert (1880)}} 
     La Géodésie est la science qui a pour objet la détermination la forme et des dimensions de la terre
@@ -21,25 +21,25 @@
         * précision de mesure accrue &rarr; variations \alert{liées au temps}
         * \alert{géodésie spatiale} joue une rôle toujours plus important
 
-## L'objet de la Géodésie
+## L'objet de la Géodésie \dotfill{Pour info}
 
 - __Missions de la Géodésie__
-    + détermination d'un \alert{réseau 3D de points} à un niveau global, régional local
-    + détermination du champ \alert{de potentiel} de la gravitation de la Terre et fonctions de de ce potentiel (p.ex. le géoïde)
+    + détermination d'un \alert{réseau 3D de points} à un niveau global, régional ou local et la \alert{relation} entre ces références compte tenu des variations en fonction du \alert{temps}
+    + détermination du \alert{champ potentiel} de la gravitation de la Terre et fonctions dérivées de ce potentiel (p.ex. le géoïde)
     + réalisation de mesures et modélisation de \alert{phénomènes géodynamiques} (p.ex. le mouvement des pôles, la tectonique des plaques, ...)
 
 
-## L'objet de la Géodésie
+## L'objet de la Géodésie \dotfill{Pour info}
 
 - __Aperçu historique succint de la géodésie__
     + Recherche de la \alert{forme} et des \alert{dimensions} de la terre
 
         . . .
 
-        ![](./01-METROLOGY/FIGS/syene.gif "Erastohenes")
+        ![](./01-METROLOGY/FIGS/syene.gif "Erastohenes"){width=50%}
 
 
-## L'objet de la Géodésie
+## L'objet de la Géodésie \dotfill{Pour info}
 
 - __Aperçu historique succint de la géodésie__
     + Recherche de la \alert{forme} et des \alert{dimensions} de la terre
@@ -47,4 +47,4 @@
 
             . . .
 
-            ![](./01-METROLOGY/FIGS/cassine-huyghens.png "Optional title")
+            ![](./01-METROLOGY/FIGS/gravity-ellipsoids.jpg "Optional title"){width=70%}
