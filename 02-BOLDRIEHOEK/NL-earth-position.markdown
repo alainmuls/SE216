@@ -3,14 +3,14 @@
 ## Eenheden van hoek en boog
 
 
-- Het \alert{boogsegment} van een cirkel en haar \alert{hoek in het middelpunt} worden beide gemeten door hetzelfde getal.
+- Het \alert{boogsegment} van een cirkel en haar \alert{hoek in het middelpunt} worden beide gemeten door hetzelfde getal
 - De gebruikte eenheden zijn
     
     . . .
 
     + \darkgreen{radiaal} [-] \dotfill{$\in [0 \ldots 2 \pi[$}
     + \darkgreen{zestigdelige} of \darkgreen{tiendelige graad} [$\degree$] \dotfill{$\in [\degprint{0} \ldots \degprint{360}[$}
-    + (decimale) \darkgreen{gon}  [$\gon$] \dotfill{$\in [\gonprint{0} \ldots \gonprint{400}[$}
+    + \darkgreen{gon} (steeds decimaal, zestigdelige notatie)  [$\gon$] \dotfill{$\in [\gonprint{0} \ldots \gonprint{400}[$}
     + \darkgreen{zestigdelige} of \darkgreen{tiendelige uur} [$\hour$] \dotfill{$\in [\hrprint{0} \ldots \hrprint{24}[$}
     + Conversie:
         $$\begin{array}{rllll}
@@ -36,7 +36,7 @@
 ::::
 
 :::: {.column width=50%}
-- $\vec{x}_{\mbox{KSB}} = \left[\begin{array} [!ht]{r} \numprint[m]{4027893.86} \\ \numprint[m]{307045.71} \\ \numprint[m]{4919475.03} \end{array} \right]$
+- $\vec{x}_{\text{KSB}} = \left[\begin{array} [!ht]{r} \numprint[m]{4027893.86} \\ \numprint[m]{307045.71} \\ \numprint[m]{4919475.03} \end{array} \right]$
 
     . . .
 
@@ -90,9 +90,9 @@ $$\left\{\begin{array} [!ht]{lll}
 :::: {.column width=33%}
 \tiny
 $$\left\{\begin{array} [!ht]{lll} 
-        \alpha_{\mbox{KSB}} &=& \dmsprint{004}{21}{33.1827} \\
-        \beta_{\mbox{KSB}} &=& \dmsprint{050}{36}{33.1124} \\
-        r_{\mbox{KSB}} &=& \numprint[m]{6365488.244}
+        \alpha_{\text{KSB}} &=& \dmsprint{004}{21}{33.1827} \\
+        \beta_{\text{KSB}} &=& \dmsprint{050}{36}{33.1124} \\
+        r_{\text{KSB}} &=& \numprint[m]{6365488.244}
     \end{array} \right. $$
 \normalsize
 ::::
@@ -119,9 +119,9 @@ $$\left\{\begin{array} [!ht]{lll}
 :::: {.column width=49%}
 \tiny
 $$\left\{\begin{array} [!ht]{lll} 
-        \alpha_{\mbox{KSB}} &=& \dmsprint{004}{21}{33.1827} \\
-        \beta_{\mbox{KSB}} &=& \dmsprint{050}{36}{33.1124} \\
-        H_{\mbox{KSB}} &=& \numprint[m]{103.6726}
+        \alpha_{\text{KSB}} &=& \dmsprint{004}{21}{33.1827} \\
+        \beta_{\text{KSB}} &=& \dmsprint{050}{36}{33.1124} \\
+        H_{\text{KSB}} &=& \numprint[m]{103.6726}
     \end{array} \right. $$
 \normalsize
 ::::
@@ -141,7 +141,7 @@ $$\left\{\begin{array} [!ht]{lll}
         &rarr; \darkgreen{terrestrische} of \darkgreen{geografische referentie}
     + positie van sterren / hemellichamen \newline
         &rarr; \darkgreen{inertiële referentie} 
-    + waarnemingen  naar sterren betrokken op  lokale verticaal \newline
+    + waarnemingen  naar sterren / hemellichamen betrokken op  lokale verticaal \newline
         &rarr; \darkgreen{lokale referentiesysteem} of \darkgreen{horizontale systeem}
     + datering van  metingen \newline
         &rarr; \darkgreen{tijdreferentie}

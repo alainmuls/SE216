@@ -16,8 +16,8 @@
 ## De sferische driehoek of boldriehoek
 
 - __Geometrische eigenschappen__ van een boldriehoek zijn:
-    + \alert{definiërende eigenschappen}
-    \alert{$$\left\{
+    + \darkgreen{definiërende eigenschappen}
+    \darkgreen{$$\left\{
         \begin{array}
             [!ht]{rcccl} 0 & \leq & a,b,c & \leq & \pi \\
             0 & \leq & A,B,C & \leq & \pi \\
