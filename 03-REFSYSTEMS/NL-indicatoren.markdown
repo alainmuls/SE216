@@ -9,9 +9,9 @@
      + \alert{oorsprong $A$} valt samen met de oorsprong van de geocentrische hemelsfeer
      + \alert{as $a$} is een georiënteerde rechte  die het middelpunt $A$ bevat
      + \alert{referentievlak $\beta$} is het vlak loodrecht op de as $a$ dat het middelpunt $A$ bevat 
-        * snijpunt tussen referentievlak - geocentrische hemelsfeer is \darkgreen{primaire cirkel}
+        * snijding tussen referentievlak - geocentrische hemelsfeer is \darkgreen{primaire cirkel}
      + \alert{oorsprong halfvlak $\alpha$} is het halve vlak dat wordt begrensd door de as $a$. 
-        * snijpunt tussen oorsprong halfvlak - geocentrische hemelsfeer is \darkgreen{secundaire (halve) cirkel}
+        * snijding tussen oorsprong halfvlak - geocentrische hemelsfeer is \darkgreen{secundaire (halve) cirkel}
      + \alert{rotatiezin $\circlearrowleft$} rond de as $a$. 
         * rotatiezin is \alert{direct} of \alert{indirect} in relatie tot de positieve oriëntatie van de as $a$
 

@@ -8,7 +8,7 @@
      + vooral geïnteresseerd in \alert{richting hemellichaam}
      + een bolvormig referentiesysteem zonder rekening te houden met de afstandsdimensie $r$
 - __Definities__
-     1. _De \alert{hemelsfeer} is een bol met een onbepaalde straal waarvan het middelpunt samenvalt met een specifiek gekozen punt_
+     1. _De \alert{hemelsfeer} is een bol met een onbepaalde straal waarvan het middelpunt samenvalt met een specifiek punt_
          * Wanneer centrum $\equiv \oplus$ &rarr; \alert{geocentrische} hemelsfeer
          * Wanneer centrum $\equiv \odot$ &rarr; \alert{heliocentrische} hemelsfeer
 
@@ -62,7 +62,7 @@
 
         . . .
 
-    - \alert{vlak van het eerste verticale vlak} $\equiv$ verticaal vlak $\perp$ meridiaanvlak
+    - \alert{vlak van de eerste verticale} $\equiv$ verticaal vlak $\perp$ meridiaanvlak
         * \alert{eerste verticaal} $\equiv$ snijpunt geocentrische hemelsfeer - vlak van eerste verticaal
         * \alert{spoor van eerste verticaal} $\equiv$ snijpunt horizontaal vlak - vlak van eerste verticaal
         * \alert{East $E$} en \alert{West $W$}
