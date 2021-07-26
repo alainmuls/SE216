@@ -82,7 +82,7 @@ $${\mathcal{R}}_3(\alpha) = \left[
         * met dezelfde oorsprong
 
         maximaal 3 elementaire rotaties (functie van behandeld probleem)
-        $$\vec{x}'''_P = {\mathcal{R}}_1(\alpha) {\mathcal{R}}_2(\beta) {\mathcal{R}}_3(\gamma) \vec{x}_P = {\mathcal{R}}(\alpha,\beta,\gamma) \vec{x}_P$$
+        $$\vec{x}'''_P = {\mathcal{R}}_1(\alpha) {\mathcal{R}}_2(\beta) {\mathcal{R}}_3(\gamma) \vec{x}_P = {\mathcal{R}}(\alpha,\beta,\gamma) \vec{x}_P \quad\ldots\quad i,j,k \in [1 .. 3]$$
 
         niet noodzakelijk rotaties rond alle 3 assen!
 
