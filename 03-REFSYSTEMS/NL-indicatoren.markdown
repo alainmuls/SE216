@@ -23,7 +23,7 @@
          * snijdt met de geocentrische hemelsfeer een \darkgreen{halfcirkel} analoog aan de \alert{secundaire (halve) cirkel} 
          * richting van punt $M$ wordt bepaald door 2 coördinaten \newline
              &rarr; \darkgreen{coördinaat $u$} gemeten op de primaire cirkel vanaf het oorsprong (half-)vlak $\alpha$ tot het halve vlak dat door $M_P$ gaat volgens de gekozen rotatiezin \newline
-             &rarr; \darkgreen{coördinaat $v$} gemeten op de secundaire (halve) cirkel vanaf het referentievlak $\beta$ tot het projectiepunt $M_P$ volgens de kortste boog.
+             &rarr; \darkgreen{coördinaat $v$} gemeten op de (halve) cirkel van $M_P$ vanaf het referentievlak $\beta$ tot het projectiepunt $M_P$ volgens de kortste boog.
 
 
 
@@ -35,7 +35,7 @@
 
 ## Overzicht van sferische richtingsindicatoren
 
-- __Mogelijk geodetisch gebruik__
+- __Mogelijk gebruik__
      + geografische \darkgreen{posities} op het aardoppervlak,
      + de meting van \darkgreen{hoogte} boven zeeniveau,
      + \darkgreen{navigeer} van punt $A$ naar punt $B$,

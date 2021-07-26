@@ -4,86 +4,86 @@
 
 - __Un indicateur de direction sphérique est composé de__
 
-      . . .
+    . . .
 
-      + \alert{origine $A$} coïncide avec l'origine de la sphère céleste géocentrique
-      + \alert{axe $a$} est une ligne orientée contenant le centre $A$
-      + \alert{plan de référence $\beta$} est le plan perpendiculaire à l'axe $a$ contenant le centre $A$
-         * intersection entre le plan de référence - la sphère céleste géocentrique est \darkgreen{cercle primaire}
-      + \alert{demi-plan d'origine $\alpha$} est le demi-plan délimité par l'axe $a$.
-         * intersection entre le demi-plan d'origine - la sphère céleste géocentrique est \darkgreen{(demi)cercle secondaire}
-      + \alert{sens de rotation $\circlearrowleft$} autour de l'axe $a$.
-         * sens de rotation est \alert{direct} ou \alert{indirect} par rapport à l'orientation positive de l'axe $a$
+    + \alert{origine $A$} coïncide avec l'origine de la sphère céleste géocentrique
+    + \alert{axe $a$} est une ligne orientée contenant le centre $A$
+    + \alert{plan de référence $\beta$} est le plan perpendiculaire à l'axe $a$ contenant le centre $A$
+        * intersection entre le plan de référence - la sphère céleste géocentrique est \darkgreen{cercle primaire}
+    + \alert{demi-plan d'origine $\alpha$} est le demi-plan délimité par l'axe $a$.
+        * intersection entre le demi-plan d'origine - la sphère céleste géocentrique est \darkgreen{(demi)cercle secondaire}
+    + \alert{sens de rotation $\circlearrowleft$} autour de l'axe $a$.
+        * sens de rotation est \alert{direct} ou \alert{indirect} par rapport à l'orientation positive de l'axe $a$
 
 ## Composants d'un indicateur de direction sphérique
 
 - __Coordonnées du point $M$__
-      + point $M$ &rarr; projeté radialement sur la sphère céleste géocentrique en $M_P$
-      + définir un demi-plan via $M_P$, similaire au (demi-)plan d'origine
-          * coupe avec la sphère céleste géocentrique un \darkgreen{demi-cercle} analogue au \alert{secondaire (demi)cercle}
-          * la direction du point $M$ est déterminée par 2 coordonnées \newline
-              &rrr; \darkgreen{coordonnée $u$} mesurée sur le cercle primaire depuis le (demi-)plan d'origine $\alpha$ jusqu'au demi-plan passant par $M_P$ selon la phrase de rotation choisie \newline
-              &rrr; \darkgreen{coordonnée $v$} mesurée sur le (demi) cercle secondaire du plan de référence $\beta$ au point de projection $M_P$ selon l'arc le plus court.
+    + point $M$ &rarr; projeté radialement sur la sphère céleste géocentrique en $M_P$
+    + définir un demi-plan via $M_P$, similaire au (demi-)plan d'origine
+        * coupe avec la sphère céleste géocentrique un \darkgreen{demi-cercle} analogue au \alert{(demi-)cercle secondaire}
+        * la direction du point $M$ est déterminée par 2 coordonnées \newline
+            &rarr; \darkgreen{coordonnée $u$} mesurée sur le cercle primaire depuis le (demi-)plan d'origine $\alpha$ jusqu'au demi-plan passant par $M_P$ selon le sens de rotation choisi \newline
+            &rarr; \darkgreen{coordonnée $v$} mesurée sur le (demi) cercle de $M_P$ à partir  du plan de référence $\beta$ jusqu'au point de projection $M_P$ selon l'arc le plus court.
 
 
 
-## Onderdelen van een sferische richtingsindicator
+## Composants d'un indicateur de direction sphérique
 
-- __Een sferische richtingsindicator is samengesteld uit__
+- __Un indicateur de direction sphérique est composé de__
 
      \centering ![](./03-REFSYSTEMS/FIGS/sferischsysteem.eps ""){width=90%}
 
-## Overzicht van sferische richtingsindicatoren
+## Aperçu des indicateurs de direction sphériques
 
-- __Mogelijk geodetisch gebruik__
-     + geografische \darkgreen{posities} op het aardoppervlak,
-     + de meting van \darkgreen{hoogte} boven zeeniveau,
-     + \darkgreen{navigeer} van punt $A$ naar punt $B$,
-     + de \darkgreen{positie} of \darkgreen{baan} van een hemellichaam, of
-     + voer \darkgreen{tijdsmetingen} uit op basis van astronomische verschijnselen
-- __4 belangrijkste sferische richtingsindicatoren__
-
-     . . .
-
-     + een positie op aarde lokaliseren \dotfill{\burntorange{geografische coördinaten}}
-     + lokaliseren van een hemellichaam \dotfill{\burntorange{uranografische coördinaten}}
-     + datering of timing (een meting) \dotfill{\burntorange{uurcoördinaten}}
-     + uitvoeren van metingen \dotfill{\burntorange{horizontale coördinaten}}
-
-## richtingsindicator van __geografische coördinaten__
-
-- __Componenten__
+- __Utilisation possible__
+    + \darkgreen{positions} géographiques à la surface de la Terre,
+    + la mesure de la \darkgreen{hauteur} au-dessus du niveau de la mer,
+    + \darkgreen{naviguer} du point $A$ au point $B$,
+    + la \darkgreen{position} ou l'\darkgreen{orbite} d'un corps céleste, ou
+    + exécuter \darkgreen{mesures de temps} basées sur des phénomènes astronomiques
+- __4 principaux indicateurs de direction sphériques__
 
     . . .
 
-    + \alert{oorsprong $A$} $\doteq$ geocentrum van de aarde $G_\oplus$
-    + \alert{as $a$} $\doteq$ rotatie-as $PP'$, positieve oriëntatie richting $P$
-    + \alert{referentievlak $\beta$} $\doteq$ evenaarsvlak \newline
-        &rarr; \darkgreen{primaire cirkel} $\doteq$ evenaar
-    + \alert{oorsprong (half)vlak $\alpha$} $\doteq$ bovenmeridiaanvlak van GR \newline
-        &rarr; \darkgreen{secundaire (halve) cirkel} $\doteq$ bovenmeridiaan van GR, ook bekend als de \emph{prime meridiaan}
-    + \alert{rotatiezin $\circlearrowleft$} $\doteq$ direct (van GR richting Oost $E$)
+    + localiser une position sur Terre \dotfill{\burntorange{coordonnées géographiques}}
+    + localiser un corps céleste \dotfill{\burntorange{coordonnées uranographiques}}
+    + datation ou timing (d'un événement) \dotfill{\burntorange{coordonnées horaires}}
+    + effectuer des mesures \dotfill{\burntorange{coordonnées horizontales}}
 
-## richtingsindicator van __geografische coördinaten__
+## indicateur de direction des __coordonnées géographiques__
 
-- __Coördinaten__
-    + __\darkgreen{lengte (longitude) $\boldmath{\lambda}$}__ gemeten op de evenaar vanaf de nulmeridiaan (of bovenmeridiaan van GR) tot de bovenmeridiaan van de waarnemer $M$ in directe zin.
+- __Composants__
+
+    . . .
+
+    + \alert{origine $A$} $\doteq$ géocentre de la terre $G_\oplus$
+    + \alert{axis $a$} $\doteq$ axe de rotation $PP'$, orientation positive vers $P$
+    + \alert{plan de référence $\beta$} $\doteq$ plan équatorial \newline
+        &rarr; \darkgreen{cercle primaire} $\doteq$ équateur
+    + \alert{(demi-)plan origine  $\alpha$} $\doteq$ plan méridien supérieur de GR \newline
+        &rarr; \darkgreen{(demi-)cercle secondaire} $\doteq$ méridien supérieur de GR, également connu sous le nom du \emph{premier méridien}
+    + \alert{sens de rotation $\circlearrowleft$} $\doteq$ direct (de GR vers l'est $E$)
+
+## indicateur de direction des __coordonnées géographiques__
+
+- __Coordonnées__
+    + __\darkgreen{longitude $\boldmath{\lambda}$}__ mesurée sur l'équateur à partir du premier méridien (ou méridien supérieur de GR) jusq'au méridien supérieur de l'observateur $M$ au sens direct.
         * $\lambda \in \left[ \degprint{0} \ldots \degprint{360} \right]$.
-        * Lengtegraden met behulp van halfrond van waarnemer $M$ \newline
-            &rarr; $\lambda \in \left[ \hdegprint{E}{0} \ldots \hdegprint{E}{180} \right]$ \dotfill{positieve waarden} \newline
-            &rarr; $\lambda \in \left[ \hdegprint{W}{0} \ldots \hdegprint{W}{180} \right]$ \dotfill{negatieve waarden}
+        * Longitudes utilisant l'hémisphère de l'observateur $M$ \newline
+            &rarr; $\lambda \in \left[ \hdegprint{E}{0} \ldots \hdegprint{E}{180} \right]$ \dotfill{valeurs positives} \newline
+            &rarr; $\lambda \in \left[ \hdegprint{W}{0} \ldots \hdegprint{W}{180} \right]$ \dotfill{valeurs négatives}
 
             . . .
 
-    + __\darkgreen{breedte (latitude) $\boldmath{\varphi}$}__ gemeten op de bovenmeridiaan van de waarnemer $M$ van de evenaar tot het projectiepunt $M_P$ volgens de kortste boog.
+    + __\darkgreen{latitude $\boldmath{\varphi}$}__ mesurée sur le méridien supérieur de l'observateur $M$  depuis l'équateur jusqu'au point de projection $M_P$ le long de l'arc le plus court.
         * $\varphi \in \left[ -\degprint{90} \ldots +\degprint{90} \right]$ \dotfill{$P' \rightarrow P$}
-        * Breedtegradenwaarden met halfrond van waarnemer $M$ \newline
-            &rarr; $\varphi \in \left[ \hdegprint{N}{0} \ldots \hdegprint{N}{90} \right]$ \dotfill{positieve waarden} \newline
-            &rarr; $\varphi \in \left[ \hdegprint{S}{0} \ldots \hdegprint{S}{90} \right]$ \dotfill{negatieve waarden}
-        * $\varphi$ kan ook worden vervangen door zijn complement, de __\darkgreen{co-breedte (co-latitude) $\boldmath{\theta = \degprint{90} - \varphi}$}__ \newline
+        * latitudes utilisant l'hémisphère de l'observateur $M$ \newline
+            &rarr; $\varphi \in \left[ \hdegprint{N}{0} \ldots \hdegprint{N}{90} \right]$ \dotfill{valeurs positives} \newline
+            &rarr; $\varphi \in \left[ \hdegprint{S}{0} \ldots \hdegprint{S}{90} \right]$ \dotfill{valeurs négatives}
+        * $\varphi$ peut être remplacé par son complément, le __\darkgreen{co-latitude $\boldmath{\theta = \degprint{90} - \varphi}$}__ \newline
             &rarr; $\theta \in \left[ \degprint{0} \ldots \degprint{180} \right]$ \dotfill{$P \rightarrow P'$}
 
-## richtingsindicator van __geografische coördinaten__
+## indicateur de direction des __coordonnées géographiques__
 
 \centering ![](./03-REFSYSTEMS/FIGS/geodgeografischecoord.eps ""){breedte=80%}
 
