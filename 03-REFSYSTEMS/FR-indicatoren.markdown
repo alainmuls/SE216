@@ -197,52 +197,51 @@
 
 \centering ![](./03-REFSYSTEMS/FIGS/horizontalecoord.eps "")
  
-## Richtingsindicator van __ecliptische coördinaten__ \darkblue{(INFO)}
+## indicateur de direction des __coordonnées écliptiques__ \darkblue{(INFO)}
 
-- __Componenten__
+- __Composants__
 
     . . .
 
-    + \alert{Oorsprong $A$} $\doteq$ geocentrum van de aarde $G_\oplus$
-    + \alert{as $a$} $\doteq$ lijn van de ecliptische polen $'\Pi \Pi'$ positief georiënteerd naar de ecliptische noordpool $\Pi$
-    + \alert{referentievlak $\beta$} $\doteq$ is het vlak van de ecliptica \newline
-         &rarr; \darkgreen{primaire cirkel} $\doteq$ de ecliptica
-    + \alert{oorsprong (half-)vlak $\alpha$} $\doteq$ het vlak dat begrensd wordt door de ecliptische poollijn $'\Pi \Pi'$ en het lenteequinox $\gamma$ bevat \newline
-         &rarr; \darkgreen{secundaire (halve) cirkel} $\doteq$ snijlijn van $\alpha$ met de hemelsfeer
-    + \alert{rotatiezin $\circlearrowleft$} $\doteq$ direct
+    + \alert{Origine $A$} $\doteq$ géocentre de la terre $G_\oplus$
+    + \alert{axe $a$} $\doteq$ ligne des pôles de l'écliptique $\Pi \Pi'$ orientée positivement vers le pôle écliptique nord $\Pi$
+    + \alert{plan de référence $\beta$} $\doteq$  le plan de l'écliptique \newline
+        &rarr; \darkgreen{cercle primaire} $\doteq$ l'écliptique
+    + \alert{(demi-)plan origine $\alpha$} $\doteq$ le plan délimité par la ligne polaire écliptique $\Pi \Pi'$ qui contient l'équinoxe de printemps $\gamma$  \newline
+        &rarr; \darkgreen{(demi-)cercle secondaire} $\doteq$ intersection de $\alpha$ avec la sphère céleste
+     + \alert{sens de rotation $\circlearrowleft$} $\doteq$ direct
 
-## Richtingsindicator van __ecliptische coördinaten__ \darkblue{(INFO)}
+## indicateur de direction des __coordonnées écliptiques__ \darkblue{(INFO)}
 
-- __Coördinaten__
-    + \darkgreen{ecliptische lengte (ecliptic longitude) $\Lambda$} gemeten op de ecliptica vanaf het lenteequinox tot het vlak begrensd door de poollijn van de ecliptica $'\Pi \Pi'$ dat de ster $\star$ bevat. De ecliptische lengte wordt in rechtstreekse zin geteld en varieert tussen $\left[ \degprint{0} \ldots \degprint{360} \right]$
-    + \darkgreen{ecliptische breedte (ecliptic latitude) $\Phi$} gemeten op het vlak begrensd door de poollijn van de ecliptica $\Pi \Pi'$ vanaf de ecliptica volgens het kortste boogsegment. Zij varieert tussen $\left[ \degprint{0} \ldots +\degprint{90} \right]$ naar de noordelijke ecliptische pool $\Pi$ toe en van $\left[ \degprint{0} \ldots -\degprint{90} \right]$ naar de zuidelijke ecliptische pool $\Pi'$ toe.
+- __Coordonnées__
+    + \darkgreen{longitude écliptique (ecliptic longitude) $\Lambda$} mesurée sur l'écliptique depuis l'équinoxe de printemps $\gamma$ jusqu'au plan délimité par la ligne polaire écliptique $\Pi \Pi'$ contenant le corps céleste  $\star$. La longueur écliptique est comptée directement et varie entre $\left[ \degprint{0} \ldots \degprint{360} \right]$
+    + \darkgreen{latitude écliptique (ecliptic latitude) $\Phi$} mesurée sur le plan délimité par la ligne polaire écliptique $\Pi \Pi'$ contenant le corps céleste $\star$ à partir de l'écliptique jusqu'au $\star$ suivant le segment d'arc le plus court. Elle varie entre $\left[ \degprint{0} \ldots +\degprint{90} \right]$ vers le pôle écliptique nord $\Pi$ et $\left[ \degprint{0} \ldots -\degprint { 90} \right]$ vers le pôle écliptique sud $\Pi'$.
 
 
-## Richtingsindicator van __ecliptische coördinaten__ \darkblue{(INFO)}
+## indicateur de direction des __coordonnées écliptiques__ \darkblue{(INFO)}
 
 \centering ![](./03-REFSYSTEMS/FIGS/ecliptischecoord.eps "")
 
 
-## Belang van de sferische richtingsindicatoren
+## Importance des indicateurs de direction sphériques
 
-- __Equatoriale systemen__ \burntorange{\dotfill{as $PP'$}}
-
-    . . .
-
-    + \darkgreen{geografische coördinaten} \burntorange{\dotfill{$(\lambda, \varphi)$}}
-        * vast verbonden met de aarde
-        * vastleggen van richtingen van waarnemer
-    + \darkgreen{uranografische coördinaten} \burntorange{\dotfill{$(\alpha, \delta)$}}
-        * onafhankelijk van dagelijkse beweging van de aarde
-        * vastleggen van hemellichamen (sterrencatalogi, efemeriden, ...)
-    + \darkgreen{uurcoördinaten} \burntorange{\dotfill{$(\LHA, \delta)$}}
-        * tijdsmeting door dagelijkse rotatiebeweging van de aarde
-- __Horizontale systemen__ \burntorange{\dotfill{as $ZZ'$}}
+- __Systèmes équatoriaux__ \burntorange{\dotfill{axe $PP'$}}
 
     . . .
 
-    + \darkgreen{horizontale coördinaten} \burntorange{\dotfill{$(A,h)$}}
-        * lokale verticaal en horizon als referentie
-        * rechtstreeks toegankelijk voor de waarnemer
-        * "in station brengen" van waarnemingsinstrumenten door primaire as op te lijnen met $ZZ'$
+    + \darkgreen{coordonnées géographiques} \burntorange{\dotfill{$(\lambda, \varphi)$}}
+        * fixé à la terre
+        * capturer les directions de l'observateur
+    + \darkgreen{coordonnées uranographiques} \burntorange{\dotfill{$(\alpha, \delta)$}}
+        * indépendant du mouvement quotidien de la terre
+        * capturer des corps célestes (catalogues d'étoiles, éphémérides, ...)
+    + \darkgreen{coordonnées horaires} \burntorange{\dotfill{$(\LHA, \delta)$}}
+        * mesure du temps par mouvement de rotation quotidien de la terre
+- __Systèmes horizontaux__ \burntorange{\dotfill{axe $ZZ'$}}
 
+    . . .
+
+    + \darkgreen{coordonnées horizontales} \burntorange{\dotfill{$(A,h)$}}
+        * verticale locale et horizon comme référence
+        * directement accessible à l'observateur
+        * mise en station des instruments d'observation en alignant l'axe primaire avec $ZZ'$

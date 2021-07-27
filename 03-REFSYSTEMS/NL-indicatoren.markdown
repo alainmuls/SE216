@@ -201,18 +201,18 @@
     . . .
 
     + \alert{Oorsprong $A$} $\doteq$ geocentrum van de aarde $G_\oplus$
-    + \alert{as $a$} $\doteq$ lijn van de ecliptische polen $'\Pi \Pi'$ positief georiënteerd naar de ecliptische noordpool $\Pi$
+    + \alert{as $a$} $\doteq$ lijn van de ecliptische polen $\Pi \Pi'$ positief georiënteerd naar de ecliptische noordpool $\Pi$
     + \alert{referentievlak $\beta$} $\doteq$ is het vlak van de ecliptica \newline
          &rarr; \darkgreen{primaire cirkel} $\doteq$ de ecliptica
-    + \alert{oorsprong (half-)vlak $\alpha$} $\doteq$ het vlak dat begrensd wordt door de ecliptische poollijn $'\Pi \Pi'$ en het lenteequinox $\gamma$ bevat \newline
+    + \alert{oorsprong (half-)vlak $\alpha$} $\doteq$ het vlak dat begrensd wordt door de ecliptische poollijn $\Pi \Pi'$ en het lenteequinox $\gamma$ bevat \newline
          &rarr; \darkgreen{secundaire (halve) cirkel} $\doteq$ snijlijn van $\alpha$ met de hemelsfeer
     + \alert{rotatiezin $\circlearrowleft$} $\doteq$ direct
 
 ## Richtingsindicator van __ecliptische coördinaten__ \darkblue{(INFO)}
 
 - __Coördinaten__
-    + \darkgreen{ecliptische lengte (ecliptic longitude) $\Lambda$} gemeten op de ecliptica vanaf het lenteequinox tot het vlak begrensd door de poollijn van de ecliptica $'\Pi \Pi'$ dat de ster $\star$ bevat. De ecliptische lengte wordt in rechtstreekse zin geteld en varieert tussen $\left[ \degprint{0} \ldots \degprint{360} \right]$
-    + \darkgreen{ecliptische breedte (ecliptic latitude) $\Phi$} gemeten op het vlak begrensd door de poollijn van de ecliptica $\Pi \Pi'$ vanaf de ecliptica volgens het kortste boogsegment. Zij varieert tussen $\left[ \degprint{0} \ldots +\degprint{90} \right]$ naar de noordelijke ecliptische pool $\Pi$ toe en van $\left[ \degprint{0} \ldots -\degprint{90} \right]$ naar de zuidelijke ecliptische pool $\Pi'$ toe.
+    + \darkgreen{ecliptische lengte (ecliptic longitude) $\Lambda$} gemeten op de ecliptica vanaf het lenteequinox $\gamma$ tot het vlak begrensd door de poollijn van de ecliptica $\Pi \Pi'$ dat de ster $\star$ bevat. De ecliptische lengte wordt in rechtstreekse zin geteld en varieert tussen $\left[ \degprint{0} \ldots \degprint{360} \right]$
+    + \darkgreen{ecliptische breedte (ecliptic latitude) $\Phi$} gemeten op het vlak begrensd door de poollijn van de ecliptica $\Pi \Pi'$ dat het hemellichaam $\star$ bevat vanaf de ecliptica volgens het kortste boogsegment. Zij varieert tussen $\left[ \degprint{0} \ldots +\degprint{90} \right]$ naar de noordelijke ecliptische pool $\Pi$ toe en van $\left[ \degprint{0} \ldots -\degprint{90} \right]$ naar de zuidelijke ecliptische pool $\Pi'$ toe.
 
 
 ## Richtingsindicator van __ecliptische coördinaten__ \darkblue{(INFO)}
