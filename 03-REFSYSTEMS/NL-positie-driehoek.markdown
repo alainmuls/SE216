@@ -11,7 +11,7 @@
 
      > \alert{Grootcirkel navigatie}, ook bekend als \alert{celestial navigation}, is de  praktijk van \darkgreen{positiebepaling} of \darkgreen{navigatie} op de hemelsfeer.
 
-     + grootcirkel navigatie maakt gebruik van \darkgreen {sights}, of \darkgreen{hoekmetingen}, genomen tussen een \darkgreen{hemellichaam} (bvb. de zon, de maan, een planeet, een ster of een kunstmatige satelliet) en de \darkgreen{zichtbare horizon}
+     + grootcirkel navigatie maakt gebruik van \darkgreen{"sights"}, of \darkgreen{hoekmetingen}, genomen tussen een \darkgreen{hemellichaam} (bvb. de zon, de maan, een planeet, een ster of een kunstmatige satelliet) en de \darkgreen{zichtbare horizon}
      + coördinaten van \darkgreen{57 navigatiesterren} zijn getabelleerd in de nautische almanak  of luchtvaart almanak
      + satellietsystemen laten toe de navigatie uit te voeren, maar de \darkgreen{planning} van de navigatie van punt $M$ naar punt $N$ gebeurt door de \darkgreen{grootcirkel navigatie}
 
@@ -62,7 +62,7 @@
           * \darkgreen{geocentrische hemelsfeer} \dotfill{minder nauwkeurig}
      + \alert{omwentelingsellipsoïde} wordt bekomen door 
           * ellips met halve grote as $a$ en halve kleine as $b$ 
-          * kleine as $b$ wordt georiënteerd volgens  rotatieas $PP'$  aarde \newline
+          * kleine as $b$ wordt georiënteerd volgens  rotatieas $PP'$ \newline
                &rarr; halve grote as $a$ in het evenaarsvlak
           * draaien ellips rond haar kleine as $b \equiv PP'$ \newline
                &rarr; 3D omwentelingsellipsoïde
@@ -88,8 +88,10 @@
 
 - __Definitie \darkgreen{(zee)mijl} (\darkgreen{nautical mile})__
 
-     > De zeemijl of nautische mijl is de afstand gemeten volgens een boogsegment van een meridiaan die overeenstemt met een booglengte van één minuut (\mindegprint{1}). Internationaal is men overeengekomen dat de nautische mijl gelijk is aan \darkgreen{\numprint[m]{1852}}. Deze eenheid wordt veelal aangeduid door de afkorting \texttt{nmi}
+     > De zeemijl of nautische mijl is de afstand gemeten volgens een boogsegment van een meridiaan die overeenstemt met een booglengte van één minuut (\mindegprint{1}). 
      
+     + Internationaal is men overeengekomen dat de nautische mijl gelijk is aan \darkgreen{\numprint[m]{1852}}
+     + deze eenheid wordt veelal aangeduid door de afkorting \texttt{nmi}
      + de \burntorange{geografische mijl} 
           * lengte van boogsegment van \mindegprint{1} gemeten volgens de evenaar
           * \darkgreen{\numprint[m]{1855.4}}

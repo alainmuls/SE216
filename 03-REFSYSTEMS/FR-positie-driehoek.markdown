@@ -1,114 +1,113 @@
-# De positiedriehoek (of navigatiedriehoek)
+# Le triangle de position (ou triangle de navigation)
 
-## Grootcirkel navigatie
+## Navigation sur le grand cercle
 
 \centering ![](./03-REFSYSTEMS/FIGS/airline-passenger-map.png "")
 
 
-## Grootcirkel navigatie
+## Navigation sur le grand cercle
 
 - __Definitie__ \newline
 
-     > \alert{Grootcirkel navigatie}, ook bekend als \alert{celestial navigation}, is de  praktijk van \darkgreen{positiebepaling} of \darkgreen{navigatie} op de hemelsfeer.
+    > \alert{Great Circle Navigation}, également connue sous le nom de \alert{navigation céleste}, est la pratique du \darkgreen{positionnement} ou \darkgreen{navigation} sur la sphère céleste.
 
-     + grootcirkel navigatie maakt gebruik van \darkgreen {sights}, of \darkgreen{hoekmetingen}, genomen tussen een \darkgreen{hemellichaam} (bvb. de zon, de maan, een planeet, een ster of een kunstmatige satelliet) en de \darkgreen{zichtbare horizon}
-     + coördinaten van \darkgreen{57 navigatiesterren} zijn getabelleerd in de nautische almanak  of luchtvaart almanak
-     + satellietsystemen laten toe de navigatie uit te voeren, maar de \darkgreen{planning} van de navigatie van punt $M$ naar punt $N$ gebeurt door de \darkgreen{grootcirkel navigatie}
+    + la navigation en grand cercle utilise \darkgreen{"sights"}, ou \darkgreen{mesures d'angle}, prises entre un \darkgreen{corps céleste} (par exemple le soleil, la lune, une planète, une étoile ou un satellite artificiel) et le \darkgreen{horizon visible}
+    + les coordonnées de \darkgreen{57 étoiles de navigation} sont tabulées dans l'almanach nautique ou l'almanach aéronautique
+    + les systèmes satellitaires permettent de faire la navigation, mais le \darkgreen{planning} de la navigation du point $M$ au point $N$ se fait par la \darkgreen{navigation sur le grand cercle}
 
-## De positiedriehoek
+## Le triangle de position
 
-- __Definitie__ \newline
+- __Définition__ \newline
 
-     > De \alert{positiedriehoek} is de bolvormige driehoek gevormd door
-     > - de \darkgreen{noordpool} $P$ (of de zuidpool $P'$)
-     > - het \darkgreen{zenitale punt} $Z$ van de waarnemer
-     > - het \darkgreen{hemellichaam} $\star$
+    > Le \alert{triangle de position} est le triangle sphérique formé par
+    > - le \darkgreen{pôle nord} $P$ (ou le pôle sud $P'$)
+    > - le \darkgreen{point zénithal} $Z$ de l'observateur
+    > - le \darkgreen{corps céleste} $\star$
 
-## De positiedriehoek
+## Le triangle de position
 
-- __Definitie__
+- __Définition__
 
      \centering ![](./03-REFSYSTEMS/FIGS/navtriangle.eps "")
  
-## De positiedriehoek
+## Le triangle de position
 
-- __elementen van de positiedriehoek__
-    + \alert{$\theta = \degprint{90} -\varphi$} \dotfill{co-breedte van de waarnemer}
-    + \alert{$z = \degprint{90} - h$} \dotfill{zenitale afstand hemellichaam $\star$}
-    + \alert{$\delta' = \degprint{90} - \delta$} \dotfill{polaire afstand hemellichaam $\star$}
-    + \alert{$A$} \dotfill{azimut van hemellichaam $\star$}
-    + \alert{$\LHA$} \dotfill{lokale uurhoek van hemellichaam $\star$}
-    + \alert{$\omega$} \dotfill{hoek aan het hemellichaam $\star$ (zonder enige interesse)} \newline
+- __éléments du triangle de position__
+     + \alert{$\theta = \degprint{90} -\varphi$} \dotfill{co-latitude de l'observateur}
+     + \alert{$z = \degprint{90} - h$} \dotfill{distance zénithale corps céleste $\star$}
+     + \alert{$\delta' = \degprint{90} - \delta$} \dotfill{distance polaire corps céleste $\star$}
+     + \alert{$A$} \dotfill{azimut du corps céleste $\star$}
+     + \alert{$\LHA$} \dotfill{angle horaire local du corps céleste $\star$}
+     + \alert{$\omega$} \dotfill{angle au corps céleste $\star$ (sans aucun intérêt)} \newline
 
-        Alle 27 vergelijkingen van een boldriehoek zijn van toepassing
+         Les 27 équations d'un triangle sphérique s'appliquent
 
-    . . .
+     . . .
 
-- __verband in het evenaarsvlak__
-    + introduceert de sterrenhoek van Greenwich __\alert{$\GST$}__ of __\alert{$\GAST$}__
-        * is de hoek gemeten \darkgreen{op de evenaar} tussen de \darkgreen{bovenmeridiaan van GR} en de \darkgreen{halfuurcirkel van het hemellichaam $\star$} in \darkgreen{indirecte zin}
+- __relation dans le plan équatorial__
+     + introduit le Greenwich (Apparent) Sidereal Time __\alert{$\GST$}__ ou __\alert{$\GAST$}__
+         * est l'angle mesuré \darkgreen{sur l'équateur} entre le \darkgreen{méridien supérieur de GR} et le \darkgreen{(demi-)cercle horaire du corps céleste $\star$} suivant \darkgreen{sens indirect}
 
-        . . .
+         . . .
 
-    + \alert{$\GAST + \lambda = \alpha + \LHA$}
+     + \alert{$\GAST + \lambda = \alpha + \LHA$}
 
-## Grootcirkel navigatie
+## Navigation sur le grand cercle
 
-> Het gezegde "de rechte lijn is de kortste afstand tussen twee punten" is enkel geldig in een 2D ruimte en niet van toepassing voor het uitvoeren van navigatie op of boven het oppervlak van de aarde. 
+> Le proverbe "la ligne droite est la distance la plus courte entre deux points" n'est valable que dans l'espace 2D et ne s'applique pas à la navigation sur ou au-dessus de la surface de la terre.
 
-- __(korte) inleiding mathematisch model van de aarde__
-     + beste mathematische voorstelling van de aarde is 
-          * \darkgreen{omwentelingsellipsoïde} \dotfill{complexe berekeningen}
-          * \darkgreen{geocentrische hemelsfeer} \dotfill{minder nauwkeurig}
-     + \alert{omwentelingsellipsoïde} wordt bekomen door 
-          * ellips met halve grote as $a$ en halve kleine as $b$ 
-          * kleine as $b$ wordt georiënteerd volgens  rotatieas $PP'$  aarde \newline
-               &rarr; halve grote as $a$ in het evenaarsvlak
-          * draaien ellips rond haar kleine as $b \equiv PP'$ \newline
-               &rarr; 3D omwentelingsellipsoïde
+- __(courte) introduction modèle mathématique de la terre__
+    + la meilleure représentation mathématique de la terre est
+        * \darkgreen{ellipsoïde de révolution} \dotfill{calculs complexes}
+        * \darkgreen{sphère céleste géocentrique} \dotfill{moins précis}
+    + l'\alert{ellipsoïde de révolution} est obtenu par
+        * ellipse de demi-grand axe $a$ et demi-petit axe $b$
+        * demi-petit axe $b$ est orienté selon l'axe de rotation $PP'$  \newline
+            &rarr; demi-grand axe $a$ dans le plan équatorial
+        * faire pivoter l'ellipse autour de son petit axe $b \equiv PP'$ \newline
+            &rarr; ellipsoïde de révolution en 3D
 
+## Navigation sur le grand cercle
 
-
-## Grootcirkel navigatie
-
-- __(korte) inleiding mathematisch model van de aarde__
+- __(courte) introduction modèle mathématique de la terre__
 
 \centering ![](./03-REFSYSTEMS/FIGS/earth-centroid.jpg "")
 
-## Grootcirkel navigatie
+## Navigation sur le grand cercle
 
-- __Navigatievraagstuk__
-     + navigatie van punt $M$ naar het punt $N$ op mathematisch model
-     + te stellen vragen:
-          * hoe navigeer ik volgens de \alert{kortste route} van punt $M$ tot  $N$,
-          * op welke manier \alert{hou ik deze route aan}, en
-          * \alert{welke afstand} leg ik af volgens de gekozen route
+- __Problème de navigation__
+    + navigation du point $M$ vers point $N$ sur modèle mathématique
+    + questions à poser :
+        * comment naviguer selon l'\alert{itinéraire le plus court} de $M$ à $N$,
+        * comment \alert{garde-t-on cette route}, et
+        * \alert{quelle distance} parcourue selon l'itinéraire choisi
+    
+            . . .
 
-               . . .
+- __Définition \darkgreen{mille nautique} (\darkgreen{nautical mile})__
 
-- __Definitie \darkgreen{(zee)mijl} (\darkgreen{nautical mile})__
+    > Le mille nautique ou nautique mile est la distance mesurée le long d'un segment d'arc de méridien correspondant à une longueur d'arc d'une minute (\mindegprint{1}). 
+    
+    + par convention le mille nautique est égal à \darkgreen{\numprint[m]{1852}}
+    + cette unité est souvent désignée par l'abréviation \texttt{nmi}
+    + le \burntorange{mile géographique}
+        * longueur du segment d'arc de \mindegprint{1} mesuré le long de l'équateur
+        * \darkgreen{\numprint[m]{1855.4}}
+        * différence &rarr; aplatissement de la terre aux pôles $P$ et $P'$
 
-     > De zeemijl of nautische mijl is de afstand gemeten volgens een boogsegment van een meridiaan die overeenstemt met een booglengte van één minuut (\mindegprint{1}). Internationaal is men overeengekomen dat de nautische mijl gelijk is aan \darkgreen{\numprint[m]{1852}}. Deze eenheid wordt veelal aangeduid door de afkorting \texttt{nmi}
-     
-     + de \burntorange{geografische mijl} 
-          * lengte van boogsegment van \mindegprint{1} gemeten volgens de evenaar
-          * \darkgreen{\numprint[m]{1855.4}}
-          * verschil &rarr; afplatting  aarde aan de polen $P$ en $P'$
+## Navigation sur le grand cercle
 
-## Grootcirkel navigatie
-
-- __Euclidische afstand tussen $M$ en $N$__
-     + Definitie
-          * \darkgreen{De euclidische afstand tussen  $M$ en $N$  wordt gedefinieerd door rechtlijnige segment of koorde $MN$}
-          * deze meting is enkel functie van het lengte- en breedteverschil
-
-               ![](./03-REFSYSTEMS/FIGS/euclidAB.eps ""){width=50%}
+- __Distance euclidienne entre $M$ et $N$__
+    + Définition
+        * \darkgreen{La distance euclidienne entre $M$ et $N$ est définie par un segment ou une corde rectiligne $MN$}
+        * cette mesure est uniquement fonction de la différence des longitudes et des latitudes
+            ![](./03-REFSYSTEMS/FIGS/euclidAB.eps ""){width=50%}
 
 
-## Grootcirkel navigatie
+## Navigation sur le grand cercle
 
-- __Euclidische afstand tussen $M$ en $N$__
-     + coördinaten van $M$ en $N$ 
+- __Distance euclidienne entre $M$ et $N$__
+     + coordonnées de $M$ et $N$ 
 
           . . .
 
@@ -140,7 +139,7 @@
      \right]$$
      \normalsize
 
-     + de euclidische afstand
+     + la distance euclidienne
 
           . . .
 
@@ -148,10 +147,10 @@
      \burntorange{$$D_{MN} = \sqrt{2} R_\oplus \times \sqrt{\left[ 1 - \cos \left( \lambda_M - \lambda_N \right) \cos\varphi_M \cos\varphi_N - \sin\varphi_M \sin\varphi_N \right]}$$}
      \normalsize
 
-     + niet bruikbaar!!
+     + pas utilisable!!
 
 
-## Grootcirkel navigatie
+## Navigation sur le grand cercle
 
 - __De \darkgreen{orthodroom} of kortste afstand tussen twee punten__
      + Definitie
@@ -159,13 +158,13 @@
           * De lengte van deze boog, uitgedrukt in (zee/nautische) mijl, stemt overeen met de grootte van de hoek $\widehat{MON}$ gemeten in het centrum $O$ van de aarde en uitgedrukt in eenheden van boogminuten. 
           * aangeduid door $D_{MN}^{\text{ortho}}$
 
-## Grootcirkel navigatie
+## Navigation sur le grand cercle
 
 - __De \darkgreen{orthodroom} of kortste afstand tussen twee punten__
      \centering ![](./03-REFSYSTEMS/FIGS/orthoAB.eps ""){width=70%}
 
 
-## Grootcirkel navigatie
+## Navigation sur le grand cercle
 
 - __De \darkgreen{orthodroom} of kortste afstand tussen twee punten__
      + gebaseerd op de navigatiedriehoek waar
@@ -176,7 +175,7 @@
 
          \centering ![](./03-REFSYSTEMS/FIGS/positiedriehoek2.eps "")
 
-## Grootcirkel navigatie
+## Navigation sur le grand cercle
 
 - __De \darkgreen{orthodroom} of kortste afstand tussen twee punten__
      + __Navigeren vanaf $M$ &rarr; $N$__
@@ -198,7 +197,7 @@
    + Opmerking
         * straal van de hemelsfeer is $R_\oplus$
 
-## Grootcirkel navigatie
+## Navigation sur le grand cercle
 
 - __De \darkgreen{orthodroom} of kortste afstand tussen twee punten__
      + Boldriehoek $abc$
@@ -213,7 +212,7 @@
      + omvorming tot eenheden van boogminuut, en bijgevolg tot zeemijlen, gebeurt door te delen door de $\sin\numprint[']{1}$  \newline
 \scriptsize \burntorange{$$D_{MN}^{\text{ortho}} = \frac{1}{\sin\numprint[']{1}} \times \arccos \left[ \cos \left( \lambda_M - \lambda_N \right) \cos\varphi_M \cos\varphi_N + \sin\varphi_M \sin\varphi_N \right]$$} \normalsize
 
-## Grootcirkel navigatie
+## Navigation sur le grand cercle
 
 - __Loxodromie of loxodroom__
      + Definitie
@@ -224,7 +223,7 @@
 
 
 
-## Grootcirkel navigatie
+## Navigation sur le grand cercle
 
 - __Loxodromie of loxodroom__
      + enkele opmerkingen
@@ -235,7 +234,7 @@
           * het vertrek- en eindpunt liggen op een zelfde parallel of op de evenaar en het ingestelde azimut $A = \pm\degprint{90}$
           * de beide punten liggen op eenzelfde meridiaan en het ingestelde azimut bedraagt $A = \degprint{0}$ of $A = \degprint{180}$, zodat de loxodroom overeenstemt met een boogsegment van de meridiaan.
 
-## Grootcirkel navigatie
+## Navigation sur le grand cercle
 
 - __Loxodromie of loxodroom__
      + reductie van de afstand volgens de breedtegraad
@@ -244,7 +243,7 @@
 
 \centering ![](./03-REFSYSTEMS/FIGS/breedteschrink.eps "")
 
-## Grootcirkel navigatie
+## Navigation sur le grand cercle
 
 - __Loxodromie of loxodroom__
      + reductie van de afstand volgens de breedtegraad
@@ -262,7 +261,7 @@
 
           * Het verschil in afstand tussen $s_{MN}$ en $s_{CD}$   is dus functie van de \alert{breedteligging} en de lengte wordt geschaald door de \alert{factor $\cos\varphi$} op een bolvormige aarde
 
-## Grootcirkel navigatie
+## Navigation sur le grand cercle
 
 - __Loxodromie of loxodroom__
      + Berekening van de loxodroom
@@ -270,7 +269,7 @@
           * oneindig klein segment $PQ$ van de loxodroom
                ![](./03-REFSYSTEMS/FIGS/loxodroom.eps ""){width=70%}
 
-## Grootcirkel navigatie
+## Navigation sur le grand cercle
 
 - __Loxodromie of loxodroom__
      + Formules voor de loxodroom
@@ -285,7 +284,7 @@
           * integratie 
 
 
-## Grootcirkel navigatie
+## Navigation sur le grand cercle
 
 - __Loxodromie of loxodroom__
      + Formules voor de loxodroom
@@ -304,7 +303,7 @@
           * Opmerking: _absolute waarde van  breedteverschil, aangezien een afstand steeds positief is en we niet a priori weten of de breedte van het vertrekpunt $M$ groter of kleiner is dan de breedte van het eindpunt $N$_
           
 
-## Grootcirkel navigatie
+## Navigation sur le grand cercle
 
 - __Loxodromie of loxodroom__
      + Berekening van de rechtstreekse loxodroom $M$ &rarr; $N$
