@@ -87,110 +87,113 @@
 
 \centering ![](./03-REFSYSTEMS/FIGS/geodgeografischecoord.eps ""){breedte=80%}
 
-## Richtingsindicator van de  __uranografische coördinaten__
 
-- __Componenten__
+## indicateur de direction des __coordonnées uranographiques__
 
-     . . .
+- __Composants__
 
-    + \alert{Oorsprong $A$} $\doteq$ geocentrum van de aarde $G_\oplus$
-    + \alert{as $a$} $\doteq$ rotatie-as $PP'$, positieve oriëntatie richting $P$
-    + \alert{referentievlak $\beta$} $\doteq$ equatoriaal vlak \newline
-        &rarr; \darkgreen{primaire cirkel} $\doteq$ evenaar
-    + \alert{oorsprong (half-)vlak $\alpha$} $\doteq$ half uurvlak van het lente-equinox $\gamma$ \newline
-        &rarr; \darkgreen{secundaire (halve) cirkel} $\doteq$ halve uurcirkel van het lente-equinox $\gamma$
-    + \alert{rotatiezin $\circlearrowleft$} $\doteq$ direct (van lente-equinox $\gamma$ richting Oost $E$) 
+    . . .
 
-## Richtingsindicator van __uranografische coördinaten__
+    + \alert{Origine $A$} $\doteq$ géocentre de la terre $G_\oplus$
+    + \alert{axe $a$} $\doteq$ axe de rotation $PP'$, orientation positive vers $P$
+    + \alert{plan de référence $\beta$} $\doteq$ plan équatorial \newline
+        &rarr; \darkgreen{cercle primaire} $\doteq$ équateur
+    + \alert{(demi-)plan origine $\alpha$} $\doteq$ demi-plan horaire de l'équinoxe de printemps $\gamma$ \newline
+        &rarr; \darkgreen{(demi-)cercle secondaire} $\doteq$ demi-cercle horaire de l'équinoxe de printemps $\gamma$
+    + \alert{sens de rotation $\circlearrowleft$} $\doteq$ direct (de l'équinoxe vernal $\gamma$ vers l'Est $E$)
 
-- __Coördinaten__
-    + __\darkgreen{rechte klimming (right ascension) $\boldmath{\alpha}$}__ gemeten op de evenaar vanaf de lente-equinox tot de (half)uurcirkel van hemellichaam $\star$ in directe zin.
+
+## indicateur de direction des __coordonnées uranographiques__
+
+- __Coordonnées__
+    + __\darkgreen{ascension droite (right ascension) $\boldmath{\alpha}$}__ mesuré sur l'équateur à partir de l'équinoxe vernal jusqu'au (demi-)cercle horaire du corps céleste $\star$ au sens direct.
         * $\alpha \in \left[ \degprint{0} \ldots \degprint{360} \right]$.
-        * $\alpha$ kan ook worden vervangen door zijn complement, de __\darkgreen{Sidereal Hour Angle $\boldmath{\SHA = \degprint{360} - \alpha}$}__ \newline
-            &rarr; $\SHA \in \left[ \hrprint{0} \ldots \hrprint{24} \right]$ en wordt tegen de klok in of indirect gemeten.
+        * $\alpha$ peut  être remplacé par son complément, le __\darkgreen{Sidereal Hour Angle $\boldmath{\SHA = \degprint{360} - \alpha}$}__ \newline
+            &rarr; $\SHA \in \left[ \hrprint{0} \ldots \hrprint{24} \right]$   mesuré suivant sens indirect
 
             . . .
 
-    + __\darkgreen{declinatie (declination) $\boldmath{\delta}$}__ gemeten op de halve uurcirkel van het hemellichaam $\star$ van de evenaar tot het projectiepunt $\star_P$ volgens de kortste boog.
+    + __\darkgreen{déclinaison (declination) $\boldmath{\delta}$}__ mesurée sur le (demi-)cercle horaire du corps céleste $\star$ à partir de l'équateur jusqu'au point de projection $\star_P$ selon l'arc le plus court.
         * $\delta \in \left[ -\degprint{90} \ldots +\degprint{90} \right]$ \dotfill{$P' \rightarrow P$}
-        * declinatie $\delta$ waarden met halfrond van $\star$ \newline
-            &rarr; $\delta \in \left[ \hdegprint{N}{0} \ldots \hdegprint{N}{90} \right]$ \dotfill{positieve waarden} \newline
-            &rarr; $\delta \in \left[ \hdegprint{S}{0} \ldots \hdegprint{S}{90} \right]$ \dotfill{negatieve waarden}
-        * Declinatie $\delta$ kan ook worden vervangen door zijn complement, de __\darkgreen{polaire afstand (polar distance) $\boldmath{\delta' = \degprint{90} - \delta}$}__ \newline
+        * déclinaison  $\delta$ valeurs tenant compte de l'hémisphère de $\star$ \newline
+            &rarr; $\delta \in \left[ \hdegprint{N}{0} \ldots \hdegprint{N}{90} \right]$ \dotfill{valeurs positives} \newline
+            &rarr; $\delta \in \left[ \hdegprint{S}{0} \ldots \hdegprint{S}{90} \right]$ \dotfill{valeurs négatives}
+        * La déclinaison $\delta$ peut  être remplacée par son complément, la __\darkgreen{distance polaire (polar distance) $\boldmath{\delta' = \degprint{90} - \delta}$}__ \newline
             &rarr; $\delta' \in \left[ \degprint{0} \ldots \degprint{180} \right]$ \dotfill{$P \rightarrow P'$}
 
-## Richtingsindicator van __uranografische coördinaten__
+## indicateur de direction des __coordonnées uranographiques__
 
 \centering ![](./03-REFSYSTEMS/FIGS/uranografischecoord.eps ""){breedte=80%}
 
-## Richtingsindicator van __uurcoördinaten__
+## Indicateur de direction des __coordonnées horaires__
 
-- __Componenten__
+- __Composants__
 
-     . . .
+    . . .
 
-     + \alert{Oorsprong $A$} $\doteq$ geocentrum van de aarde $G_\oplus$
-     + \alert{as $a$} $\doteq$ rotatie-as $PP'$, positieve oriëntatie richting $P$
-     + \alert{referentievlak $\beta$} $\doteq$ equatoriaal vlak \newline
-         &rarr; \darkgreen{primaire cirkel} $\doteq$ evenaar
-     + \alert{oorsprong (half)vlak $\alpha$} $\doteq$ bovenste meridiaanvlak van de waarnemer $M$ \newline
-         &rarr; \darkgreen{secundaire (halve) cirkel} $\doteq$ bovenste meridiaan van de waarnemer $M$
-     + \alert{rotatiezin $\circlearrowleft$} $\doteq$ indirect (van bovenste meridiaan $M$ richting West $W$)
+    + \alert{Origine $A$} $\doteq$ géocentre de la terre $G_\oplus$
+    + \alert{axe $a$} $\doteq$ axe de rotation $PP'$, orientation positive vers $P$
+    + \alert{plan de référence $\beta$} $\doteq$ plan équatorial \newline
+         &rarr; \darkgreen{cercle primaire} $\doteq$ équateur
+    + \alert{(demi-)plan origine $\alpha$} $\doteq$ plan méridien supérieur de l'observateur $M$ \newline
+         &rarr; \darkgreen{(demi-)cercle secondaire} $\doteq$ méridien supérieur de l'observateur $M$
+     + \alert{sens de rotation $\circlearrowleft$} $\doteq$ indirect (du méridien supérieur $M$ vers l'ouest $W$)
 
-## Richtingsindicator van __uurcoördinaten__
 
-- __Coördinaten__
-    + __\darkgreen{Lokale uurhoek (Local Hour Angle) $\boldmath{\LHA}$}__ gemeten op de evenaar vanaf de bovenste meridiaan van de waarnemer $M$ tot de halfuurcirkel van het hemellichaam $\star$ in indirecte zin
+## Indicateur de direction des __coordonnées horaires__
+
+- __Coordonnées__
+    + __\darkgreen{Local Hour Angle (angle horaire local) $\boldmath{\LHA}$}__ mesuré sur l'équateur depuis le méridien supérieur de l'observateur $M$ jusqu'au (demi-)cercle horaire du corps céleste $\star$ au sens indirect
         * $\LHA \in \left[ \hrprint{0} \ldots \hrprint{24} \right]$
-        * Wanneer de waarnemer $M$ zich op de nulmeridiaan of de bovenste meridiaan van GR &rarr; de gemeten hoek heet de __\darkgreen{Greenwich Hour Angle $\boldmath{\GHA}$}__
+        * Lorsque l'observateur $M$ est sur le  méridien origine ou le méridien supérieur de GR &rarr; l'angle mesuré est appelé __\darkgreen{Greenwich Hour Angle $\boldmath{\GHA}$}__
 
         . . .
 
-    + __\darkgreen{declinatie (declination) $\boldmath{\delta}$}__ gemeten op de halve uurcirkel van het hemellichaam $\star$ van de evenaar tot het projectiepunt $\star_P$ volgend op de kortste boog.
+    + __\darkgreen{déclinaison (declination) $\boldmath{\delta}$}__ mesurée sur le (demi-)cercle horaire du corps céleste $\star$ à partir de l'équateur jusqu'au point de projection $\star_P$ suivant l'arc le plus court.
         * $\delta \in \left[ -\degprint{90} \ldots +\degprint{90} \right]$ \dotfill{$P' \rightarrow P$}
-        * declinatie $\delta$ waarden met halfrond van $\star$ \newline
-            &rarr; $\delta \in \left[ \hdegprint{N}{0} \ldots \hdegprint{N}{90} \right]$ \dotfill{positieve waarden} \newline
-            &rarr; $\delta \in \left[ \hdegprint{S}{0} \ldots \hdegprint{S}{90} \right]$ \dotfill{negatieve waarden}
-        * Declinatie $\delta$ kan ook worden vervangen door zijn complement, de __\darkgreen{polaire afstand (polar distance) $\boldmath{\delta' = \degprint{90} - \delta}$}__ \newline
+        * déclinaison  $\delta$ valeurs tenant compte de l'hémisphère de $\star$ \newline
+            &rarr; $\delta \in \left[ \hdegprint{N}{0} \ldots \hdegprint{N}{90} \right]$ \dotfill{valeurs positives} \newline
+            &rarr; $\delta \in \left[ \hdegprint{S}{0} \ldots \hdegprint{S}{90} \right]$ \dotfill{valeurs négatives}
+        * La déclinaison $\delta$ peut  être remplacée par son complément, la __\darkgreen{distance polaire (polar distance) $\boldmath{\delta' = \degprint{90} - \delta}$}__ \newline
             &rarr; $\delta' \in \left[ \degprint{0} \ldots \degprint{180} \right]$ \dotfill{$P \rightarrow P'$}
 
-## Richtingsindicator van __uurcoördinaten__
+## Indicateur de direction des __coordonnées horaires__
 
 \centering ![](./03-REFSYSTEMS/FIGS/uurcoord.eps "")
 
 
-## Richtingsindicator van __horizontale coördinaten__
+## indicateur de direction des __coordonnées horizontales__
 
-- __Componenten__
+- __Composants__
 
-     . . .
+    . . .
 
-     + \alert{Oorsprong $A$} $\doteq$ geocentrum van de aarde $G_\oplus$
-     + \alert{as $a$} $\doteq$ de verticale $ZZ'$, positieve oriëntatie naar het zenit $Z$
-     + \alert{referentievlak $\beta$} $\doteq$ het (geocentrische) horizontale vlak \newline
-         &rarr; \darkgreen{primaire cirkel} $\doteq$ de (geocentrische) horizon
-     + \alert{oorsprong (half-)vlak $\alpha$} $\doteq$ noordelijk meridiaanvlak van waarnemer $M$ \newline
-         &rarr; \darkgreen{secundaire (halve) cirkel} $\doteq$ noordelijke meridiaan van $M$
-     + \alert{rotatiezin $\circlearrowleft$} $\doteq$ indirect (van noordelijke meridiaan $M$ richting West $W$)
+    + \alert{Origine $A$} $\doteq$ géocentre de la terre $G_\oplus$
+    + \alert{axe $a$} $\doteq$ la verticale $ZZ'$, orientation positive vers le zénith $Z$
+    + \alert{plan de référence $\beta$} $\doteq$ le plan horizontal (géocentrique) \newline
+        &rarr; \darkgreen{cercle primaire} $\doteq$ l'horizon (géocentrique)
+    + \alert{(demi-)plan origine $\alpha$} $\doteq$ plan méridien nord de l'observateur $M$ \newline
+        &rarr; \darkgreen{(demi-)cercle secondaire} $\doteq$ méridien nord de $M$
+    + \alert{sens de rotation $\circlearrowleft$} $\doteq$ indirect (du méridien nord $M$ vers l'est $E$)
      
 
-## Richtingsindicator van __horizontale coördinaten__
+## indicateur de direction des __coordonnées horizontales__
 
-- __Coördinaten__
-    + __\darkgreen{Azimut (azimuth) $\boldmath{A}$}__ gemeten aan de horizon vanaf de noordelijke meridiaan tot de halve cirkel van het hemellichaam $\star$ in indirecte zin
+- __Coordonnées__
+    + __\darkgreen{Azimut (azimuth) $\boldmath{A}$}__ mesuré sur l'horizon à partir du méridien nord jusqu'au demi-cercle du corps céleste $\star$ au sens indirect
         * $A \in \left[ \degprint{0} \ldots \degprint{360} \right]$
-        * $A$ uitgedrukt in een halfrond, gedeeld door het noordelijk meridiaanvlak van de waarnemer, waarin het hemellichaam $\star$ zich bevindt \newline
-            &rarr; $A \in \left[ \hdegprint{E}{0} \ldots \hdegprint{E}{180} \right]$ \dotfill{positieve waarden} \newline
-            &rarr; $A \in \left[ \hdegprint{W}{0} \ldots \hdegprint{W}{180} \right]$ \dotfill{negatieve waarden}
+        * $A$ exprimé dans un hémisphère, divisé par le plan méridien nord de l'observateur, dans lequel se trouve le corps céleste $\star$ \newline
+            &rarr; $A \in \left[ \hdegprint{E}{0} \ldots \hdegprint{E}{180} \right]$ \dotfill{valeurs positives} \newline
+            &rarr; $A \in \left[ \hdegprint{W}{0} \ldots \hdegprint{W}{180} \right]$ \dotfill{valeurs négatives}
 
             . . .
 
-    + __\darkgreen{hoogte (of hoogtehoek, height(angle))  $\boldmath{h}$}__ gemeten op de halve uurcirkel van het hemellichaam $\star$ vanaf de horizon tot het projectiepunt $\star_P$ van het volgende hemellichaam de kortste boog
+    + __\darkgreen{hauteur (ou angle de hauteur, height(angle)) $\boldmath{h}$}__ mesuré sur le (demi-)cercle horizon du corps céleste $\star$ à partir de l'horizon jusqu'au point de projection $\star_P$ du corps céleste suivant l'arc le plus court
         * $h \in \left[ -\degprint{90} \ldots +\degprint{90} \right]$ \dotfill{$Z' \rightarrow Z$}
-        * $h$ kan ook worden vervangen door zijn complement, de __\darkgreen{zenitale afstand (zenithal distance) $\boldmath{z} = \degprint{90} - h$}__ \newline
+        * $h$ peut  être remplacé par son complément, la __\darkgreen{distance zénitale (zenithal distance) $\boldmath{z} = \degprint{90} - h$}__ \newline
             &rarr; $z \in \left[ \degprint{0} \ldots \degprint{180} \right]$ \dotfill{$Z \rightarrow Z'$}
 
-## Richtingsindicator van __horizontale coördinaten__
+## indicateur de direction des __coordonnées horizontales__
 
 \centering ![](./03-REFSYSTEMS/FIGS/horizontalecoord.eps "")
  

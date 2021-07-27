@@ -106,8 +106,8 @@
 - __Coördinaten__
     + __\darkgreen{rechte klimming (right ascension) $\boldmath{\alpha}$}__ gemeten op de evenaar vanaf de lente-equinox tot de (half)uurcirkel van hemellichaam $\star$ in directe zin.
         * $\alpha \in \left[ \degprint{0} \ldots \degprint{360} \right]$.
-        * $\alpha$ kan ook worden vervangen door zijn complement, de __\darkgreen{Sidereal Hour Angle $\boldmath{\SHA = \degprint{360} - \alpha}$}__ \newline
-            &rarr; $\SHA \in \left[ \hrprint{0} \ldots \hrprint{24} \right]$ en wordt tegen de klok in of indirect gemeten.
+        * $\alpha$ kan  worden vervangen door zijn complement, de __\darkgreen{Sidereal Hour Angle $\boldmath{\SHA = \degprint{360} - \alpha}$}__ \newline
+            &rarr; $\SHA \in \left[ \hrprint{0} \ldots \hrprint{24} \right]$  wordt tegen de klok in of indirect gemeten.
 
             . . .
 
@@ -116,7 +116,7 @@
         * declinatie $\delta$ waarden met halfrond van $\star$ \newline
             &rarr; $\delta \in \left[ \hdegprint{N}{0} \ldots \hdegprint{N}{90} \right]$ \dotfill{positieve waarden} \newline
             &rarr; $\delta \in \left[ \hdegprint{S}{0} \ldots \hdegprint{S}{90} \right]$ \dotfill{negatieve waarden}
-        * Declinatie $\delta$ kan ook worden vervangen door zijn complement, de __\darkgreen{polaire afstand (polar distance) $\boldmath{\delta' = \degprint{90} - \delta}$}__ \newline
+        * Declinatie $\delta$ kan  worden vervangen door zijn complement, de __\darkgreen{polaire afstand (polar distance) $\boldmath{\delta' = \degprint{90} - \delta}$}__ \newline
             &rarr; $\delta' \in \left[ \degprint{0} \ldots \degprint{180} \right]$ \dotfill{$P \rightarrow P'$}
 
 ## Richtingsindicator van __uranografische coördinaten__
@@ -151,7 +151,7 @@
         * declinatie $\delta$ waarden met halfrond van $\star$ \newline
             &rarr; $\delta \in \left[ \hdegprint{N}{0} \ldots \hdegprint{N}{90} \right]$ \dotfill{positieve waarden} \newline
             &rarr; $\delta \in \left[ \hdegprint{S}{0} \ldots \hdegprint{S}{90} \right]$ \dotfill{negatieve waarden}
-        * Declinatie $\delta$ kan ook worden vervangen door zijn complement, de __\darkgreen{polaire afstand (polar distance) $\boldmath{\delta' = \degprint{90} - \delta}$}__ \newline
+        * Declinatie $\delta$ kan  vervangen worden door zijn complement, de __\darkgreen{polaire afstand (polar distance) $\boldmath{\delta' = \degprint{90} - \delta}$}__ \newline
             &rarr; $\delta' \in \left[ \degprint{0} \ldots \degprint{180} \right]$ \dotfill{$P \rightarrow P'$}
 
 ## Richtingsindicator van __uurcoördinaten__
@@ -171,7 +171,7 @@
          &rarr; \darkgreen{primaire cirkel} $\doteq$ de (geocentrische) horizon
      + \alert{oorsprong (half-)vlak $\alpha$} $\doteq$ noordelijk meridiaanvlak van waarnemer $M$ \newline
          &rarr; \darkgreen{secundaire (halve) cirkel} $\doteq$ noordelijke meridiaan van $M$
-     + \alert{rotatiezin $\circlearrowleft$} $\doteq$ indirect (van noordelijke meridiaan $M$ richting West $W$)
+     + \alert{rotatiezin $\circlearrowleft$} $\doteq$ indirect (van noordelijke meridiaan $M$ richting oosten $E$)
      
 
 ## Richtingsindicator van __horizontale coördinaten__
@@ -187,7 +187,7 @@
 
     + __\darkgreen{hoogte (of hoogtehoek, height(angle))  $\boldmath{h}$}__ gemeten op de halve uurcirkel van het hemellichaam $\star$ vanaf de horizon tot het projectiepunt $\star_P$ van het volgende hemellichaam de kortste boog
         * $h \in \left[ -\degprint{90} \ldots +\degprint{90} \right]$ \dotfill{$Z' \rightarrow Z$}
-        * $h$ kan ook worden vervangen door zijn complement, de __\darkgreen{zenitale afstand (zenithal distance) $\boldmath{z} = \degprint{90} - h$}__ \newline
+        * $h$ kan worden vervangen door zijn complement, de __\darkgreen{zenitale afstand (zenithal distance) $\boldmath{z} = \degprint{90} - h$}__ \newline
             &rarr; $z \in \left[ \degprint{0} \ldots \degprint{180} \right]$ \dotfill{$Z \rightarrow Z'$}
 
 ## Richtingsindicator van __horizontale coördinaten__
