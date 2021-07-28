@@ -152,72 +152,77 @@
 
 ## Navigation sur le grand cercle
 
-- __De \darkgreen{orthodroom} of kortste afstand tussen twee punten__
-     + Definitie
-          * \darkgreen{de orthodroom tussen  $M$ en $N$ wordt gevormd door het boogsegment van de grootcirkel die beide punten met elkaar verbindt}
-          * De lengte van deze boog, uitgedrukt in (zee/nautische) mijl, stemt overeen met de grootte van de hoek $\widehat{MON}$ gemeten in het centrum $O$ van de aarde en uitgedrukt in eenheden van boogminuten. 
-          * aangeduid door $D_{MN}^{\text{ortho}}$
+- __L'\darkgreen{orthodromie} ou distance la plus courte entre deux points__
+     + Définition
+          * \darkgreen{l'orthodromie entre $M$ et $N$ est formée par le segment d'arc du grand cercle reliant les deux points}
+          * La longueur de cet arc, exprimée en milles nautiques, correspond à la grandeur de l'angle $\widehat{MON}$ mesuré au centre $O$ de la Terre et exprimé en minutes d'arc.
+          * noté $D_{MN}^{\text{ortho}}$
 
 ## Navigation sur le grand cercle
 
-- __De \darkgreen{orthodroom} of kortste afstand tussen twee punten__
+- __L'\darkgreen{orthodromie} ou distance la plus courte entre deux points__
+
      \centering ![](./03-REFSYSTEMS/FIGS/orthoAB.eps ""){width=70%}
 
+## Navigation sur le grand cercle
+
+- __L'\darkgreen{orthodromie} ou distance la plus courte entre deux points__
+     + basé sur le triangle de navigation où
+          * le point zénithal $Z$ est remplacé par le \alert{point de départ $M$}, et
+          * le corps céleste $\star$ est remplacé par le \alert{point d'arrivée $N$}
+
+               . . .
+
+          \centering ![](./03-REFSYSTEMS/FIGS/positiedriehoek2.eps "")
 
 ## Navigation sur le grand cercle
 
-- __De \darkgreen{orthodroom} of kortste afstand tussen twee punten__
-     + gebaseerd op de navigatiedriehoek waar
-         * het zenitale punt $Z$ wordt vervangen door het \alert{startpunt $M$}, en
-         * het hemellichaam $\star$ wordt vervangen door het \alert{eindpunt $N$} \newline
+- __L'\darkgreen{orthodromie} ou distance la plus courte entre deux points__
+     + __Navigation de $M$ &rarr; $N$__
+          * éléments du triangle de position $M$ &rarr; $N$ \newline
+               &rarr; \alert{$\boldmath{\theta_M = \degprint{90} -\varphi_M}$} \dotfill{co-latitude du point de départ $M$} \newline
+               &rarr; \alert{$\boldmath{\theta_N = \degprint{90} -\varphi_N}$} \dotfill{co-latitude du point d'arrivée $N$} \newline
+               &rarr; \alert{$\boldmath{\lambda_N - \lambda_M}$} \dotfill{différence en longitude entre $M$ et $N$ } \newline
+               &rarr; \alert{$\boldmath{D_{MN}}$} \dotfill{distance mesurée sur la sphère céleste entre $M$ et $N$} \newline
+               &rarr; \alert{$\boldmath{A_{M \rightarrow N}}$} \dotfill{azimut de départ de $M$ vers $N$} te navigeren \newline
+               &rarr; \alert{$\boldmath{A_{N \rightarrow}}$} \dotfill{azimut d'arrivée lors de la navigation de  $M$ vers $N$}
+ 
+               . . .
 
-             . . .
+     + problèmes résolus par le triangle de navigation $M$ &rarr; $N$ 
+          * comment puis-je atteindre ma destination via l'\alert{orthodromie}? 
+          * suivant quel \alert{azimut} commence le trajet le plus court ? 
+          * comment garder la navigation  \alert{le long de l'orthodromie}? 
+          * quelle est la \alert{distance} jusqu'à ma destination?
+     + Remarque 
+          * le rayon de la sphère céleste est $R_\oplus$
 
-         \centering ![](./03-REFSYSTEMS/FIGS/positiedriehoek2.eps "")
-
-## Navigation sur le grand cercle
-
-- __De \darkgreen{orthodroom} of kortste afstand tussen twee punten__
-     + __Navigeren vanaf $M$ &rarr; $N$__
-         * elementen van de navigatiedriehoek $M$ &rarr; $N$ \newline
-             &rarr; \alert{$\boldmath{\theta_M = \degprint{90} -\varphi_M}$} \dotfill{co-latitude van het startpunt $M$} \newline
-             &rarr; \alert{$\boldmath{\theta_N = \degprint{90} -\varphi_N}$} \dotfill{co-latitude van het eindpunt $N$} \newline
-             &rarr; \alert{$\boldmath{\lambda_N - \lambda_M}$} \dotfill{verschil in lengtegraad tussen $M$ en $N$ } \newline
-             &rarr; \alert{$\boldmath{D_{MN}}$} \dotfill{afstand op de bol gemeten tussen $M$ en $N$} \newline
-             &rarr; \alert{$\boldmath{A_{M \rightarrow N}}$} \dotfill{vertrekazimut om van $M$ naar $N$} te navigeren \newline
-             &rarr; \alert{$\boldmath{A_{N \rightarrow}}$} \dotfill{aankomst azimut bij navigeren van $M$ naar $N$}
-
-        . . .
-
-    * problemen opgelost door navigatiedriehoek $M$ &rarr; $N$
-        * hoe bereik ik mijn bestemming via de \alert{kortste route} ?
-        * volgens welk \alert{azimut} start de kortste route ?
-        * hoe houd ik de navigatie aan \alert{langs de kortste route} ?
-        * wat is de \alert{afstand} tot mijn bestemming?
-   + Opmerking
-        * straal van de hemelsfeer is $R_\oplus$
 
 ## Navigation sur le grand cercle
 
-- __De \darkgreen{orthodroom} of kortste afstand tussen twee punten__
-     + Boldriehoek $abc$
+- __L'\darkgreen{orthodromie} ou distance la plus courte entre deux points__
+     + Triangle sphérique $abc$
 
           . . .
 
           * $b = \frac{\pi}{2} - \varphi_M \qquad c = \frac{\pi}{2} - \varphi_N \qquad A = \lambda_N - \lambda_M$
           * $\cos a = \cos \left( \frac{\pi}{2} - \varphi_M \right) \cos \left( \frac{\pi}{2} - \varphi_N \right) + \sin \left( \frac{\pi}{2} - \varphi_M \right) \sin \left( \frac{\pi}{2} - \varphi_N \right) \cos \left( \lambda_N - \lambda_M \right)$
           * $\cos a =  \sin\varphi_M \sin\varphi_N + \cos\varphi_M \cos\varphi_N \cos \left( \lambda_N - \lambda_M \right)$
-     + orthodromische afstand uitgedrukt in radialen
+     + distance orthodromique exprimée \alert{en radian}
           * $a = \arccos \left[ \sin\varphi_M \sin\varphi_N + \cos\varphi_M \cos\varphi_N \cos \left( \lambda_N - \lambda_M \right) \right]$
-     + omvorming tot eenheden van boogminuut, en bijgevolg tot zeemijlen, gebeurt door te delen door de $\sin\numprint[']{1}$  \newline
-\scriptsize \burntorange{$$D_{MN}^{\text{ortho}} = \frac{1}{\sin\numprint[']{1}} \times \arccos \left[ \cos \left( \lambda_M - \lambda_N \right) \cos\varphi_M \cos\varphi_N + \sin\varphi_M \sin\varphi_N \right]$$} \normalsize
+     + la conversion en unités de minute d'arc, et donc en milles nautiques, se fait \alert{en divisant par $\sin\numprint[']{1}$}  \newline
+\scriptsize 
+
+\burntorange{$$D_{MN}^{\text{ortho}} = \frac{1}{\sin\numprint[']{1}} \times \arccos \left[ \cos \left( \lambda_M - \lambda_N \right) \cos\varphi_M \cos\varphi_N + \sin\varphi_M \sin\varphi_N \right]$$} 
+
+\normalsize
 
 ## Navigation sur le grand cercle
 
-- __Loxodromie of loxodroom__
-     + Definitie
-          * \darkgreen{de \alert{loxodromie} of \alert{loxodroom} is een kromme op het oppervlak van een bol die alle meridianen onder dezelfde hoek snijdt}
-          * de koers van een schip of vliegtuig volgens een loxodroom volgt  een constant azimut
+- __Loxodromie__
+     + Définition
+          * \darkgreen{\alert{loxodromie (loxodromy)} est une courbe à la surface d'une sphère qui coupe tous les méridiens sous le même angle}
+          * la trajectoire d'un navire ou d'un aéronef selon une loxodromie suit un azimut constant
 
                \centering ![](./03-REFSYSTEMS/FIGS/lox292d5.png ""){width=50%}
 
@@ -225,32 +230,31 @@
 
 ## Navigation sur le grand cercle
 
-- __Loxodromie of loxodroom__
-     + enkele opmerkingen
-          * lijn van \alert{dubbel kromming} &rarr; niet in 1 enkel vlak
-          * Tussen twee punten $M$ en $N$ &rarr; verschillende loxodromen als functie gekozen (constante) aanvangsazimut (Figuur 3.17)
-          * slechts \alert{1 enkele loxodroom} die rechtstreeks de 2 punten verbindt zonder minstens 1 wenteling rond de aarde te beschrijven
-     + twee bijzondere gevallen van loxodromen waarbij alle punten van  loxodroom in één enkel vlak liggen
-          * het vertrek- en eindpunt liggen op een zelfde parallel of op de evenaar en het ingestelde azimut $A = \pm\degprint{90}$
-          * de beide punten liggen op eenzelfde meridiaan en het ingestelde azimut bedraagt $A = \degprint{0}$ of $A = \degprint{180}$, zodat de loxodroom overeenstemt met een boogsegment van de meridiaan.
+- __Loxodromie__
+     + quelques commentaires
+          * ligne de \alert{double courbure} &rarr; pas dans un seul plan
+          * entre deux points $M$ et $N$ &rarr; différentes loxodromies choisies en fonction de l'azimut initial (constant) 
+          * \alert{1 seule loxodromie} reliant directement les 2 points sans décrire au moins 1 orbite autour de la terre
+     + deux cas particuliers de loxodromie où tous les points de la loxodromie se situent dans un même plan
+          * les points de départ et d'arrivée sont sur le même parallèle ou sur l'équateur et l'azimut $A = \pm\degprint{90}$
+          * les deux points se trouvent sur le même méridien et l'azimut  est $A = \degprint{0}$ ou $A = \degprint{180}$, de sorte que la loxodromie correspond à un segment d'arc du méridien.
 
 ## Navigation sur le grand cercle
 
-- __Loxodromie of loxodroom__
-     + reductie van de afstand volgens de breedtegraad
-          * bolvormige aarde &rarr; lengte van een parallel $\varphi$ \alert{krimpt} ten opzichte van de evenaar gekrompen volgens de factor \alert{$\cos\varphi$}
-
+- __Loxodromie__
+     + réduction de la distance selon la latitude
+          * terre sphérique &rarr; longueur d'un parallèle $\varphi$ \alert{rétrécit} par rapport à l'équateur selon le facteur \alert{$\cos\varphi$}
 
 \centering ![](./03-REFSYSTEMS/FIGS/breedteschrink.eps "")
 
 ## Navigation sur le grand cercle
 
-- __Loxodromie of loxodroom__
-     + reductie van de afstand volgens de breedtegraad
-          * bolvormige aarde &rarr; lengte van een parallel $\varphi$ \alert{krimpt} ten opzichte van de evenaar gekrompen volgens de factor \alert{$\cos\varphi$}
-          * lengteverschil \burntorange{$d\lambda$} tussen meridianen is \burntorange{constant}
-               $$d\lambda = \lambda_N - \lambda_M = \lambda_D - \lambda_C$$
-          * afstandsverschil neemt af met stijgende (absolute) waarde van de breedte $\varphi$
+- __Loxodromie__
+     + réduction de la distance selon la latitude
+          * terre sphérique &rarr; longueur d'un parallèle $\varphi$ \alert{rétrécit} par rapport à l'équateur selon le facteur \alert{$\cos\varphi$}
+          * la différence de longueur \burntorange{$d\lambda$} entre les méridiens est \burntorange{constant}
+                $$d\lambda = \lambda_N - \lambda_M = \lambda_D - \lambda_C$$
+          * la différence de distance diminue avec l'augmentation de la valeur (absolue) de la latitude $\varphi$
 
                . . .
 
@@ -259,64 +263,67 @@
                     s_{CD} &=& R_{//} \times \Delta\lambda = R_\oplus \cos\varphi \times \Delta\lambda
                \end{array}$$
 
-          * Het verschil in afstand tussen $s_{MN}$ en $s_{CD}$   is dus functie van de \alert{breedteligging} en de lengte wordt geschaald door de \alert{factor $\cos\varphi$} op een bolvormige aarde
+          * La différence des distances $s_{MN}$ et $s_{CD}$ est donc fonction de la \alert{latitude} et la longueur est mise à l'échelle par le \alert{facteur $\cos\varphi$} sur une terre sphérique
 
 ## Navigation sur le grand cercle
 
-- __Loxodromie of loxodroom__
-     + Berekening van de loxodroom
-          * loxodroom vanaf een \darkgreen{vertrekpunt $M$} tot het \darkgreen{eindpunt $N$} volgens het azimut \darkgreen{$A$}
-          * oneindig klein segment $PQ$ van de loxodroom
+- __Loxodromie__
+     + Calcul de la loxodromie
+          * loxodromie d'un \darkgreen{point de départ $M$} vers \darkgreen{point d'arrivée $N$} selon l'azimut \darkgreen{$A$}
+          * segment infinitésimal $PQ$ de la loxodromie
+
                ![](./03-REFSYSTEMS/FIGS/loxodroom.eps ""){width=70%}
 
 ## Navigation sur le grand cercle
 
-- __Loxodromie of loxodroom__
-     + Formules voor de loxodroom
-          * coördinaten van  $P$ en $Q$
-          * afstand \burntorange{$ds$} tussen $P$ en $Q$ \newline
-               &rarr; volgens de \burntorange{meridiaan} \newline
-               &rarr; volgens de \burntorange{parallel} 
-          * parallel $\perp$ meridiaan 
-          * combinatie 
-          * integratie 
-          * elementaire afstand 
-          * integratie 
+- __Loxodromie__
+     + Raisonnement pour la loxodromie
+          * coordonnées de $P$ et $Q$
+          * distance \burntorange{$ds$} entre $P$ et $Q$ \newline
+               &rarr; selon le \burntorange{méridien} \newline
+               &rarr; selon le \burntorange{parallèle}
+          * méridien  $\perp$ parallèle
+          * combinaison
+          * l'intégration
+          * distance élémentaire
+          * l'intégration 
 
 
 ## Navigation sur le grand cercle
 
-- __Loxodromie of loxodroom__
-     + Formules voor de loxodroom
-          * coördinaten \dotfill{$P(\lambda,\varphi) \quad Q(\lambda+d\lambda,\varphi+d\varphi)$}
-          * afstand \burntorange{$ds$} tussen $P$ en $Q$ \newline
-               &rarr; volgens de \burntorange{meridiaan} \dotfill{$ds_m = R_\oplus d\varphi$} \newline
-               &rarr; volgens de \burntorange{parallel} \dotfill{$ds_{//} = R_{//} d\lambda = R_\oplus \cos\varphi d\lambda$}
-          * parallel $\perp$ meridiaan \dotfill{$ds_{//} = ds_m \tan A = R_\oplus d\varphi \tan A$}
-          * combinatie \dotfill{$\cos\varphi d\lambda = d\varphi \tan A$ $\rightarrow$ \burntorange{$ \displaystyle\frac{d\varphi}{\cos\varphi} = \frac{d\lambda}{\tan A}$}}
-          * integratie \dotfill{\darkgreen{$ln \left[ \tan \left( \frac{\varphi}{2} + \frac{\pi}{4} \right) \right] = \frac{\lambda}{\tan A} + \text{C}$}}
-          * elementaire afstand \dotfill{$ds_{PQ} = \frac{ds_m}{\cos A} = \frac{R_\oplus d\varphi}{\cos A}$}
-          * integratie \dotfill{$s_{MN}^{\text{loxo}} = \int_M^B ds_{PQ} = \frac{R_\oplus}{\cos A} \int_M^B d\varphi$} 
+- __Loxodromie__
+     + Formules pour la loxodromie
+          * coordonnées \dotfill{$P(\lambda,\varphi) \quad Q(\lambda+d\lambda,\varphi+d\varphi)$}
+          * distance \burntorange{$ds$} entre $P$ et $Q$ \newline
+               &rarr; suivant le \burntorange{méridien} \dotfill{$ds_m = R_\oplus d\varphi$} \newline
+               &rarr; suivant le \burntorange{parallèle} \dotfill{$ds_{//} = R_{//} d\lambda = R_\oplus \cos\varphi d\lambda$}
+          * parallèle $\perp$ méridien \dotfill{$ds_{//} = ds_m \tan A = R_\oplus d\varphi \tan A$}
+          * combinaison \dotfill{$\cos\varphi d\lambda = d\varphi \tan A$ $\rightarrow$ \burntorange{$ \displaystyle\frac{d\varphi}{\cos\varphi} = \frac{d\lambda}{\tan A}$}}
+          * intégration \dotfill{\darkgreen{$ln \left[ \tan \left( \frac{\varphi}{2} + \frac{\pi}{4} \right) \right] = \frac{\lambda}{\tan A} + \text{C}$}}
+          * distance élémentaire \dotfill{$ds_{PQ} = \frac{ds_m}{\cos A} = \frac{R_\oplus d\varphi}{\cos A}$}
+          * intégration \dotfill{$s_{MN}^{\text{loxo}} = \int_M^B ds_{PQ} = \frac{R_\oplus}{\cos A} \int_M^B d\varphi$} 
 
-          \darkgreen{$$s_{MN}^{\text{loxo}} = \frac{R_\oplus}{\cos A} \left| \varphi_N - \varphi_M \right|$$}
-
-          * Opmerking: _absolute waarde van  breedteverschil, aangezien een afstand steeds positief is en we niet a priori weten of de breedte van het vertrekpunt $M$ groter of kleiner is dan de breedte van het eindpunt $N$_
+          \darkgreen{$$s_{MN}^{\text{loxo}} = \frac{R_\oplus}{\cos A} \left| \varphi_N - \varphi_M \right|$$} \newline
+               &rarr; \scriptsize Remarque : _valeur absolue de la différence des latitudes, puisqu'une distance est toujours positive et on ne sait pas à priori si la latitude du point de départ $M$ est supérieure ou inférieure à la latitude du point d'arrivée $N$_ \normalsize
           
 
 ## Navigation sur le grand cercle
 
-- __Loxodromie of loxodroom__
-     + Berekening van de rechtstreekse loxodroom $M$ &rarr; $N$
-          * bepaling van het \darkgreen{in te stellen azimut $A$} door \newline
+- __Loxodromie__
+     + Calcul de la loxodromie directe $M$ &rarr; $N$
+          * détermination de l'azimut \darkgreen{ $A$}  par \newline
           $ln \left[ \tan \left( \frac{\varphi}{2} + \frac{\pi}{4} \right) \right] = \frac{\lambda}{\tan A} + \text{C}$ \newline
-          toe te passen in het vertrek- en eindpunt $M$ en $N$ waardoor de constante $\text{C}$ weggewerkt wordt
-          * vervolgens berekent men de \darkgreen{loxodromische afstand $D^{\text{loxo}}_{MN}$}
-     + Opmerking
-          * deling door $tan A$ en $cos A$ \newline
-               &rarr; \burntorange{loxodroom $\equiv$ parallel}: $A = \pm\degprint{90}$ \newline
+          à appliquer aux points de départ et d'arrivée $M$ et $N$, en éliminant la constante $\text{C}$
+          * puis on calcule la \darkgreen{distance loxodromique $D^{\text{loxo}}_{MN}$}
+
+               . . .
+               
+     + Remarque
+          * division par $tan A$ et $cos A$ \newline
+               &rarr; \burntorange{loxodromie $\equiv$ parallèle}: $A = \pm\degprint{90}$ \newline
 
                \darkgreen{$$ds_{MN}^{\text{loxo}} = R_\oplus \cos\varphi \left| \lambda_M - \lambda_N \right|$$ }
                
-               &rarr; \burntorange{loxodroom $\equiv$ meridiaan}: $A = \degprint{0}$ of $A = \degprint{180}$
+               &rarr; \burntorange{loxodromie $\equiv$ méridien}: $A = \degprint{0}$ of $A = \degprint{180}$
 
                \darkgreen{$$ds_{MN}^{\text{loxo}} = R_\oplus \left| \varphi_M - \varphi_N \right|$$}

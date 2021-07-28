@@ -158,7 +158,7 @@
 - __De \darkgreen{orthodroom} of kortste afstand tussen twee punten__
      + Definitie
           * \darkgreen{de orthodroom tussen  $M$ en $N$ wordt gevormd door het boogsegment van de grootcirkel die beide punten met elkaar verbindt}
-          * De lengte van deze boog, uitgedrukt in (zee/nautische) mijl, stemt overeen met de grootte van de hoek $\widehat{MON}$ gemeten in het centrum $O$ van de aarde en uitgedrukt in eenheden van boogminuten. 
+          * De lengte van deze boog, uitgedrukt in nautische mijl, stemt overeen met de grootte van de hoek $\widehat{MON}$ gemeten in het centrum $O$ van de aarde en uitgedrukt in eenheden van boogminuten. 
           * aangeduid door $D_{MN}^{\text{ortho}}$
 
 ## Grootcirkel navigatie
@@ -192,13 +192,13 @@
 
         . . .
 
-    * problemen opgelost door navigatiedriehoek $M$ &rarr; $N$
-        * hoe bereik ik mijn bestemming via de \alert{kortste route} ?
-        * volgens welk \alert{azimut} start de kortste route ?
-        * hoe houd ik de navigatie aan \alert{langs de kortste route} ?
-        * wat is de \alert{afstand} tot mijn bestemming?
-   + Opmerking
-        * straal van de hemelsfeer is $R_\oplus$
+     + problemen opgelost door navigatiedriehoek $M$ &rarr; $N$
+          * hoe bereik ik mijn bestemming via de \alert{kortste route} ?
+          * volgens welk \alert{azimut} start de kortste route ?
+          * hoe houd ik de navigatie aan \alert{langs de kortste route} ?
+          * wat is de \alert{afstand} tot mijn bestemming?
+     + Opmerking
+          * straal van de hemelsfeer is $R_\oplus$
 
 ## Grootcirkel navigatie
 
@@ -210,10 +210,14 @@
           * $b = \frac{\pi}{2} - \varphi_M \qquad c = \frac{\pi}{2} - \varphi_N \qquad A = \lambda_N - \lambda_M$
           * $\cos a = \cos \left( \frac{\pi}{2} - \varphi_M \right) \cos \left( \frac{\pi}{2} - \varphi_N \right) + \sin \left( \frac{\pi}{2} - \varphi_M \right) \sin \left( \frac{\pi}{2} - \varphi_N \right) \cos \left( \lambda_N - \lambda_M \right)$
           * $\cos a =  \sin\varphi_M \sin\varphi_N + \cos\varphi_M \cos\varphi_N \cos \left( \lambda_N - \lambda_M \right)$
-     + orthodromische afstand uitgedrukt in radialen
+     + orthodromische afstand uitgedrukt \alert{in radialen}
           * $a = \arccos \left[ \sin\varphi_M \sin\varphi_N + \cos\varphi_M \cos\varphi_N \cos \left( \lambda_N - \lambda_M \right) \right]$
-     + omvorming tot eenheden van boogminuut, en bijgevolg tot zeemijlen, gebeurt door te delen door de $\sin\numprint[']{1}$  \newline
-\scriptsize \burntorange{$$D_{MN}^{\text{ortho}} = \frac{1}{\sin\numprint[']{1}} \times \arccos \left[ \cos \left( \lambda_M - \lambda_N \right) \cos\varphi_M \cos\varphi_N + \sin\varphi_M \sin\varphi_N \right]$$} \normalsize
+     + omvorming tot eenheden van boogminuut, en bijgevolg tot zeemijlen, gebeurt door \alert{te delen door $\sin\numprint[']{1}$}  \newline
+\scriptsize 
+
+\burntorange{$$D_{MN}^{\text{ortho}} = \frac{1}{\sin\numprint[']{1}} \times \arccos \left[ \cos \left( \lambda_M - \lambda_N \right) \cos\varphi_M \cos\varphi_N + \sin\varphi_M \sin\varphi_N \right]$$} 
+
+\normalsize
 
 ## Grootcirkel navigatie
 
@@ -231,7 +235,7 @@
 - __Loxodromie of loxodroom__
      + enkele opmerkingen
           * lijn van \alert{dubbel kromming} &rarr; niet in 1 enkel vlak
-          * Tussen twee punten $M$ en $N$ &rarr; verschillende loxodromen als functie gekozen (constante) aanvangsazimut (Figuur 3.17)
+          * tussen twee punten $M$ en $N$ &rarr; verschillende loxodromen als functie gekozen (constante) aanvangsazimut 
           * slechts \alert{1 enkele loxodroom} die rechtstreeks de 2 punten verbindt zonder minstens 1 wenteling rond de aarde te beschrijven
      + twee bijzondere gevallen van loxodromen waarbij alle punten van  loxodroom in één enkel vlak liggen
           * het vertrek- en eindpunt liggen op een zelfde parallel of op de evenaar en het ingestelde azimut $A = \pm\degprint{90}$
@@ -262,7 +266,7 @@
                     s_{CD} &=& R_{//} \times \Delta\lambda = R_\oplus \cos\varphi \times \Delta\lambda
                \end{array}$$
 
-          * Het verschil in afstand tussen $s_{MN}$ en $s_{CD}$   is dus functie van de \alert{breedteligging} en de lengte wordt geschaald door de \alert{factor $\cos\varphi$} op een bolvormige aarde
+          * Het verschil in de afstanden $s_{MN}$ en $s_{CD}$   is dus functie van de \alert{breedteligging} en de lengte wordt geschaald door de \alert{factor $\cos\varphi$} op een bolvormige aarde
 
 ## Grootcirkel navigatie
 
@@ -270,12 +274,13 @@
      + Berekening van de loxodroom
           * loxodroom vanaf een \darkgreen{vertrekpunt $M$} tot het \darkgreen{eindpunt $N$} volgens het azimut \darkgreen{$A$}
           * oneindig klein segment $PQ$ van de loxodroom
+
                ![](./03-REFSYSTEMS/FIGS/loxodroom.eps ""){width=70%}
 
 ## Grootcirkel navigatie
 
 - __Loxodromie of loxodroom__
-     + Formules voor de loxodroom
+     + Redenering voor de loxodroom
           * coördinaten van  $P$ en $Q$
           * afstand \burntorange{$ds$} tussen $P$ en $Q$ \newline
                &rarr; volgens de \burntorange{meridiaan} \newline
@@ -301,9 +306,8 @@
           * elementaire afstand \dotfill{$ds_{PQ} = \frac{ds_m}{\cos A} = \frac{R_\oplus d\varphi}{\cos A}$}
           * integratie \dotfill{$s_{MN}^{\text{loxo}} = \int_M^B ds_{PQ} = \frac{R_\oplus}{\cos A} \int_M^B d\varphi$} 
 
-          \darkgreen{$$s_{MN}^{\text{loxo}} = \frac{R_\oplus}{\cos A} \left| \varphi_N - \varphi_M \right|$$}
-
-          * Opmerking: _absolute waarde van  breedteverschil, aangezien een afstand steeds positief is en we niet a priori weten of de breedte van het vertrekpunt $M$ groter of kleiner is dan de breedte van het eindpunt $N$_
+          \darkgreen{$$s_{MN}^{\text{loxo}} = \frac{R_\oplus}{\cos A} \left| \varphi_N - \varphi_M \right|$$}\newline
+               &rarr; \scriptsize  Opmerking: _absolute waarde van  breedteverschil, aangezien een afstand steeds positief is en we niet a priori weten of de breedte van het vertrekpunt $M$ groter of kleiner is dan de breedte van het eindpunt $N$_ \normalsize
           
 
 ## Grootcirkel navigatie
@@ -314,6 +318,9 @@
           $ln \left[ \tan \left( \frac{\varphi}{2} + \frac{\pi}{4} \right) \right] = \frac{\lambda}{\tan A} + \text{C}$ \newline
           toe te passen in het vertrek- en eindpunt $M$ en $N$ waardoor de constante $\text{C}$ weggewerkt wordt
           * vervolgens berekent men de \darkgreen{loxodromische afstand $D^{\text{loxo}}_{MN}$}
+
+               . . .
+               
      + Opmerking
           * deling door $tan A$ en $cos A$ \newline
                &rarr; \burntorange{loxodroom $\equiv$ parallel}: $A = \pm\degprint{90}$ \newline
