@@ -71,6 +71,6 @@
     ],
     "settings": {
 		"buildview.enabled": true,
-		"buildview.scroll": "top"
+		"buildview.scroll": "bottom"
 	}
 }
