@@ -1,12 +1,14 @@
 % -*- root: ../SE115master.fr.tex -*-
-\hfill{\color{blue}{\textbf{Ter informatie -- begin}}}
+\hfill{\color{blue}{\textbf{Pour information informatie -- début}}}
 
 \section{Le Sujet de la Géodésie}
 \label{sec:Sujet-geodesie}
 
-La définition classique de la \textbf{Géodésie}, donnée par \textsc{F.R. Helmert} en 1880, est ``\emph{la science de la mesure et de la représentation de la surface terrestre}''. Cette définition inclut la détermination du potentiel gravitationnel externe de la Terre.
+La définition classique de la \textbf{Géodésie}, donnée pour la première fois par \textsc{F.R. Helmert} en 1880, est ``\emph{la science de la mesure et de la représentation de la surface terrestre}''. Cette définition inclut la détermination du potentiel gravitationnel externe de la Terre.
 
-Cette définition helmertienne de la géodésie reste valable de nos jours mais, grâce à une précision de mesure accrue, des variations temporelles sont inclues dans la définition. La mission de la géodésie est~:
+Cette définition helmertienne de la géodésie reste valable de nos jours mais, grâce à une précision de mesure accrue, des variations temporelles sont observées, qui sont inclues dans le domaine de la géodésie.
+
+La mission de la Géodésie est~:
 \begin{compactenum}
 	\item la détermination d'\textbf{un réseau tridimensionnel} de points au niveau global, régional ou local~;
 	\item la détermination du \textbf{champ potentiel gravitationnel} terrestre et des fonctions linéaires de ce champ (p.ex.~: le géoïde)~;
@@ -15,9 +17,7 @@ Cette définition helmertienne de la géodésie reste valable de nos jours mais,
 
 Afin d'accomplir son but, la géodésie s'appuie sur différentes notions mathématiques, astronomiques et physiques, et elle applique ces concepts endéans les possibilités qui lui sont offertes par les technologies modernes. Une étude approfondie de la géodésie n'est pas chose simple. Ce cours à l'ambition de développer une connaissance des évolutions historiques géodésiques, de créer un cadre général de la géodésie et les méthodes et techniques qui permettent de résoudre un nombre de problèmes et de les détailler.
 
-
-
-La géodésie a connu un progrès énorme dès le lancement du premier satellite soviétique \textsc{Spoutnik I} le 4 octobre 1957. L'utilisation de satellites artificiels comme balise mobile ou référence a révolutionné le champ d'application de la géodésie. L'étude du mouvement satellitaire sous l'influence de toutes les forces agissant sur le satellite, la relation entre les différents systèmes de référence et le développement de nouvelles techniques de mesure font de la ``\emph{géodésie spatiale\footnote{Le terme anglais ``\emph{satellite geodesy}'' couvre mieux le contenu de la géodésie sur base de mesures vers des satellites artificiels. En Fran\c{c}ais on parle de la ``\emph{géodésie spatiale}'' au sens large. Ce dernier terme couvre également la géodésie qui réalise des mesures vers des objets célestes naturels, comme la lune, les planètes et les étoiles.}}'' une \textbf{science fondamentale} dans ces premières décennies. L'utilisation des résultats de mesure pour la résolution de différents problèmes fait de la \emph{géodésie spatiale} une \textbf{science appliquée}. Par la nature des problèmes, la géodésie appartient aux \textbf{géo-sciences} et aux \textbf{sciences de l'ingénieur}.
+La géodésie a connu un progrès énorme dès le lancement du premier satellite soviétique \textsc{Spoutnik I} le 4 octobre 1957. L'utilisation de satellites artificiels comme balise mobile ou référence a révolutionné le champ d'application de la géodésie. L'étude du mouvement satellitaire sous l'influence de toutes les forces agissant sur le satellite, la relation entre les différents systèmes de référence et le développement de nouvelles techniques de mesure font de la ``\emph{géodésie spatiale\footnote{Le terme anglais ``\emph{satellite geodesy}'' couvre mieux le contenu de la géodésie sur base de mesures vers des satellites artificiels. En Fran\c{c}ais on parle de la ``\emph{géodésie spatiale}'' au sens large. Ce dernier terme couvre également la géodésie qui réalise des mesures vers des objets célestes naturels, comme la lune, les planètes et les étoiles.}}'' une \textbf{science fondamentale} dans ces premières décennies. L'utilisation actuelle des résultats de mesure pour la résolution de différents problèmes fait de la \emph{géodésie spatiale} une \textbf{science appliquée}. Par la nature des problèmes traités, la géodésie appartient aux \textbf{géo-sciences} et aux \textbf{sciences de l'ingénieur}.
 
 La figure~\ref{fig:displineGeod} montre la relation entre différentes disciplines de la géodésie.
 \begin{figure}
@@ -30,32 +30,31 @@ La figure~\ref{fig:displineGeod} montre la relation entre différentes disciplin
 	\end{center}
 \end{figure}
 \begin{compactitem}
-	\item La \textbf{géodésie astronomique} détermine les coordonnées géographiques astronomiques $(\lambda,\varphi')$, la direction de la verticale $v'$ de la station d'observation ainsi que l'azimut $A'$ d'une direction terrestre. Elle s'appuie sur la triangulation sphérique et sur des mesures réalisées sur les corps célestes (principalement les étoiles fixes).
+	\item La \textbf{géodésie astronomique} détermine les coordonnées géographiques astronomiques $(\lambda,\varphi')$, la direction de la verticale $v'$ d'une station d'observation ainsi que l'azimut $A'$ d'une direction terrestre. Elle s'appuie sur la triangulation sphérique et sur des mesures réalisées sur les corps célestes (principalement les étoiles fixes).
 
 	\item La \textbf{gravimétrie} détermine par des mesures gravifiques la valeur $g$ de l'accélération du champ de pesanteur $\vec{g}$.
 
-	\item La compensation numérique simultanée d'angles horizontaux, de distances horizontales, d'orientations et de différences nivelées de hauteurs mène à l'etablissement de réseaux de points géodésiques et appartient au sous-domaine de la \textbf{topographie} ou de la \textbf{géodésie terrestre}.
+	\item La compensation numérique simultanée d'angles horizontaux, de distances horizontales, d'orientations et de différences nivelées de hauteurs mène à établissement de réseaux de points géodésiques et appartient au sous-domaine de la \textbf{topographie} ou de la \textbf{géodésie terrestre}.
 
 	\item La \textbf{géodésie spatiale} détermine la direction, la distance et la variation de la distance entre la station d'observation (terrestre) et le satellite artificiel. Le plus souvent, ces satellites se situent à des orbites basses et sont indiqués par le terme anglais \emph{Low Earth Orbiting (LEO) satellite} (LEO).
 
-	\item Les résultats combinés de la géodésie astronomique et de la gravimétrie déterminent la forme de la forme de la Terre et son potentiel gravifique et sont traités dans la \textbf{géodésie astronomique et physique}. Cette partie de la géodésie a pour but de déterminer les dimensions d'une \emph{ellipsoïde de révolution} et d'un \emph{géoïde}.
+	\item Les résultats combinés de la géodésie astronomique et de la gravimétrie déterminent la forme de la Terre et son potentiel gravifique et appartiennent à la \textbf{géodésie astronomique et physique}. Cette partie de la géodésie a pour but de déterminer les dimensions d'une \emph{ellipsoïde de révolution} et d'un \emph{géoïde}.
 
 	\item La \textbf{géodésie mathématique} utilise les caractéristiques géométriques des observations de la géodésie terrestre pour calculer les coordonnées de points à la surface terrestre dans un référentiel ellipsoïdal ou cartésien. Une autre dénomination de cette branche est la \textbf{géodésie géométrique} ou la \textbf{topographie}.
 \end{compactitem}
 
 
-L'importance accrue de la géodésie spatiale et ses interactions avec les différentes disciplines de la géodésie rendent plus flou la séparation et les différences entre les disciplines mentionnées. La \textbf{géodésie intégrée} tente d'incorporer toutes mesures géodésiques dans un concept global.
+L'importance accrue de la géodésie spatiale et ses interactions avec les autres disciplines de la géodésie rendent plus flou la séparation et les différences entre les disciplines mentionnées. La \textbf{géodésie intégrée} tente d'incorporer toutes mesures géodésiques dans un concept global.
 
 \section{Bref aperçu historique de la géodésie}
 \label{sec:Historisch-overzicht}
 
 L'homme s'est toujours interrogé sur le monde dans lequel il vivait. Il y a plusieurs siècles, son intérêt se limitait aux environs immédiats de sa maison. Plus tard, ses pensées se sont élargies aux places de marchés et aux endroits où se déroulaient des échanges de marchandises et de personnes, comme les ports et les grandes villes. Avec l'augmentation des moyens de transport, l'objet de son étude s'est étendue à la Terre entière.
 
-Les anciens grecs spéculaient et construisaient des modèles théoriques sur la forme de la Terre~: les représentations possibles variaient d'un disque plat (\textsc{Homère}), à une forme carrée (\textsc{Anaximène}) puis à une forme parfaitement sphérique (\textsc{Pythagore}). Comme mathématicien, \textsc{Pythagore} pensait que la sphère était la figure la plus idéale et que les dieux avaient dû créer un monde idéal. Cette représentation de la Terre était la plus répandue et la plus acceptée et beaucoup d'efforts furent fournis pour en déterminer la dimension. \textsc{Platon} optait pour une circonférence de \numprint[\kilo\meter]{64500} et \textsc{Archimède} proposait une estimation plus conservative, \numprint[\kilo\meter]{48000}. Ce fut \textsc{Eratosthène} qui mit sur pied une expérience pour déterminer la grandeur du rayon terrestre. Il avait remarqué que le jour du solstice d'été à l'heure de midi, le soleil illuminait le fond d'un puit de la ville de \textsc{Syène}, l'actuelle ville d'\textsc{Assouan} (Figure~\ref{fig:erastothenes}).
+Les anciens grecs spéculaient et construisaient des modèles théoriques sur la forme de la Terre~: les représentations possibles variaient d'un disque plat (\textsc{Homère}), à une forme carrée (\textsc{Anaximène}) puis à une forme parfaitement sphérique (\textsc{Pythagore}). Comme mathématicien, \textsc{Pythagore} pensait que la sphère était la figure la plus idéale et que les dieux avaient dû créer un monde idéal. Cette représentation de la Terre était la plus répandue et la plus acceptée et beaucoup d'efforts furent fournis pour en déterminer la dimension. \textsc{Platon} optait pour une circonférence de \numprint[\kilo\meter]{64500} et \textsc{Archimède} proposait une estimation plus conservative, \numprint[\kilo\meter]{48000}. Ce fut \textsc{Eratosthène} qui mit sur pied une expérience pour déterminer la grandeur du rayon terrestre. Il avait remarqué que le jour du solstice d'été à l'heure de midi, le soleil illuminait le fond d'un puits de la ville de \textsc{Syène}, l'actuelle ville d'\textsc{Assouan} (Figure~\ref{fig:erastothenes}).
 \begin{figure}
 	[!ht]
 	\begin{center}
-		c
 		\includegraphics[width=0.6\linewidth]{./01-METROLOGY/FIGS/syene}
 		\caption{Détermination du rayon terrestre par \textsc{Eratosthène}}
 		\label{fig:erastothenes}
@@ -95,7 +94,7 @@ Ce résultat inattendu pouvait uniquement être expliqué par des erreurs d'obse
 Afin de mettre fin à cette controverse, l'Académie française organisa une expédition géodésique au \textsc{Pérou} en 1735 pour déterminer la longueur de 1 degré suivant un méridien au niveau de l'équateur, tandis qu'une deuxième expédition effectua des mesures analogues en \textsc{Laponie} dans la région polaire. Ces mesures montrèrent de façon incontestable que la Terre est aplatie aux pôles, comme les Anglais le prétendait. Ces découvertes furent très importantes étant donné qu'elles déterminent la forme du modèle mathématique de la Terre que nous utilisons toujours encore.
 
 
-\hfill{\color{blue}{\textbf{Ter informatie -- einde}}}
+\hfill{\color{blue}{\textbf{Pour information -- fin}}}
 
 %%% Local Variables:
 %%% mode: latex
