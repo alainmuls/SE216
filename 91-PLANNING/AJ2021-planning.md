@@ -7,3 +7,7 @@
     + Boldriehoeksmeetkunde `SE115-FR-02-Boldriehoek.pdf`
         * tot en met sferisch exces
 - __Week 03:__
+    + Boldriehoeksmeetkunde `SE115-FR-02-Boldriehoek.pdf`
+        * einde
+    + sferische richtingsindicatoren
+        * tem uranografische coördinaten
