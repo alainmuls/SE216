@@ -12,16 +12,14 @@
 
             . . .
 
-        * \darkblue{Geoïde (geoid)} \dotfill{fysiek model}
-            
-            $\rightarrow$ wordt gedefinieerd als een equipotentiaaloppervlak van het zwaartekrachtveld van de aarde, dat gemiddeld de MSL in de open oceanen dicht benadert
+        * \darkblue{Geoïde (geoid)} \dotfill{fysiek model} \newline
+            &rarr; wordt gedefinieerd als een equipotentiaaloppervlak van het zwaartekrachtveld van de aarde, dat gemiddeld de MSL in de open oceanen dicht benadert
 
             . . .
 
     + \alert{1 (conceptueel) wiskundig model} basis voor berekeningen
-        * \darkgreen{ellipsoïdaal oppervlak} \dotfill{wiskundig model}
-
-            $\rightarrow$ is het ingesloten wiskundige oppervlak dat wordt gecreëerd door een ellips 180 graden rond zijn korte (symmetrie-)as, samenvallend met de ppolas $PP'$, te draaien
+        * \darkgreen{ellipsoïdaal oppervlak} \dotfill{wiskundig model}\newline
+            &rarr;  is het ingesloten wiskundige oppervlak dat wordt gecreëerd door een ellips 180 graden rond zijn korte (symmetrie-)as, samenvallend met de ppolas $PP'$, te draaien
 
 ## Geodetische referentieoppervlakken
 
@@ -38,7 +36,7 @@
         * kan geen afstand / hoek / ... berekeningen uitvoeren
     + best zichtbaar in bergachtige streken
         * hoogste punt (Mount Everest) \dotfill{$+8$ km}
-        * diepste punt (Marianas Trench) \dotfill{$-8$ km}
+        * diepste punt (Marianas Trench) \dotfill{$-12$ km}
         * verschil \dotfill{$\pm 20$ km}
         * equatoriale straal \dotfill{6371 km}
         * verhouding \dotfill{0.314 \%}
@@ -51,7 +49,7 @@
 
 - De __\darkblue{geoïde}__ 
     + \alert{meetbaar equipotentiaaloppervlak} van het zwaartekrachtveld van de aarde dat het dichtst bij MSL aanleunt
-        * kan worden ``gevisualiseerd'' uitkijkend over een open ongestoorde oceaan
+        * kan worden "gevisualiseerd" uitkijkend over een open ongestoorde oceaan
         * lijkt een doorlopend egaal oppervlak te zijn met een lichte kromming
 
             . . .
@@ -59,7 +57,7 @@
     + de geoïde is de referentie voor \alert{hoogte} / \alert{diepte metingen}
         * direct gerelateerd aan het zwaartekrachtveld van de aarde
         * alle elevaties (hoogte / diepte) die ernaar verwijzen, staan bekend als \alert{zwaartekrachtgerelateerde hoogten} of \alert{zwaartekrachtgerelateerde diepten}
-        * deze elevaties (hoogte / diepte) kunnen worden gebruikt in combinatie met lokale 2D\footnote{\tiny. Met ``2D'' wordt een weergave van het lokale of regionale horizontale vlak van de aarde bedoeld} referentiesystemen
+        * deze elevaties (hoogte / diepte) kunnen worden gebruikt in combinatie met lokale 2D\footnote{\tiny. Met "2D" wordt een weergave van het lokale of regionale horizontale vlak van de aarde bedoeld} referentiesystemen
 
             . . .
 
@@ -81,7 +79,7 @@
 
             . . .
 
-    + basis voor \alert{regionaal / globaal 3D CRS}
+    + basis voor \alert{regionaal / globaal 3D RS}
 
         . . .
 
@@ -105,7 +103,7 @@
 
             . . .
 
-    + \alert{hoofdrichting} voor elk punt van de ellipsoïde is de \darkgreen{normale $n$}, loodrecht op de ellipsoïde
+    * \alert{hoofdrichting} voor elk punt van de ellipsoïde is de \darkgreen{normale $n$}, loodrecht op de ellipsoïde
 
 
 ## Geodetische referentieoppervlakken
