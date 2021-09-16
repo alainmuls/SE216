@@ -101,7 +101,7 @@
 
              . . .
 
-    * \alert{direction principale} pour chaque point de l'ellipsoïde est le \darkgreen{normal $n$}, perpendiculaire à l'ellipsoïde
+    * \alert{direction principale} pour chaque point de l'ellipsoïde est la \darkgreen{normale $n$}, perpendiculaire à l'ellipsoïde
 
 
 ## Surfaces de référence géodésiques
