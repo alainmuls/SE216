@@ -40,8 +40,6 @@
     + \alert{$\LHA$} \dotfill{lokale uurhoek van hemellichaam $\star$}
     + \alert{$\omega$} \dotfill{hoek aan het hemellichaam $\star$ (zonder enige interesse)} \newline
 
-        Alle 27 vergelijkingen van een boldriehoek zijn van toepassing
-
     . . .
 
 - __verband in het evenaarsvlak__
@@ -212,11 +210,9 @@
           * $\cos a =  \sin\varphi_M \sin\varphi_N + \cos\varphi_M \cos\varphi_N \cos \left( \lambda_N - \lambda_M \right)$
      + orthodromische afstand uitgedrukt \alert{in radialen}
           * $a = \arccos \left[ \sin\varphi_M \sin\varphi_N + \cos\varphi_M \cos\varphi_N \cos \left( \lambda_N - \lambda_M \right) \right]$
-     + omvorming tot eenheden van boogminuut, en bijgevolg tot zeemijlen, gebeurt door \alert{te delen door $\sin\numprint[']{1}$}  \newline
+     + omvorming tot eenheden van boogminuut, en bijgevolg tot zeemijlen, gebeurt door \alert{te delen door $\sin\numprint[']{1}$}  
 \scriptsize 
-
 \burntorange{$$D_{MN}^{\text{ortho}} = \frac{1}{\sin\numprint[']{1}} \times \arccos \left[ \cos \left( \lambda_M - \lambda_N \right) \cos\varphi_M \cos\varphi_N + \sin\varphi_M \sin\varphi_N \right]$$} 
-
 \normalsize
 
 ## Grootcirkel navigatie
