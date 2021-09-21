@@ -10,4 +10,9 @@
     + Boldriehoeksmeetkunde `SE115-FR-02-Boldriehoek.pdf`
         * einde
     + sferische richtingsindicatoren
-        * tem uranografische coördinaten
+        * tem uranografische 
+- **Week 04:**
+    + sferische richtingsindicatoren
+        * all
+    + navigatiedriehoek
+        * orthodroom / loxodroom
