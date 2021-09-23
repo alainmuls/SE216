@@ -180,13 +180,13 @@
 
 ## Systèmes de référence 3D
 
-- **ECI, ECEF, ENU**
+- __\alert{ECI}, \darkblue{ECEF}, \darkgreen{ENU}__
 
 \centering ![](./04-GEODMODELS/FIGS/ECI-ECEF-ENU.png "")
 
 
 ## Systèmes de référence 3D
 
-- **ECI, ECEF, ENU**
+- __\alert{ECI}, \darkblue{ECEF}, \darkgreen{ENU}__
 
 \centering ![](./04-GEODMODELS/FIGS/ECEF-ECI-ENU.eps ""){width=75%}

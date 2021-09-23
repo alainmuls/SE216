@@ -1,23 +1,19 @@
 
-## NATO Standards
+## NAVO-normen
 
-- NATO has the following standards
-    + \alert{WGS84} is the standard ellipsoid defined by:
+- De NAVO heeft de volgende normen:
+     + \alert{WGS84} is de standaard ellipsoïde gedefinieerd door:
 
     \scriptsize
 
-    | Ellipsoid   | Semi-major axis $a$ | Semi-minor axis $b$      | Inverse flattening ($1/f$) |
-    | :---------: | -------------:      | -------------:           | -------------:             |
-    | WGS84       | 6378137.0           | $\approx$ 6356752.314245 | 298.257223563              |
+    | Ellipsoïde  | halve grote as $a$ | omgekeerde afplatting ($1/f$) | halve kleine as $b$      |
+    | :---------: | -------------:     | -------------:                | -------------:           |
+    | WGS84       | 6378137.0          | 298.257223563                 | $\approx$ 6356752.314245 |
 
     \normalfont
 
-    + \alert{EGM96} is the geoid 
-        * defines the nominal sea level surface by means of a spherical harmonics series of degree 360
-        * The deviations of the EGM96 geoid from the WGS84 reference ellipsoid or the EGM96 geoid undulation $N$ range from about -105 m to about +85 m.
-
-## NATO standards
-
-- NATO has the following standards
-    + \alert{UTM} or \alert{Universal Transverse Mercator} as cartographic projection
-    + \alert{MGRS} or \alert{Military Grid Reference System} as coordinate system
+    + \alert{EGM96} is de geoïde
+         * definieert het nominale zeespiegeloppervlak door middel van een reeks sferische harmonischen van graad 360
+         * De afwijkingen van de EGM96 geoïde ten opzichte van de WGS84 referentie-ellipsoïde of de EGM96 geoïde ondulatie $N$ variëren van ongeveer -105 m tot ongeveer +85 m.
+    + \alert{UTM} of \alert{Universal Transverse Mercator} als cartografische projectie
+    + \alert{MGRS} of \alert{Military Grid Reference System} als coördinatensysteem

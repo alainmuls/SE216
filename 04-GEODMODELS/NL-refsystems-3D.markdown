@@ -179,14 +179,14 @@
 
 ## 3D Referentie Systemen
 
-- **ECI, ECEF, ENU**
+- __\alert{ECI}, \darkblue{ECEF}, \darkgreen{ENU}__
 
 
 \centering ![](./04-GEODMODELS/FIGS/ECI-ECEF-ENU.png "")
 
 ## 3D Referentie Systemen
 
-- **ECI, ECEF, ENU**
+- __\alert{ECI}, \darkblue{ECEF}, \darkgreen{ENU}__
 
 
 \centering ![](./04-GEODMODELS/FIGS/ECEF-ECI-ENU.eps ""){width=75%}

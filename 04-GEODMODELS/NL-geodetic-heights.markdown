@@ -1,74 +1,71 @@
-## Geodetic Heights
+## De geodetische hoogten
 
-- Generalities about defining __Heights__ (or _Depths_)
-    + referenced to an origin surface (with zero height)
-    + a variety of referenced surfaces exist
-    + most important reference surface is the \textcolor{blue}{geoid} defining a \alert{physical height}
+- Algemeenheden over het definiëren van __Hoogte__ (of _Diepte_)
+    + verwijst naar een oorsprongsoppervlak (met hoogte 0 meter)
+    + er zijn verschillende oppervlakken waarnaar wordt verwezen
+    + belangrijkste referentievlak is de \textcolor{blue}{geoid} die een \alert{fysieke hoogte} definieert
 
-    . . . 
+        . . .
 
-- Determination of __Geodetic Heights__ 
-    + have different \alert{physical} and \alert{geometric} meanings
-    + several height systems exist
-        * \alert{geopotential} height systems \dotfill{geoid} 
-        * \alert{orthometric} height systems \dotfill{geoid} 
-        * \alert{ellipsoidal} height systems \dotfill{ellipsoid}
-
+- Bepaling van __Geodetische Hoogten__
+    + hebben verschillende \alert{fysieke} en \alert{geometrische} betekenissen 
+    + er zijn verschillende hoogtesystemen \dotfill{referentie}
+        * \darkblue{geopotentiale} hoogtesystemen \darkblue{\dotfill{geoid}}
+        * \darkblue{orthometrische} hoogtesystemen \darkblue{\dotfill{geoid}}
+        * \darkgreen{ellipsoïdale} hoogtesystemen \darkgreen{\dotfill{ellipsoïde}}
  
-## Geodetic Heights
 
-![](./04-GEODMODELS/FIGS/geodetic-heights.eps "")
 
-## Geodetic Heights 
+## De geodetische hoogten
 
-\begin{exampleblock}{Geopotential Height or geopotential number $H^p$}
-    \emph{The Geopotential height $H^p$ or geopotential number is a  point’s potential difference to the geoid potential}
+\centering ![](./04-GEODMODELS/FIGS/geodetic-heights.eps ""){width=85%}
+
+## De geodetische hoogten
+
+\begin{exampleblock}{Geopotentiaalhoogte of geopotentiaalgetal $H^p$}
+    \emph{De Geopotentiaalhoogte $H^p$ of het geopotentiaalgetal is het potentiaalverschil van een punt met de referentie potentiaal van de geoïde}
 \end{exampleblock}
 
-. . . 
+- Geopotentiaalhoogte $H^P$ van punt $M''$ op het aardoppervlak
+    + is het verschil tussen de zwaartekracht $W_{M'}$ van het corresponderende punt $M'$ op de geoïde en zijn eigen zwaartekracht $W_{M''}$
+     $$H^P = W_{M'} - W_{M''} = - \int_{M'}^{M''} dW = \int_{M'}^{M''} g dn$$
+    + gemeten in `kgal.m` en constant op hetzelfde equipotentiaaloppervlak \newline
+         \tiny De "gal" (galileo) is  eenheid van versnelling (1 centimeter per seconde kwadraat) \small
+    + Hoewel het \alert{geen lengtedimensie} heeft en \alert{langs de gebogen krachtlijn} van de zwaartekracht wordt gemeten, is ze het natuurlijke criterium voor hoogtes
+     
 
-- Geopotential height $H^P$ of point $M''$ on the terrestrial surface 
-    + is the difference between the gravitational potential $W_{M'}$ of the corresponding point $M'$ on the geoid and its own gravitational potential $W_{M''}$
-    $$H^P = W_{M'} - W_{M''} = - \int_{M'}^{M''}  dW = \int_{M'}^{M''}  g dn$$
-    + measured  in `kgal.m` and   equal on same equipotential surface \newline
-        \tiny The "gal" (galileo after Galileo Galilei) is a unit of acceleration defined as 1 centimeter per second squared. \small
-    + Although it has \alert{no distance dimension} and  is measured \alert{along the curved force line} of gravitation, it is the natural criterion for heights
+## De geodetische hoogten
 
-
-## Geodetic Heights 
-
-\begin{exampleblock}{Orthometric height $H$}
-    \emph{Orthometric height $H$ is the distance of a  point $M''$ (on the terrestrial surface) along the plumb line to the geoid, which is taken as the reference surface}
+\begin{exampleblock}{Orthometrische hoogte $H$}
+    \emph{Orthometrische hoogte $H$ is de afstand van een punt $M''$ (op het terrestrisch oppervlak) gemeten langs de lokale verticaal tot de geoïde als referentieoppervlak}
 \end{exampleblock}
 
-. . . 
 
-- Orthometric height $H$
-    + is obtained by \tabularnewline
-    $$H = \frac{H^p}{\overline{g}}$$
-    where $\overline{g}$ is mean value of gravitational acceleration along the vertical $v''$ of point $M''$ and the geoid
-    + calculation of $\overline{g}$ is based on \alert{hypothesis}
-    + are the natural \alert{"heights above sea level"}, that is, heights above the geoid. Therefore, they have an unequalled \alert{geometrical} and \alert{physical} significance
+- Orthometrische hoogte $H$
+    + wordt verkregen door \tabularnewline
+     $$H = \frac{H^p}{\overline{g}}$$
+     waarbij $\overline{g}$ de gemiddelde waarde is van de zwaartekrachtversnelling langs de verticale $v''$ van punt $M''$ en de geoïde
+    + berekening van $\overline{g}$ is gebaseerd op \alert{hypothesen}
+    + zijn de natuurlijke \alert{"hoogten boven zeeniveau"}, dat wil zeggen, hoogten boven de geoïde. Daarom hebben ze een ongeëvenaarde \alert{geometrische} en \alert{fysieke} betekenis
 
 
-## Geodetic Heights 
 
-\begin{exampleblock}{Geoid undulation $N$}
-    \emph{Geoid undulation $N$ is the height of the geoid relative to a given ellipsoid of reference, measured along  normal between  points $M'$ on  geoid and  corresponding point $M$ on  ellipsoid}
+## De geodetische hoogten
+
+\begin{exampleblock}{Geoïde ondulatie $N$}
+    \emph{Geoïde ondulatie $N$ is de hoogte van de geoïde ten opzichte van een gegeven referentie ellipsoïde, gemeten langs de normaal tussen punten $M'$ op geoïde en corresponderend punt $M$ op ellipsoïde}
 \end{exampleblock}
 
-. . .
-
-\begin{exampleblock}{Ellipsoidal height $h$}
-   \emph{Ellipsoidal height $h$ is the sum of the orthometric height $H$ and the geoid undulation $N$. This is a strictly theoretical concept}
+\begin{exampleblock}{Ellipsoïdale hoogte $h$}
+   \emph{Ellipsoïdale hoogte $h$ is de som van de orthometrische hoogte $H$ en de geoïde ondulatie $N$. Dit is een strikt theoretisch concept}
 $$h = H + N$$
 \end{exampleblock}
 
-- GNSS, such as GPS or Galileo, receivers
-    + used in a point $M''$ on terrestrial surface
-    + perform their calculations on the ellipsoid
-    + obtained \alert{height $h_\text{GNSS}$} determined along  normal to  ellipsoid passing through   $M''$ $\approx$  ellipsoidal height $h$
+- GNSS, zoals GPS of Galileo, ontvangers
+     + gebruikt in een punt $M''$ op het terrestrisch oppervlak
+     + voeren hun berekeningen uit op de (omwentelings)ellipsoïde
+     + verkregen \alert{hoogte $h_\text{GNSS}$} bepaald langs normaal op ellipsoïde die door $M''$ $\approx$ ellipsoïde hoogte $h$ gaat
 
-## Geodetic Heights
+## De geodetische hoogten
 
-![](./04-GEODMODELS/FIGS/geodetic-heights.eps "")
+\centering ![](./04-GEODMODELS/FIGS/geodetic-heights.eps ""){width=85%}
