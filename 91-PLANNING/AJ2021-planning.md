@@ -11,7 +11,7 @@
         * einde
     + sferische richtingsindicatoren
         * tem uranografische 
-- **Week 04:**
+- __Week 04:__
     + sferische richtingsindicatoren
         * all
     + navigatiedriehoek
