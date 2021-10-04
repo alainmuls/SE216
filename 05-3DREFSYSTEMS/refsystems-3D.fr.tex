@@ -1,0 +1,22 @@
+
+\section{Systèmes de référence 3D} % (fold)
+\label{sec:3d_reference_systems}
+
+
+\subsection{Introduction} % (fold)
+\label{sub:inleiding}
+
+Dans les chapitres précédents, les indicateurs de direction et l'altitude ont été décrits. La fusion des deux conduit à la définition des référentiels 3D.
+
+
+Les satellites artificiels tournent autour de la Terre et leur mouvement est modélisé sur la base des lois de la mécanique (Section~\ref{cha:spacegeodetic_referencesystems}) tandis que les observations vers les satellites sont (généralement) effectuées sur ou prés de la Terre. Les lois de la mécanique sont valables dans un système de référence inertiel  connecté aux étoiles. Dans un tel système inertiel, la Terre tourne autour de son axe de rotation. Afin de pouvoir décrire les résultats terrestres des observations satellitaires (ou astronomiques), un système de référence terrestre approprié est nécessaire. La relation entre la référence terrestre et la référence inertielle est déterminée par des mesures de temps. Les observations sont décrites dans une référence associée à la position de l'observateur sur Terre.
+
+En géodésie on distingue donc 3 références~ :
+\begin{compactenum}[(a)]
+\item le \textbf{\acf{ECI}} dans lequel les lois de la mécanique sont appliquées,
+\item utilise le \textbf{\acf{ECEF}} pour représenter les positions sur Terre,
+\item le \textbf{\acf{NEU}} dans lequel l'observateur fait les observations
+\end{compactenum}
+La rotation du système \ac{ECEF} dans le système \ac{ECI} est directement liée au temps.
+
+Les paragraphes suivants définissent ces références sous une forme simplifiée, car une définition exacte repose sur la connaissance des mouvements de la Terre tels que la précession, la nutation et le mouvement polaire et les positions moyennes correspondantes du méridien d'origine, du plan équatorial et de l'équinoxe vernal $\gamma$.
