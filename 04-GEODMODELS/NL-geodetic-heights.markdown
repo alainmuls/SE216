@@ -18,17 +18,13 @@
 
 ## De geodetische hoogten
 
-\centering ![](./04-GEODMODELS/FIGS/geodetic-heights.eps ""){width=85%}
-
-## De geodetische hoogten
-
 \begin{exampleblock}{Geopotentiaalhoogte of geopotentiaalgetal $H^p$}
     \emph{De Geopotentiaalhoogte $H^p$ of het geopotentiaalgetal is het potentiaalverschil van een punt met de referentie potentiaal van de geoïde}
 \end{exampleblock}
 
 - Geopotentiaalhoogte $H^P$ van punt $M''$ op het aardoppervlak
     + is het verschil tussen de zwaartekracht $W_{M'}$ van het corresponderende punt $M'$ op de geoïde en zijn eigen zwaartekracht $W_{M''}$
-     $$H^P = W_{M'} - W_{M''} = - \int_{M'}^{M''} dW = \int_{M'}^{M''} g dn$$
+     $$H^P = W_{M'} - W_{M''} = - \int_{M'}^{M''} dW = \int_{M'}^{M''} g ds$$
     + gemeten in `kgal.m` en constant op hetzelfde equipotentiaaloppervlak \newline
          \tiny De "gal" (galileo) is  eenheid van versnelling (1 centimeter per seconde kwadraat) \small
     + Hoewel het \alert{geen lengtedimensie} heeft en \alert{langs de gebogen krachtlijn} van de zwaartekracht wordt gemeten, is ze het natuurlijke criterium voor hoogtes

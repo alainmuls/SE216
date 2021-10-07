@@ -5,7 +5,7 @@
         - 2D-planimetrie
         - hoogte component
 
-          naar moderne 3D-systemen
+        naar moderne 3D-systemen
 
     + Verschillende referentiesystemen (RS) nodig
         - \burntorange{Inertieel RS} &rarr; waarin de wetten van de mechanica geldig zijn
@@ -148,7 +148,7 @@
 
 - __Earth Centred Inertial (ECI) referentiesysteem__
 
-\centering ![](./04-GEODMODELS/FIGS/ECI.png "")
+\centering ![](./04-GEODMODELS/FIGS/ECI.eps ""){width=65%}
 
 
 ## 3D Referentie Systemen

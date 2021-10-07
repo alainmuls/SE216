@@ -47,7 +47,7 @@
                        C_{nk} \cos k\lambda + S_{nk} \sin k\lambda
                      \right) P_{nk}(\cos \theta)
                    \right]$$
-        $$U = \frac{GM_{\oplus}}{r} + R = U_\text{terre odéale} + R$$
+        $$U = \frac{GM_{\oplus}}{r} + R = U_\text{terre idéale} + R$$
         \normalsize
         - avec: $R$ ... potentiel gravitationnel perturbateur
 

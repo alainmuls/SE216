@@ -5,7 +5,7 @@
         * Planimétrie 2D
         * composante de hauteur
           
-          aux systèmes 3D modernes
+        aux systèmes 3D modernes
 
     + Différents systèmes de référence (SR) nécessaires
         * \burntorange{SR inertiel} &rarr; dans lequel les lois de la mécanique sont valides
@@ -148,7 +148,7 @@
 
 - __Earth Centred Inertial (ECI)__ système de référence
 
-\centering ![](./04-GEODMODELS/FIGS/ECI.png "")
+\centering ![](./04-GEODMODELS/FIGS/ECI.eps ""){width=65%}
 
 
 ## Systèmes de référence 3D

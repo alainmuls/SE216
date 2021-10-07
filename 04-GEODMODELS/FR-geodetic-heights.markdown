@@ -1,3 +1,5 @@
+# Les hauteurs
+
 ## Hauteurs géodésiques
 
 - Généralités sur la définition des __Hauteurs__ (ou _Profondeurs_)
@@ -15,10 +17,6 @@
          * systèmes de hauteur \alert{ellipsoidale} \dotfill{ellipsoïde}
 
  
-## Hauteurs géodésiques
-
-\centering ![](./04-GEODMODELS/FIGS/geodetic-heights.eps ""){width=85%}
-
 
 ## Hauteurs géodésiques
 
@@ -28,7 +26,7 @@
 
 - Hauteur géopotentielle $H^P$ du point $M''$ à la surface terrestre
     + est la différence entre le potentiel de la pesanteur $W_{M'}$ du point correspondant $M'$ sur le géoïde et son propre potentiel de la pesanteur $W_{M''}$
-     $$H^P = W_{M'} - W_{M''} = - \int_{M'}^{M''} dW = \int_{M'}^{M''} g dn$$
+     $$H^P = W_{M'} - W_{M''} = - \int_{M'}^{M''} dW = \int_{M'}^{M''} g ds$$
     + mesurée en `kgal.m` et constante sur la même surface équipotentielle. \newline
        \tiny Le "gal" (galileo) unité d'accélération (1 centimètre par seconde au carré) \small
     + Bien qu'elle n'ait \alert{pas de dimension de distance} et qu'elle soit mesurée \alert{le long de la ligne de force courbé} de la gravitation, c'est le critère naturel pour les hauteurs

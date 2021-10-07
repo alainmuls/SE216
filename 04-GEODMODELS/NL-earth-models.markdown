@@ -21,11 +21,6 @@
         * \darkgreen{ellipsoïdaal oppervlak} \dotfill{wiskundig model}\newline
             &rarr;  is het ingesloten wiskundige oppervlak dat wordt gecreëerd door een ellips 180 graden rond zijn korte (symmetrie-)as, samenvallend met de ppolas $PP'$, te draaien
 
-## Geodetische referentieoppervlakken
-
-- de \alert{3 oppervlakken} van geodesie
-    ![](./04-GEODMODELS/FIGS/geodetic-models.eps "")
-
 
 ## Geodetische referentieoppervlakken
 
