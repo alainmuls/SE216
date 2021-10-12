@@ -182,7 +182,8 @@
 
 - __\alert{ECI}, \darkblue{ECEF}, \darkgreen{ENU}__
 
-\centering ![](./04-GEODMODELS/FIGS/ECI-ECEF-ENU.png "")
+\centering ![](./04-GEODMODELS/FIGS/ECI-ECEF-NEU-3.eps "")
+
 
 
 ## Systèmes de référence 3D
