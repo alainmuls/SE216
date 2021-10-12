@@ -16,3 +16,11 @@
         * all
     + navigatiedriehoek
         * orthodroom / loxodroom
+- __Week 05-07:__
+    + PW / TP 
+        * boldriehoeksmeetkunde
+        * navigatie op de bol
+- __Week 08: (Duur 1h30m__
+    + Geodetische modellen
+    + Hoogtes
+    + 3D RS
