@@ -1,0 +1,79 @@
+\documentclass[12pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+
+\usepackage[french,dutch]{babel}
+\usepackage[dutch]{linguabe}
+% \usepackage[french]{taal}
+% \usepackage[dutch]{taal}
+\usepackage{kmssoinc}
+\usepackage{rotating}
+\usepackage{enumerate}
+\usepackage{enumitem}
+\usepackage{paralist}
+\usepackage{array}
+
+\newcommand{\datum}{04 \taal{Novembre}{November} 2020}
+\newcommand{\prom}{174 POL}
+\newcommand{\cursus}{SE115}
+\newcommand{\typetest}{\so}
+\newcommand{\nummer}{1}
+
+\newcounter{saveenumi}
+%\newcounter{saveenumi}
+
+\usepackage{array,booktabs,makecell}
+\renewcommand\theadfont{\bfseries}% bold tabular headers
+\renewcommand\theadalign{cc}% centred tabular headers
+\renewcommand\theadgape{}% booktabs rules already add vertical spacing
+
+\begin{document}
+
+% \header{} \ondervraging{\cursus}{\typetest}
+
+\header{} \ondervraging{\cursus}{\typetest}{\nummer}
+
+
+\DeclareGraphicsExtensions{.pdf,.png,.eps,.jpg,.gif}
+
+
+% \cbl{ \taal{La cote pour la théorie sera réduite à 12, la cote pour l'exercice à 8 points. \\ Les résultats des calculs seront formatés suivant l'énoncé.}{De kwotering voor de theorie wordt gereduceerd tot 12, de kwotering voor de oefening tot 8 punten. \\ De resultaten van de berekeningen worden geformatteerd volgens de opgave.}}
+
+
+\section*{ \taal{Théorie}{Theorie}}
+
+
+\begin{enumerate}
+
+\item \taal{Convertissez la longitude $\lambda$ vers les autres unités d'angle utilisées en géodésie. Maintenez la précision durant cette conversion et corrigez, si nécessaire, la valeur de l'énoncé}{Converteer de lengte $\lambda$ naar de andere eenheden van hoek die in de geodesie gebruikt worden. Bewaar de nauwkeurigheid tijdens deze conversie en corrigeer indien nodig de opgegeven waarde}:
+    $$\lambda = \hdmsprint{W}{074}{3}{24.9}$$
+
+\item \taal{Enumérez les indicateurs de direction principaux, donnez le nom correct pour chacun, donnez les symbôles utilisés et leur portée et clarifiez à quelle fin ces indicateurs de direction sont utilisés}{Som de belangrijkste richtingsindicatoren op, geef voor ieder de correcte benaming, de gebruikte symbolen en hun bereik en verduidelijk waartoe deze richtingsindicatoren gebruikt worden.}
+
+\item \taal{Déterminez la matrice de rotation élémentaire (tous ces éléments) permettant de passer de l'indicateur de direction des coordonnées uranographiques vers celui des coordonnées géographiques.}{Geef de elementaire rotatiematrix (alle elementen) gebruikt om over te gaan van de richtingsindicator van de geografische coördinaten naar deze van de uranografische coördinaten.}
+
+\item \taal{
+    \begin{enumerate}[label=\alph*.]
+        \item Définissez le triangle de navigation (ou de position) complètement situé dans l'hémisphère sud. Faites un dessin de ce triangle.
+        \item Déterminez la relation entre les éléments dans le plan équatorial.
+    \end{enumerate}
+}{
+    \begin{enumerate}[label=\alph*.]
+        \item Definieer de navigatie (of positie) driehoek die volledig in het zuidelijk halfrond gelegen is. Maak een tekening van deze driehoek.
+        \item Bepaal het verband tussen de elementen in het evenaarsvlak.
+    \end{enumerate}
+}
+
+\item \taal{Quels plans interviennent dans le détermination des points cardinaux?}{Welke vlakken komen tussen bij de bepaling van de windrichtingen Hoe worden de windrichtingen bepaald}
+
+\item \taal{Discuter des cas où la loxodromie coïncide avec l'orthodromie.}{Bespreek de gevallen waar de loxodromie samenvalt met de orthodromie.}
+
+\end{enumerate}
+
+
+\newpage{}
+\section*{ \taal{Exercice}{Oefening}}
+
+\profsign{}
+
+\end{document}
