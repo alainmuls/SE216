@@ -6,7 +6,7 @@
 
      . . .
 
-    + \burntorange{gravitatie}  is gericht naar het zwaartekrachtcentrum van de aarde:
+    + \burntorange{gravitatie}  is gericht naar het zmassacentrum van de aarde:
         * voor ideale aarde
             $$\vec{F}_g = -\frac{GM_{\oplus} m}{r^2} \vec{u}_r \quad \Rightarrow \quad g_g = \frac{GM_{\oplus}}{r ^2}$$
         * oorsprong in de (niet uniforme) massaverdeling van de aarde
@@ -68,7 +68,7 @@
     + \darkgreen{Equipotentiaaloppervlakken} van zwaartekracht $W$
         * \alert{oneindig aantal} oppervlakken met dezelfde potentiaal \alert{$W = \text{C}^\text{te}$}
              ![](./04-GEODMODELS/FIGS/gravity-equipot.eps "")
-        * equipotentiaalvlakken zijn \alert{niet} evenwijdig
+        * equipotentiaaloppervlakken zijn \alert{niet} evenwijdig
 
 ## Potentiaal van de zwaartekracht van de aarde
 

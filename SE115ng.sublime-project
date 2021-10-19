@@ -64,10 +64,10 @@
                 "name": "SE115ng: create all slides",
                 "shell_cmd": "cd ~/Documents/CURSUSSEN/SE115ng; make -f Makefile slides"
         },
-        // {
-        //         "name": "SE115ng: create all handouts",
-        //         "shell_cmd": "cd ~/Documents/CURSUSSEN/SE115ng; make -f Makefile handout"
-        // },
+        {
+                "name": "SE115ng: create all handouts",
+                "shell_cmd": "cd ~/Documents/CURSUSSEN/SE115ng; make -f Makefile handout"
+        },
     ],
     "settings": {
 		"buildview.enabled": true,

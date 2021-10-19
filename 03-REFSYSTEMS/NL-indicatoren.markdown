@@ -85,7 +85,7 @@
 
 ## richtingsindicator van __geografische coördinaten__
 
-\centering ![](./03-REFSYSTEMS/FIGS/geodgeografischecoord.eps ""){breedte=80%}
+\centering ![](./03-REFSYSTEMS/FIGS/geodgeografischecoord.eps ""){width=80%}
 
 ## Richtingsindicator van de  __uranografische coördinaten__
 

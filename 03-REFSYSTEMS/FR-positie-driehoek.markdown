@@ -40,8 +40,6 @@
      + \alert{$\LHA$} \dotfill{angle horaire local du corps céleste $\star$}
      + \alert{$\omega$} \dotfill{angle au corps céleste $\star$ (sans aucun intérêt)} \newline
 
-         Les 27 équations d'un triangle sphérique s'appliquent
-
      . . .
 
 - __relation dans le plan équatorial__
@@ -210,11 +208,9 @@
           * $\cos a =  \sin\varphi_M \sin\varphi_N + \cos\varphi_M \cos\varphi_N \cos \left( \lambda_N - \lambda_M \right)$
      + distance orthodromique exprimée \alert{en radian}
           * $a = \arccos \left[ \sin\varphi_M \sin\varphi_N + \cos\varphi_M \cos\varphi_N \cos \left( \lambda_N - \lambda_M \right) \right]$
-     + la conversion en unités de minute d'arc, et donc en milles nautiques, se fait \alert{en divisant par $\sin\numprint[']{1}$}  \newline
+     + la conversion en unités de minute d'arc, et donc en milles nautiques, se fait \alert{en divisant par $\sin\numprint[']{1}$}  
 \scriptsize 
-
 \burntorange{$$D_{MN}^{\text{ortho}} = \frac{1}{\sin\numprint[']{1}} \times \arccos \left[ \cos \left( \lambda_M - \lambda_N \right) \cos\varphi_M \cos\varphi_N + \sin\varphi_M \sin\varphi_N \right]$$} 
-
 \normalsize
 
 ## Navigation sur le grand cercle

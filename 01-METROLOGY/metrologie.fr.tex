@@ -9,6 +9,7 @@
 
 La \textbf{mesure} est une manière d'obtenir une quelconque information concernant la réalité. Par la mesure, \emph{la réalité est projetée dans une série de codes}. En général, ces codes sont des nombres, mais les codes peuvent également être représentés par des couleurs ou une série de symboles (p.ex.~: une carte topographique). On ne parle d'une mesure que lorsque la projection de la réalité se fait à l'aide d'une \textbf{échelle de mesure}. On distingue 4 classes d'échelles de mesure~:
 \begin{compactdesc}
+<<<<<<< HEAD
 	\item[L'échelle nominale]~: \\[-\baselineskip]
 	\begin{compactitem}
 	\item Lors de la projection de la réalité dans une échelle nominale, un code différent est attribué à chaque objet, tandis que les objets qui sont identiques au niveau de la propriété étudiée reçoivent le même code. Les objets sont répartis dans des \emph{classes} ou \emph{groupes}. %Ce type de mesure est également appelé \textbf{la classification}. \\
@@ -76,6 +77,73 @@ Les limitations ou possibilités d'une échelle de mesure s'exprime d'avantage p
 Lorsque l'information est exprimée dans une échelle rationnelle, on peut y appliquer toutes les opérations mathématiques. L'échelle rationnelle est, du point de vue d'un mathématicien, l'échelle la plus forte. C'est la raison pour laquelle on essaie au maximum d'exprimer les différents aspects de la vie sur une échelle rationnelle. Le danger existe qu'une échelle soit surestimée et qu'on applique des relations ou des opérations mathématiques qui n'ont aucun sens avec cette échelle.
 
 Le système monétaire est une échelle de rapport. Il ne faut pas s'étonner que dans la vie de tous les jours on essaie d'évaluer le prix de tous les aspects quotidiens. Ainsi on espère pouvoir appliquer toutes les opérations mathématiques et prétendre que les résultats sont effectivement applicables dans la réalité.
+=======
+	\item[L'échelle nominale] ~\\[-\baselineskip]
+	\begin{compactitem}
+		\item Lors de la projection de la réalité dans une échelle nominale, un code différent est attribué à chaque objet, tandis que les objets qui sont identiques au niveau de la propriété étudiée reçoivent le même code. Les objets sont répartis dans des \emph{classes} ou \emph{groupes}. Ce type de mesure est également appelé \textbf{la classification}. \\
+		\item Des exemples généraux sont~: \emph{les couleurs}, \emph{les noms d'espèces}, $\ldots$ \\
+		\item Une forme spéciale de l'utilisation d'une échelle nominale est l'attribution d'un nom ou code unique à tous les objets de la classification~: chaque objet obtient ainsi sa propre identité. Des exemples sont~: le \emph{numéro fiscal} que chaque contribuable reçoit, le \emph{numéro d'immatriculation} des voiture ou les \emph{adresses} des maisons.\\
+		\item Un code d'une échelle nominale ne peut refléter que l'\textbf{égalité} ou l'\textbf{inégalité}. L'échelle nominale est utilisée pour exprimer une différence entre les objets classifiés. Si $A$ et $B$ représentent des codes d'une échelle nominale, on peut conclure que $A \neq B$. On peut recoder une échelle nominale à condition que les codes de la nouvelle échelle soit également différents et qu'une relation bijective existe entre les deux échelles nominales.\\
+		\item Des échelles nominales dans la géodésie sont par exemple~:
+		\begin{compactenum}
+			\item l'utilisation du sol d'une parcelle~: en agriculture, pour l'aspect thématique de la Géo-information, on distingue les parcelles suivant la végétation~;
+			\item la classification des parcelles en prairies, forêts de conifères ou feuillus, zones d'habitations $\ldots$~ sur les cartes topographiques
+		\end{compactenum}
+		\item Souvent, on associe à chaque caractéristique un code alphanumérique qu'un ordinateur peut traiter facilement. Sur une carte, les différentes classes seraient représentées par des couleurs différentes.
+	\end{compactitem}
+
+	\item[L'échelle ordinale]~:~ \\[-\baselineskip]
+	\begin{compactitem}
+		\item L'échelle ordinale introduit un \textbf{ardre} entre les codes. Lorsque le code $A$ précède le code $B$ sur une échelle ordinale, on peut conclure qu'un élément de $B$ est supérieur à un élément appartenant à $A$. La taille de l'intervalle entre les différentes classes est indéterminée et peut varier considérablement. On peut transformer une échelle ordinale en une autre échelle ordinale tant que le classement de la classification est conservé.
+
+		\item Des exemples généraux sont \emph{le hit-parade des meilleures chansons}, \emph{la classification de la classe suivant la taille des élèves}.
+
+		\item Exemples
+		\begin{compactitem}
+			\item Un exemple d'application d'une échelle ordinale se trouve dans le lotissement à grande échelle des années 1960 en \textsc{Belgique}. Les propriétaires ont eu la possibilité d'exprimer leur préférence pour les différentes parcelles. La différence de préférence entre le tracé du premier choix et celui du deuxième choix n'a pu être mesurée ou quantifiée.
+
+			\item Un autre exemple est la classification des routes sur une carte. On trouve des routes noires, blanches, jaunes et rouges. La couleur exprime l'importance relative de la route mais il n'est pas possible d'exprimer numériquement la différence entre les différentes classes.
+		\end{compactitem}
+	\end{compactitem}
+
+
+	\item[L'échelle intervalle] ~ \\[-\baselineskip]
+	\begin{compactitem}
+		\item L'échelle intervalle introduit la grandeur des intervalles qui séparent les codes ou l'ordre des classes de l'échelle, de sorte que des additions et soustractions prennent un sens. Une échelle d'intervalle $x$ peut être transformée en une autre échelle d'intervalle $y$ par la relation linéaire $y = A \times x + B$ avec $B \neq 0$.
+
+		\item L'exemple type de cette échelle est l'échelle des températures. Des intervalles de température égaux expriment des différences égales d'énergie thermique. Cela signifie que la quantité de chaleur nécessaire pour augmenter la température de \numprint[\degreecelsius]{5} à \numprint[\degreecelsius]{10} est égale à la quantité de chaleur qui doit être ajoutée pour augmenter la température de \numprint[\degreecelsius]{60} à \numprint[\degreecelsius]{65}. Cependant, il ne faut pas en conclure qu'une température de \numprint[\degreecelsius]{10} est deux fois plus chaude que la température de \numprint[\degreecelsius]{5}. Ceci est dû au choix arbitraire de l'origine de l'échelle d'intervalle. \textsc{Celsius} a divisé l'échelle de température en 100 parties égales et a attribué la valeur \numprint[\degreecelsius]{0} au point de congélation de l'eau et \numprint[\degreecelsius]{100} au point d'ébullition de l'eau. \textsc{Fahrenheit} a choisi une autre échelle de température et une autre origine ou point zéro. La transformation de l'échelle \textsc{Celsius} en celle de \textsc{Fahrenheit} se fait selon la fonction linéaire $t_F = \frac{9}{5} \times t_C+32$.
+
+		\item Un exemple géodésique d'échelle d'intervalle est le système de coordonnées planimétriques de la \textsc{Belgique}. Le choix de l'origine de ce système est arbitraire et réside dans l'\ac{ORB}. De plus, on peut utiliser le mètre, le kilomètre ou le mile pour le facteur d'échelle.
+	\end{compactitem}
+
+	\item[L'échelle rationnelle]~~ \\[-\baselineskip]
+	\begin{compactitem}
+		\item L'échelle rationnelle (ou échelle de rapport)  est une échelle d'intervalle dont l'origine revêt une signification absolue. Lorsque le code $A$ d'une échelle de ratios est $n$ fois plus grand que le code $B$ de cette échelle, alors en réalité l'élément $A$ mesure $n$ fois plus que $B$. Une échelle de ratio $x$ peut être transformée en une autre échelle de ratio $y$ par la relation linéaire $y = A \times x$ ($B = 0$ en raison du zéro absolu).
+
+		\item Des exemples généraux d'échelles rationnelles sont les \emph{systèmes monétaires nationaux}, l'\emph{échelle des températures absolues} ($^\circ \mbox{K}$), les \emph{vitesses}.
+
+		\item Des exemples en géodésie sont la \emph{longueur}, le \emph{champ gravitationnel terrestre} exprimé en [gal], après
+	\end{compactitem}
+\end{compactdesc}
+
+Les limites ou les possibilités d'une échelle de mesure s'expriment dans les opérations mathématiques qui peuvent être appliquées et sont résumées dans la figure~\ref{fig:measurement-scales}.
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.85\textwidth]{measurement-scales.png}
+	\caption{Opérations mathématiques autorisées par échelle de mesure~\cite{measurement-error}}
+	\label{fig:measurement-scales}
+\end{figure}
+
+
+Lorsque l'information est exprimée sur une échelle rationnelle, on peut appliquer toutes les opérations mathématiques aux codes de cette échelle. D'un point de vue mathématique, l'échelle des ratios est l'échelle \textbf{la plus forte}. C'est la raison pour laquelle les gens essaient toujours d'exprimer les divers aspects de la vie quotidienne dans cette échelle. Là réside le danger de surestimer l'échelle ou d'appliquer des opérations mathématiques sans rapport avec la réalité. A titre d'exemple, on peut citer l'échelle des ratios monétaires. Tous les aspects de la vie quotidienne, comme les souffrances physiques subies après un accident, sont projetés sur cette échelle, après quoi des opérations mathématiques sont effectuées, dont les résultats sont ensuite effectivement appliqués dans la réalité. La figure~\ref{fig:measurement-scales} montre un aperçu des opérations qui peuvent être appliquées par échelle de mesure.
+
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+
+
+% Lorsque l'information est exprimée dans une échelle rationnelle, on peut y appliquer les opérations mathématiques. L'échelle rationnelle est, du point de vue d'un mathématicien, l'échelle la plus forte. C'est la raison pour laquelle on essaie au maximum d'exprimer les différents aspects de la vie sur une échelle rationnelle. Le danger existe qu'une échelle soit surestimée et qu'on applique des relations ou des opérations mathématiques qui n'ont aucun sens avec cette échelle.
+
+% Le système monétaire est une échelle de rapport. Il ne faut pas s'étonner que dans la vie de tous les jours on essaie d'évaluer le prix de tous les aspects quotidiens. Ainsi on espère pouvoir appliquer toutes les opérations mathématiques et prétendre que les résultats sont effectivement applicables dans la réalité.
+>>>>>>> origin/main
 
 % \subsection{La métrologie géodésique}
 % \label{sec:metrologie-geod}
@@ -133,22 +201,40 @@ Le système monétaire est une échelle de rapport. Il ne faut pas s'étonner qu
 % \end{compactenum}
 % Préalablement aux mesures, les géodésiens doivent donc définir en détail les échelles nominales (``\emph{l'aspect thématique}'') et les échelles rationnelles (``\emph{l'aspect métrique}'') avec lesquelles ils réaliseront ces mesures.
 
+<<<<<<< HEAD
 \subsection{Les erreurs dans la métrologie (géodésique)}
+=======
+\subsubsection{Les erreurs dans la métrologie (géodésique)}
+>>>>>>> origin/main
 \label{sec:erreurs-metrologie}
 
 Un des fondements d'une science d'observation est le postulat que \emph{chaque mesure est entachée d'erreurs}. Les erreurs font que le résultat de la mesure ne correspond pas à la réalité. Des erreurs de mesure peuvent être subdivisées en~:
 \begin{compactdesc}
+<<<<<<< HEAD
 	\item[les erreurs grossières] qui, en général, sont très simples et résultent de l'inattention de l'observateur.
 
 	\emph{Quelques exemples~:
 	\begin{compactenum}
 		\item faire une lecture de \numprint[m]{20.17}, tan\-dis que la valeur réelle est de \numprint[m]{20.71};
+=======
+	\item[les erreurs grossières] qui, en général, sont très simples à détecter et résultent de l'inattention de l'observateur. \tabularnewline
+	\tabularnewline
+	\emph{Quelques exemples~:
+	\begin{compactenum}
+		\item faire une lecture de \numprint[m]{20.17}, tandis que la lecture est de \numprint[m]{20.71};
+>>>>>>> origin/main
 		\item noter l'angle mesuré comme \gmsprint{212}{75}{69.0} quand la valeur correcte est \gmsprint{212}{07}{56.9}~;
 		\item viser avec un théodolite le clocher de l'église de \textsc{Borlo} et être convaincu qu'on vise le clocher de l'église de \textsc{Buvingen}~;
 		\item utiliser dans le cadre d'un projet des informations non actuelles.
 	\end{compactenum}
+<<<<<<< HEAD
 	}\normalfont
 	\item[les erreurs systématiques] représentent une perturbation de la mesure causée par le comportement de l'observateur, l'état de l'instrument de mesure ou une circonstance extérieure dont le modèle retenu ne tient pas compte. Ainsi on parle souvent de \emph{déviations systématiques du modèle}.
+=======
+	}\normalfont\tabularnewline
+
+	\item[les erreurs systématiques] représentent une perturbation de la mesure causée par le comportement de l'observateur, l'état de l'instrument de mesure ou une circonstance extérieure dont le modèle retenu ne tient pas compte. Ainsi on parle souvent de ``\emph{déviations systématiques du modèle}''. \tabularnewline
+>>>>>>> origin/main
 
 	\emph{Quelques exemples~:
 	\begin{compactenum}
@@ -165,14 +251,24 @@ Un des fondements d'une science d'observation est le postulat que \emph{chaque m
 		\end{figure}
 	\end{compactenum}
 	} \normalfont
+<<<<<<< HEAD
 	\noindent Un cas spécifique des erreurs systématiques sont les \emph{erreurs constantes} qui se présentent toujours avec le même signe et la même grandeur.\\
 	On peut éviter ou réduire en grandeur les erreurs systématiques par application d'une technique de mesure adaptée, l'apport d'un terme de correction appropriée ou une répétition de la mesure dans des conditions différentes. L'application d'une de ces techniques signifie en fait un raffinement du modèle géodésique.
 	\item[les erreurs résiduelles ou accidentelles] correspondent avec la variabilité qu'on observe dans une série de mesures non entachées d'erreurs systématiques ou grossières et qui se présente dans l'histogramme des résultats de mesure.
+=======
+	\noindent Un cas spécifique des erreurs systématiques sont les \emph{erreurs constantes} qui se présentent toujours avec le même signe et la même grandeur.\tabularnewline
+
+	On peut éviter ou réduire en grandeur les erreurs systématiques par application d'une technique de mesure adaptée, l'apport d'une correction appropriée ou une répétition de la mesure dans des conditions différentes. L'application d'une de ces techniques signifie en fait un raffinement du modèle géodésique.\tabularnewline
+
+	\item[les erreurs résiduelles ou accidentelles] ~\\
+	correspondent avec la variabilité qu'on observe dans une série de mesures non entachées d'erreurs systématiques ou grossières. Cette variabilité se présente dans l'histogramme des résultats de mesure.
+>>>>>>> origin/main
 \end{compactdesc}
 
 \subsection{Le calcul de probabilité dans la Géodésie}
 \label{sec:proba-geod}
 
+<<<<<<< HEAD
 Le \emph{calcul de probabilité} et la \emph{statistique} mettent à la disposition de la géodésie des lois et des modèles mathématiques qui décrivent la variabilité des résultats de mesure. %La statistique étudie l'applicabilité de ces lois, thèses et modèles dans d'autres branches.
 La variabilité des résultats de mesure est décrite par la notion de \emph{variable stochastique} qui peut prendre différentes valeurs avec une certaine probabilité\footnote{Lorsque la mesure est la valeur obtenue par un jet de dé, la probabilité d'obtenir comme résultat la valeur $1,2,\ldots,6$ est égale à $1/6$}.
 
@@ -204,13 +300,47 @@ des résultats de mesure, tandis qu'un histogramme large et aplati correspond à
 L'exactitude est le degré de correspondance d'une quantité mesurée ou calculée avec sa valeur réelle. D'autant plus grande l'exactitude, d'autant plus faible l'erreur totale. La réproductibilité, l’exactitude de répétition ou précision d'une mesure indique, pour des circonstances identiques, en quelle mesure un résultat identique est obtenu. Pour des systèmes de mesure de distances, la déviation maximale est indiquée en mm, valeur avec laquelle une mesure peut dévier en circonstances identiques. La réproductibilité ne peut donc pas être confondue avec l'exactitude absolue.
 
 Les notions d'exactitude et de précision sont très souvent confondues et considérées comme des synonymes. Ces termes ont toutefois une signification différente. L'exactitude indique en quelle mesure la mesure est exacte, ou bien la quantification de l'écart entre le valeur mesurée et la vraie valeur. La précision a trait à la distribution des valeurs mesurées d'une série de mesures (voir Figure~\ref{fig:schietschijf}).
+=======
+La ``\emph{Probabilité}'' met à la disposition de la géodésie un grand nombre de lois, de thèses et de modèles mathématiques qui décrivent cette variabilité. La statistique étudie l'applicabilité de ces lois, thèses et modèles dans d'autres branches. La variabilité des résultats de mesure est décrite par la notion de ``\emph{variable stochastique}'' qui peut prendre différentes valeurs avec une certaine probabilité\footnote{Lorsque la mesure est la valeur obtenue par un jet de dé, la probabilité d'obtenir comme résultat la valeur $1,2,\ldots,6$ est égale à $1/6$}. \tabularnewline
+
+On peut en général décrire le comportement d'un résultat de mesure par la ``\emph{loi normale}''. Le résultat d'une mesure peut prendre (en théorie) n'importe quelle valeur et est une variable stochastique continue. La ``\emph{fonction de distribution de la probabilité}'' donne la probabilité que le résultat de la mesure d'une variable stochastique corresponde à la valeur $x$. Pour une distribution normale, on a~:
+\begin{displaymath}
+	f(x) = \frac{1}{\sigma \sqrt{2 \pi}} e^{- \frac{1}{2} \left( \frac{x-\mu}{\sigma} \right)^2}
+\end{displaymath}
+où $\mu$ et $\sigma$ sont respectivement le centre (la ``\emph{valeur la plus probable}'') et l'échelonnement (l'``\emph{écart-type}'') de la loi de distribution normale. La représentation graphique d'une loi de distribution correspond à l'idéalisation de l'histogramme obtenu, par exemple, par des mesures répétées.
+
+Par \textbf{précision} d'une technique de mesure on entend ``\emph{la mesure dans laquelle une série de résultats obtenus par cette technique de mesure s'accordent}''. Pour déterminer la précision d'une technique de mesure on peut mesurer une même grandeur un grand nombre de fois ($n$) et créer l'histogramme des résultats de mesure obtenus~: un histogramme haut et étroit indique une grande précision et donc une forte concentration des résultats de mesure, tandis qu'un histogramme large et aplati correspond à une faible précision et un plus grand échelonnement des résultats de mesure.
+\begin{figure}
+	[!ht]
+	\begin{center}
+		\centering
+		\includegraphics[width=0.45\textwidth]{./01-METROLOGY/FIGS/accuracy-and-precision.png}
+		\caption{La précision d'une technique de mesure}
+		\label{fig:histogram}
+	\end{center}
+\end{figure}
+
+L'exactitude est le degré de concordance d'une quantité mesurée ou calculée avec sa valeur réelle (vraie). Plus l'exactitude est grande, plus l'erreur totale est faible.
+
+% La reproductibilité, la répétabilité ou la précision d'une mesure indique, à circonstances égales, dans quelle mesure le même résultat est obtenu. Pour les systèmes de mesure de distance, l'écart maximal est indiqué en mm, avec lequel une mesure peut dévier dans les mêmes conditions. La reproductibilité ne doit donc pas être confondue avec la précision absolue.
+
+Les termes \textbf{exactitude} et \textbf{précision} sont souvent utilisés de manière interchangeable et sont considérés comme des synonymes. Cependant, ces deux termes ont des sens différents. L'exactitude précise l'écart entre  la valeur mesurée et la valeur réelle. La précision fait référence à la dispersion des valeurs mesurées (voir Figure~\ref{fig: target}).
+>>>>>>> origin/main
 
 \begin{figure}[!ht]
 	\centering
 	\includegraphics[width=0.95\textwidth]{./01-METROLOGY/FIGS/schietschijf.png}
+<<<<<<< HEAD
 	\caption{Exactitude et précision sur une cible de tir}
 	\label{fig:schietschijf}
 \end{figure}
+=======
+	\caption{Exactitude et précision sur une cible}
+	\label{fig:schietschijf}
+\end{figure}
+
+Si on admet que la forme des histogrammes peut être approchée dans la limite ($n \rightarrow \infty$) par une distribution normale, la mesure de la précision correspond avec la valeur du paramètre $\sigma$. $\sigma$ est appelé l'\textbf{écart-type} et est la mesure de la déviation par rapport au centre. Le paramètre $\mu$ est indiqué par l'\textbf{espérance mathématique} et correspond à la valeur la plus probable du résultat de la mesure.
+>>>>>>> origin/main
 
 Si on admet que la forme des histogrammes peut être approchée dans la limite ($n \rightarrow \infty$) par une distribution normale, la mesure de la précision correspond avec la valeur du paramètre $\sigma$. $\sigma$ est appelé l'écart-type et est la mesure de la déviation par rapport au centre. Le paramètre $\mu$ est indiqué par l'espérance mathématique et correspond à la valeur la plus probable du résultat de la mesure. Dans la pratique, on ne dispose que d'un nombre $n$ limité de mesures $\left\{ (x)_1,\ldots,(x)_n \right\}$ avec, par exemple, $n=4$. On définit alors~:
 
@@ -266,6 +396,7 @@ La valeur de la fonction $f$ est connue à l'incertitude de $\sigma_f$ près~: $
 
 Lorsqu'on considère la variable $z$ qui est la somme de deux mesures indépendantes $x$ et $y$, réalisées par deux techniques de mesures caractérisées par $\sigma_x$ et $\sigma_y$, on peut démontrer que la variable $z$ peut être considérée comme le résultat d'une mesure obtenue par une technique de mesure dont l'écart-type est $\sigma_z = \sqrt{\sigma_x^2 +\sigma_y^2}$. \\
 
+<<<<<<< HEAD
 %%%% WEGGECOMMENTARIEERD, sinds toevoeging van extra paragraaf over
 %%%% propagatie van de fouten (Peter Fardeau, Aug 2010)
 % Par application de la technique des dérivées partielles d'une
@@ -273,6 +404,14 @@ Lorsqu'on considère la variable $z$ qui est la somme de deux mesures indépenda
 % technique est connue sous le nom ``\emph{loi de propagation des
 %   variances}''.
 
+=======
+% %%%% WEGGECOMMENTARIEERD, sinds toevoeging van extra paragraaf over
+% %%%% propagatie van de fouten (Peter Fardeau, Aug 2010)
+% % Par application de la technique des dérivées partielles d'une
+% % fonction, on peut déterminer l'écart-type de cette fonction. Cette
+% % technique est connue sous le nom ``\emph{loi de propagation des
+% %   variances}''.
+>>>>>>> origin/main
 % \section{La base géodésique}
 % \label{sec:base-geodesique}
 

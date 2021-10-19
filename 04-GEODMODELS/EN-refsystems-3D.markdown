@@ -156,7 +156,7 @@ $$N = \frac{a}{\sqrt{1 - e^2 \sin^2 \varphi}}$$
 
 - __Earth Centred Inertial (ECI) Reference System__
 
-![](./04-GEODMODELS/FIGS/ECI.eps "")
+![](./04-GEODMODELS/FIGS/ECI.eps ""){width=65%}
 
 
 ## 3D Reference Systems

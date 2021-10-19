@@ -1,189 +1,192 @@
-## 3D Reference Systems
+## 3D Referentiesystemen
 
-- from \alert{2D Direction Indicators} $\Rightarrow$ \alert{3D Reference Systems}
-    + historic evolution from separate
-        * 2D planimetry
-        * height component
+- van \alert{2D richtingsindicatoren} &rarr; \alert{3D referentiesystemen}
+    + historische evolutie van apart
+        - 2D-planimetrie
+        - hoogte component
 
-        to modern 3D systems 
+        naar moderne 3D-systemen
 
-        . . .
-
-    + Different Reference Systems (RS) needed
-        * \alert{Inertial RS} $\Rightarrow$ in which the laws of mechanic are valid
-        * \alert{Terrestrial RS} $\Rightarrow$ used to represent the results of the observations
-        * \alert{Local RS} $\Rightarrow$ is directly accessible by the observer
+    + Verschillende referentiesystemen (RS) nodig
+        - \burntorange{Inertieel RS} &rarr; waarin de wetten van de mechanica geldig zijn
+        - \burntorange{terrestrisch of aardvast RS} &rarr; gebruikt om de resultaten van de waarnemingen weer te geven
+        - \burntorange{lokaal RS} &rarr; direct toegankelijk voor de waarnemer
     
-## 3D Reference Systems
+## 3D Referentie Systemen
 
-- __Earth Centred Earth Fixed (ECEF) Reference System__
-    + also known as _Conventional Terrestrial System (CTS)_
-    + useful for 
-        * describing the location of a station 
-        * to interpret satellite or astronomical observations on  earth’s surface
+- __Earth Centered Earth Fixed (ECEF) referentiesysteem__
+    + ook bekend als \burntorange{Conventional Terrestrial System (CTS)}
+    + handig voor
+        - beschrijving van de locatie van een terrestrisch station of waarnemer
+        - om satelliet- of astronomische waarnemingen op het aardoppervlak te interpreteren
 
-        . . .
+            . . .
         
-    + Definition
-        * __origin__ coincides with the centre of mass $\oplus$ of the earth
-        * __$Z$-axis__ coincides with the mean rotational axis $PP'$
-        
-            The mean pole $P$ is called the __CIO__ by convention
-        * __$X$-axis__ points to the mean Greenwich meridian, also known as the _meridian of origin_ or _prime meridian_
-        * __$Y$-axis__ lies in  mean equatorial plane and  oriented towards E 90°
+    + Definitie
+        - \burntorange{oorsprong} valt samen met het massamiddelpunt $\oplus$ van de aarde
+        - \burntorange{$Z$-as} valt samen met de gemiddelde rotatie-as $PP'$\newline
+            &rarr; De gemiddelde pool $P$ wordt volgens afspraak de \burntorange{CIO (Conventional International Origin)} genoemd
+        - \burntorange{$X$-as} wijst naar de gemiddelde meridiaan van Greenwich, ook bekend als de \burntorange{meridian of origin} of \burntorange{prime meridian}
+        - \burntorange{$Y$-as} ligt in het gemiddelde equatoriale vlak en gericht op E90
 
-## 3D Reference Systems
+## 3D Referentie Systemen
 
-- __Earth Centred Earth Fixed (ECEF) Reference System__
+- __Earth Centered Earth Fixed (ECEF) referentiesysteem__
 
-![](./04-GEODMODELS/FIGS/ECEF.eps "")
-
-
-## 3D Reference Systems
-
-- __Earth Centred Earth Fixed (ECEF) Reference System__
-    + related to
-        * the spherical direction indicator of geographic coordinates $(\lambda, \varphi)$ 
-        * the ellipsoidal height $h$
-    + Conversion between __cartesian__ and __geographic__ coordinates
-        * \alert{spherical mathematical model} of the earth ($a = b = R_\oplus$) 
-
-            . . . 
-
-$\left[
-    \begin{array}{c}
-        \lambda \\[2mm] \varphi \\[2mm] r
-    \end{array}
-\right]
-=
-\left[
-    \begin{array}{c}
-        \arctan \frac{Y}{X} \\[2mm]
-        \arctan \frac{Z}{\sqrt{X^2 + Y^2}} \\[2mm]
-        \sqrt{X^2 + Y^2 + Z^2}
-    \end{array}
-\right]$
-and
-$\left[
-    \begin{array}{c}
-        X \\[2mm] Y \\[2mm] Z
-    \end{array}
-\right]
-=
-\left[
-    \begin{array}{c}
-        r \cos\varphi \cos\lambda \\[2mm]
-        r \cos\varphi \sin\lambda \\[2mm]
-        r \sin\varphi
-    \end{array}
-\right]$
-
-where $r= R_\oplus + h$
+\centering ![](./04-GEODMODELS/FIGS/ECEF.eps ""){width=80%}
 
 
-## 3D Reference Systems
+## 3D Referentie Systemen
 
-- __Earth Centred Earth Fixed (ECEF) Reference System__
-    + Conversion between __cartesian__ and __geographic__ coordinates
-        * \alert{ellipsoidal mathematical model} of the earth $(a, f)$
+- __Earth Centered Earth Fixed (ECEF) referentiesysteem__
+     + gerelateerd aan
+         * de richtingsindicator van geografische coördinaten $(\lambda, \varphi)$
+         * de ellipsoïdale hoogte $h$
+     + Conversie tussen \burntorange{cartesiaanse} en \burntorange{geografische} coördinaten
+         * \darkgreen{bolvormig wiskundig model} van de aarde ($a = b = R_\oplus$)
 
-$$\left[
-    \begin{array}{c}
-        \lambda \\[2mm] \varphi \\[2mm] h
-    \end{array}
-\right]
-=
-\left[
-    \begin{array}{c}
-        \arctan \frac{Y}{X} \\[2mm]
-        \arctan
-            \left[ \frac{Z}{\sqrt{X^2 + Y^2}
-                \left(
-                    1 - e^2 \frac{N}{N + h}
-                \right)}
-            \right] \\[2mm]
-        \frac{\sqrt{X^2 + Y^2}}{\cos\varphi} - N
-    \end{array}
-\right]$$
-
-
-## 3D Reference Systems
-
-- __Earth Centred Earth Fixed (ECEF) Reference System__
-    + Conversion between __cartesian__ and __geographic__ coordinates
-        * \alert{ellipsoidal mathematical model} of the earth $(a, f)$
-
-$$\left[
-    \begin{array}{c}
-        X \\[4mm] Y \\[4mm] Z
-    \end{array}
-\right]
-=
-\left[
-    \begin{array}{c}
-        (N + h) \cos\varphi \cos\lambda \\[4mm]
-        (N + h) \cos\varphi \sin\lambda \\[4mm]
-        \left( N (1-e^2) + h \right) \sin\varphi
-    \end{array}
-\right] $$
-where the radius of curvature of the prime vertical $N$  is given by:
-$$N = \frac{a}{\sqrt{1 - e^2 \sin^2 \varphi}}$$
+            \tiny
+            $\left[
+                \begin{array}{c}
+                    \lambda \\[2mm] \varphi \\[2mm] r
+                \end{array}
+            \right]
+            =
+            \left[
+                \begin{array}{c}
+                    \arctan \frac{Y}{X} \\[2mm]
+                    \arctan \frac{Z}{\sqrt{X^2 + Y^2}} \\[2mm]
+                    \sqrt{X^2 + Y^2 + Z^2}
+                \end{array}
+            \right]$
+            en
+            $\left[
+                \begin{array}{c}
+                    X \\[2mm] Y \\[2mm] Z
+                \end{array}
+            \right]
+            =
+            \left[
+                \begin{array}{c}
+                    r \cos\varphi \cos\lambda \\[2mm]
+                    r \cos\varphi \sin\lambda \\[2mm]
+                    r \sin\varphi
+                \end{array}
+            \right]$
+            \normalsize
+            
+            met $r= R_\oplus + h$
 
 
-## 3D Reference Systems
+## 3D Referentie Systemen
 
-- __Earth Centred Inertial (ECI) Reference System__
-    + also known as _Conventional Celestial Reference System (CCRS)_
-    + useful for
-        * describing the motion of artificial satellites
-        * describing the location of celestial objects
+- __Earth Centered Earth Fixed (ECEF) referentiesysteem__
+     + Conversie tussen \burntorange{cartesiaanse} en \burntorange{geografische} coördinaten
+        * \darkgreen{ellipsoïdaal mathematisch model} van de aarde $(a, f)$
 
-        . . .
+            $$\left[
+                \begin{array}{c}
+                    \lambda \\[2mm] \varphi \\[2mm] h
+                \end{array}
+            \right]
+            =
+            \left[
+                \begin{array}{c}
+                    \arctan \frac{Y}{X} \\[2mm]
+                    \arctan
+                        \left[ \frac{Z}{\sqrt{X^2 + Y^2}
+                            \left(
+                                1 - e^2 \frac{N}{N + h}
+                            \right)}
+                        \right] \\[2mm]
+                    \frac{\sqrt{X^2 + Y^2}}{\cos\varphi} - N
+                \end{array}
+            \right]$$
+            
 
-    + Definition
-        * __origin__ coincides with the centre of mass $\oplus$ of the earth
-        * __$Z$-axis__ is the CIO
-        * __$X$-axis__ points to the vernal equinox $\gamma$ of J2000.0
-        * __$Y$-axis__ lies in the equatorial plane and completes the right-handed cartesian system
+## 3D Referentie Systemen
 
-        . . .
-        
-    + related to
-        * the direction indicator of uranographic coordinates $(\alpha, \delta, r_\star)$
+- __Earth Centered Earth Fixed (ECEF) referentiesysteem__
+     + Conversie tussen \burntorange{cartesiaanse} en \burntorange{geografische} coördinaten
+        * \darkgreen{ellipsoïdaal mathematisch model} van de aarde $(a, f)$
+
+            $$\left[
+                \begin{array}{c}
+                    X \\[4mm] Y \\[4mm] Z
+                \end{array}
+            \right]
+            =
+            \left[
+                \begin{array}{c}
+                    (N + h) \cos\varphi \cos\lambda \\[4mm]
+                    (N + h) \cos\varphi \sin\lambda \\[4mm]
+                    \left( N (1-e^2) + h \right) \sin\varphi
+                \end{array}
+            \right] $$
+
+        * waarbij de kromtestraal van de eerste verticaal $N$ wordt gegeven door:
+            $$N = \frac{a}{\sqrt{1 - e^2 \sin^2 \varphi}}$$
 
 
-## 3D Reference Systems
+## 3D Referentie Systemen
 
-- __Earth Centred Inertial (ECI) Reference System__
+- __Earth Centred Inertial (ECI) referentiesysteem__
+    + ook bekend als \darkgreen{Conventional Celestial Reference System (CCRS)}
+    + handig voor
+        * beschrijven van de beweging van kunstmatige satellieten
+        * beschrijving van de locatie van hemellichamen
+    + Definitie
+        * \burntorange{oorsprong} valt samen met het massamiddelpunt $\oplus$ van de aarde
+        * \burntorange{$Z$-as} is de CIO
+        * \burntorange{$X$-as} wijst naar de lente-equinox $\gamma$ van J2000.0
+        * \burntorange{$Y$-as} ligt in het equatoriale vlak en voltooit het rechtshandige cartesiaanse systeem
+    + gerelateerd aan
+        * de richtingaanwijzer van uranografische coördinaten $(\alpha, \delta, r_\star)$
 
-![](./04-GEODMODELS/FIGS/ECI.eps "")
+
+## 3D Referentie Systemen
+
+- __Earth Centred Inertial (ECI) referentiesysteem__
+
+\centering ![](./04-GEODMODELS/FIGS/ECI.eps ""){width=65%}
 
 
-## 3D Reference Systems
+## 3D Referentie Systemen
 
-- __The local level or local geodetic frame__
-    + aka as the _Local Geodetic (North, East, Up) System (NEU)_
-    + useful for
-        * accessible by an observer in point $M$ 
-        * local system tied to the $ZZ'$-axis
+- __Het lokale geodetische of topografische frame__
+     + ook bekend als het \darkgreen{Local Geodetic (North, East, Up) System (NEU)}
+     + handig voor
+         * toegankelijk voor een waarnemer in punt $M$
+         * lokaal systeem gekoppeld aan de $ZZ'$-as
+     + Definitie
+         * \burntorange{oorsprong} valt samen met de lokale positie van de waarnemer $M$
+         * \burntorange{$N$-as} is gericht naar $N$, ligt in het lokale horizontale vlak
+         * \burntorange{$E$-as} is gericht naar $E$, ligt in het lokale horizontale vlak
+         * \burntorange{$U$-as} is gericht naar het zenit $Z$ en ligt op \newline
+            &rarr; de lokale verticale $v'$ (fysisch model aarde)  \newline
+            &rarr; lokale normale $n$ (mathematisc model aarde)
+     + gerelateerd aan
+         * richtingaanwijzer van horizontale coördinaten $(A_\star, \delta_\star, r_\star)$
+         * NEU systeem is linkshandig, dus een \alert{indirect systeem}
+         * Lokaal Geodetisch (North, East, Down) Systeem (NED) is \alert{direct systeem}
+         
 
-        . . .
-        
-    + Definition
-        * __origin__ coincides with the local position of the observer $M$
-        * __$N$-axis__ is oriented towards  $N$, lies in the local horizontal plane
-        * __$E$-axis__ is oriented towards $E$, lies in the local horizontal plane
-        * __$U$-axis__ is oriented towards the zenith $Z$ and lies on the local vertical $v'$ or local normal $n$
+## 3D Referentie Systemen
 
-        . . .
-        
-    + related to
-        *  direction indicator of horizontal coordinates $(A_\star, \delta_\star, r_\star)$
-        *  NEU system is left-handed, thus an \alert{indirect system}
-        *  Local Geodetic (North, East, Down) System (NED) is \alert{direct system}
+- __Het lokale geodetische of topocentrische frame__
 
-## 3D Reference Systems
+\centering ![](./04-GEODMODELS/FIGS/NEU.eps ""){width=60%}
 
-- __The local level or local geodetic frame__
+## 3D Referentie Systemen
 
-![](./04-GEODMODELS/FIGS/NEU.eps "")
+- __\alert{ECI}, \darkblue{ECEF}, \darkgreen{ENU}__
+
+\centering ![](./04-GEODMODELS/FIGS/ECI-ECEF-NEU-3.eps "")
+
+
+## 3D Referentie Systemen
+
+- __\alert{ECI}, \darkblue{ECEF}, \darkgreen{ENU}__
+
+
+\centering ![](./04-GEODMODELS/FIGS/ECEF-ECI-ENU.eps ""){width=75%}

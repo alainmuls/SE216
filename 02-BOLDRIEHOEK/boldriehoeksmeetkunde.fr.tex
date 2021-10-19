@@ -16,7 +16,7 @@ Un \emph{grand cercle sur une sphère} est chaque cercle défini sur la sphère 
 \begin{figure}
 	[ht]
 	\begin{center}
-		\scalebox{1.4}{
+		\scalebox{1.8}{
 		\input{./02-BOLDRIEHOEK/FIGS/boldriehoek.pdf_t}}
 		\caption{Le triangle sphérique}
 		\label{fig:boldriehoek}
@@ -24,10 +24,10 @@ Un \emph{grand cercle sur une sphère} est chaque cercle défini sur la sphère 
 \end{figure}
 
 Dans un triangle sphérique, on distingue 6 éléments~:
-\begin{compactenum}
-	\item \textbf{les côtés $a,b,c$ du triangle sphérique} correspondent aux angles au centre $\hat{BOC}$, $\hat{AOC}$ et $\hat{AOB}$~;
-	\item \textbf{les angles $A,B,C$ du triangle sphérique} sont les angles formés par les segments d'arcs de grands cercles qui définissent le triangle sphérique. Les angles correspondent aux angles formés par les tangentes aux segments d'arc aux points d'intersection des grands cercles. Ils correspondent donc aux angles entre les différents plans de la figure $OABC$.
-\end{compactenum}
+\begin{compactdesc}
+	\item [les côtés $a,b,c$ du triangle sphérique] correspondent aux angles au centre $\hat{BOC}$, $\hat{AOC}$ et $\hat{AOB}$~;
+	\item [les angles $A,B,C$ du triangle sphérique] sont les angles formés par les segments d'arcs de grands cercles qui définissent le triangle sphérique. Les angles correspondent aux angles formés par les tangentes aux segments d'arc aux points d'intersection des grands cercles. Ils correspondent donc aux angles entre les différents plans de la figure $OABC$.
+\end{compactdesc}
 
 Les propriétés géométriques d'un triangle sphérique sont~:
 \begin{eqnarray*}
@@ -45,12 +45,14 @@ Les propriétés géométriques d'un triangle sphérique sont~:
 	\right.
 \end{eqnarray*}
 
+\hfill{\color{blue}{\textbf{Pour information -- début}}}
+
 \subsection{Le triangle polaire d'un triangle sphérique}
 \label{sec:triangle-polaire}
 
-A chaque triangle sphérique est attribué un triangle polaire. Il s'agit du triangle sphérique $A'B'C'$ dont les différents éléments sont donnés par (figure~\ref{fig:pooldriehoek})~:
-\begin{compactenum}
-	\item \textbf{Les côtés du triangle polaire~: $a',b',c'$} sont les angles supplémentaires des angles $A,B,C$ du triangle sphérique d'origine~;
+A chaque triangle sphérique est attribué un triangle polaire. Il s'agit du triangle sphérique $A'B'C'$ dont les différents éléments sont donnés par (Figure~\ref{fig:pooldriehoek})~:
+\begin{compactdesc}
+	\item [les côtés du triangle polaire~: $a',b',c'$] sont les angles supplémentaires des angles $A,B,C$ du triangle sphérique d'origine~;
 	\begin{center}
 		\begin{displaymath}
 			\begin{array}
@@ -60,7 +62,7 @@ A chaque triangle sphérique est attribué un triangle polaire. Il s'agit du tri
 			\end{array}
 		\end{displaymath}
 	\end{center}
-	\item \textbf{les angles du triangle polaire~: $A';B',C'$} sont les angles supplémentaires des côtés $a, b, c$ du triangle sphérique d'origine~:
+	\item [les angles du triangle polaire~: $A';B',C'$] sont les angles supplémentaires des côtés $a, b, c$ du triangle sphérique d'origine~:
 	\begin{center}
 		\begin{displaymath}
 			\begin{array}
@@ -70,7 +72,7 @@ A chaque triangle sphérique est attribué un triangle polaire. Il s'agit du tri
 			\end{array}
 		\end{displaymath}
 	\end{center}
-\end{compactenum}
+\end{compactdesc}
 Le triangle polaire est obtenu en traçant par le centre de la sphère les lignes polaires $OA'$, $OB'$ et $OC'$ perpendiculairement aux plans respectifs $BOC$, $COA$ et $AOB$. Les coins $A', B', C'$ du triangle polaire sont les points d'intersection de ces lignes polaires avec la sphère. Le point d'intersection à conserver se trouve du même côté du grand cercle que le coin correspondant du triangle sphérique de départ.
 \begin{figure}
 	[htbp]
@@ -85,16 +87,20 @@ Le triangle polaire est obtenu en traçant par le centre de la sphère les ligne
 	Le triangle sphérique $A,B,C$ est le triangle polaire du triangle sphérique $A',B',C'$
 \end{remfr}
 
+\hfill{\color{blue}{\textbf{Pour information -- fin}}}
+
 \subsection{L'excès sphérique d'un triangle sphérique}
 \label{sec:sferisch-exces}
 
-Dans un triangle plan, la somme des angles $A,B,C$ est égale à $\pi$. Les propriétés géométriques d'un triangle sphérique prouvent que cette particularité n'est pas conservée pour un triangle sphérique. L'\emph{excès sphérique} $\epsilon$ traduit la différence entre la somme des 3 angles $A+B+C$ et la valeur de $\pi$~:
+Dans un triangle plan, la somme des angles $A,B,C$ est égale à $\pi$. Les propriétés géométriques d'un triangle sphérique prouvent que cette particularité n'est pas conservée pour un triangle sphérique. L'\textbf{excès sphérique} $\epsilon$ traduit la différence entre la somme des 3 angles $A+B+C$ et la valeur de $\pi$~:
 \begin{displaymath}
 	\epsilon = A+B+C - \pi
 \end{displaymath}
 
-L'excès sphérique donne le rapport entre la surface enfermée sur la sphère par le triangle sphérique et la surface de la sphère. \\
-Soit $S$ la surface de la sphère et~: \\
+L'excès sphérique donne le rapport entre la surface enfermée sur la sphère par le triangle sphérique et la surface de la sphère.
+
+Soit $S$ la surface de la sphère et~:
+
 \begin{tabular}
 	[ht]{llll} $S_1$ & la surface du triangle sphérique & $ABC$ & défini sur la sphère \\
 	$S_2$ & & $AB'C$ & \\
@@ -106,7 +112,7 @@ Les triangles sphériques $ABC$, $AB'C$, $A'BC$ et $A'B'C$ sont déterminés par
 \begin{figure}
 	[ht]
 	\begin{center}
-		\scalebox{0.8}{
+		\scalebox{1.2}{
 		\input{./02-BOLDRIEHOEK/FIGS/sferischexces.pdf_t}}
 		\caption{L'excès sphérique d'un triangle sphérique}
 		\label{fig:sferischexces}
@@ -115,7 +121,7 @@ Les triangles sphériques $ABC$, $AB'C$, $A'BC$ et $A'B'C$ sont déterminés par
 
 Donc~: $\frac{S}{2} = \sum_{k=1}^{4} S_k $. Les angles du triangle sphérique satisfont aux conditions suivantes~:
 \begin{displaymath}
-	\frac{A}{\pi} = \frac{S_1+S_2}{\frac{S}{2}} \qquad\qquad \frac{B}{\pi} = \frac{S_1+S_3}{\frac{S}{2}} \qquad\qquad
+	\frac{A}{\pi} = \frac{S_1+S_2}{\frac{S}{2}} \qquad\qquad \frac{B}{\pi} = \frac{S_1+S_3}{\frac{S}{2}} \qquad\qquad \frac{C}{\pi} = \frac{S_1+S_4}{\frac{S}{2}}
 \end{displaymath}
 
 Il s'en suit que~:
@@ -146,29 +152,29 @@ La surface de la sphère est déterminée par $S=4\pi R^2$, où $R$ est le rayon
 \subsection{Résoudre un triangle sphérique}
 \label{sec:oplossing-boldriehoek}
 
-Un triangle sphérique est entièrement déterminé si on en connaÃ®t 3 éléments. Les combinaisons suivantes d'éléments sont possibles~:
-\begin{compactdesc}
-	\item[6 éléments combinés 4 par 4] ~\\[-\baselineskip]
+Un triangle sphérique est entièrement déterminé si on en connaît 3 éléments. Les combinaisons suivantes d'éléments sont possibles~:
+\begin{compactenum}
+	\item6 éléments combinés 4 par 4:% ~\\[-\baselineskip]
 	\begin{compactitem}
 		\item 3 équations entre 3 côtés et 1 angle~;
 		\item 3 équations entre 3 angles et 1 côté~;
 		\item 3 équations entre 2 côtés et 2 angles opposés~;
 		\item 6 équations entre 4 éléments successifs~;
 	\end{compactitem}
-	\item[6 éléments combinés 5 par 5] ~\\[-\baselineskip]
+	\item6 éléments combinés 5 par 5:% ~\\[-\baselineskip]
 	\begin{compactitem}
 		\item 6 équations entre 3 angles et 2 côtés~;
 		\item 6 équations entre 2 angles et 3 côtés.
 	\end{compactitem}
-\end{compactdesc}
-Il y a au total 27 équations qui nous permettent de résoudre un triangle sphérique. Ces équations sont dérivées uniquement de deux formules de base~: la \emph{formule fondamentale} et l'\emph{analogie des sinus}. La démonstration exposée ci-après est donnée à titre d'information.
+\end{compactenum}
+Il y a au total 27 équations qui nous permettent de résoudre un triangle sphérique. Ces équations sont dérivées uniquement de deux formules de base~: la \textbf{formule fondamentale} et l'\textbf{analogie des sinus}.% La démonstration exposée ci-après est donnée à titre d'information.
 
-[\textbf{Démonstration de la formule fondamentale de la trigonométrie sphérique}] ~\\
-La formule fondamentale, ou la \emph{règle des cosinus}, est obtenue en couplant un système d'axes rectangulaires cartésiens au triangle sphérique (figure~\ref{fig:cosregel}).
+%[\textbf{Démonstration de la formule fondamentale de la trigonométrie sphérique}] ~\\
+La formule fondamentale, ou la \textbf{règle des cosinus}, est obtenue en couplant un système d'axes rectangulaires cartésiens au triangle sphérique (Figure~\ref{fig:cosregel}).
 \begin{figure}
 	[!ht]
 	\begin{center}
-		\scalebox{0.8}{
+		\scalebox{1.25}{
 		\input{./02-BOLDRIEHOEK/FIGS/cosregel.pdf_t}}
 		\caption{La formule fondamentale d'un triangle sphérique}
 		\label{fig:cosregel}
@@ -180,7 +186,7 @@ Le triangle sphérique $ABC$ est orienté de la façon suivante par rapport au s
 	\item l'axe $Oz$ correspond à la direction $OA$~;
 	\item le côté $c$ se trouve dans le plan $Oxz$.
 \end{compactitem}
-Les coordonnées des coins $B$ et $C$ sont exprimées par~:
+Les coordonnées cartésiens des coins $B$ et $C$ sont exprimées par~:
 \begin{displaymath}
 	\begin{array}
 		[h]{lllllll} x_C &=& R \cos A \sin b &\qquad& x_B &=& R \sin c \\
@@ -188,54 +194,51 @@ Les coordonnées des coins $B$ et $C$ sont exprimées par~:
 		z_C &=& R \cos b &\qquad& z_B &=& R \cos c \\
 	\end{array}
 \end{displaymath}
-avec $R$ le rayon de la sphère.\\
-Le produit scalaire $\vec{OB}.\vec{OC}$ est déterminé par~:
+avec $R$ le rayon (arbitraire) de la sphère.
+
+Le produit scalaire $\vec{OB}.\vec{OC}$ peut être calculé de deux façons différentes~:
 \begin{eqnarray*}
 	\vec{OB}.\vec{OC} &=& R^2 (\cos A \sin b \sin c + \cos b \cos c ) \\
 	\vec{OB}.\vec{OC} &=& R^2 \cos a
 \end{eqnarray*}
-En égalant les deux expressions du produit scalaire, on obtient la formule fondamentale~:
-\begin{equation*}
-	\cos a = \cos b \cos c + \sin b \sin c \cos A
-\end{equation*}
+En égalant les deux expressions du produit scalaire, on obtient la \textbf{formule fondamentale}~:
+\begin{equation}
+	\label{eq:cosregel} \cos a = \cos b \cos c + \sin b \sin c \cos A
+\end{equation}
 
-La formule fondamentale appliquée à chaque côtés donne~:
-\begin{eqnarray}
-	\label{eq:cosregel} \cos a &=& \cos b \cos c + \sin b \sin c \cos A \\
-	\cos b &=& \cos c \cos a + \sin c \sin a \cos B \\
-	\cos c &=& \cos a \cos b + \sin a \sin b \cos C
-\end{eqnarray}
+% La formule fondamentale appliquée à chaque côtés donne~:
+% \begin{eqnarray}
+% 	\label{eq:cosregel} \cos a &=& \cos b \cos c + \sin b \sin c \cos A \\
+% 	\cos b &=& \cos c \cos a + \sin c \sin a \cos B \\
+% 	\cos c &=& \cos a \cos b + \sin a \sin b \cos C
+% \end{eqnarray}
 
-\textbf{Démonstration de l'analogie des sinus de la trigonométrie sphérique} ~\\
-L'analogie des sinus est obtenue en effectuant une rotation de la figure~\ref{fig:cosregel} autour de l'axe $Oy$ avec une amplitude égale au côté $c$, par laquelle le coin $B$ reprend la position du point d'angle $A$ (figure~\ref{fig:sinregel}).
+% \textbf{Démonstration de l'analogie des sinus de la trigonométrie sphérique} ~\\
+L'\textbf{analogie des sinus} est obtenue en effectuant une rotation de la figure~\ref{fig:cosregel} autour de l'axe $Oy$ avec une amplitude égale au côté $c$, par laquelle le coin $B$ reprend la position du point d'angle $A$ (figure~\ref{fig:sinregel}).
 \begin{figure}
 	[!ht]
 	\begin{center}
-		\scalebox{0.8}{
+		\scalebox{1.2}{
 		\input{./02-BOLDRIEHOEK/FIGS/sinregel.pdf_t}}
 		\caption{L'analogie des sinus}
 		\label{fig:sinregel}
 	\end{center}
 \end{figure}
 
-On a~: $y_C = R \sin B \sin a$ \\
+On a~: $y_C = R \sin B \sin a$
+
 Etant donné que la rotation a été effectuée autour de l'axe $Oy$, les valeurs des coordonnées en $y$ des points d'angle ne sont pas modifiées et la valeur $y_C = R \sin A \sin b$ reste inchangée. On obtient~:
 \begin{eqnarray*}
 	R \sin a \sin B &=& R \sin A \sin b \\
 	\frac{\sin a}{\sin A} &=& \frac{\sin b}{\sin B}\\
 \end{eqnarray*}
-En permutant de façon cyclique les éléments du triangle sphérique, on obtient la formule de l'analogie des sinus~:
-\begin{equation*}
-	\frac{\sin a}{\sin A} = \frac{\sin b}{\sin B} = \frac{\sin c}{\sin C}
-\end{equation*}
-
-L'analogie des sinus est donnée par la formule de l'analogie des sinus~:
+En permutant de façon cyclique les éléments du triangle sphérique, on obtient la formule de l'\textbf{analogie des sinus}~:
 \begin{equation}
 	\label{eq:sinregel} \frac{\sin a}{\sin A} = \frac{\sin b}{\sin B} = \frac{\sin c}{\sin C}
 \end{equation}
 
-De ces deux formules de base, on peux dériver toutes les autres formules d'un triangle sphérique (table~\ref{tab:sferform}). \\
-Dans le cas d'un triangle sphérique rectangle ($A = \degprint{90}$), on obtient le formulaire simplifié de la table~\ref{tab:sferformred}).
+
+De ces deux formules de base, on peux dériver toutes les autres formules d'un triangle sphérique (Table~\ref{tab:sferform}). Dans le cas d'un triangle sphérique rectangle ($A = \degprint{90}$), on obtient le formulaire simplifié de la Table~\ref{tab:sferformred}).
 
 % %\begin{oeffr}
 %   \Opensolutionfile{./OEFENINGEN/oefboldriehoek_fr}[./OEFENINGEN/oefboldriehoek_fr]
