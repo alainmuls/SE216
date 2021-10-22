@@ -1,6 +1,6 @@
 ## Globale eigenschappen van kaartprojecties
 
-- __Cilindrische kaartprojectie__     
+- __Cylindrische kaartprojectie__     
     + ontwikkelbaar oppervlak is een \alert{cilinder} (rakend of snijdend)
         ![](./06-MAPPROJ/FIGS/cylindrical1.png "")
 
@@ -15,7 +15,7 @@
 
 ## Globale eigenschappen van kaartprojecties
 
-- __Cilindrische kaartprojectie__     
+- __Cylindrische kaartprojectie__     
     + ontwikkelbaar oppervlak is een \alert{cilinder} (rakend of snijdend)
         
         \centering ![](./06-MAPPROJ/FIGS/cylindrical.jpg ""){width=50%}
@@ -23,7 +23,7 @@
 
 ## Globale eigenschappen van kaartprojecties
 
-- __Cilindrische kaartprojectie__     
+- __Cylindrische kaartprojectie__     
     + ontwikkelbaar oppervlak is een \alert{cilinder} (rakend of snijdend)
         - zijn meestal \alert{rechthoekig}, soms \alert{ovaal} gevormd
         - hebben lengte- en breedtegraden \alert{loodrecht op elkaar}
@@ -33,17 +33,17 @@
 
 ## Globale eigenschappen van kaartprojecties
 
-- __Cilindrische kaartprojectie__     
+- __Cylindrische kaartprojectie__     
     + ontwikkelbaar oppervlak is een \alert{cilinder} (rakend of snijdend)
         
         \centering ![](./06-MAPPROJ/FIGS/cylindrical-projection-tangent-secant.png "")
 
 ## Globale eigenschappen van kaartprojecties
 
-- __Tussenstap__ (voor projecties)
+- __Tussenstap__
      + conische en azimuthale projectie worden in 2 fasen uitgevoerd
-         + van \alert{geografische coördinaten} &rarr; \alert{polaire coördinaten}: $(\lambda, \varphi) \rightarrow (\theta, \rho)$
-         + gevolgd door \alert{polaire coördinaten} &rarr; \alert{kaartcoördinaten}: $(\theta, \rho) \rightarrow (E, N)$
+        + van \alert{geografische coördinaten} &rarr; \alert{polaire coördinaten}: $(\lambda, \varphi) \rightarrow (\theta, \rho)$
+        + gevolgd door \alert{polaire coördinaten} &rarr; \alert{kaartcoördinaten}: $(\theta, \rho) \rightarrow (E, N)$
             ![](./06-MAPPROJ/FIGS/cartorefsyst.eps "")
 
 ## Globale eigenschappen van kaartprojecties
@@ -72,9 +72,9 @@
 
 - __Conische of kegelkaartprojectie__     
     * zijn \alert{waaiervormig} wanneer ze worden gebruikt om grote gebieden in kaart te brengen
-     + heb \alert{vervormingen die verder toenemen} van de centrale cirkelvormige lijn  (het _'aanraakpunt van de' ijshoorntje'_)
-     + heeft \alert{heel kleine vervormingen langs} de centrale cirkelvormige lijn
-     + \alert{vormen worden correct weergegeven}, maar \alert{grootte is vervormd}
+    + heb \alert{vervormingen die verder toenemen} van de centrale  lijn  (het _'aanraakpunt van de kegel'_)
+    + heeft \alert{heel kleine vervormingen langs} de centrale  lijn
+    + \alert{vormen worden correct weergegeven}, maar \alert{grootte is vervormd}
      
 
 
@@ -179,5 +179,5 @@
 
 ## Globale eigenschappen en aspect van kaartprojecties
 
-- __Eigenschappendriehoek van kaartprojecties__
+- __Driehoek met eigenschappen van kaartprojecties__
      ![](./06-MAPPROJ/FIGS/map-projections-triangle.png "")
