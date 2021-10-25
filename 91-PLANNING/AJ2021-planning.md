@@ -20,7 +20,10 @@
     + PW / TP 
         * boldriehoeksmeetkunde
         * navigatie op de bol
-- __Week 08: (Duur 1h30m__
+- __Week 08: (Duur 1h30m__)
     + Geodetische modellen
     + Hoogtes
     + 3D RS
+- __Week 09:__
+    + PW Einde Nav Bol - UTM
+    
