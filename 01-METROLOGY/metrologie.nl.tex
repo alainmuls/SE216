@@ -24,12 +24,8 @@ De \textbf{meting} is een middel om een bepaalde informatie over de realiteit te
 			\item het gebruik van een grond~: het thematische aspect van de geo-informatie in de landbouwkunde waarbij de percelen grond onderscheiden worden volgens de vegetatie~;
 			\item de klassering van de grondpercelen in weilanden, naald- en loofbossen, woonzones, $\ldots$ op de topografische kaarten.
 		\end{compactitem}
-<<<<<<< HEAD
-		\item Dikwijls associeert men aan iedere (thematische) karakteristiek een alfanumerieke code die met gemak door een computer behandeld kan worden. Op een kaart worden de klassen onderscheiden door kleuren of symbolen.
 
-=======
 		\item Dikwijls associeert men aan iedere (thematische) karakteristiek een alfanumerieke code die door een computer behandeld kan worden. Op een kaart worden de klassen onderscheiden door kleuren of symbolen.
->>>>>>> origin/main
 	\end{compactitem}
 
 	\item[De ordinale schaal] ~ \\[-\baselineskip]
@@ -76,7 +72,11 @@ De beperkingen of mogelijkheden van een meetschaal komen verder tot uiting in de
 \end{figure}
 
 
-Wanneer de informatie op een ratio schaal wordt uitgedrukt kan men alle mathematische operaties toepassen op de codes van deze schaal. Vanuit wiskundig standpunt is de ratio schaal de \emph{sterkste} schaal. Dit is de reden waarom men steeds tracht de diverse aspecten van het dagelijkse leven uit te drukken op deze schaal. Hierin schuilt het gevaar dat men de schaal overschat of dat men wiskundige operaties toepast die geen verband houden met de realiteit. Als voorbeeld kunnen we de monetaire ratio schaal aanhalen. Alle aspecten van het dagelijkse leven, zoals bij voorbeeld een geleden fysisch leed na een ongeval, worden geprojecteerd op deze schaal, waarna wiskundige operaties worden uitgevoerd waarvan de resultaten daarna effectief toegepast worden in de realiteit. %Figuur~\ref{fig:measurement-scales} toont een overzicht van de operaties die per meetschaal toegepast kunnen worden.
+Wanneer de informatie op een ratio schaal wordt uitgedrukt kan men alle mathematische operaties toepassen op de codes van deze schaal. Vanuit wiskundig standpunt is de ratio schaal de \emph{sterkste} schaal. Dit is de reden waarom men steeds tracht de diverse aspecten van het dagelijkse leven uit te drukken op deze schaal. Hierin schuilt het gevaar dat men de schaal overschat of dat men wiskundige operaties toepast die geen verband houden met de realiteit.
+
+Als voorbeeld kunnen we de monetaire ratio schaal aanhalen. Alle aspecten van het dagelijkse leven, zoals bij voorbeeld een geleden fysisch leed na een ongeval, worden geprojecteerd op deze schaal, waarna wiskundige operaties worden uitgevoerd waarvan de resultaten daarna effectief toegepast worden in de realiteit. %
+
+Figuur~\ref{fig:measurement-scales} toont een overzicht van de operaties die per meetschaal toegepast kunnen worden.
 
 
 % \subsection{De geodetische metrologie}
@@ -169,12 +169,15 @@ Eén van de fundamenten van een waarnemingswetenschap is het postulaat dat \emph
 		\end{figure}
 	\end{compactenum}
 	} \normalfont
+
 	\noindent Een specifiek geval van de systematische fouten zijn de \emph{constante fouten} die zich steeds voordoen met dezelfde grootte en volgens dezelfde zin.
 
 	Een systematische fout kan geëlimineerd of in grootte gereduceerd worden door de toepassing van een aangepaste meettechniek, het aanbrengen van een gepaste correctieterm of het herhaald meten onder andere omstandigheden van de grootheid. De toepassing van één van deze technieken betekent een verfijning van het geodetisch model.\tabularnewline
 
 	\item[de accidentele of residuele fouten] stemmen overeen met de variabiliteit die men vaststelt in een reeks metingen die vrij zijn van grove of systematische fouten en die tot uitdrukking komt in het histogram van de meetwaarden.
 \end{compactdesc}
+
+
 
 \subsection{De kansrekening in de Geodesie}
 \label{sec:proba-geod}
@@ -207,8 +210,6 @@ Onder \emph{precisie} van een meettechniek verstaat men \emph{de mate van overee
 
 Nauwkeurigheid is de graad van overeenstemming van een gemeten of berekende hoeveelheid met haar daadwerkelijke (ware) waarde. Hoe groter de nauwkeurigheid, hoe kleiner de totale fout.
 
-% De reproduceerbaarheid, herhaalnauwkeurigheid of precisie van een meting geeft, bij gelijke omstandigheden, aan hoe goed eenzelfde uitkomst wordt gehaald. Bij afstandsmeetsystemen wordt de maximale afwijking in mm aangegeven, waarmee een meting onder gelijke omstandigheden kan afwijken. Reproduceerbaarheid is dus niet te verwarren met absolute nauwkeurigheid.
-
 Veelal worden de begrippen \textbf{nauwkeurigheid} en \textbf{precisie} door elkaar gebruikt en worden ze als synoniemen beschouwd. Deze twee termen hebben echter een verschillende betekenis. De nauwkeurigheid geeft aan hoe accuraat de meting is, ofwel hoe groot de afwijking is tussen de gemeten en werkelijke waarde. De precisie heeft betrekking op de spreiding van de gemeten waarden uit een serie metingen (zie Figuur~\ref{fig:schietschijf}).
 
 \begin{figure}[!ht]
@@ -233,6 +234,8 @@ Wanneer men aanneemt dat de vorm van een histogram in de limiet voor $n \rightar
 	\label{eq:intro2} s^2 \doteq \frac{\sum_{i=1}^n \left[ (x)_i - \bar x \right] ^2 }{n-1}
 \end{equation}
 is de \textbf{beste schatter van de variantie} $\sigma^2$ van de verdelingswet die overeenstemt met de uitgevoerde metingen~: ze laat toe de standaardafwijking $\sigma$ van de verdelingswet te schatten. }}
+
+
 
 \subsection{De wet van de voortplanting van fouten}
 \label{sec:foutenwet}
@@ -270,84 +273,3 @@ Wanneer de veranderlijken $x_i$ gecorreleerd zijn, dient men rekening te houden 
 De functiewaarde $f$ is gekend op de onzekerheid $\sigma_f$ na~: $f \pm \sigma_f$.
 
 Voor de veranderlijke $z$ die de som is van twee onafhankelijke metingen $x$ en $y$, bekomen door twee meettechnieken gekenmerkt door de respectieve standaardafwijkingen $\sigma_x$ en $\sigma_y$, kan men aantonen dat de standaardafwijking van de veranderlijke $z$ equivalent is met de standaardafwijking van een fictieve meting gegeven door $\sigma_z = \sqrt{\sigma_x^2 +\sigma_y^2}$.
-
-% \section{De geodetische basis}
-% \label{sec:base-geodesique}
-
-% De \emph{geodetische basis} definieert een \emph{referentiesysteem in hetwelk een aantal vaste punten gemeten werden en waarvan de coördinaten bepaald werden} (Sectie~\ref{sec:Geod-refersyst}). Deze vaste punten vormen de basis waaraan de volgende metingen en de berekende geo-informaties vastgehecht worden. Een correcte bepaling van deze geodetische basis is van uitzonderlijk belang voor de uitbating van de geo-informatie. Omwille van dit kapitale belang is de Staat verantwoordelijk voor de uitbouw van de nationale geodetische basis(sen).
-
-% In de $19^\circ$ eeuw startten de Europese naties met de uitbouw van hun nationale geodetische basis om aan de eisen van de cartografen te kunnen voldoen. De primaire geodetische basis of \emph{eerste orde geodetisch netwerk} bestaat uit een mazennet, in de vorm van aangrenzende driehoeken, waarvan de zijden tot \numprint[\kilo\meter]{50} lengte kunnen bedragen. Deze primaire basis werd vervolgens verfijnd tot een \emph{tweede orde geodetisch netwerk} (\numprint[\kilo\meter]{20} tot \numprint[\kilo\meter{}]{30}) en een \emph{derde orde geodetisch net} (\numprint[\kilo\meter]{5} tot \numprint[\kilo\meter{}]{15}). Tijdens de beginjaren hadden de topografische kaarten meestal een militair doel en de cartografische en geodetische diensten waren meestal militaire instellingen (bvb. het \ac{MGI} van \textsc{België}). Omwille van de atmosferische refractie, die zich hoofdzakelijk laat gevoelen in een verticaal vlak, was de geodetische basis opgesplitst in een \emph{planimetrisch} en een \emph{altimetrisch} net.
-
-% Iedere topografische opmeting wordt gerefereerd naar een referentiesysteem. Dit referentiesysteem kan lokaal, regionaal of globaal gedefinieerd zijn. Een \textbf{lokaal referentiesysteem} zal meestal een werf integreren en enkel voor de duur van de werkzaamheden gematerialiseerd worden. Een \textbf{regionaal} of \textbf{nationaal referentiesysteem} bepaalt de coördinatenreferentie voor een grotere (op nationaal niveau of regionaal, bvb. Europees, niveau) zone terwijl een \textbf{globaal referentiesysteem} een wereldwijde voetprint heeft.
-
-% Vanuit een historisch perspectief wordt de topografie gekenmerkt door
-% \begin{inparaenum}
-% 	[(a)]
-% 	\item te refereren naar een lokaal of nationale referentie en
-% 	\item een strikte scheiding tussen de planimetrische en altimetrische referenties.
-% \end{inparaenum}
-% De planimetrie had tot doel de coördinaten van een punt of puntenwolk te bepalen ten opzichte van een lokale horizontale referentie of ten opzichte van het nationale projectiesysteem in voege. De bepaling van de waarde van de hoogte van een punt was het onderwerp van de altimetrie.
-
-% De strikte scheiding, zowel in meettechniek, in meettoestellen als in de verwerking tussen de planimetrie en de altimetrie hield aan tot de opkomst van het totaalstation. Wanneer echter zeer nauwkeurige hoogtemetingen vereist zijn, blijft de separate opmeting van de hoogte nog steeds van toepassing.
-
-% De succesvolle toepassing van geodetische \ac{GPS} opmetingen en de proliferatie van geografische informatiesystemen in de lokale besturen hebben geleid tot een verschuiving van het referentiesysteem waarin de landmeter werkt. Actueel zal een landmeter slechts zelden gebruik maken van een lokaal referentiesysteem maar zich minstens aansluiten aan de nationale referentie. Bovendien houdt de integratie van een \ac{GPS} ontvanger met een totaalstation nu echter ook in dat de landmeter gebruik maakt van een globale referentie.
-
-% De integratie van nationale en globale referenties vormt dus actueel een belangrijk onderdeel van de kennis waarover een landmeter moet beschikken. Deze integratie wordt bevorderd en vereenvoudigd door de uitbouw van de permanente \ac{GPS} netwerken in België, gegroepeerd in het \ac{AGN}\footnote{\ac{FLEPOS} in Vlaanderen, \ac{WALCORS} in Wallonië en \ac{GPSBRU} in het Brusselse hoofdstedelijke gewest.}, Figuur~\ref{fig:agnnetwerken})
-% \begin{figure}
-% 	[!ht]
-% 	\centering
-% 	\includegraphics[width=0.6
-% 	\textwidth]{./01-METROLOGY/FIGS/activegeodeticnetwork}
-% 	\caption{De \acs{AGN} netwerken in België}
-% 	\label{fig:agnnetwerken}
-% \end{figure}
-% en door de definitie van een nieuw projectiesysteem voor België door het Nationaal Geografisch Instituut.
-% \begin{compactenum}
-% 	\item In 1987 hebben het \ac{EUREF}, subcommissie voor Europa van de internationale vereniging van geodesie, en het \ac{CERCO} beslist een nieuw Europees geodetisch referentiesysteem uit te werken, gebaseerd op \ac{GPS}. Deze nieuwe referentie, \ac{ETRS} genaamd werd gerealiseerd in 1989\footnote{De realisatie wordt aangeduid door de term Reference Frame~: \ac{ETRF89}.} en is bruikbaar voor alle geodetische, geofysische en cartografische toepassingen in gans Europa. Steunend op dit nieuw Europees referentiekader heeft het \ac{NGI}, tussen 1989 en 2002, het geodetisch net herzien en verdicht via \ac{GPS} waarnemingen. Deze Belgische component van het \ac{ETRS} systeem kreeg de naam \ac{BEREF} mee en werd ten opzichte van het \ac{EPN} ingemeten waarbij zowel Belgische stations als referenties in de buurlanden werden betrokken.
-% 	\begin{figure}
-% 		[!ht]
-% 		\centering
-
-% 		{\subfigure[Het \acs{BEREF} netwerk verbonden met de referentiestations van het \acs{EPN} netwerk]{
-% 		\includegraphics[width=0.45
-% 		\textwidth]{./01-METROLOGY/FIGS/berefepn.pdf}}}
-
-% 		%
-% 		\hfill{}
-
-% 		%
-% 		{\subfigure[De verdichting van het \acs{BEREF} netwerk]{
-% 		\includegraphics[width=0.45
-% 		\textwidth]{./01-METROLOGY/FIGS/berefverdichting.pdf}}}
-
-% 		%
-
-% 		\caption{Het \acs{BEREF} netwerk en haar verdichting}
-% 		\label{fig:berefepn}
-% 	\end{figure}
-% 	De referentiestations van de \ac{AGN}-netwerken werden met hoge nauwkeurigheid ingemeten ten opzichte van \ac{BEREF}. Door een verhoogde nauwkeurigheid van zowel de \ac{GPS}-basislijnen als de \ac{EPN}-aansluitingspunten heeft deze vereffening in 2002 geleid tot een zeer homogeen netwerk met hoog nauwkeurige \ac{ETRF89}-coördinaten ($\sigma = \numprint[\milli\meter]{5}$ voor de drie dimensies). Dit vernieuwde \ac{BEREF}-net vormt de basis voor de bepaling van de Belgische permanente \ac{GPS}-stations van de \ac{AGN} \acs{RTK}-netwerken en leidde tot de berekening van de \ac{ETRF89} coördinaten van 4200 geodetische grondpunten in België.
-
-% 	\item Voor alle praktische toepassingen bleef tot 2008 de \ac{BD72} zowel op nationaal als op internationaal vlak het meest gebruikte (officiële) Belgische referentiesysteem. Het bestaat uit ongeveer \numprint{12000} gematerialiseerde punten (palen en verheven punten) bepaald door tienduizenden waarnemingen. Ten opzichte van dit referentiesysteem definieerde het \ac{NGI} de Belgische projectie \ac{LB72} die een conische, directe en conforme kaartprojectie bepaalt waarvan de parameters hernomen zijn in tabel~\ref{tab:beprojectie}.
-% 	\begin{table}
-% 		[!ht]
-% 		\begin{tabular}
-% 			{llll}\hline \rowcolor{black} & & \cwh{\textbf{\acs{LB72}}} & \cwh{\textbf{\acs{LB08}}} \\\hline Ellipsoïde & Naam & Hayford 1924 & \acs{GRS80} \\
-% 			& halve grote as $a$ & \mrprint{6378388.0} & \mrprint{6378137.0} \\
-% 			& inverse afplatting $1/f$ & \numprint{297.0} & \numprint{298.257222101} \\
-% 			\rowcolor{grijs} standaard parallellen & $\varphi_1$ & \hdmsprint{N}{49}{50}{00.00204} & \hdmsprint{N}{49}{50}{00} \\
-% 			\rowcolor{grijs} & $\varphi_2$ & \hdmsprint{N}{51}{10}{00.00204} & \hdmsprint{N}{51}{10}{00} \\
-% 			oorsprong & breedte $\varphi_0$ & \degprint{90} & \hdmsprint{N}{50}{47}{52.134} \\
-% 			& centrale meridiaan $\lambda_0$ & \hdmsprint{E}{4}{22}{02.952} & \hdmsprint{E}{4}{21}{33.177} \\
-% 			\rowcolor{grijs} translatie & \emph{false northing} & \mrprint{150000.013} & \mrprint{649328.000} \\
-% 			\rowcolor{grijs} & \emph{false easting} & \mrprint{5400088.438} & \mrprint{665262.000} \\\hline
-% 		\end{tabular}
-% 		\caption{De parameters van de kaartprojectiesystemen in België}
-% 		\label{tab:beprojectie}
-% 	\end{table}
-
-% 	De projectie verbonden aan het recentere en nauwkerigere referentiesysteem \ac{BEREF} is de nieuwe \ac{LB08} projectie, waarvan de parameters hernomen zijn in tabel~\ref{tab:beprojectie}. De parameters van de projectie zijn zo gekozen dat er geen enkele verwarring kan bestaan met de \ac{LB72}-coördinaten.
-
-% 	De kwaliteit van de \ac{LB08} coördinaten is identiek aan deze van de hoog nauwkeurige \ac{GPS} opmetingen waarmee het \ac{BEREF} netwerk werd opgebouwd, aangezien deze kaartcoördinaten het resultaat zijn van een zuivere wiskundige projectie toegepast op de referentieellipsoïde \ac{GRS80}. Het berekenen van \ac{LB72} coördinaten vanuit \ac{GPS} opmetingen steunt op een transformatie tussen de beide referentieellipsoïden en vervormt de nauwkeurige \ac{GPS} opmetingen naar de minder nauwkeurige klassieke opmetingen gebruikt bij het uitwerken van \ac{BD72}.
-% \end{compactenum}
-
-
