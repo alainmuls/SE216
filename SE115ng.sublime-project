@@ -56,10 +56,6 @@
                 "name": "FR: clean course PDF",
                 "shell_cmd": "make -C ~/Documents/CURSUSSEN/SE115ng -f Makefile.FRtex2pdf cleanall"
         },
-        // {
-        //         "name": "SE115ng: clean course PDF",
-        //         "shell_cmd": "cd ~/Documents/CURSUSSEN/SE115ng; make -f Makefile.tex2pdf clean"
-        // },
         {
                 "name": "SE115ng: create all slides",
                 "shell_cmd": "cd ~/Documents/CURSUSSEN/SE115ng; make -f Makefile slides"
