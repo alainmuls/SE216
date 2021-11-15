@@ -1,68 +1,86 @@
 
 
 % -*- root: ../SE115master.fr.tex -*-
-\section{Les références de l'astronomie}
-\label{sec:reference-geodesie-spatiale}
+\subsection{Les systèmes de référence de la géodésie}
+\label{sub:reference-geodesie-spatiale}
 
-Afin d'être capable de situer un événement, il est nécessaire de donner quatre coordonnées~: trois \textbf{spatiales} et une \textbf{temporelle}. Les théories physiques actuelles ne dissocient plus l'espace du temps mais pour des raisons pratiques, ceci sera encore réalisé dans ce chapitre. Bien qu'on ne doit trouver qu'un seul système de référence et qu'un seul temps, il y a bien des façons d'établir le système de référence ou de mesurer le temps.
+Afin d'être capable de situer un événement, il est nécessaire de donner quatre coordonnées~: trois \textbf{coordonnées spatiales} et une \textbf{temporelle}. Les théories physiques actuelles ne dissocient plus l'espace du temps en s’appuyant sur la relativité introduite par Einstein. Pour des raisons historiques et pratiques, la dissociation entre la composante spatiale et temporelle sera maintenue dans ce chapitre. Bien qu'on ne doit trouver qu'un seul système de référence spatial et qu'un seul temps, il y a bien des façons pour établir ces systèmes de référence.
 
-Les principes de la dynamique newtonienne (paragraphe~\ref{sec:NewtonMechanica}) ne s'appliquent que par rapport à des systèmes absolus ou \textbf{inertiels} dans lesquels il est possible de relier les accélérations rapportées à ces systèmes aux forces qui s'exercent entre les corps mobiles. En particulier les accélérations ne seront les mêmes dans deux systèmes de référence absolus que s'ils sont en mouvement de translation rectiligne et uniforme l'un par rapport à l'autre (c'est-à-dire des repères galiléens).
+Supposez qu'un officier de la marine doit déterminer la position de son navire lors d'une rupture totale de courant, se servant du seul moyen encore disponible, notamment en effectuant des observations astronomiques.
+\begin{compactenum}
+\item La propre position est déterminée par rapport à un système de référence qui est lié à la terre
+~: ceci détermine la \textbf{référence terrestre} ou \textbf{géographique}.
+\item Les observations effectuées vers les étoiles sont rapportées sur la verticale locale et définissent le \textbf{système de référence local} ou le système de référence lié à la force gravitationnelle locale.
+\item La position des étoiles est rapportée à une \textbf{référence inertielle} qui n'est pas soumise à la rotation journalière de la terre.
+\item La datation des mesures est nécessaire suite à ce mouvement de rotation journalier de la terre et mène à la détermination d'une \textbf{référence temporelle}.
+\end{compactenum}
+
+
+Les principes de la dynamique newtonienne %(paragraphe~\ref{sec:NewtonMechanica})
+ ne s'appliquent que par rapport à des systèmes absolus ou \textbf{inertiels} dans lesquels il est possible de relier les accélérations rapportées à ces systèmes aux forces qui s'exercent entre les corps mobiles. En particulier les accélérations ne seront les mêmes dans deux systèmes de référence absolus que s'ils sont en mouvement de translation rectiligne et uniforme l'un par rapport à l'autre.% (c'est-à-dire des repères galiléens).
+
+\hfill{\color{blue}{\textbf{Pour information -- début}}}
 
 De façon naturelle, plusieurs systèmes de référence apparaissent dans l'équation vectorielle d'observation d'un satellite proche de la Terre~:
-\begin{compactdesc}
-	\item[le repère inertiel] pour décrire la dynamique du système (le \emph{problème des deux corps} (chapitre~\ref{sec:ruimtegeodesie})~;
-	\item[le repère orbital] du satellite attaché au plan de l'orbite~;
-	\item[le repère terrestre] qui va permettre de préciser la position de la station terrestre d'observation~;
-	\item[le repère local] qui permet de décrire les observations.
-\end{compactdesc}
+\begin{compactitem}
+	\item \textbf{le repère inertiel} pour décrire la dynamique du système (le \emph{problème des deux corps}) ; %(chapitre~\ref{sec:ruimtegeodesie})~;
+	\item \textbf{le repère orbital} du satellite attaché au plan de l'orbite~;
+	\item \textbf{le repère terrestre} qui va permettre de préciser la position de la station terrestre d'observation~;
+	\item \textbf{le repère local} qui permet de décrire les observations.
+\end{compactitem}
 
-Lorsque l'on définit un système de référence spatio-temporel en mécanique spatiale, il faut tenir compte de notions fondamentales comme le concept d'une référence, la \emph{matérialisation} du système, sa \emph{maintenance} et son \emph{accessibilité}, la \emph{précision} nécessaire suivant le problème posé, $\ldots$. L'existence naturelle d'une grande diversité de systèmes de référence fait que le passage (ou la \emph{transformation}) d'un système à l'autre devient un compagnon indispensable dans la résolution du problème.
+Lorsque l'on définit un système de référence spatio-temporel%en mécanique spatiale
+, il faut tenir compte de notions fondamentales comme le concept d'une référence, la \emph{matérialisation} du système, sa \emph{maintenance} ou son \emph{actualité}, de son \emph{accessibilité} et la \emph{précision} nécessaire suivant le problème posé%, $\ldots$
+. L'existence d'une grande diversité de systèmes de référence fait que le passage (ou la \emph{transformation}) d'un système à l'autre devient un compagnon naturel et indispensable dans la résolution du problème.
 
 La description du mouvement d'un satellite, la modélisation des grandeurs observées et la détermination et l'interprétation des résultats doivent se dérouler dans un système de coordonnées spécifique bien défini et systématique. A cause de l'augmentation croissante de la précision des mesures vers des satellites géodésiques, les exigences qui sont posées pour la précision de ces systèmes de coordonnées sont également croissantes.
 
-Les systèmes de coordonnées en géodésie spatiale ont par nature un caractère global et géocentrique étant donné que le déplacement d'un satellite a lieu autour du centre de masse $G_{\earth}$. Par contre, les mesures terrestres sont locales et sont donc exprimées dans un système qui exprime la situation locale. Les relations entre ces systèmes doivent être connues avec une précision suffisamment haute. De par les mouvements qu'une station (locale) subit au sol, la position et l'orientation d'un lieu d'observation et le système de référence local sont fonction du temps. La mesure du temps joue donc un rôle important dans les techniques de géodésie spatiale.
+Les systèmes de coordonnées en géodésie spatiale ont par nature un caractère global et géocentrique étant donné que le déplacement d'un satellite a lieu autour du centre de masse $G_{\oplus}$\footnote{Le symbole astronomique pour la terre est $\oplus$, pour le soleil on utilise $\odot$}. Par contre, les mesures terrestres sont locales et sont donc exprimées dans un système qui exprime la situation locale. Les relations entre ces systèmes doivent être connues avec une précision suffisamment haute. De par les mouvements qu'une station (locale) subit au sol, la position et l'orientation d'un lieu d'observation et le système de référence local sont fonction du temps. La mesure du temps joue donc un rôle important dans les techniques de géodésie spatiale.
 
-On doit être conscient que les résultats des différentes techniques de mesures utilisées en géodésie spatiale (VLBI, SLR, PRN-Range, $\ldots$) sont déterminés en fonction du système de référence (qui appartient à la technique spécifique appliquée). Ces différents systèmes de référence ne sont pas identiques puisqu'ils sont réalisés à l'aide d'appareils de mesure différents. Le rapport entre ces systèmes n'est pas toujours connu avec une précision qui correspond à la précision des mesures et cela peut engendrer des problèmes. La détermination du rapport existant entre les différents systèmes de coordonnées est une des missions essentielles de la géodésie.
+On doit être conscient que les résultats de différentes techniques de mesures utilisées en géodésie spatiale (VLBI, SLR, PRN-Range, $\ldots$) sont déterminés en fonction du système de référence qui appartient à la technique spécifique appliquée. Ces différents systèmes de référence ne sont pas identiques puisqu'ils ont été réalisés à l'aide d'appareils de mesure différents. Le rapport entre ces systèmes n'est pas toujours connu avec une précision qui correspond à la précision des mesures et cela peut engendrer des problèmes. La détermination du rapport existant entre les différents systèmes de coordonnées est une des missions essentielles de la géodésie.
 
-La littérature anglaise fait la distinction entre un ``\emph{reference system}'' et un ``\emph{reference frame}''\footnote{Ces deux termes peuvent être traduits respectivement par le \emph{système de référence} et le \emph{cadre de référence}, cependant la dénomination anglaise sera utilisée dans la suite de ce cours.}. On entend par le premier terme le concept qui est à la base du système de coordonnées, tandis que le deuxième terme se réfère à la réalisation pratique de ce système au moyen d'un set de coordonnées des stations d'observation (et sa variation dans le temps) obtenu par une série d'observations.
+La littérature %anglaise
+fait la distinction entre un \textbf{reference system} et un \textbf{reference frame}\footnote{Ces deux termes peuvent être traduits respectivement par le \emph{système de référence} et le \emph{cadre de référence}, cependant la dénomination anglaise sera utilisée dans la suite de ce cours.}. On entend par le premier terme le concept qui est à la base du système de coordonnées, tandis que le deuxième terme se réfère à la réalisation pratique de ce système au moyen d'un set de coordonnées de stations d'observation ensemble avec leur variation dans le temps, obtenu par une série d'observations.
 
-\subsection{Généralités sur les système de coordonnées}
-\label{sec:coordsyst}
+\hfill{\color{blue}{\textbf{Pour information -- fin}}}
 
-Pour localiser un point dans un espace tridimensionnel, on utilise en général 3 systèmes de coordonnées. Le référentiel le plus souvent utilisé est celui des \emph{``coordonnées rectangulaires cartésiennes} $(x,y,z)$''. Les axes $x$, $y$ et $z$ sont perpendiculaires entre eux et leur intersection se trouve dans l'origine du système dont les coordonnées sont $(0,0,0)$. Un point $P (x_P,y_P,z_P)$ est obtenu en se déplaçant suivant l'axe des $x$ sur une distance $x_P$, ensuite on parcours suivant une parallèle à l'axe des $y$ la distance de $y_P$ unités et finalement, vers le haut, on compte $z_P$ unités de déplacement (figure~\ref{fig:coordsystcart})
-\begin{figure}
-	[ht]
-	\begin{center}
-		\scalebox{0.8}{
-		\input{./03-REFSYSTEMS/FIGS/coordsyst.pdf_t}}
-		\caption{Les systèmes de coordonnées classiques}
-		\label{fig:coordsystcart}
-	\end{center}
-\end{figure}
+%\subsection{Généralités sur les système de coordonnées}
+% \label{sec:coordsyst}
 
-Le \emph{``système de coordonnées cylindriques polaires} $(\rho,\varphi,z)$'' désigne le point P $(\rho_P,\varphi_P,z_P)$ en se déplaçant dans le plan $xy$ de la distance $\rho_P$ dans la direction qui forme un angle de $\varphi_P$ avec l'axe $x$, ensuite, vers le haut $z_P$ unités parallèles à l'axe des $z$. La relation avec les coordonnées cartésienne est~:
-\begin{displaymath}
-	\left\{
-	\begin{array}
-		[h]{rcl} x &=& \rho \cos \varphi \\
-		y &=& \rho \sin \varphi \\
-		z &=& z \\
-	\end{array}
-	\right.
-\end{displaymath}
+% Pour localiser un point dans un espace tridimensionnel, on utilise en général 3 systèmes de coordonnées. Le référentiel le plus souvent utilisé est celui des \emph{``coordonnées rectangulaires cartésiennes} $(x,y,z)$''. Les axes $x$, $y$ et $z$ sont perpendiculaires entre eux et leur intersection se trouve dans l'origine du système dont les coordonnées sont $(0,0,0)$. Un point $P (x_P,y_P,z_P)$ est obtenu en se déplaçant suivant l'axe des $x$ sur une distance $x_P$, ensuite on parcours suivant une parallèle à l'axe des $y$ la distance de $y_P$ unités et finalement, vers le haut, on compte $z_P$ unités de déplacement (figure~\ref{fig:coordsystcart})
+% \begin{figure}
+% 	[ht]
+% 	\begin{center}
+% 		\scalebox{0.8}{
+% 		\input{./03-REFSYSTEMS/FIGS/coordsyst.pdf_t}}
+% 		\caption{Les systèmes de coordonnées classiques}
+% 		\label{fig:coordsystcart}
+% 	\end{center}
+% \end{figure}
 
-Finalement, les \emph{``coordonnées sphériques} $(r,\theta,\varphi)$'' détermine le point P $(r_P,\theta_P,\varphi_P)$ dans un espace 3-dimensionnel en s'éloignant de l'origine O d'une distance $r_P$ dans la direction déterminée par les angles $\theta_P,\varphi_P$. $\varphi_P$ détermine le demi-plan limité par l'axe $z$, tandis que $\theta_P$ indique la direction dans ce demi-plan. La relation avec les coordonnées cartésienne est~:
-\begin{displaymath}
-	\left\{
-	\begin{array}
-		[h]{rcl} x &=& r \sin \theta \cos \varphi \\
-		y &=& r \sin \theta \sin \varphi \\
-		z &=& r \cos \theta \\
-	\end{array}
-	\right.
-\end{displaymath}
+% Le \emph{``système de coordonnées cylindriques polaires} $(\rho,\varphi,z)$'' désigne le point P $(\rho_P,\varphi_P,z_P)$ en se déplaçant dans le plan $xy$ de la distance $\rho_P$ dans la direction qui forme un angle de $\varphi_P$ avec l'axe $x$, ensuite, vers le haut $z_P$ unités parallèles à l'axe des $z$. La relation avec les coordonnées cartésienne est~:
+% \begin{displaymath}
+% 	\left\{
+% 	\begin{array}
+% 		[h]{rcl} x &=& \rho \cos \varphi \\
+% 		y &=& \rho \sin \varphi \\
+% 		z &=& z \\
+% 	\end{array}
+% 	\right.
+% \end{displaymath}
 
-Un système de référence est représenté mathématiquement par un repère $(O,\vec{e})$ où $O$ est un point de l'espace et $\vec{e}$ une base orthogonale\footnote{La base $\vec{e}$ peut également ne pas être orthogonale. En géodésie, on essaie de définir un système qui est au minimum orthogonal et si possible un système orthonormé. Remarquons que les référentiels sphériques et ellipsoïdaux forment des références orthogonales.}. Le problème de la définition d'un système de référence paraît simple, mais les systèmes de référence sont affectés par des perturbations~: des planètes, de la Lune et du Soleil, de la Terre non sphérique. Ceci rend leurs définitions complexes et dépendantes du temps et les transformations de l'un vers l'autre sont délicates. De plus, la précision recherchée est grande dans la géodésie spatiale. Les observations réalisées dans ces systèmes de référence seront datées dans des échelles de temps (souvent issues d'horloges atomiques ou de quartz) qu'il faudra aussi relier entre elles et aux systèmes de référence spatiale.
+% Finalement, les \emph{``coordonnées sphériques} $(r,\theta,\varphi)$'' détermine le point P $(r_P,\theta_P,\varphi_P)$ dans un espace 3-dimensionnel en s'éloignant de l'origine O d'une distance $r_P$ dans la direction déterminée par les angles $\theta_P,\varphi_P$. $\varphi_P$ détermine le demi-plan limité par l'axe $z$, tandis que $\theta_P$ indique la direction dans ce demi-plan. La relation avec les coordonnées cartésienne est~:
+% \begin{displaymath}
+% 	\left\{
+% 	\begin{array}
+% 		[h]{rcl} x &=& r \sin \theta \cos \varphi \\
+% 		y &=& r \sin \theta \sin \varphi \\
+% 		z &=& r \cos \theta \\
+% 	\end{array}
+% 	\right.
+% \end{displaymath}
+
+% Un système de référence est représenté mathématiquement par un repère $(O,\vec{e})$ où $O$ est un point de l'espace et $\vec{e}$ une base orthogonale\footnote{La base $\vec{e}$ peut également ne pas être orthogonale. En géodésie, on essaie de définir un système qui est au minimum orthogonal et si possible un système orthonormé. Remarquons que les référentiels sphériques et ellipsoïdaux forment des références orthogonales.}. Le problème de la définition d'un système de référence paraît simple, mais les systèmes de référence sont affectés par des perturbations~: des planètes, de la Lune et du Soleil, de la Terre non sphérique. Ceci rend leurs définitions complexes et dépendantes du temps et les transformations de l'un vers l'autre sont délicates. De plus, la précision recherchée est grande dans la géodésie spatiale. Les observations réalisées dans ces systèmes de référence seront datées dans des échelles de temps (souvent issues d'horloges atomiques ou de quartz) qu'il faudra aussi relier entre elles et aux systèmes de référence spatiale.
 
 \subsection{Systèmes cartésiens de coordonnées et transformations de coordonnées}
 \label{sec:Cart-coordsystn}
@@ -71,23 +89,23 @@ La position d'un point $M$ dans un système cartésien de coordonnées $(x,y,z)$
 \begin{figure}
 	[htbp]
 	\begin{center}
-		\scalebox{0.8}{
+		\scalebox{1.5}{
 		\input{./02-BOLDRIEHOEK/FIGS/rotmatrix.pdf_t}}
 		\caption{Système de coordonnées cartésiennes}
 		\label{fig:cartsyst-transf}
 	\end{center}
 \end{figure}
 
-Lors du passage vers un deuxième système de référence cartésien $(x',y',z')$ avec la même origine $O$ qui est obtenu par rotation d'un angle $\gamma$ autour de l'axe $z$ dans le sens direct du premier système de coordonnées, l'opération matricielle est la suivante~:
+Lors du passage vers un deuxième système de référence cartésien $(x',y',z')$ avec la même origine $O$ qui est obtenu par rotation d'un angle $\alpha$ autour de l'axe $z$ dans le sens direct du premier système de coordonnées, l'opération matricielle est la suivante~:
 \begin{equation}
-	\label{eq-rmtg:1} \vec{x}'_M = \textbf{R}_3(\gamma) \vec{x}_M
+	\label{eq-rmtg:1} \vec{x}'_M = \textbf{R}_3(\alpha) \vec{x}_M
 \end{equation}
 avec
 \begin{equation}
-	\label{eq-rmtg:2} \textbf{R}_3(\gamma) = \left[
+	\label{eq-rmtg:2} \textbf{R}_3(\alpha) = \left[
 	\begin{array}
-		[h]{ccc} \cos\gamma & \sin\gamma & 0 \\
-		-\sin\gamma & \cos\gamma & 0 \\
+		[h]{ccc} \cos\alpha & \sin\alpha & 0 \\
+		-\sin\alpha & \cos\alpha & 0 \\
 		0 & 0 & 1 \\
 	\end{array}
 	\right]
@@ -96,7 +114,8 @@ avec
 {
 \deffr{~
 \begin{compactdesc}
-	\item [Matrice de rotation élémentaire~:] Une matrice élémentaire de rotation détermine le passage d'un système cartésien $(x_1,y_1,z_1)$ vers un deuxième système cartésien $(x_2,y_2,z_2)$ dont les origines et un axe coïncident par une rotation d'un angle $\theta$ dans le sens direct. Ces matrices sont représentées par le symbole $\textbf{R}_i(\theta)$, l'index $i$ représente l'axe autour duquel la rotation est effectuée, et ses éléments $r_{lm}$ satisfont aux relations suivantes~:
+	\item [Matrice de rotation élémentaire~:] une matrice élémentaire de rotation détermine la transformation entre deux références % OLD = le passage d'un système cartésien $(x_1,y_1,z_1)$ vers un deuxième système cartésien $(x_2,y_2,z_2)$
+	dont les origines et un axe coïncident par une rotation d'un angle $\theta$ dans le sens direct. Ces matrices sont représentées par le symbole $\textbf{R}_i(\theta)$, l'index $i$ représente l'axe autour duquel la rotation est effectuée, et ses éléments $r_{lm}$ satisfont aux relations suivantes~:
 	\begin{center}
 		\begin{tabularx}
 			{10cm}{XX} $j = (i \; \mbox{mod} \; 3) +1$ & $k = (j \; \mbox{mod} \; 3) +1$ \\
@@ -107,7 +126,7 @@ avec
 \end{compactdesc}
 }}
 
-D'une façon analogue, on définit la matrice de rotation élémentaire ${\mathcal{R}}_1(\alpha)$ autour de l'axe $x$ et ${\mathcal{R}}_2(\beta)$ autour de l'axe $y$~:
+On obtient la matrice de rotation élémentaire ${\mathcal{R}}_1(\alpha)$ autour de l'axe $x$ et ${\mathcal{R}}_2(\beta)$ autour de l'axe $y$~:
 \begin{displaymath}
 	{\mathcal{R}}_1(\alpha) = \left[
 	\begin{array}
@@ -123,7 +142,7 @@ D'une façon analogue, on définit la matrice de rotation élémentaire ${\mathc
 	\end{array}
 	\right]
 \end{displaymath}
-Ces matrices de rotation élémentaire sont valables pour des systèmes de référence cartésiens directs. Un passage quelconque d'un premier système d'axes cartésiens $\vec{e} = (O,x,y,z)$ vers un deuxième système d'axes cartésiens $\vec{e}''' = (O,x''',y''',z''')$ peut être décomposé en une série de rotations élémentaires. La transformation complète (l'ordre de succession des matrices élémentaires dépend du problème à traiter)~:
+Ces matrices de rotation élémentaire sont valables pour des systèmes de référence cartésiens directs. Un passage quelconque d'un premier système d'axes cartésiens $\vec{e} = (O,x,y,z)$ vers un deuxième système d'axes cartésiens $\vec{e}''' = (O,x''',y''',z''')$ avec une origine identique peut être décomposé en une série de maximum 3 rotations élémentaires. La transformation complète (l'ordre de succession des matrices élémentaires dépend du problème à traiter)~:
 \begin{equation}
 	\label{eq-rmtg:3} \vec{x}'''_P = {\mathcal{R}}_1(\alpha) {\mathcal{R}}_2(\beta) {\mathcal{R}}_3(\gamma) \vec{x}_P = {\mathcal{R}}(\alpha,\beta,\gamma) \vec{x}_P
 \end{equation}
@@ -139,7 +158,7 @@ Ces matrices de rotation élémentaire sont valables pour des systèmes de réf�
 	\right] \vec{x}_P
 \end{equation}
 
-\noindent Dans la géodésie par satellite, les angles de rotations sont la plupart du temps petits et l'on peut donc utiliser une forme linéarisée de la matrice de rotation ${\mathcal{R}(\alpha,\beta,\gamma)}$ ~:
+\noindent Dans la géodésie spatiale, les angles de rotations sont la plupart du temps très petits et l'on peut donc utiliser une forme linéarisée de la matrice de rotation ${\mathcal{R}(\alpha,\beta,\gamma)}$ ~:
 \begin{displaymath}
 	{\mathcal{R}}(\alpha,\beta,\gamma) = \left[
 	\begin{array}
@@ -167,7 +186,7 @@ Ces matrices de rotation élémentaire sont valables pour des systèmes de réf�
 	\end{displaymath}
 \end{compactenum}
 
-La permutation du sens d'un axe est obtenue par application d'une matrice miroir~:
+La permutation du sens d'un axe est obtenue par application d'une matrice miroir $S_{i}$~:
 \begin{equation}
 	\label{eq-rmtg:4} {\mathcal{S}}_1 = \left[
 	\begin{array}

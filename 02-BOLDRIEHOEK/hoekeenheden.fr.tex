@@ -1,30 +1,99 @@
 %!TEX root = ../SE115master.fr.tex
 
-\aspol{
+% \aspol{
 
-%% ENKEL POL CURSUS
-\section{Les unités utilisées dans l'astronomie}
-\label{sec:EenhedenAstronomie}
+% %% ENKEL POL CURSUS
+% \section{Les unités utilisées dans l'astronomie}
+% \label{sec:EenhedenAstronomie}
 
-Les unités classiques de longueur, temps et masse utilisées sont insuffisantes pour décrire le vaste spectre de distances, temps et de masse dans les sciences astronomiques. Dans l'astronomie, ces grandeurs sont exprimées dans de nouvelles unités ou sont déterminées par le biais d'une technique indirecte. Dans les paragraphes suivants, un aperçu de ces unités vous est donné. }
+% Les unités classiques de longueur, temps et masse utilisées sont insuffisantes pour décrire le vaste spectre de distances, temps et de masse dans les sciences astronomiques. Dans l'astronomie, ces grandeurs sont exprimées dans de nouvelles unités ou sont déterminées par le biais d'une technique indirecte. Dans les paragraphes suivants, un aperçu de ces unités vous est donné. }
 
-\asssmw{
+% \asssmw{
 
-%% ENKEL SSMW CURSUS
-\section{Généralités à propos des systèmes de coordonnées}
+% %% ENKEL SSMW CURSUS
+% \section{Généralités à propos des systèmes de coordonnées}
+% \label{sec:Algem-over-coordsyst}
+
+% \subsection{De quelles références a-t-on besoin~?}
+% \label{sec:Welke-refer-nodig}
+
+% Pour situer un événement, il est nécessaire de déterminer quatre coordonnées~: trois \textbf{coordonnées spatiales} et une \textbf{coordonnée temporelle}. Bien que l'on ai théoriquement besoin de ne déterminer qu'une seule référence spatiale et une seule référence de temps, plusieurs références ont été définies pour des raisons pratiques et historiques. Ces références s'imposent naturellement d'elles-même lorsque l'on étudie et que l'on analyse la nature d'une mesure astronomique.
+
+% Supposons qu'un officier de la marine doit déterminer la position de son navire (soumis à une panne générale d'électricité) grâce au seul moyen restant, nommément~: effectuer des observations astronomiques. La position est déterminée par rapport à un système de référence qui est lié à la terre~: celui-ci détermine la \textbf{référence géographique} ou \textbf{terrestre}. Les observations effectuées vers les étoiles sont liées à la verticale locale qui défini le \textbf{système local de référence} ou le système de référence lié à la force de pesanteur locale. La position des étoiles est fixée dans une \textbf{référence inertielle} qui n'est pas soumise à la rotation quotidienne de la terre. La datation des mesures est nécessaire à cause de cette rotation quotidienne de la terre et mène à la détermination de la \textbf{référence de temps}.
+
+
+
+%\asssmw{
+
+%% ENKEL CURSUS ASSSMW
+\section{Les unités d'angles et d'arcs}
+\label{sec:EenhedenHoek} %}
+
+L'arc de cercle sous-tendu par son angle et cet angle au centre sont tous les deux exprimés par le même nombre. Les unités sont:
+\begin{compactdesc}
+	\item[le radian] ([rad] ou [-]) est l'angle au centre qui sous-tend un arc de cercle dont la longueur est égale au rayon de ce même cercle (voir figure~\ref{fig:hoekboog}). La circonférence du cercle compte $2 \pi$ radians. Le radian est l'unité qui sera choisie de préférence pour les calculs. Dans une expression dans laquelle se trouvent des fonctions trigonométriques, les calculs seront obligatoirement exécutés en radians.
+	\begin{exfr}
+		\radprint{2.40425276}
+	\end{exfr}
+	\begin{figure}
+		[ht]
+		\begin{center}
+			\scalebox{0.8}{
+			\input{./02-BOLDRIEHOEK/FIGS/hoekboog.pdf_t}}
+			\caption{Définition du radian}
+			\label{fig:hoekboog}
+		\end{center}
+	\end{figure}
+	\item[le degré sexagésimal ou décimal] ([$^\circ$]) est la 360$^{\mbox{ième}}$ partie de la circonférence. Ses subdivisions peuvent être sexagésimales (\degprint{1} = \mindegprint{60} et \mindegprint{1} = \secdegprint{60}) ou décimales.% ($\degprint{1.56782}$).
+	\begin{exfr}
+		$\dmsprint{137}{45}{12.73} = \degprint{137.753536}$
+	\end{exfr}
+	\item[le gon] ([$^g$]) est la 400$^{\mbox{ième}}$ partie de la circonférence. Les subdivisions sont décimales (\gonprint{1} = \mingonprint{100} et \mingonprint{1} = \secgonprint{100})
+	\begin{exfr}
+		$\gmsprint{153}{05}{94.846} = \gonprint{153.0594846}$
+	\end{exfr}
+	\item[l'heure] ([$^h$]) est la 24$^{\mbox{ième}}$ partie de la circonférence. Les subdivisions sont sexagésimales (\hrprint{1} = \minhrprint{60} et \minhrprint{1} = \sechrprint{60}) ou décimales.% ($\hrprint{1.7832}$)
+	\begin{exfr}
+		$\hmsprint{9}{11}{00.849} = \hrprint{9.1835691}$
+	\end{exfr}
+\end{compactdesc}
+
+La figure~\ref{fig:verhouding} donne une représentation du rapport qui existe entre les différentes unités d'angles\footnote{Le gon n'est pas représenté par souci de clarté de la figure~\ref{fig:verhouding}. Un angle de $\numprint[^g]{1}$ est juste un peu plus petit qu'un angle de $\degprint{1}$.}.
+\begin{figure}
+	[h!]
+	\centering \scalebox{0.8}{
+	\input{./02-BOLDRIEHOEK/FIGS/hoekvergelijking.pdf_t}}
+ 	\caption{Rapport entre les différents unités d'angle et d'arc}
+ 	\label{fig:verhouding}
+\end{figure}
+
+Lors de la représentation de la valeur d'un angle ou d'un segment d'arc, on doit s'assurer de toujours bien prévoir le bon regroupement des chiffres. Il est par exemple dangereux de noter la valeur suivante~:
+\begin{displaymath}
+	\gmsprint{134}{7}{34.62} \qquad \mbox{A ÉVITER}
+\end{displaymath}
+vu que par l'introduction de cette valeur dans une calculatrice, le danger existe qu'on utilise la valeur $\gonprint{134.73462}$ au lieu de $\gonprint{134.073462}$. C'est pourquoi la valeur précédente doit toujours être notée comme~:
+\begin{displaymath}
+	\gmsprint{134}{07}{34.62} \qquad \mbox{CORRECT}
+\end{displaymath}
+
+La conversion d'une unité d'angle vers une autre unité d'angle se base sur l'application de la règle de trois. Puisque le radian est l'unité mathématique pour les angles ou les arcs, il est conseillé de toujours travailler avec cette unité, bien que cela ne soit pas strictement nécessaire.
+
+Les formules suivantes donnent un aperçu de conversion possible.
+\begin{eqnarray*}
+	\dmsprint{137}{45}{12.73} &=& 137 + \frac{ \left( 45 + \frac{12,73}{60} \right)}{60} = \degprint{137.7535361} \\
+	&=& \numprint{137.7535361} \times \frac{\pi}{180} = \radprint{2.40425276} \\
+	&=& \numprint{2.40425276} \times \frac{200}{\pi} = \gonprint{153.0594846} = \gmsprint{153}{05}{94.846} \\
+	&=& \numprint{2.40425276} \times \frac{12}{\pi} = \hrprint{9.18356907} = \hmsprint{9}{11}{00.849}
+\end{eqnarray*}
+
+
+\section{Généralités sur les systèmes de référence géodésiques}
 \label{sec:Algem-over-coordsyst}
 
-\subsection{De quelles références a-t-on besoin~?}
-\label{sec:Welke-refer-nodig}
+\subsection{Systèmes de coordonnées pour la géodésie}
+\label{sub:Algem-over-refsyst}
 
-Pour situer un événement, il est nécessaire de déterminer quatre coordonnées~: trois \textbf{coordonnées spatiales} et une \textbf{coordonnée temporelle}. Bien que l'on ai théoriquement besoin de ne déterminer qu'une seule référence spatiale et une seule référence de temps, plusieurs références ont été définies pour des raisons pratiques et historiques. Ces références s'imposent naturellement d'elles-même lorsque l'on étudie et que l'on analyse la nature d'une mesure astronomique.
-
-Supposons qu'un officier de la marine doit déterminer la position de son navire (soumis à une panne générale d'électricité) grâce au seul moyen restant, nommément~: effectuer des observations astronomiques. La position est déterminée par rapport à un système de référence qui est lié à la terre~: celui-ci détermine la \textbf{référence géographique} ou \textbf{terrestre}. Les observations effectuées vers les étoiles sont liées à la verticale locale qui défini le \textbf{système local de référence} ou le système de référence lié à la force de pesanteur locale. La position des étoiles est fixée dans une \textbf{référence inertielle} qui n'est pas soumise à la rotation quotidienne de la terre. La datation des mesures est nécessaire à cause de cette rotation quotidienne de la terre et mène à la détermination de la \textbf{référence de temps}.
-
-\subsection{Généralités sur les systèmes de référence}
-\label{sec:Algem-over-refsyst}
-
-Un point est positionné dans un espace à 3 dimensions par son vecteur position. La représentation cartésienne du vecteur position, représentée à la figure~\vref{fig:cartrefsyst}, donne~:
+Un point est positionné dans un espace à 3 dimensions par son vecteur position. La représentation cartésienne du vecteur position, représentée à la figure~\ref{fig:cartrefsyst}, donne~:
 \begin{displaymath}
 	\vec{x}_P = \left[
 	\begin{array}
@@ -43,6 +112,7 @@ où $x_P$, $y_P$ et $z_P$ représentent des nombres réels.
 	\label{fig:cartrefsyst}
 \end{figure}
 
+
 Dans ce cours, nous portons notre attention sur les systèmes géocentriques\footnote{L'adjectif \emph{géocentrique} indique que l'origine du système de référence correspond au centre de masse de la terre.} de référence et nous tentons de déterminer la position d'une localisation géographique ou d'un corps céleste\footnote{Le terme \emph{corps céleste} regroupe les étoiles, les planètes et les satellites artificiels de la terre.}. En appliquant cela à la station de référence de l'\textsc{Observatoire Royal de Belgique} à \textsc{Uccle}, sa position est donnée par~:
 \begin{displaymath}
 	\vec{x}_{\mbox{uccle}} = \left[
@@ -53,7 +123,7 @@ Dans ce cours, nous portons notre attention sur les systèmes géocentriques\foo
 	\end{array}
 	\right]
 \end{displaymath}
-Cette représentation de la position géographique d'un endroit sur terre n'est pas pratique~: il est difficile de se représenter où se trouve ce point sur la surface terrestre. Une représentation visuelle de cette position est obtenue en traduisant l'aspect arrondi de la terre en une représentation sphérique et mène à la définition des \textbf{systèmes de références sphériques} (Chapitre~\vref{cha:richtingsindicatoren}). Les coordonnées sphériques $(\alpha,\delta,r)$ (figure~\vref{fig:cartrefsyst}) sont transformées de et vers les coordonnées cartésiennes par~:
+Cette représentation de la position géographique d'un endroit sur terre n'a pas d'utilité pratique~: il est difficile de se représenter où se trouve ce point sur la surface terrestre. Une représentation visuelle de cette position est obtenue en traduisant l'aspect arrondi de la terre en une représentation sphérique et mène à la définition des \textbf{systèmes de références sphériques} (Chapitre~\ref{cha:richtingsindicatoren}). Les coordonnées sphériques $(\alpha,\delta,r)$ (figure~\ref{fig:cartrefsyst}) sont transformées de et vers les coordonnées cartésiennes par~:
 \begin{equation}
 	\label{eq:map-1} \left\{
 	\begin{array}
@@ -107,80 +177,8 @@ Les coordonnées $\alpha_{\mbox{uccle}}$ et $\delta_{\mbox{uccle}}$ peuvent main
 	\right.
 \end{displaymath}
 
-Diverses unités d'angles peuvent être utilisées pour représenter les coordonnées sphériques de la station. Dans les paragraphes suivants, nous irons plus en profondeur dans la définition de ces unités et dans le rapport entre les indicateurs sphériques de direction. Ce rapport détermine la base du positionnement en 2 dimensions ou de la navigation. }
+Diverses unités d'angles peuvent être utilisées pour représenter les coordonnées sphériques de la station. Dans les paragraphes suivants, nous irons plus en profondeur dans la définition de ces unités et dans le rapport entre les indicateurs sphériques de direction. Ce rapport détermine la base du positionnement en 2 dimensions ou de la navigation.
 
-%% EOF SSMW
-\aspol{
-
-%% ENKEL CURSUS POL
-\section{Les unités d'angles et d'arcs}
-\label{sec:eenheden-hoek-boog} }
-
-\asssmw{
-
-%% ENKEL CURSUS ASSSMW
-\section{Les unités d'angles et d'arcs}
-\label{sec:EenhedenHoek} }
-
-L'arc de cercle sous-tendu par son angle au centre et cet angle sont tous les deux exprimés par le même nombre. Les unités sont:
-\begin{compactdesc}
-	\item[le radian] ([rad] ou [-]) est l'angle au centre qui sous-tend un arc de cercle dont la longueur est égale au rayon de ce même cercle (voir figure~\ref{fig:hoekboog}). La circonférence du cercle compte $2 \pi$ radians. Le radian est l'unité qui sera choisie de préférence pour les calculs. Dans une expression dans laquelle se trouvent des fonctions trigonométriques, les calculs seront obligatoirement exécutés en radians.
-	\begin{exfr}
-		\radprint{2.40425276}
-	\end{exfr}
-	\begin{figure}
-		[ht]
-		\begin{center}
-			\scalebox{0.8}{
-			\input{./02-BOLDRIEHOEK/FIGS/hoekboog.pdf_t}}
-			\caption{Définition du radian}
-			\label{fig:hoekboog}
-		\end{center}
-	\end{figure}
-	\item[le degré sexagésimal ou décimal] ([$^\circ$]) est la 360$^{\mbox{ième}}$ partie de la circonférence. Ses subdivisions peuvent être sexagésimales ($\degprint{1} = \mindegprint{60} \qquad \mindegprint{1} = \secdegprint{60}$) ou décimales ($\degprint{1.56782}$).
-	\begin{exfr}
-		$\dmsprint{137}{45}{12.73} = \degprint{137.7535361}$
-	\end{exfr}
-	\item[le gon] ([$^g$]) est la 400$^{\mbox{ième}}$ partie de la circonférence. Les subdivisions sont décimales ($\gonprint{1} = \mingonprint{100} \qquad \mingonprint{1} = \secgonprint{100}$)
-	\begin{exfr}
-		$\gmsprint{153}{05}{94.846} = \gonprint{153.0594846}$
-	\end{exfr}
-	\item[l'heure] ([$^h$]) est la 24$^{\mbox{ième}}$ partie de la circonférence. Les subdivisions sont sexagésimales ($\hrprint{1} = \minhrprint{60} \qquad \minhrprint{1} = \sechrprint{60}$) ou décimales ($\hrprint{1.7832}$)
-	\begin{exfr}
-		$\hmsprint{9}{11}{00.849} = \hrprint{9.18356907}$
-	\end{exfr}
-\end{compactdesc}
-
-\asssmw{
-
-%%% ENKEL CURSUS SSMW
-La figure~\vref{fig:verhouding} donne une représentation du rapport qui existe entre les différentes unités d'angles\footnote{Le gon n'est pas représenté par souci de clarté de la figure~\vref{fig:verhouding}. Un angle de $\numprint[^g]{1}$ est juste un peu plus petit qu'un angle de $\degprint{1}$.}.
-\begin{figure}
-	[ht!]
-	\centering \scalebox{0.8}{
-	\input{./02-BOLDRIEHOEK/FIGS/hoekvergelijking.pdf_t}}
-	\caption{Rapport entre les différents unités d'angle et d'arc}
-	\label{fig:verhouding}
-\end{figure}
-
-Lors de la représentation de la valeur d'un angle ou d'un segment d'arc, on doit s'assurer de toujours bien prévoir le bon regroupement des chiffres. Il est par exemple dangereux de noter la valeur suivante~:
-\begin{displaymath}
-	\gmsprint{134}{7}{34.62} \qquad \mbox{A ÉVITER}
-\end{displaymath}
-vu que par l'introduction de cette valeur dans une calculatrice, le danger existe qu'on utilise la valeur $\gonprint{134.73462}$ au lieu de $\gonprint{134.073462}$. C'est pourquoi la valeur précédente doit toujours être notée comme~:
-\begin{displaymath}
-	\gmsprint{134}{07}{34.62} \qquad \mbox{CORRECT}
-\end{displaymath}
-
-La conversion d'une unité d'angle vers une autre unité d'angle se base sur l'application de la règle de trois. Puisque le radian est l'unité mathématique pour les angles ou les arcs, il est conseillé de toujours travailler avec cette unité, bien que cela ne soit pas strictement nécessaire.
-
-Les formules suivantes donnent un aperçu de conversion possible.
-\begin{eqnarray*}
-	\dmsprint{137}{45}{12.73} &=& 137 + \frac{ \left( 45 + \frac{12,73}{60} \right)}{60} = \degprint{137.7535361} \\
-	&=& \numprint{137.7535361} \times \frac{\pi}{180} = \radprint{2.40425276} \\
-	&=& \numprint{2.40425276} \times \frac{200}{\pi} = \gonprint{153.0594846} = \gmsprint{153}{05}{94.846} \\
-	&=& \numprint{2.40425276} \times \frac{12}{\pi} = \hrprint{9.18356907} = \hmsprint{9}{11}{00.849}
-\end{eqnarray*}
 
 % \oeffr{
 %   \Opensolutionfile{./OEFENINGEN/oefhoekeenheden_fr}[./OEFENINGEN/oefhoekeenheden_fr]
@@ -233,7 +231,7 @@ Les formules suivantes donnent un aperçu de conversion possible.
 %   \end{solution2}
 % \end{ex}
 % \Closesolutionfile{./OEFENINGEN/oefhoekeenheden_fr} } \normalfont
-}
+
 
 % \aspol{
 

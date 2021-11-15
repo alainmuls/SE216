@@ -9,16 +9,16 @@ Le dicton \emph{La ligne droite est la distance la plus courte entre deux points
 \end{deffr}
 \normalfont
 
-Si l'on veut naviguer du point $A$ vers le point $B$ sur ce modèle mathématique, on doit se poser les questions suivantes~:
+Si l'on veut naviguer du point $M$ vers le point $N$ sur ce modèle mathématique, on doit se poser les questions suivantes~:
 \begin{inparaenum}
 	[(a)]
-	\item comment puis-je naviguer du point $A$ vers le point $B$ suivant le plus court trajet ?
+	\item comment puis-je naviguer du point $M$ vers le point $N$ suivant le plus court trajet ?
 	\item comment conserver cette trajectoire ? et
 	\item quelle distance vais-je parcourir suivant ce trajet choisit ?
 \end{inparaenum}
-A première vue, la solution de ce problème semble simple~: on relie sur une projection cartographique conforme\footnote{Une projection cartographique est appelée conforme si les angles sont conservés après application de la projection. Un angle mesuré sur la carte correspond alors à l'angle sur le terrain.} les points $A$ et $B$ par une ligne droite et cela détermine la route à suivre. Dans les paragraphes qui suivent, nous allons étudier quels sont les avantages et les désavantages de cette façon de faire et proposer des alternatives pour la navigation.
+A première vue, la solution de ce problème semble simple~: on relie sur une projection cartographique conforme\footnote{Une projection cartographique est appelée conforme si les angles sont conservés après application de la projection. Un angle mesuré sur la carte correspond alors à l'angle sur le terrain.} les points $M$ et $N$ par une ligne droite et cela détermine la route à suivre. Dans les paragraphes qui suivent, nous allons étudier quels sont les avantages et les désavantages de cette façon de faire et proposer des alternatives pour la navigation.
 
-L'expression de distances entre deux points $A$ et $B$ sur la sphère céleste fait souvent usage du terme \textbf{mille marin} ou \textbf{mille nautique}.
+L'expression de distances entre deux points $M$ et $N$ sur la sphère céleste fait souvent usage du terme \textbf{mille marin} ou \textbf{mille nautique}.
 \begin{deffr}
 	Le mille marin ou mille nautique est la distance mesurée suivant un segment d'arc de méridien qui correspond à une longueur d'arc d'une minute (\numprint[']{1}). On s'accorde internationalement à dire qu'un mille nautique est égal à \numprint[m]{1852}. Cette unité est souvent indiquée par l'abréviation \emph{\texttt{nmi}}.
 \end{deffr}
@@ -61,104 +61,104 @@ Cette unité est souvent confondue avec le \textbf{mille géographique} qui corr
 \subsection{La distance euclidienne entre deux points sur la terre}
 \label{sec:afstand-tussen-twee}
 \begin{deffr}
-	La distance euclidienne entre deux points $A$ et $B$ (situés sur la surface terrestre) est définie mathématiquement par le segment rectiligne (ou la corde) $AB$~: cette mesure est uniquement fonction de la différence de longitude et de latitude entre les deux points (figure~\ref{fig:eucilidishAB}).
+	La distance euclidienne entre deux points $M$ et $N$ (situés sur la surface terrestre) est définie mathématiquement par le segment rectiligne (ou la corde) $AB$~: cette mesure est uniquement fonction de la différence de longitude et de latitude entre les deux points (figure~\ref{fig:eucilidishAB}).
 \end{deffr}
 \normalfont
 \begin{figure}
 	[!ht]
 	\centering \scalebox{0.8}{
 	\input{./03-REFSYSTEMS/FIGS/euclidAB.pdf_t}}
-	\caption{La distance euclidienne entre les points $A$ et $B$}
+	\caption{La distance euclidienne entre les points $M$ et $N$}
 	\label{fig:eucilidishAB}
 \end{figure}
 
 % SOME SPACE CALC FOR IN FORMULAES
-\newlength{\gnat} \settowidth{\gnat}{$\cos^2\varphi_A + \cos^2\varphi_B $}
+\newlength{\gnat} \settowidth{\gnat}{$\cos^2\varphi_M + \cos^2\varphi_N $}
 
-Pour calculer la distance euclidienne, on se base sur les coordonnées cartésiennes des points $A$ et $B$. \\
+Pour calculer la distance euclidienne, on se base sur les coordonnées cartésiennes des points $M$ et $N$. \\
 On a~:
 \begin{displaymath}
-	A = \left[
+	M = \left[
 	\begin{array}
-		[h]{c} X_A \\
-		Y_A \\
-		Z_A
+		[h]{c} X_M \\
+		Y_M \\
+		Z_M
 	\end{array}
 	\right] = \left[
 	\begin{array}
-		[h]{c} R_\oplus \cos\lambda_A \cos\varphi_A \\
-		R_\oplus \sin\lambda_A \cos\varphi_A \\
-		R_\oplus \sin\varphi_A
+		[h]{c} R_\oplus \cos\lambda_M \cos\varphi_M \\
+		R_\oplus \sin\lambda_M \cos\varphi_M \\
+		R_\oplus \sin\varphi_M
 	\end{array}
-	\right] \qquad \qquad B = \left[
+	\right] \qquad \qquad N = \left[
 	\begin{array}
-		[h]{c} X_B \\
-		Y_B \\
-		Z_B
+		[h]{c} X_N \\
+		Y_N \\
+		Z_N
 	\end{array}
 	\right] = \left[
 	\begin{array}
-		[h]{c} R_\oplus \cos\lambda_B \cos\varphi_B \\
-		R_\oplus \sin\lambda_B \cos\varphi_B \\
-		R_\oplus \sin\varphi_B
+		[h]{c} R_\oplus \cos\lambda_N \cos\varphi_N \\
+		R_\oplus \sin\lambda_N \cos\varphi_N \\
+		R_\oplus \sin\varphi_N
 	\end{array}
 	\right]
 \end{displaymath}
 de sorte que~:
 \begin{eqnarray*}
-	{D_{AB}}^2 &=& \left( R_\oplus \cos\lambda_A \cos\varphi_A - R_\oplus \cos\lambda_B \cos\varphi_B \right)^2 \\
-	&~& \quad + \left( R_\oplus \sin\lambda_A \cos\varphi_A - R_\oplus \sin\lambda_B \cos\varphi_B \right)^2 \\
-	&~& \quad + \left( R_\oplus \sin\varphi_A - R_\oplus \sin\varphi_B \right)^2 \\
+	{D_{MN}}^2 &=& \left( R_\oplus \cos\lambda_M \cos\varphi_M - R_\oplus \cos\lambda_N \cos\varphi_N \right)^2 \\
+	&~& \quad + \left( R_\oplus \sin\lambda_M \cos\varphi_M - R_\oplus \sin\lambda_N \cos\varphi_N \right)^2 \\
+	&~& \quad + \left( R_\oplus \sin\varphi_M - R_\oplus \sin\varphi_N \right)^2 \\
 	&~& \\
 	&=& {R_\oplus}^2 \times
 	\begin{array}
-		[t]{ll} \left[ ~ \right.& \left( \cos^2\lambda_A \cos^2\varphi_A + \cos^2\lambda_B \cos^2\varphi_B - 2 \cos\lambda_A \cos\varphi_A \cos\lambda_B \cos\varphi_B \right) \\
-		+ & \left( \sin^2\lambda_A \cos^2\varphi_A + \sin^2\lambda_B \cos^2\varphi_B - 2 \sin\lambda_A \cos\varphi_A \sin\lambda_B \cos\varphi_B \right) \\
-		+ & \left. \left( \sin^2\varphi_A + \sin^2\varphi_B - 2 \sin\varphi_A \sin\varphi_B \right) \right]
+		[t]{ll} \left[ ~ \right.& \left( \cos^2\lambda_M \cos^2\varphi_M + \cos^2\lambda_N \cos^2\varphi_N - 2 \cos\lambda_M \cos\varphi_M \cos\lambda_N \cos\varphi_N \right) \\
+		+ & \left( \sin^2\lambda_M \cos^2\varphi_M + \sin^2\lambda_N \cos^2\varphi_N - 2 \sin\lambda_M \cos\varphi_M \sin\lambda_N \cos\varphi_N \right) \\
+		+ & \left. \left( \sin^2\varphi_M + \sin^2\varphi_N - 2 \sin\varphi_M \sin\varphi_N \right) \right]
 	\end{array}
 	\\
 	&~& \\
 	&=& {R_\oplus}^2 \times
 	\begin{array}
-		[t]{ll} \left[ ~ \right. & \left( \cos^2\varphi_A + \cos^2\varphi_B - 2 \cos\lambda_A \cos\varphi_A \cos\lambda_B \cos\varphi_B \right) \\
-		+ & \left( \hspace*{\gnat} - 2 \sin\lambda_A \cos\varphi_A \sin\lambda_B \cos\varphi_B \right) \\
-		+ & \left. \left( \sin^2\varphi_A + \sin^2\varphi_B - 2 \sin\varphi_A \sin\varphi_B \right) \right]
+		[t]{ll} \left[ ~ \right. & \left( \cos^2\varphi_M + \cos^2\varphi_N - 2 \cos\lambda_M \cos\varphi_M \cos\lambda_N \cos\varphi_N \right) \\
+		+ & \left( \hspace*{\gnat} - 2 \sin\lambda_M \cos\varphi_M \sin\lambda_N \cos\varphi_N \right) \\
+		+ & \left. \left( \sin^2\varphi_M + \sin^2\varphi_N - 2 \sin\varphi_M \sin\varphi_N \right) \right]
 	\end{array}
 	\\
 	&~& \\
 	&=& 2 {R_\oplus}^2 \times
 	\begin{array}
-		[t]{rl} \left( 1 - \right. & \cos\lambda_A \cos\varphi_A \cos\lambda_B \cos\varphi_B \\
-		\left. - \right.& \sin\lambda_A \cos\varphi_A \sin\lambda_B \cos\varphi_B \\
-		\left. - \right.& \left. \sin\varphi_A \sin\varphi_B \right)
+		[t]{rl} \left( 1 - \right. & \cos\lambda_M \cos\varphi_M \cos\lambda_N \cos\varphi_N \\
+		\left. - \right.& \sin\lambda_M \cos\varphi_M \sin\lambda_N \cos\varphi_N \\
+		\left. - \right.& \left. \sin\varphi_M \sin\varphi_N \right)
 	\end{array}
 	\\
 	&~& \\
 	&=& 2 {R_\oplus}^2 \times
 	\begin{array}
-		[t]{rl} \left[ 1 - \right. & \left( \cos\lambda_A \cos\lambda_B + \sin\lambda_A \sin\lambda_B \right) \cos\varphi_A \cos\varphi_B \\
-		\left. - \right.& \left. \sin\varphi_A \sin\varphi_B \right]
+		[t]{rl} \left[ 1 - \right. & \left( \cos\lambda_M \cos\lambda_N + \sin\lambda_M \sin\lambda_N \right) \cos\varphi_M \cos\varphi_N \\
+		\left. - \right.& \left. \sin\varphi_M \sin\varphi_N \right]
 	\end{array}
 	\\
-	&=& 2 {R_\oplus}^2 \times \left[ 1 - \cos \left( \lambda_A - \lambda_B \right) \cos\varphi_A \cos\varphi_B - \sin\varphi_A \sin\varphi_B \right]
+	&=& 2 {R_\oplus}^2 \times \left[ 1 - \cos \left( \lambda_M - \lambda_N \right) \cos\varphi_M \cos\varphi_N - \sin\varphi_M \sin\varphi_N \right]
 \end{eqnarray*}
 de sorte que la distance euclidienne est déterminée par~:
 \begin{equation}
-	\label{eq:gc-5} D_{AB} = \sqrt{2} R_\oplus \times \left[ 1 - \cos \left( \lambda_A - \lambda_B \right) \cos\varphi_A \cos\varphi_B - \sin\varphi_A \sin\varphi_B \right]^{1/2}
+	\label{eq:gc-5} D_{MN} = \sqrt{2} R_\oplus \times \left[ 1 - \cos \left( \lambda_M - \lambda_N \right) \cos\varphi_M \cos\varphi_N - \sin\varphi_M \sin\varphi_N \right]^{1/2}
 \end{equation}
-On ne doit pas perdre de vue que cette distance entre $A$ et $B$ est la distance la plus courte suivant la norme euclidienne mais que cela exige qu'un tunnel soit creusé entre les deux points. Cette distance est donc sans utilité pratique.
+On ne doit pas perdre de vue que cette distance entre $M$ et $N$ est la distance la plus courte suivant la norme euclidienne mais que cela exige qu'un tunnel soit creusé entre les deux points. Cette distance est donc sans utilité pratique.
 
 \subsection{L'orthodromie ou distance la plus courte sur terre entre deux points}
 \label{sec:orth-kortste-afst}
 \begin{deffr}
-	L'orthodromie (ou la distance la plus courte) entre deux points $A$ et $B$ est formée par le segment d'arc du grand cercle qui relie des deux points entre eux. La longueur de cet arc, exprimée en mille, correspond à la grandeur de l'angle $\widehat{AOB}$ mesuré au centre $O$ de la terre et exprimé en unités de minutes d'arc. Cette distance est désignée par $D_{AB}^{\mbox{ortho}}$ (figure~\ref{fig:orthoAB})
+	L'orthodromie (ou la distance la plus courte) entre deux points $M$ et $N$ est formée par le segment d'arc du grand cercle qui relie des deux points entre eux. La longueur de cet arc, exprimée en mille, correspond à la grandeur de l'angle $\widehat{MON}$ mesuré au centre $O$ de la terre et exprimé en unités de minutes d'arc. Cette distance est désignée par $D_{MN}^{\mbox{ortho}}$ (figure~\ref{fig:orthoAB})
 \end{deffr}
 \normalfont
 \begin{figure}
 	[!ht]
 	\centering \scalebox{0.8}{
 	\input{./03-REFSYSTEMS/FIGS/orthoAB.pdf_t}}
-	\caption{La distance orthodromique entre les points $A$ et $B$}
+	\caption{La distance orthodromique entre les points $M$ et $N$}
 	\label{fig:orthoAB}
 \end{figure}
 
@@ -166,51 +166,51 @@ La distance suivant l'orthodromie peut être calculée de deux manières différ
 \begin{inparaenum}
 	[(a)]
 	\item en utilisant le triangle de position, et
-	\item en analysant l'angle au centre $\widehat{AOB}$ via la trigonométrie plane.
+	\item en analysant l'angle au centre $\widehat{MON}$ via la trigonométrie plane.
 \end{inparaenum}
 
 \subsubsection{Méthode 1~: Le triangle de position}
 \label{sec:positiedriehoek-1}
 
-Le triangle de position est formé par les angles $A$, $B$ et le pôle nord $P$ (figure~\ref{fig:orthoAB}). On reconnaît les éléments suivants~:
+Le triangle de position est formé par les angles $M$, $N$ et le pôle nord $P$ (figure~\ref{fig:orthoAB}). On reconnaît les éléments suivants~:
 \begin{displaymath}
 	\begin{array}{l}
-		b = \frac{\pi}{2} - \varphi_A \\
-		c = \frac{\pi}{2} - \varphi_B \\
-		A = \lambda_B - \lambda_A
+		b = \frac{\pi}{2} - \varphi_M \\
+		c = \frac{\pi}{2} - \varphi_N \\
+		A = \lambda_N - \lambda_M
 	\end{array}
 \end{displaymath}
 de sorte que le côté $a$ du triangle de position représente la distance orthodromique entre les deux points. Par l'application de la formule fondamentale~(\ref{eq:cosregel}) à ce côté, on obtient~:
 \begin{eqnarray*}
-	\cos a &=& \cos \left( \frac{\pi}{2} - \varphi_A \right) \cos \left( \frac{\pi}{2} - \varphi_B \right) + \sin \left( \frac{\pi}{2} - \varphi_A \right) \sin \left( \frac{\pi}{2} - \varphi_B \right) \cos \left( \lambda_B - \lambda_A \right) \\
-	&=& \sin\varphi_A \sin\varphi_B + \cos\varphi_A \cos\varphi_B \cos \left( \lambda_B - \lambda_A \right)
+	\cos a &=& \cos \left( \frac{\pi}{2} - \varphi_M \right) \cos \left( \frac{\pi}{2} - \varphi_N \right) + \sin \left( \frac{\pi}{2} - \varphi_M \right) \sin \left( \frac{\pi}{2} - \varphi_N \right) \cos \left( \lambda_N - \lambda_M \right) \\
+	&=& \sin\varphi_M \sin\varphi_N + \cos\varphi_M \cos\varphi_N \cos \left( \lambda_N - \lambda_M \right)
 \end{eqnarray*}
 de sorte que la distance orthodromique exprimée en radians est donnée par~:
 \begin{displaymath}
-	a = \arccos \left[ \sin\varphi_A \sin\varphi_B + \cos\varphi_A \cos\varphi_B \cos \left( \lambda_B - \lambda_A \right) \right]
+	a = \arccos \left[ \sin\varphi_M \sin\varphi_N + \cos\varphi_M \cos\varphi_N \cos \left( \lambda_N - \lambda_M \right) \right]
 \end{displaymath}
 La conversion en unités de minutes d'arc, et par conséquent en milles marins, se déroule en divisant par $\sin\numprint[']{1}$~:
 \begin{equation}
-	\label{eq:gc-4} D_{AB}^{\mbox{ortho}} = \frac{1}{\sin\numprint[']{1}} \times \arccos \left[ \cos \left( \lambda_A - \lambda_B \right) \cos\varphi_A \cos\varphi_B + \sin\varphi_A \sin\varphi_B \right]
+	\label{eq:gc-4} D_{MN}^{\mbox{ortho}} = \frac{1}{\sin\numprint[']{1}} \times \arccos \left[ \cos \left( \lambda_M - \lambda_N \right) \cos\varphi_M \cos\varphi_N + \sin\varphi_M \sin\varphi_N \right]
 \end{equation}
 \begin{remfr}
-	La formule~(\ref{eq:gc-4}) prend comme point de départ que les angles et les résultats des fonctions trigonométriques sont exprimés en radians. Si on dispose d'une calculatrice qui a la possibilité de calculer en \textbf{\textsc{deg}}\footnote{\textsc{deg} indique l'utilisation de degrés décimaux pour l'expression des valeurs d'angles.}, la distance orthodromique peut être obtenue par $D_{AB}^{\mbox{ortho}} = 60 \times \arccos \left[ \cos \left( \lambda_A - \lambda_B \right) \cos\varphi_A \cos\varphi_B + \sin\varphi_A \sin\varphi_B \right]$
+	La formule~(\ref{eq:gc-4}) prend comme point de départ que les angles et les résultats des fonctions trigonométriques sont exprimés en radians. Si on dispose d'une calculatrice qui a la possibilité de calculer en \textbf{\textsc{deg}}\footnote{\textsc{deg} indique l'utilisation de degrés décimaux pour l'expression des valeurs d'angles.}, la distance orthodromique peut être obtenue par $D_{MN}^{\mbox{ortho}} = 60 \times \arccos \left[ \cos \left( \lambda_M - \lambda_N \right) \cos\varphi_M \cos\varphi_N + \sin\varphi_M \sin\varphi_N \right]$
 \end{remfr}
 
-\subsubsection{Méthode 2~: Analyse de l'angle $\widehat{AOB}$ via la trigonométrie plane}
+\subsubsection{Méthode 2~: Analyse de l'angle $\widehat{MON}$ via la trigonométrie plane}
 \label{sec:Analyse-hoek-wideh}
 
-L'angle $\widehat{AOB}$ est le double de l'angle au centre $\widehat{AOT}$, dont le point $T$ est situé au milieu de la corde (ou de la distance euclidienne) $AB$. Dans le triangle rectangle $AOT$ on a que~:
+L'angle $\widehat{MON}$ est le double de l'angle au centre $\widehat{MOT}$, dont le point $T$ est situé au milieu de la corde (ou de la distance euclidienne) $AB$. Dans le triangle rectangle $AOT$ on a que~:
 \begin{displaymath}
-	\sin\widehat{AOT} = \frac{D_{AT}}{D_{OA}}
+	\sin\widehat{MOT} = \frac{D_{MT}}{D_{OM}}
 \end{displaymath}
-où la distance $D_{OA}$ est égale au rayon $R_\oplus$ de la terre et le segment de corde $D_{AT}$ vaut la moitié de la distance euclidienne $D_{AB}$ entre les points $A$ et $B$. On obtient~:
+où la distance $D_{OM}$ est égale au rayon $R_\oplus$ de la terre et le segment de corde $D_{MT}$ vaut la moitié de la distance euclidienne $D_{MN}$ entre les points $M$ et $N$. On obtient~:
 \begin{eqnarray*}
-	\widehat{AOB} &=& 2 \times \arcsin \left\{ \left[ \frac{1 - \cos \left( \lambda_A - \lambda_B \right) \cos\varphi_A \cos\varphi_B - \sin\varphi_A \sin\varphi_B }{2} \right]^{1/2} \right\}
+	\widehat{MON} &=& 2 \times \arcsin \left\{ \left[ \frac{1 - \cos \left( \lambda_M - \lambda_N \right) \cos\varphi_M \cos\varphi_N - \sin\varphi_M \sin\varphi_N }{2} \right]^{1/2} \right\}
 \end{eqnarray*}
-La valeur de l'angle $\widehat{AOB}$ est exprimée en radians. La conversion en minutes d'arcs, correspondant donc au nombre de milles nautiques, est réalisée en divisant par $\sin\numprint[']{1}$. La distance orthodromique est donnée par~:
+La valeur de l'angle $\widehat{MON}$ est exprimée en radians. La conversion en minutes d'arcs, correspondant donc au nombre de milles nautiques, est réalisée en divisant par $\sin\numprint[']{1}$. La distance orthodromique est donnée par~:
 \begin{equation}
-	\label{eq:3} D_{AB}^{\mbox{ortho}} = \frac{2}{\sin\numprint[']{1}} \times \arcsin \left\{ \left[ \frac{1 - \cos \left( \lambda_A - \lambda_B \right) \cos\varphi_A \cos\varphi_B - \sin\varphi_A \sin\varphi_B }{2} \right]^{1/2} \right\}
+	\label{eq:3} D_{MN}^{\mbox{ortho}} = \frac{2}{\sin\numprint[']{1}} \times \arcsin \left\{ \left[ \frac{1 - \cos \left( \lambda_M - \lambda_N \right) \cos\varphi_M \cos\varphi_N - \sin\varphi_M \sin\varphi_N }{2} \right]^{1/2} \right\}
 \end{equation}
 La formule~(\ref{eq:3}) peut être simplifiée en se basant sur l'égalité suivante~:
 \begin{displaymath}
@@ -222,9 +222,9 @@ de sorte que~:
 	~ &=& 1 - 2 k^2 \\
 	2 \times \arcsin(k) &=& \arccos \left( 1 - 2 k^2 \right)
 \end{eqnarray*}
-On en déduit la forme simplifiée pour le calcul de la distance orthodromique entre les points $A$ et $B$~:
+On en déduit la forme simplifiée pour le calcul de la distance orthodromique entre les points $M$ et $N$~:
 \begin{displaymath}
-	D_{AB}^{\mbox{ortho}} = \frac{1}{\sin\numprint[']{1}} \times \arccos \left[ \cos \left( \lambda_A - \lambda_B \right) \cos\varphi_A \cos\varphi_B + \sin\varphi_A \sin\varphi_B \right]
+	D_{MN}^{\mbox{ortho}} = \frac{1}{\sin\numprint[']{1}} \times \arccos \left[ \cos \left( \lambda_M - \lambda_N \right) \cos\varphi_M \cos\varphi_N + \sin\varphi_M \sin\varphi_N \right]
 \end{displaymath}
 ce qui correspond à la formule~(\ref{eq:gc-4}) trouvée suivant la première méthode.
 
@@ -239,56 +239,58 @@ La navigation la plus simple est réalisée lorsque le navigateur se déplace su
 \begin{figure}
 	[!ht]
 	\centering
-	\includegraphics[width=0.66\linewidth]{./03-REFSYSTEMS/FIGS/loxo2}
-	\caption{Quelques exemples de loxodromies (bleu) et d'orthodromies (rouge)}
+	\includegraphics[width=0.66\linewidth]{./03-REFSYSTEMS/FIGS/Loxodromie-tr.png}
+	\caption{La loxodromie à un azimuth constant $A = \beta$}
 	\label{fig:loxovsortho}
 \end{figure}
-La figure~\ref{fig:loxovsortho} reprend quelques exemples de loxodromies et d'orthodromies entre les mêmes points de départ et d'arrivée.
+
 
 La loxodromie est une ligne à double courbure, ce qui implique que les points d'une loxodromie ne sont pas situés dans un seul plan, ce qui est en opposition avec les points de l'orthodromie. Entre deux points sur terre, on peut calculer différentes loxodromies en fonction de la valeur de l'azimut initial (constant) choisit (figure~\ref{fig:loxovertrek}).
 \begin{figure}
 	[!ht]
 	\centering
-	\includegraphics[width=\linewidth]{./03-REFSYSTEMS/FIGS/loxo1}
-	\caption{La loxodromie en fonction de l'azimut de départ}
+	\includegraphics[width=\linewidth]{./03-REFSYSTEMS/FIGS/orto-loxo-3.jpg}
+	\caption{La loxodromie ``directe'' entre 2 points}
 	\label{fig:loxovertrek}
 \end{figure}
+
 Il y a cependant deux cas particuliers de loxodromies dont tous les points sont situés dans un seul plan~:
-\begin{inparaenum}
-	[(a)]
+\begin{inparaenum}[(a)]
 	\item les points de départ et d'arrivée sont situés sur le même parallèle ou sur l'équateur et l'azimut instauré vaut $A' = \pm\degprint{90}$, et
 	\item les deux points se trouvent sur le même méridien et l'azimut instauré vaut $A' = \pm\degprint{0}$, de sorte que la loxodromie correspond à un segment d'arc de méridien.
 \end{inparaenum}
 
-Sur une carte de Mercator\footnote{La projection de Mercator est une projection cylindrique directe conforme dont les méridiens et les parallèles sont représentés par des droites qui sont mutuellement parallèles. Les méridiens restent perpendiculaires aux parallèles.}, les méridiens sont représentés suivant des lignes parallèles et verticales dont les angles sont conservés tandis que les distances se déforment (figure~\ref{fig:mercator}). La déformation de la distance est uniquement fonction de la latitude $\varphi$ du point considéré.
-\begin{figure}
-	[!ht]
-	\centering
-	\includegraphics[width=.9\linewidth]{./03-REFSYSTEMS/FIGS/mercator.png}
-	\caption{La projection de Mercator}
-	\label{fig:mercator}
-\end{figure}
+% Sur une carte de Mercator\footnote{La projection de Mercator est une projection cylindrique directe conforme dont les méridiens et les parallèles sont représentés par des droites qui sont mutuellement parallèles. Les méridiens restent perpendiculaires aux parallèles.}, les méridiens sont représentés suivant des lignes parallèles et verticales dont les angles sont conservés tandis que les distances se déforment (figure~\ref{fig:mercator}). La déformation de la distance est uniquement fonction de la latitude $\varphi$ du point considéré.
+% \begin{figure}
+% 	[!ht]
+% 	\centering
+% 	\includegraphics[width=.9\linewidth]{./03-REFSYSTEMS/FIGS/mercator.png}
+% 	\caption{La projection de Mercator}
+% 	\label{fig:mercator}
+% \end{figure}
 
 Sur une terre sphérique, la longueur d'un parallèle $\varphi$ par rapport à l'équateur est modifiée suivant le facteur $\cos\varphi$, comme le montre le raisonnement suivant (figure~\ref{fig:breedteschrink})~:
 \begin{figure}
 	[!ht]
-	\centering \scalebox{0.8}{
+	\centering \scalebox{1.2}{
 	\input{./03-REFSYSTEMS/FIGS/breedteschrink.pdf_t}}
 	\caption{La réduction en longueur suivant la latitude}
 	\label{fig:breedteschrink}
 \end{figure}
-La différence de longitude entre les méridiens passant par les points $A$ et $B$ (et par les points $C$ et $D$) est constante, bien que la distance ($s_{AB}$ et $s_{CD}$ exprimée en unité de longueur) diminue à mesure que l'on se déplace de l'équateur vers les pôles. Cela correspond à un rétrécissement (\emph{shrink}) des distances correspondantes. Comparons la distance à la hauteur du parallèle avec la distance mesurée sur l'équateur entre les points $A$ et $B$~:
+La différence de longitude entre les méridiens passant par les points $M$ et $N$ (et par les points $C$ et $D$) est constante, bien que la distance ($s_{MN}$ et $s_{CD}$ exprimée en unité de longueur) diminue à mesure que l'on se déplace de l'équateur vers les pôles. Cela correspond à un rétrécissement (\emph{shrink}) des distances correspondantes. Comparons la distance à la hauteur du parallèle avec la distance mesurée sur l'équateur entre les points $M$ et $N$~:
 \begin{eqnarray*}
-	s_{AB} &=& R_\oplus \times \Delta\lambda \\
+	s_{MN} &=& R_\oplus \times \Delta\lambda \\
 	s_{CD} &=& R_{//} \times \Delta\lambda \\
 	&=& R_\oplus \cos\varphi \times \Delta\lambda \\
 \end{eqnarray*}
-La différence en distance est donc fonction de la latitude et elle est mise à l'échelle par le facteur $\cos\varphi$ sur une terre sphérique. Puisque que la projection de Mercator représente les méridiens par des droites parallèles, la distance sur l'équateur est conservée pour chaque parallèle après projection. Cela correspond à un élargissement $\sigma(\varphi)$ de la distance pour chaque parallèle suivant le facteur $\sigma(\varphi) = \sec\varphi = \frac{1}{\cos\varphi}$. Ce raisonnement peut être étendu au véritable modèle mathématique de la terre, qui est une ellipsoïde de révolution ayant un demi grand axe $a$ et une excentricité $e$\footnote{Le demi grand axe et l'excentricité de la terre valent (suivant le modèle WGS84)~: $a=\numprint[m]{6378137.0}$ et $e \approx 0,0818$.}. Le rayon utilisé est posé égal au demi grand axe $a$ et l'élargissement $\sigma(\varphi)$ causé par l'application de la projection de Mercator est égal à~:
-\begin{displaymath}
-	\sigma(\varphi) = \frac{ \left( 1-e^2 \right) \sec\varphi}{1-e^2 \sin^2\varphi}
-\end{displaymath}
+La différence en distance est donc fonction de la latitude et elle est mise à l'échelle par le facteur $\cos\varphi$ sur une terre sphérique.
 
-Considérons sur la sphère céleste de rayon $R_\oplus$ une loxodromie à partir d'un point de départ $A$ jusqu'au point d'arrivée $B$ suivant un azimut $A'$. La figure~\ref{fig:lengteloxodroom} présente un segment infiniment petit de cette loxodromie qui est situé entre les points intermédiaires $M$ et $P$ dont les coordonnées sont déterminées par~:
+% Puisque que la projection de Mercator représente les méridiens par des droites parallèles, la distance sur l'équateur est conservée pour chaque parallèle après projection. Cela correspond à un élargissement $\sigma(\varphi)$ de la distance pour chaque parallèle suivant le facteur $\sigma(\varphi) = \sec\varphi = \frac{1}{\cos\varphi}$. Ce raisonnement peut être étendu au véritable modèle mathématique de la terre, qui est une ellipsoïde de révolution ayant un demi grand axe $a$ et une excentricité $e$\footnote{Le demi grand axe et l'excentricité de la terre valent (suivant le modèle WGS84)~: $a=\numprint[m]{6378137.0}$ et $e \approx 0,0818$.}. Le rayon utilisé est posé égal au demi grand axe $a$ et l'élargissement $\sigma(\varphi)$ causé par l'application de la projection de Mercator est égal à~:
+% \begin{displaymath}
+% 	\sigma(\varphi) = \frac{ \left( 1-e^2 \right) \sec\varphi}{1-e^2 \sin^2\varphi}
+% \end{displaymath}
+
+Considérons sur la sphère céleste de rayon $R_\oplus$ une loxodromie à partir d'un point de départ $M$ jusqu'au point d'arrivée $N$ suivant un azimut $A'$. La figure~\ref{fig:lengteloxodroom} présente un segment infiniment petit de cette loxodromie qui est situé entre les points intermédiaires $M$ et $P$ dont les coordonnées sont déterminées par~:
 \begin{displaymath}
 	M(\lambda,\varphi) \qquad P(\lambda+d\lambda,\varphi+d\varphi)
 \end{displaymath}
@@ -310,18 +312,26 @@ L'équation~(\ref{eq:8}) donne~:
 	\cos\varphi d\lambda &=& d\varphi \tan A \\
 	\frac{d\varphi}{\cos\varphi} &=& \frac{d\lambda}{\tan A}
 \end{eqnarray*}
-Après intégration, en tenant compte de la valeur constante de l'angle $A$, on obtient que l'équation suivante est valable pour chaque paire de points d'une loxodromie~:
+Après intégration, en tenant compte de la valeur constante de l'angle $M$, on obtient que l'équation suivante est valable pour chaque paire de points d'une loxodromie~:
 \begin{displaymath}
 	ln \left[ \tan \left( \frac{\varphi}{2} + \frac{\pi}{4} \right) \right] = \frac{\lambda}{\tan A} + \mbox{C}
 \end{displaymath}
 où $\mbox{C}$ est une constante d'intégration.
 
-Puisque la distance $ds$ entre les points $M$ et $P$ suivant la loxodromie peut être calculée dans le triangle rectangle courbé de la figure~\ref{fig:lengteloxodroom}, l'intégration entre le point de départ $A$ et le point d'arrivée $B$ de la loxodromie mène à la relation suivante~:
+Puisque la distance élémentaire $ds$ entre les points $M$ et $P$ suivant la loxodromie peut être calculée dans le triangle rectangle courbé de la figure~\ref{fig:lengteloxodroom}, l'intégration entre le point de départ $M$ et le point d'arrivée $N$ de la loxodromie mène à la relation suivante~:
 \begin{eqnarray}
 	\nonumber ds &=& \frac{ds_m}{\cos A} = \frac{R_\oplus d\varphi}{\cos A} \\
-	\nonumber s_{AB} &=& \int_A^B ds = \int_A^B \frac{R_\oplus d\varphi}{\cos A} = \frac{R_\oplus}{\cos A} \int_A^B d\varphi \\
-	\label{eq:6} s_{AB} &=& \frac{R_\oplus}{\cos A} \left| \varphi_B - \varphi_A \right|
+	\nonumber s_{MN} &=& \int_M^B ds = \int_M^B \frac{R_\oplus d\varphi}{\cos A} = \frac{R_\oplus}{\cos A} \int_M^B d\varphi \\
+	\label{eq:6} s_{MN} &=& \frac{R_\oplus}{\cos A} \left| \varphi_N - \varphi_M \right|
 \end{eqnarray}
+
+La détermination de la loxodromie directe entre $M$ et $N$ se déroule comme suit~:
+\begin{compactenum}
+	\item détermination de l'azimut $M$ à utiliser en appliquant la formule~\ref{eq:gc-18} dans les points de départ et d'arrivée $M$ et $N$, la constante $\mbox{C} $ s'éliminé,
+
+	\item ensuite la distance loxodromique $D^{\mbox{loxo}}_{MN}$ est calculée en appliquant la formule~\ref{eq:6}.
+\end{compactenum}
+
 \begin{remfr}
 	Dans la formule~\ref{eq:6} on prend la valeur absolue de la différence de latitude puisqu'une distance est toujours positive et que nous ne savons pas si la latitude du point de départ est plus grande ou plus petite que celle du point d'arrivée.
 \end{remfr}
@@ -336,22 +346,22 @@ Puisque la distance $ds$ entre les points $M$ et $P$ suivant la loxodromie peut 
 % %\begin{oeffr}
 % \Opensolutionfile{./OEFENINGEN/oeforthodromie_fr}[./OEFENINGEN/oeforthodromie_fr]
 % \begin{ex}
-% 	{La distance euclidienne, l'orthodromie et la loxodromie} Calculez la distance euclidienne, orthodromique et loxodromique (azimut instaur\'e $A' = \degprint{0}$) entre deux points $A$ et $B$ situ\'es sur le cercle polaire arctique. La diff\'erence de longitude $\lambda_B - \lambda_A$ vaut exactement $\degprint{180}$.
+% 	{La distance euclidienne, l'orthodromie et la loxodromie} Calculez la distance euclidienne, orthodromique et loxodromique (azimut instaur\'e $A' = \degprint{0}$) entre deux points $M$ et $N$ situ\'es sur le cercle polaire arctique. La diff\'erence de longitude $\lambda_N - \lambda_M$ vaut exactement $\degprint{180}$.
 % 	\begin{solution1}
 % 		~\\
-% 		\rule{\linewidth}{.51pt} La latitude du cercle polaire arctique vaut $\varphi = \degprint{90} - \epsilon$, o\`u l'inclinaison de l'\'ecliptique est \'egale \`a $\epsilon \approx \dmprint{23}{27}$, de sorte que $\varphi_A = \varphi_B = \dmprint{66}{33} = \degprint{66.55} = \radprint{1.1615166172}$.
+% 		\rule{\linewidth}{.51pt} La latitude du cercle polaire arctique vaut $\varphi = \degprint{90} - \epsilon$, o\`u l'inclinaison de l'\'ecliptique est \'egale \`a $\epsilon \approx \dmprint{23}{27}$, de sorte que $\varphi_M = \varphi_N = \dmprint{66}{33} = \degprint{66.55} = \radprint{1.1615166172}$.
 
 % 		La distance euclidienne est donn\'ee par la relation~(\vref{eq:5})~:
 % 		\begin{eqnarray*}
-% 			D_{AB} &=& \sqrt{2} R_\oplus \times \left[ 1 - \cos \left( \lambda_A - \lambda_B \right) \cos\varphi_A \cos\varphi_B - \sin\varphi_A \sin\varphi_B \right]^{1/2} \\
+% 			D_{MN} &=& \sqrt{2} R_\oplus \times \left[ 1 - \cos \left( \lambda_M - \lambda_N \right) \cos\varphi_M \cos\varphi_N - \sin\varphi_M \sin\varphi_N \right]^{1/2} \\
 % 			&=& \sqrt{2} \times \numprint[\kilo\meter]{6366.2} \times 0.562784351524 \\
 % 			&=& \numprint[\kilo\meter]{5066.841} \\
 % 			&=& \numprint[nmi]{2735.875}
 % 		\end{eqnarray*}
 
-% 		Dans ce cas-ci, l'orthodromie est le segment d'arc de grand cercle qui contient les deux points $A$ et $B$ ainsi que le p\^ole nord $P$. Elle correspond donc au m\'eridien des deux points. La distance orthodromique est d\'etermin\'ee par l'\'equation~(\vref{eq:gc-4})~:
+% 		Dans ce cas-ci, l'orthodromie est le segment d'arc de grand cercle qui contient les deux points $M$ et $N$ ainsi que le p\^ole nord $P$. Elle correspond donc au m\'eridien des deux points. La distance orthodromique est d\'etermin\'ee par l'\'equation~(\vref{eq:gc-4})~:
 % 		\begin{eqnarray*}
-% 			D_{AB}^{\mbox{ortho}} &=& \frac{1}{\sin\numprint[']{1}} \times \arccos \left[ \cos \left( \lambda_A - \lambda_B \right) \cos\varphi_A \cos\varphi_B + \sin\varphi_A \sin\varphi_B \right] \\
+% 			D_{MN}^{\mbox{ortho}} &=& \frac{1}{\sin\numprint[']{1}} \times \arccos \left[ \cos \left( \lambda_M - \lambda_N \right) \cos\varphi_M \cos\varphi_N + \sin\varphi_M \sin\varphi_N \right] \\
 % 			&=& \frac{1}{\sin\numprint[']{1}} \times \arccos \left( 0.683273773680799 \right) \\
 % 			&=& 3437.74681926631 \times 0.818559419185341 \\
 % 			&=& \numprint[nmi]{2814.000} \\

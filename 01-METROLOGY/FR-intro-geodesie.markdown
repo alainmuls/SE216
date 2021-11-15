@@ -14,7 +14,7 @@
         * en passant par \alert{l'administration du propriété foncière}
     + Domaines
         * \alert{topographie}, \alert{photogrammétrie}
-        * détermination du \alert{champ gravitationnel} de la terre(*) 
+        * détermination du \alert{champ gravitationnel} de la terre
         * les \alert{mouvements} de la terre, la msure des \alert{déformations} 
         * ...
     + Actualisation de la définition

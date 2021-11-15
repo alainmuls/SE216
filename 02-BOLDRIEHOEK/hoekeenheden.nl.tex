@@ -19,9 +19,9 @@ Het boogsegment van een cirkel en haar hoek in het middelpunt worden beide gemet
 			\label{fig:hoekboog}
 		\end{center}
 	\end{figure}
-	\item[de zestigdelige of tiendelige graad] ([\degprint{1}]) vormt het 360$^e$ deel van de cirkelomtrek. Haar onderverdelingen kunnen zestigdelig (\degprint{1} = \mindegprint{60} en \mindegprint{1} = \secdegprint{60}) of tiendelig zijn. {\vbnl{\dmsprint{137}{45}{12.73} = \degprint{137.7535361}}}
+	\item[de zestigdelige of tiendelige graad] ([\degprint{1}]) vormt het 360$^e$ deel van de cirkelomtrek. Haar onderverdelingen kunnen zestigdelig (\degprint{1} = \mindegprint{60} en \mindegprint{1} = \secdegprint{60}) of tiendelig zijn. {\vbnl{\dmsprint{137}{45}{12.73} = \degprint{137.753536}}}
 	\item[de gon] ([$^g$]) vormt het 400$^e$ deel van de cirkelomtrek. Zijn onderverdelingen zijn decimaal (\gonprint{1} = \mingonprint{100} en \mingonprint{1} = \secgonprint{100}) {\vbnl{\gmsprint{153}{05}{94.846} = \gonprint{153.0594846}}}
-	\item[het uur] ([$^h$]) vormt het 24$^e$ deel van de cirkelomtrek. Haar onderverdelingen zijn zestigdelig (\hrprint{1} = \minhrprint{60} en \minhrprint{1} = \sechrprint{60}) of tiendelig. {\vbnl{\hmsprint{9}{11}{00.849} = \hrprint{9.18356907}}}
+	\item[het uur] ([$^h$]) vormt het 24$^e$ deel van de cirkelomtrek. Haar onderverdelingen zijn zestigdelig (\hrprint{1} = \minhrprint{60} en \minhrprint{1} = \sechrprint{60}) of tiendelig. {\vbnl{\hmsprint{9}{11}{00.849} = \hrprint{9.1835691}}}
 \end{compactdesc}
 
 Figuur~\ref{fig:verhouding} geeft een voorstelling van hoe de verschillende eenheden van hoek zich tot elkaar verhouden\footnote{De gon werd niet voorgesteld voor duidelijkheid in figuur~\ref{fig:verhouding}. Een hoek van $\gonprint{1}$ is net iets kleiner dan een hoek van $\degprint{1}$.}.
@@ -42,7 +42,9 @@ aangezien bij het invoeren van deze waarde in de rekenmachine het gevaar bestaat
 	\gmsprint{134}{07}{34.62} \qquad \mbox{JUIST}
 \end{displaymath}
 
-De omrekening van een hoekeenheid naar een andere hoekeenheid steunt op de toepassing van de regel van drie. Aangezien de radiaal de mathematisch eenheid voor hoek of boog is, wordt er aangeraden om steeds met deze eenheid te werken, hoewel dit strikt genomen geen vereiste is. De volgende formules geven een overzicht van een mogelijke omrekening.
+De omrekening van een hoekeenheid naar een andere hoekeenheid steunt op de toepassing van de regel van drie. Aangezien de radiaal de mathematisch eenheid voor hoek of boog is, wordt er aangeraden om steeds met deze eenheid te werken, hoewel dit strikt genomen geen vereiste is.
+
+De volgende formules geven een overzicht van een mogelijke omrekening.
 \begin{eqnarray*}
 	\dmsprint{137}{45}{12.73} &=& 137 + \frac{ \left( 45 + \frac{12,73}{60} \right)}{60} = \degprint{137.7535361} \\
 	&=& \numprint{137.7535361} \times \frac{\pi}{180} = \radprint{2.40425276} \\
@@ -87,23 +89,7 @@ Binnen deze cursus richten we onze aandacht naar de geocentrische\footnote{Het b
 	\end{array}
 	\right]
 \end{displaymath}
-Deze voorstelling van de geografische positie van een plaats op aarde is niet bruikbaar~: het is moeilijk om voor te stellen waar dit punt gelegen is op het oppervlakte van de aarde. Een visuele voorstelling van deze positie wordt bekomen door het bolvormige aspect van de aarde te vertalen in een sferische voorstelling en leidt tot de definitie van \textbf{sferische} of \textbf{bolvormige referentiesystemen} (Hoofdstuk~\ref{cha:richtingsindicatoren}). De sferische coördinaten $(\alpha,\beta,r)$ (Figuur~\ref{fig:cartrefsyst}) worden getransformeerd naar en van de cartesische coördinaten door~:
-\begin{equation}
-	\label{eq:map-1} \left\{
-	\begin{array}
-		[!ht]{lll} x &=& r \cos\alpha \cos\beta \\
-		y &=& r \sin\alpha \cos\beta \\
-		z &=& r \sin\beta
-	\end{array}
-	\right. \qquad\qquad \left\{
-	\begin{array}
-		[!ht]{lll} r &=& \sqrt{x^2 + y^2 + z^2} \\
-		\alpha &=& \arctan\frac{y}{x} \\
-		\beta &=& \arctan\frac{z}{\sqrt{x^2 + y^2}}
-	\end{array}
-	\right.
-\end{equation}
-Dikwijls wordt de hoek $\delta$ vervangen door haar complement $\beta = \degprint{90} - \delta$, waardoor de transformatieformules gegeven worden door~:
+Deze voorstelling van de geografische positie van een plaats op aarde is niet bruikbaar~: het is moeilijk om voor te stellen waar dit punt gelegen is op het oppervlakte van de aarde. Een visuele voorstelling van deze positie wordt bekomen door het bolvormige aspect van de aarde te vertalen in een sferische voorstelling en leidt tot de definitie van \textbf{sferische} of \textbf{bolvormige referentiesystemen} (Hoofdstuk~\ref{cha:richtingsindicatoren}). De sferische coördinaten $(\alpha,\delta,r)$ (Figuur~\ref{fig:cartrefsyst}) worden getransformeerd naar en van de cartesische coördinaten door~:
 \begin{equation}
 	\label{eq:angle-2} \left\{
 	\begin{array}
@@ -116,6 +102,22 @@ Dikwijls wordt de hoek $\delta$ vervangen door haar complement $\beta = \degprin
 		[!ht]{lll} r &=& \sqrt{x^2 + y^2 + z^2} \\
 		\alpha &=& \arctan\frac{y}{x} \\
 		\delta &=& \arctan\frac{\sqrt{x^2 + y^2}}{z}
+	\end{array}
+	\right.
+\end{equation}
+Dikwijls wordt de hoek $\delta$ vervangen door haar complement $\beta = \degprint{90} - \delta$, waardoor de transformatieformules gegeven worden door~:
+\begin{equation}
+	\label{eq:map-1} \left\{
+	\begin{array}
+		[!ht]{lll} x &=& r \cos\alpha \cos\beta \\
+		y &=& r \sin\alpha \cos\beta \\
+		z &=& r \sin\beta
+	\end{array}
+	\right. \qquad\qquad \left\{
+	\begin{array}
+		[!ht]{lll} r &=& \sqrt{x^2 + y^2 + z^2} \\
+		\alpha &=& \arctan\frac{y}{x} \\
+		\beta &=& \arctan\frac{z}{\sqrt{x^2 + y^2}}
 	\end{array}
 	\right.
 \end{equation}

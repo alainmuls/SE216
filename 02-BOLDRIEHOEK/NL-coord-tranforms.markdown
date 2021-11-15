@@ -59,10 +59,10 @@ $$ {\mathcal{R}}_2(\beta) = \left[
 ::::
 
 :::: {.column width=33%}
-$${\mathcal{R}}_3(\alpha) = \left[
+$${\mathcal{R}}_3(\gamma) = \left[
     \begin{array}
-        [!ht]{ccc} \cos\alpha & \sin\alpha & 0 \\
-        -\sin\alpha & \cos\alpha & 0 \\
+        [!ht]{ccc} \cos\gamma & \sin\gamma & 0 \\
+        -\sin\gamma & \cos\gamma & 0 \\
         0 & 0 & 1 \\
     \end{array}
     \right]$$
