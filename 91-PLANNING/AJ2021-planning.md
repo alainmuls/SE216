@@ -26,4 +26,9 @@
     + 3D RS
 - __Week 09:__
     + PW Einde Nav Bol - UTM
+- __Week 10:__
+    + Kepler tot aan de wetten van Kepler
+- __Week 11__
+    + vanaf wetten kepler tot einde
+
     
