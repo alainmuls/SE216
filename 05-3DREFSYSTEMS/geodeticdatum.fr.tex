@@ -21,7 +21,7 @@ Dans le cas d'un \textbf{datum planimétrique} il faut typiquement matérialiser
 \subsection{Systèmes de référence liés à l'ellipsoide de rotation}
 \label{sec:ellips-refsyst}
 
-Le modèle mathématique de la terre définit un ellipsoïde de révolution qui est aplati aux pôles et qui est obtenu en tournant l'ellipse de méridien autour du petit axe. Le paramètres géométriques de l'ellipsoïde de révolution sont repris dans le Tableau~\vref{tab:geometrieOmwEll}.
+Le modèle mathématique de la terre définit un ellipsoïde de révolution qui est aplati aux pôles et qui est obtenu en tournant l'ellipse de méridien autour du petit axe. Le paramètres géométriques de l'ellipsoïde de révolution sont repris dans le Tableau~\ref{tab:geometrieOmwEll}.
 \begin{table}
 	[htbp]
 	\begin{center}
@@ -39,7 +39,7 @@ Le modèle mathématique de la terre définit un ellipsoïde de révolution qui 
 	\end{center}
 \end{table}
 
-Les coordonnées d'un point $M$ sont données par (Figure~\vref{fig:refsystellips})~:
+Les coordonnées d'un point $M$ sont données par (Figure~\ref{fig:refsystellips})~:
 \begin{compactitem}
 	\item la longitude géographique géodésique $\lambda$~;
 	\item la latitude géographique géodésique $\varphi$~;
@@ -105,7 +105,7 @@ Le niveau régional ou national introduit un ellipsoïde de révolution qui donn
 	\right]
 \end{equation}
 
-La géométrie d'un datum géodésique régional est représenté dans la figure~\vref{fig:regionaaldatum}.
+La géométrie d'un datum géodésique régional est représenté dans la figure~\ref{fig:regionaaldatum}.
 \begin{figure}
 	[!ht]
 	\centering \scalebox{.8}{
@@ -191,7 +191,7 @@ Le fait de connaître la déviation de la verticale permet de calculer la transi
 	\right.
 \end{equation}
 
-Quelques exemples de datum géodésiques régionaux sont mis en synthèse dans le tableau~\vref{tab:regionaledatums}.
+Quelques exemples de datum géodésiques régionaux sont mis en synthèse dans le tableau~\ref{tab:regionaledatums}.
 \begin{table}
 	[!ht]
 	\centering {\footnotesize{
@@ -231,7 +231,7 @@ Des données supplémentaires venant de triangulation terrestre et réseaux de t
 
 Au début des années 1980, le système WGS72 ne semblait plus capable d'intégrer l'information géographique disponible de façon correcte avec une précision suffisante. La qualité améliorée des mesures, la densité et distribution acrue de station de mesures sur la terre, des nouvelles techniques et valeurs de mesures, des données de mesures VLBI (\emph{Very Long Baseline Interferometry}) et la progression dans l'application de mesures satellitaies, formaient la base pour le développement d'un nouveau datum géodésique global.
 
-Le nouveau World Geodetic System fût appelé le système \textbf{WGS84} et est actuellement le système de référence utilisé par le Global Positioning System GPS. Le WGS84 est \textbf{géocentrique} et globalement consistent jusqu'à $\pm\mrprint{1}$. Le systèmpe ITRS (Section~\vref{sec:itrs-systeem}) est également géocentrique et a une meilleure consistence de quelques \centi\meter{}. Le WGS84 est identique au système ITRS au niveau du \meter{}. A l'origine, le système WGS84 utilisait l'ellipsoïde GRS80, mais quelques raffinements sur le calcul des éléments orbitaux des satellietes, rendaient nécessaire un changement mineur qui n'a aucune influence sur l'utilisation topographique typique. La tableau~\vref{tab:globaldatums} présente un aperçu des paramètres ellipsoïdaux.
+Le nouveau World Geodetic System fût appelé le système \textbf{WGS84} et est actuellement le système de référence utilisé par le Global Positioning System GPS. Le WGS84 est \textbf{géocentrique} et globalement consistent jusqu'à $\pm\mrprint{1}$. Le systèmpe ITRS (Section~\ref{sec:itrs-systeem}) est également géocentrique et a une meilleure consistence de quelques \centi\meter{}. Le WGS84 est identique au système ITRS au niveau du \meter{}. A l'origine, le système WGS84 utilisait l'ellipsoïde GRS80, mais quelques raffinements sur le calcul des éléments orbitaux des satellietes, rendaient nécessaire un changement mineur qui n'a aucune influence sur l'utilisation topographique typique. La tableau~\ref{tab:globaldatums} présente un aperçu des paramètres ellipsoïdaux.
 \begin{table}
 	[!ht]
 	\centering
@@ -242,7 +242,7 @@ Le nouveau World Geodetic System fût appelé le système \textbf{WGS84} et est 
 	\label{tab:globaldatums}
 \end{table}
 
-La dernière révision du système WGS84 contient également un géoïde ou \emph{Earth Gravity Model} dont la résolution est d'environ \numprint[\kilo\meter]{100}. L'ondulation du géoïde $N$ pour un géoïde de révolution globale est d'au maximum \numprint{100} (Figure~\vref{fig:geoidewgs84}).
+La dernière révision du système WGS84 contient également un géoïde ou \emph{Earth Gravity Model} dont la résolution est d'environ \numprint[\kilo\meter]{100}. L'ondulation du géoïde $N$ pour un géoïde de révolution globale est d'au maximum \numprint{100} (Figure~\ref{fig:geoidewgs84}).
 \begin{figure}
 	[!ht]
 	\begin{center}
@@ -264,7 +264,7 @@ La dernière révision du système WGS84 contient également un géoïde ou \emp
 
 L'existence de différents datum globaux et régionaux nécessite l'existence de transformations où les coordonnées de points appartenant à un datum géodésique (le \emph{source datum $s$}) est transformé vers les coordonnées exprimées dans un autre datum géodésique (le \emph{target datum $t$}).
 
-La transformation des coordonnées ou \textbf{transformation de datum} consiste de façon implicite en une concaténation de plusieurs étapes consécutives (Figure~\vref{fig:transfgeoddatum}).
+La transformation des coordonnées ou \textbf{transformation de datum} consiste de façon implicite en une concaténation de plusieurs étapes consécutives (Figure~\ref{fig:transfgeoddatum}).
 \begin{sidewaysfigure}
 	{!ht}
 	\centering \scalebox{.8}{
@@ -272,11 +272,11 @@ La transformation des coordonnées ou \textbf{transformation de datum} consiste 
 	\caption{Etapes successives dans une transformation entre datums géodésiques}
 	\label{fig:transfgeoddatum}
 \end{sidewaysfigure}
-Pour illustrer ces étapes, on choisit l'exemple de la transformation du datum géodésique belge BD72 (Tableau~\vref{tab:regionaledatums}) vers le datum global WGS84. Les coordonnées de points peuvent être représentées de différentes façons~:
+Pour illustrer ces étapes, on choisit l'exemple de la transformation du datum géodésique belge BD72 (Tableau~\ref{tab:regionaledatums}) vers le datum global WGS84. Les coordonnées de points peuvent être représentées de différentes façons~:
 \begin{compactitem}
 	\item les représentations possibles des coordonnées de points en BD72 sont~:
 	\begin{compactitem}
-		\item la projection Lambert $\left( E, N \right)$ de 1972 (Section~\vref{sec:kartografie}) pour la composante planimétrique et altimétrique selon la hauteur DNG (\emph{Deuxième Nivellement Général}) $H$~;
+		\item la projection Lambert $\left( E, N \right)$ de 1972 (Section~\ref{sec:kartografie}) pour la composante planimétrique et altimétrique selon la hauteur DNG (\emph{Deuxième Nivellement Général}) $H$~;
 		\item les coordonnées géographiques géodésiques $\left( \varphi, \lambda, h \right)$ sur l'ellipsoïde internationale 1927~;
 		\item le coordonnées cartésiennes géocentriques $\left( X, Y, Z \right)$ sur l'ellipsoïde internationale 1927.
 	\end{compactitem}
@@ -288,7 +288,7 @@ Pour illustrer ces étapes, on choisit l'exemple de la transformation du datum g
 	\end{compactitem}
 \end{compactitem}
 
-La transformation entre les coordonnées de la projection $\left( E, N \right)$ et les coordonnées géographiques géodésiques $\left( \varphi, \lambda \right)$ sur l'ellipsoïde est traitée dans la Section~\vref{sec:kartografie} (application des équations de projection \emph{directes} et \emph{inverses}). La hauteur orhtométrique $H$ est transformée à l'aide du géoïde vers une hauteur ellipsoïdale $h$.
+La transformation entre les coordonnées de la projection $\left( E, N \right)$ et les coordonnées géographiques géodésiques $\left( \varphi, \lambda \right)$ sur l'ellipsoïde est traitée dans la Section~\ref{sec:kartografie} (application des équations de projection \emph{directes} et \emph{inverses}). La hauteur orhtométrique $H$ est transformée à l'aide du géoïde vers une hauteur ellipsoïdale $h$.
 
 La transformation entre coordonnées géographiques géodésiques $\left( \varphi, \lambda, h \right)$ et cartésiennes géocentriques $\left( X, Y, Z \right)$ s'effectue selon les équations~\eqref{eq-rmtg:17} et~\eqref{eq-rmtg:18}.
 
@@ -297,7 +297,7 @@ La transition entre les deux datums géodésiques se fait par l'application d'un
 \subsubsection{Transformation de Helmert entre datums géodésiques}
 \label{sec:helmert-transf}
 
-La transformation de \textbf{Helmert} est une transformation 3D similaire entre deux datums géodésiques qui est appliquée sur les coordonnées cartésiennes géocentriques $\left( X, Y, Z \right)_S \rightarrow \left( X, Y, Z \right)_T$ (Figure~\vref{fig:datumovergang}). La transformation de Helmert est aussi appelée la \textbf{transformation des 7 paramètres}.
+La transformation de \textbf{Helmert} est une transformation 3D similaire entre deux datums géodésiques qui est appliquée sur les coordonnées cartésiennes géocentriques $\left( X, Y, Z \right)_S \rightarrow \left( X, Y, Z \right)_T$ (Figure~\ref{fig:datumovergang}). La transformation de Helmert est aussi appelée la \textbf{transformation des 7 paramètres}.
 \begin{figure}
 	[htbp]
 	\begin{center}

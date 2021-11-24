@@ -6,7 +6,7 @@
 \subsection{Analyse de la distance $l_{PQ}$}
 \label{sec:Analyse-afstand}
 
-L'analyse de la fonction $1/l_{PQ}$ (figure~\vref{fig:forcegravite})
+L'analyse de la fonction $1/l_{PQ}$ (figure~\ref{fig:forcegravite})
 permet d'obtenir une meilleure compréhension des propriétés de la
 force universelle de gravitation formulée par \textsc{Newton}. Dans le
 référentiel inertiel $\vec{e}_i=[\vec{e}_x \; \vec{e}_y \;
@@ -80,9 +80,9 @@ deux équations précédentes donne~:
   \right]
 \end{equation}
 
-Les équations~\vref{eq:p-41} et~\vref{eq:p-ph-3} permettent de
+Les équations~\ref{eq:p-41} et~\ref{eq:p-ph-3} permettent de
 vérifier que l'accélération gravifique $\vec{a}_P$ et, par application
-de la loi des forces~\vref{Newton2nd}, la force gravitationelle
+de la loi des forces~\ref{Newton2nd}, la force gravitationelle
 $\vec{F}$ satisfont l'équation~(\ref{eq:p-2}). Il en résulte que les
 champs des vecteurs $\vec{a}_P$ et $\vec{F}$ sont conservatifs et
 qu'ils peuvent être dérivés d'un potentiel scalaire $V$~:
@@ -108,7 +108,7 @@ potentiel lui-mÃªme.
 \subsubsection{Le potentiel gravifique d'une masse de forme réelle}
 \label{sec:potent-grav-masseforme}
 
-Pour un corps de forme quelconque (figure~\vref{fig:potentielcorps}),
+Pour un corps de forme quelconque (figure~\ref{fig:potentielcorps}),
 par exemple la Terre, la masse volumique $\rho$ est définie par~:
 \begin{displaymath}
   \rho_Q \equiv \lim_{\Delta {\mathcal V} \rightarrow 0} \; \frac{\Delta
@@ -144,13 +144,13 @@ déterminé par $dx_Q dy_Q dz_Q = d{\mathcal V}_Q$.
 \label{sec:Potent-grav-ecorce}
 
 En tenant compte de la symétrie parfaite d'une écorce sphérique
-(figure~\vref{fig:ecorcespher}), limitée par son rayon intérieur $R_i$
+(figure~\ref{fig:ecorcespher}), limitée par son rayon intérieur $R_i$
 et son rayon extérieur $R_o$ et de masse volumique $\rho$ constante,
 on peut évaluer le potentiel gravifique en un point $P$ sur l'axe $z$
 du système inertiel de référence $\vec{e}_i$~:
 \begin{figure}[htbp]
   \begin{center}
-    \scalebox{0.8}{\input{PHYSGEODESY/FIGS/sphericalshell.pdf_t}}
+    \scalebox{0.8}{\input{08-PHYSGEODESY/FIGS/sphericalshell.pdf_t}}
     \caption{Potentiel gravifique d'une écorce sphérique}
     \label{fig:ecorcespher}
   \end{center}
@@ -199,8 +199,8 @@ coordonnées sphériques donne~:
   d{\mathcal V} = r_Q \sin\theta d\lambda \;\; r_Q d\theta \;\; dr =
   {r_Q}^2 \sin\theta d\theta d\lambda dr
 \end{displaymath}
-Tandis que le potentiel gravifique~\vref{eq:p-ph-6} et
-l'accélération résultante~\vref{eq:p-ph-7} au point $P$ se calculent
+Tandis que le potentiel gravifique~\ref{eq:p-ph-6} et
+l'accélération résultante~\ref{eq:p-ph-7} au point $P$ se calculent
 par\footnote{Pour simplifier la notation on ne reprend plus l'indice
   du point $Q$}~:
 
@@ -302,10 +302,10 @@ de l'écorce.
   \end{equation}
 \end{compactdesc}
 
-L'examen de l'intégral de l'accélération gravifique~\vref{eq:p-ph-7}
+L'examen de l'intégral de l'accélération gravifique~\ref{eq:p-ph-7}
 montre que les composantes $a_x=a_y=0$. La composante $a_z$ se calcule
 par $a_z = \frac{dV}{dz} = \frac{dV}{dr}$ (cfr.
-équation~\vref{eq:p-ph-4}).
+équation~\ref{eq:p-ph-4}).
 
 \begin{compactdesc}
 \item[Cas 1~:] $r_P > R_o$
@@ -329,7 +329,7 @@ par $a_z = \frac{dV}{dz} = \frac{dV}{dr}$ (cfr.
 \paragraph{\underline{Résumé et discussion}} ~\\
 \label{sec:Resume}
 
-La table~\vref{tab:resumeVetA} regroupe les différentes formules
+La table~\ref{tab:resumeVetA} regroupe les différentes formules
 déduites dans les paragraphes précédents~:
 
 \begin{longtable}{|c|c|c|}
@@ -377,7 +377,7 @@ déduites dans les paragraphes précédents~:
 %       sphérique}
 %     \label{tab:resumeVetA}
 %   \end{center}
-\end{table}
+% \end{table
 
 \begin{compactenum}
 \item Lorsque le rayon interne $R_i \rightarrow 0$ l'écorce sphérique
@@ -395,17 +395,17 @@ déduites dans les paragraphes précédents~:
         \frac{4}{3} \pi \rho R^3
       \right)}{r^2} = - \frac{GM}{r^2}
   \end{eqnarray}
-\item L'équation~\vref{eq:p-12} démontre qu'à l'intérieur d'une écorce
+\item L'équation~\ref{eq:p-12} démontre qu'à l'intérieur d'une écorce
   sphérique l'accélération gravifique est nulle~: \emph{on flotte!}
   L'atmosphère terrestre peut être approximée par une écorce sphérique
   de masse volumique $\rho_{\text{atm}}$ et ne contribue donc pas à
   l'accélération gravitationelle sur la Terre.
 \item La comparaison des formules du potentiel gravifique et de
   l'accélération gravifique pour une sphère de masse volumique
-  homogène (formules~\vref{eq:p-14} et~\vref{eq:p-15}), d'une écorce
+  homogène (formules~\ref{eq:p-14} et~\ref{eq:p-15}), d'une écorce
   sphérique dans un point extérieur à cette écorce
-  (formules~\vref{eq:p-ph-8} et~\vref{eq:p-11}) et d'une masse
-  ponctuelle (formules~\vref{eq:p-ph-5} et~\vref{eq:p-ph-4}) montre
+  (formules~\ref{eq:p-ph-8} et~\ref{eq:p-11}) et d'une masse
+  ponctuelle (formules~\ref{eq:p-ph-5} et~\ref{eq:p-ph-4}) montre
   que ces expression sont pareilles. Ceci veut dire que la mesure d'un
   potentiel ou d'une accélération gravifique dans un point extérieur
   ne permet pas de distinguer l'origine de ce potentiel.
@@ -416,7 +416,7 @@ déduites dans les paragraphes précédents~:
 \label{sec:thorme-Stokes}
 
 Application de l'opérateur de \textsc{Laplace} $\Delta = \nabla^2$ au
-potentiel gravifique~\vref{eq:p-ph-6} au point de calcul $P$ donne~:
+potentiel gravifique~\ref{eq:p-ph-6} au point de calcul $P$ donne~:
 \begin{equation}
   \label{eq:p-42}
   \Delta V = \nabla^2 V = \frac{\partial^2 V}{\partial x^2} +
@@ -448,7 +448,7 @@ suffisamment distant du point $Q$, la solution est analogue à la
 précédente. Dans le cas où $P$ s'approche de $Q$, on divise le volume
 $\mathcal{V}$ de la masse attirante en une sphère infiniment petite
 $\sigma$ centré en $Q$ de masse volumique constante $\rho_{\sigma}$ et
-le volume restant$\mathcal{V}-\sigma$ (figure~\vref{fig:PinterV}).
+le volume restant$\mathcal{V}-\sigma$ (figure~\ref{fig:PinterV}).
 \begin{figure}[htbp]
   \begin{center}
     \scalebox{0.8}{\input{./08-PHYSGEODESY/FIGS/stokes.pdf_t}}
@@ -489,7 +489,7 @@ L'application de l'opérateur de \textsc{Laplace} donne~:
 \end{displaymath}
 
 \noindent En résumé, la solution de l'équation
-différentiel~\vref{eq:p-42} est donnée par~:
+différentiel~\ref{eq:p-42} est donnée par~:
 \begin{eqnarray}
   \label{eq:p-17} \Delta V_P = \nabla^2 V_P = 0 &
   \qquad \text{équation de \textsc{Laplace} ($P$ extérieur à $\mathcal{V}$)} \\
@@ -498,7 +498,7 @@ différentiel~\vref{eq:p-42} est donnée par~:
 \end{eqnarray}
 
 
-L'équation de \textsc{Laplace}~\vref{eq:p-17} est d'une importance
+L'équation de \textsc{Laplace}~\ref{eq:p-17} est d'une importance
 capitale dans la géodésie physique. La résolution de cette équation
 combinée avec les conditions aux frontières appropriées permet de
 calculer le potentiel gravifique et ses dérivées à l'extérieur de la
@@ -506,7 +506,7 @@ surface terrestre en se basant uniquement sur les valeurs déterminées
 sur cette surface terrestre. La connaissance de la distribution de
 masse à
 l'intérieur de la Terre n'est pas requise. \\
-L'équation de \textsc{Poisson}~\vref{eq:p-18}, valable pour des
+L'équation de \textsc{Poisson}~\ref{eq:p-18}, valable pour des
 points à l'intérieur du volume montre par contre que sa résolution
 requiert la connaissance de la distribution de masse à l'intérieur de
 la

@@ -21,7 +21,7 @@ Het orbietvlak snijdt het referentievlak volgens de rechte $NON'$. In het
 punt $N$ gaat de satelliet van het zuidelijk naar het noordelijk halfrond en
 wordt de \textbf{stijgende knoop} van het orbiet genoemd.  Naar analogie
 wordt het punt $N'$ door de \textbf{dalende knoop} van het orbiet aangeduid
-(Figuur~\vref{fig:keplerelementen}). De rechte
+(Figuur~\ref{fig:keplerelementen}). De rechte
 $NON'$ is de \textbf{knopenlijn} of \textbf{lijn der knopen}. \\
 De richting van $\vec{ON}$ wordt bepaald door de hoek $\Omega$ die de
 \textbf{rechte klimming van de stijgende knoop} wordt genoemd. \\
@@ -89,7 +89,7 @@ Men definieert eveneens de volgende begrippen~:\\
 
 De snelheidscomponenten in baancoördinaten van de satelliet worden berekend
 volgens\footnote{De uitwerking van deze vergelijkingen steunt op de
-  vergelijkingen~\vref{eq:Kepler1Wisk}, \vref{eq:13} en \vref{eq:14}}~:
+  vergelijkingen~\ref{eq:Kepler1Wisk}, \ref{eq:13} en \ref{eq:14}}~:
 \begin{equation}
   \label{eq:15}
   \left[
@@ -121,14 +121,14 @@ volgens\footnote{De uitwerking van deze vergelijkingen steunt op de
 
 De coördinaten van de satelliet worden door de wetten van \textsc{Kepler}
 bepaald in de referentie $(Oxyz)$ gebonden aan het orbietvlak
-(Figuur~\vref{fig:poolcoord}). Tabel~\vref{tab:efemeriden} vat~:
+(Figuur~\ref{fig:poolcoord}). Tabel~\ref{tab:efemeriden} vat~:
 \begin{compactitem}
 \item de berekeningen samen die leiden tot de bepaling van de orbitale
   positie en snelheid van de satelliet uitgedrukt in de poolcoördinaten
   $\left( r, \theta \right)$, en
 \item de transformatie van de polaire coördinaten $\left( r, \theta \right)$
   naar de orbitale cartesische coördinaten $\left( F_1xyz \right)$
-  (Figuur~\vref{fig:anomalieE})
+  (Figuur~\ref{fig:anomalieE})
 \end{compactitem}
 
 
@@ -150,32 +150,31 @@ bepaald in de referentie $(Oxyz)$ gebonden aan het orbietvlak
 %  \multicolumn{3}{l}{\rowcolor{grijs}Voorbereidende berekeningen} \\
   Derde wet van Kepler & $\displaystyle\frac{{a_s}^3}{T^2} =
   \displaystyle\frac{GM}{4 \pi^2}$ &
-  Sectie~\vref{sec:Veralg-derde-wet} en Vgl~\vref{eq:Kepler2Wisk} \\
+  Sectie~\ref{sec:Veralg-derde-wet} en Vgl~\ref{eq:Kepler2Wisk} \\
   Gemiddelde hoeksnelheid & $n = \displaystyle\frac{2 \pi}{T}$ &
-  Sectie~\vref{sec:Veralg-tweede-wet} \\
+  Sectie~\ref{sec:Veralg-tweede-wet} \\
   Gemiddelde anomalie & $\overline{M} = n (t-t_P)$ &
-  Sectie~\vref{sec:excenanom-tijd} \\
+  Sectie~\ref{sec:excenanom-tijd} \\
   Excentrische anomalie & $E-e \sin E = \overline{M}$ &
-  Sectie~\vref{sec:excenanom-tijd} en Vgl~\vref{eq:45} \\\hline\hline
+  Sectie~\ref{sec:excenanom-tijd} en Vgl~\ref{eq:45} \\\hline\hline
 
 %  \multicolumn{3}{l}{\rowcolor{grijs}Poolcoördinaten $\left( r, \theta
 %    \right)$ in orbietvlak} \\
   Afstand tot pericentrum & $r = a_s (1-e \cos E)$ &
-  Sectie~\vref{sec:afst-funct-excentr} en Vgl~\vref{eq:42} \\
+  Sectie~\ref{sec:afst-funct-excentr} en Vgl~\ref{eq:42} \\
   Ware anomalie & $\tan\frac{\theta}{2} = \sqrt{\frac{1+e}{1-e}}
-  \tan\frac{E}{2}$ & Sectie~\vref{sec:ware-anom-funct} en Vgl~\vref{eq:43}
+  \tan\frac{E}{2}$ & Sectie~\ref{sec:ware-anom-funct} en Vgl~\ref{eq:43}
   \\\hline\hline
 
   \rowcolor{grijs}
   Baancoördinaten $\left( xyz \right)$ & ~ & \\
   & $x = a_s ( \cos E - e )$ &
-  Sectie~\vref{sec:afst-funct-excentr} en Vgl~\vref{eq:42} \\
-  & $y = a_s \sqrt{1-e^2} \sin E$ & Sectie~\vref{sec:afst-funct-excentr}
-  en Vgl~\vref{eq:41} \\
-  & $z = 0$ & Sectie~\vref{sec:besprvergbanen} \\\hline\hline
+  Sectie~\ref{sec:afst-funct-excentr} en Vgl~\ref{eq:42} \\
+  & $y = a_s \sqrt{1-e^2} \sin E$ & Sectie~\ref{sec:afst-funct-excentr}
+  en Vgl~\ref{eq:41} \\
+  & $z = 0$ & Sectie~\ref{sec:besprvergbanen} \\\hline\hline
 
-%  \multicolumn{3}{l}{\rowcolor{grijs}Snelheid in orbitale coördinaten $(\dot
-%    x,\dot y,\dot z)$} \\
+%  \multicolumn{3}{l}{\rowcolor{grijs}Snelheid in orbitale coördinaten $(\dot x,\dot y,\dot z)$} \\
   & \multicolumn{2}{|l|}{$\left[
       \begin{array}[h]{c}
         \dot x \\ \dot y \\ \dot z
@@ -184,7 +183,7 @@ bepaald in de referentie $(Oxyz)$ gebonden aan het orbietvlak
       \begin{array}[h]{c}
         -\sin E \\ \sqrt{1-e^2} \cos E \\ 0
       \end{array}
-    \right] \frac{n a_s}{1 - e \cos E} $ \quad{Vgl~\vref{eq:15}}} \\\hline
+    \right] \frac{n a_s}{1 - e \cos E} $ \quad{Vgl~\ref{eq:15}}} \\\hline
 \end{longtable}
 
 

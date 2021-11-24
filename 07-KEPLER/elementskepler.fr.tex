@@ -87,7 +87,7 @@ On définit également les concepts suivants~:\\
 
 Les composantes de vitesse dans les coordonnées de trajectoire du satellite
 sont calculées selon\footnote{L'élaboration de ces équations repose sur les
-  équations~\vref{eq:Kepler1Wisk}, \vref{eq:13} et \vref{eq:14}}~:
+  équations~\ref{eq:Kepler1Wisk}, \ref{eq:13} et \ref{eq:14}}~:
 \begin{equation}
   \label{eq:15}
   \left[
@@ -118,7 +118,7 @@ sont calculées selon\footnote{L'élaboration de ces équations repose sur les
 
 Les coordonnées du satellite sont déterminées par les lois de \textsc{Kepler}
 dans la référence $(Oxyz)$ liée au plan orbital
-(Figuur~\vref{fig:poolcoord}). Tableau~\vref{tab:efemeriden} fait la synthèse
+(Figuur~\ref{fig:poolcoord}). Tableau~\ref{tab:efemeriden} fait la synthèse
 ~:
 \begin{compactitem}
 \item des calculs qui mènent à la déterminaison de la position orbitale et de
@@ -126,7 +126,7 @@ dans la référence $(Oxyz)$ liée au plan orbital
   \right)$, et
 \item des transformations des coordonnées polaires $\left( r, \theta \right)$
   vers les coordonnées orbitales cartésiennes $\left( F_1xyz \right)$
-  (Figure~\vref{fig:anomalieE})
+  (Figure~\ref{fig:anomalieE})
 \end{compactitem}
 
 \begin{longtable}{|l|l|p{.45\linewidth}|}
@@ -147,32 +147,31 @@ dans la référence $(Oxyz)$ liée au plan orbital
 %  \multicolumn{3}{l}{\rowcolor{grijs}Calculs préparatifs} \\
   Troisième loi de Kepler & $\displaystyle\frac{{a_s}^3}{T^2} =
   \displaystyle\frac{GM}{4 \pi^2}$ &
-  Section~\vref{sec:Veralg-derde-wet} et Equ~\vref{eq:Kepler2Wisk} \\
+  Section~\ref{sec:Veralg-derde-wet} et Equ~\ref{eq:Kepler2Wisk} \\
   Vitesse angulaire moyenne & $n = \displaystyle\frac{2 \pi}{T}$ &
-  Section~\vref{sec:Veralg-tweede-wet} \\
+  Section~\ref{sec:Veralg-tweede-wet} \\
   Anomalie moyenne & $\overline{M} = n (t-t_P)$ &
-  Section~\vref{sec:excenanom-tijd} \\
+  Section~\ref{sec:excenanom-tijd} \\
   Anomalie excentrique & $E-e \sin E = \overline{M}$ &
-  Section~\vref{sec:excenanom-tijd} et Equ~\vref{eq:45} \\\hline\hline
+  Section~\ref{sec:excenanom-tijd} et Equ~\ref{eq:45} \\\hline\hline
 
 %   \multicolumn{3}{l}{\rowcolor{grijs}Coordonnées polaires $\left( r, \theta
 %     \right)$ dans le plan orbital} \\
   Distance au péricentre & $r = a_s (1-e \cos E)$ &
-  Section~\vref{sec:afst-funct-excentr} et Equ~\vref{eq:42} \\
+  Section~\ref{sec:afst-funct-excentr} et Equ~\ref{eq:42} \\
   Anomalie vraie & $\tan\frac{\theta}{2} = \sqrt{\frac{1+e}{1-e}}
-  \tan\frac{E}{2}$ & Section~\vref{sec:ware-anom-funct} et Equ~\vref{eq:43}
+  \tan\frac{E}{2}$ & Section~\ref{sec:ware-anom-funct} et Equ~\ref{eq:43}
   \\\hline\hline
 
   \rowcolor{grijs}
   Coordonnées d'orbite $\left( xyz \right)$ & ~ & \\
   & $x = a_s ( \cos E - e )$ &
-  Section~\vref{sec:afst-funct-excentr} et Equ~\vref{eq:42} \\
-  & $y = a_s \sqrt{1-e^2} \sin E$ & Section~\vref{sec:afst-funct-excentr}
-  et Equ~\vref{eq:41} \\
-  & $z = 0$ & Section~\vref{sec:besprvergbanen} \\\hline\hline
+  Section~\ref{sec:afst-funct-excentr} et Equ~\ref{eq:42} \\
+  & $y = a_s \sqrt{1-e^2} \sin E$ & Section~\ref{sec:afst-funct-excentr}
+  et Equ~\ref{eq:41} \\
+  & $z = 0$ & Section~\ref{sec:besprvergbanen} \\\hline\hline
 
-  \multicolumn{3}{l}{\rowcolor{grijs}Vitesse en coordonnées orbitales $(\dot
-    x,\dot y,\dot z)$} \\
+  % \multicolumn{3}{l}{\rowcolor{grijs}Vitesse en coordonnées orbitales $(\dot x,\dot y,\dot z)$} \\
   & \multicolumn{2}{|l|}{$\left[
       \begin{array}[h]{c}
         \dot x \\ \dot y \\ \dot z
@@ -181,7 +180,7 @@ dans la référence $(Oxyz)$ liée au plan orbital
       \begin{array}[h]{c}
         -\sin E \\ \sqrt{1-e^2} \cos E \\ 0
       \end{array}
-    \right] \frac{n a_s}{1 - e \cos E} $  \quad{Equ~\vref{eq:15}}} \\\hline
+    \right] \frac{n a_s}{1 - e \cos E} $  \quad{Equ~\ref{eq:15}}} \\\hline
 \end{longtable}
 
 

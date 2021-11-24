@@ -28,7 +28,7 @@ paragraphe~\ref{sec:Fysische-Geodesie} et est une fonction scalaire qui
 représente l'énergie potentielle exercée par l'ensemble des particules
 élémentaires qui composent la masse attirante $M$. Le gradient $\nabla V$ de
 la fonction de potentiel est de plus dirigé suivant la direction de
-l'accélération. L'équation vectorielle~\vref{eq:rmtg31} peut être réécrite
+l'accélération. L'équation vectorielle~\ref{eq:rmtg31} peut être réécrite
 comme~:
 \begin{eqnarray}
   \label{eq:rmtg32}
@@ -40,7 +40,7 @@ comme~:
     \end{array}
   \right.
 \end{eqnarray}
-Les équations~\vref{eq:rmtg32} sont générales et peuvent être utilisées pour
+Les équations~\ref{eq:rmtg32} sont générales et peuvent être utilisées pour
 chaque fonction de potentiel $V$.
 
 Pour le problème de Kepler (ou le problème des deux corps) nous limitons la
@@ -48,7 +48,7 @@ fonction de potentiel au terme central $V=\frac{GM}{r} = \frac{\mu}{r}$ du
 potentiel gravitationnel terrestre.  $GM=\mu$ est donc la constante
 gravitationnelle de la terre et $r$ est la distance entre le centre de masse
 de la terre et la localisation $(x,y,z)$. Le système de trois équations
-différentielles de deuxième ordre~\vref{eq:rmtg32} peut se ramener à un
+différentielles de deuxième ordre~\ref{eq:rmtg32} peut se ramener à un
 système de six équations différentielles de premier ordre~:
 \begin{equation}
   \label{eq:rmtg33}
@@ -70,8 +70,8 @@ un système inertiel. A partir d'ici, nous acceptons cependant que $x$ et $y$
 se trouvent dans le plan orbital du satellite tandis que la coordonnée $z=0$.
 
 La solution du problème de Kepler se trouve plus facilement en exprimant les
-équations~\vref{eq:rmtg32} et~\vref{eq:rmtg33} en coordonnées polaires
-$(r,\theta)$ (figure~\vref{fig:poolcoord})~:
+équations~\ref{eq:rmtg32} et~\ref{eq:rmtg33} en coordonnées polaires
+$(r,\theta)$ (figure~\ref{fig:poolcoord})~:
 \begin{figure}[htbp]
   \begin{center}
     \input{./07-KEPLER/FIGS/poolcoord.pdf_t}
@@ -130,7 +130,7 @@ La composante d'accélération peut également être écrite comme~:
     \end{array}
   \right]
 \end{equation}
-Le gradient dans l'expression~\vref{eq:rmtg33} est transformé par un
+Le gradient dans l'expression~\ref{eq:rmtg33} est transformé par un
 changement de variable en~:
 \begin{displaymath}
   \left[
@@ -175,8 +175,8 @@ corps que~:
     \end{array}
   \right]
 \end{equation}
-En introduisant les équations~\vref{eq:rmtg35} et~\vref{eq:rmtg34} dans la
-formule~\vref{eq:rmtg33}, on trouve le système de deux équations
+En introduisant les équations~\ref{eq:rmtg35} et~\ref{eq:rmtg34} dans la
+formule~\ref{eq:rmtg33}, on trouve le système de deux équations
 différentielles qui décrit le mouvement de la masse ponctuelle $m$ autour de
 la masse ponctuelle $M$~:
 \begin{eqnarray}
@@ -188,7 +188,7 @@ la masse ponctuelle $M$~:
 \subsection{La loi d'impulsion}
 \label{sec:impulsenwet}
 
-L'interprétation des équations~\vref{eq:rmtg36} et~\vref{eq:rmtg37} exige
+L'interprétation des équations~\ref{eq:rmtg36} et~\ref{eq:rmtg37} exige
 l'introduction de la loi d'impulsion. La loi d'impulsion pose que le produit
 vectoriel du vecteur position $\vec r=\vec x$ avec son vecteur vitesse $\vec
 v=\dot {\vec x}$ est un vecteur constant en \textbf{grandeur} et en
@@ -278,9 +278,9 @@ Si on rejette la solution $r=0$, alors il suit que~:
   \label{eq:rmtg40}
   2 \dot r \dot\theta + r \ddot\theta = 0
 \end{equation}
-ce qui correspond à l'équation~\vref{eq:rmtg37}. La solution du problème des
+ce qui correspond à l'équation~\ref{eq:rmtg37}. La solution du problème des
 deux corps se ramène donc à l'équation différentielle
-unique~\vref{eq:rmtg36}. Cette équation est résolue après l'introduction
+unique~\ref{eq:rmtg36}. Cette équation est résolue après l'introduction
 d'un paramètre de substitution $r=1/u$. Quelques dérivées partielles sont~:
 \begin{displaymath}
   \begin{array}[h]{c}
@@ -302,7 +302,7 @@ dont il suit que~:
 \begin{displaymath}
   \ddot r = -u^2 h^2 \frac{\partial^2 u}{\partial\theta^2}
 \end{displaymath}
-La substitution des dérivées partielles dans l'équation~\vref{eq:rmtg36}
+La substitution des dérivées partielles dans l'équation~\ref{eq:rmtg36}
 donne~:
 \begin{eqnarray}
   \nonumber  -u^2 h^2 \frac{\partial^2 u}{\partial\theta^2} -
@@ -349,7 +349,7 @@ La solution complète de la formule de \textsc{Binet} est donnée par~:
   \nonumber     r &=& \frac{h^2}{h^2 A \cos\theta + \mu} \\
   \label{eq:rmtg42} r &=& \frac{\frac{h^2}{\mu}}{\frac{h^2}{\mu}A \cos\theta + 1}
 \end{eqnarray}
-L'équation~\vref{eq:rmtg42} représente l'\textbf{équation des orbites} ou
+L'équation~\ref{eq:rmtg42} représente l'\textbf{équation des orbites} ou
 \textbf{l'équation des trajectoires}.
 
 En mécanique céleste, on choisit comme direction de référence à partir de
@@ -370,7 +370,7 @@ L'équation des trajectoires représente la famille des sections de cône ou
 coniques (cercle, ellipse, parabole, hyperbole). Pour étudier la nature des
 orbites, nous repassons de la représentation en coordonnées polaires vers une
 représentation en coordonnées cartésiennes $(OXY)$
-(figure~\vref{fig:baankonieken}) où~:
+(figure~\ref{fig:baankonieken}) où~:
 \begin{compactitem}
 \item l'axe $X$-as est dirigé suivant la ligne $M$-péricentre, c'est-à-dire
   correspondant à la direction pour laquelle l'anomalie vraie $\theta=
@@ -386,13 +386,13 @@ représentation en coordonnées cartésiennes $(OXY)$
     \label{fig:baankonieken}
   \end{center}
 \end{figure}
-Après élimination de $(r,\theta)$ de l'équation~\vref{eq:rmtg42}, nous
+Après élimination de $(r,\theta)$ de l'équation~\ref{eq:rmtg42}, nous
 obtenons~:
 \begin{displaymath}
   (x-\epsilon)^2(1-e^2) + y^2 + 2eQ(x-\epsilon) = Q^2
 \end{displaymath}
 avec $Q=h^2/\mu$ et $e=Aq=Ah^2/\mu$. La forme générale de cette équation
-correspond à celle des coniques (Section~\vref{sec:conische-secties}) dans un
+correspond à celle des coniques (Section~\ref{sec:conische-secties}) dans un
 système d'axes cartésiens.  Le paramètre $q$ est appelé \textbf{paramètre de
   point focal} et est la distance entre le point focal et la directrice de la
 conique.
@@ -404,7 +404,7 @@ conique.
 
 
 Dans le cas du problème des deux corps, l'expression
-vectorielle~\vref{eq:rmtg31} se ramène à~:
+vectorielle~\ref{eq:rmtg31} se ramène à~:
 \begin{displaymath}
   \ddot{\vec{x}} + \frac{GM}{r^3} \vec{x} = \vec{0}
 \end{displaymath}
@@ -417,7 +417,7 @@ Le mouvement d'une masse ponctuelle $m$ sous l'influence du travail central
 de la gravité exercée par une masse ponctuelle $M$ est caractérisé par
 l'absence d'une accélération normale. Les vecteurs $\vec{x}$ et
 $\ddot{\vec{x}}$ sont dirigés suivant la direction dans laquelle la force
-centrale de gravité s'exerce (figure~\vref{fig:scalarproducts}).
+centrale de gravité s'exerce (figure~\ref{fig:scalarproducts}).
 \begin{figure}[htbp]
   \begin{center}
     \scalebox{0.8}{\input{./07-KEPLER/FIGS/scalarproduct.pdf_t}}
@@ -450,7 +450,7 @@ terme correspond à l'énergie potentielle\footnote{Le signe ``-'' devant
   l'énergie potentielle indique que la valeur de référence pour l'énergie
   potentielle se trouve à l'infini~: $E_{pot}(r \rightarrow \infty) = 0$} du
 terme central de l'attraction gravitationnelle de la masse attirante $M$
-(paragraphe~\vref{sec:potentiel-gravifique}). L'énergie spécifique totale
+(paragraphe~\ref{sec:potentiel-gravifique}). L'énergie spécifique totale
 $E_M$ du système $(m,M)$ reste donc constante tant qu'aucune force extérieure
 n'est appliquée au système.
 

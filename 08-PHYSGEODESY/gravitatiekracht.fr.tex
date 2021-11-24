@@ -35,6 +35,8 @@ Le déplacement d'un objet modifie uniquement la position de cet objet,
 tandis que sa forme reste inchangée. Newton formula implicitement sa
 mécanique dans un espace inertiel.
 
+
+
 Dans un \textbf{espace relativiste}, le temps n'est plus une donnée
 absolue et il existe une interaction entre les dimensions temporelles
 et spatiales. \\ Cette dépendance a été démontrée
@@ -199,7 +201,7 @@ $m$ qui se déplace du point $1$ vers le point $2$ est défini par~:
   \label{eq:p-1}
   W_{12} = \int_1^2 \; \vec{F} . d\vec{r}
 \end{equation}
-En faisant usage de la loi des forces~\vref{Newton2nd} et de
+En faisant usage de la loi des forces~\ref{Newton2nd} et de
 $d\vec{r}=\vec{v}dt$, on obtient pour une masse constante $m$~:
 \begin{eqnarray}
   W_{12} = \nonumber{} \int_1^2 \; \vec{F} . d\vec{r} &=& m \int_1^2 \;
@@ -216,13 +218,13 @@ $d\vec{r}=\vec{v}dt$, on obtient pour une masse constante $m$~:
 Quand le champ de forces qui s'applique sur la masse $m$ est conservatif
 (ce qui signifie qu'aucune force de frottement ou force
 dissipative ne sont présentes), alors le travail sur une courbe
-fermée est nul (figure~\vref{fig:conservatieFveld}). Le travail fourni
+fermée est nul (figure~\ref{fig:conservatieFveld}). Le travail fourni
 pour déplacer la masse $m$ de $1$ vers $2$ est identique au travail
 pour déplacer la masse $m$ de $2$ vers $1$ ou, exprimé différemment~:
 le travail fourni par la force $\vec{F}$ est indépendant du chemin suivi.
 \begin{figure}[htbp]
   \begin{center}
-    \scalebox{0.8}{\input{PHYSGEODESY/FIGS/arbeid.pdf_t}}
+    \scalebox{0.8}{\input{08-PHYSGEODESY/FIGS/arbeid.pdf_t}}
     \caption{Champ de forces conservatif}
     \label{fig:conservatieFveld}
   \end{center}
@@ -245,14 +247,14 @@ d'une fonction scalaire~:
   \vec{F} = \nabla V
 \end{equation}
 La fonction scalaire  $V$ est appelée le potentiel. En combinant les
-équations~\vref{eq:p-3} et~\vref{eq:p-1}, on obtient~:
+équations~\ref{eq:p-3} et~\ref{eq:p-1}, on obtient~:
 \begin{displaymath}
   W_{12} = \int_1^2 \; \nabla V . d\vec{r} = \int_1^2 \; dV = V_2 - V_1
 \end{displaymath}
 L'équation ci-dessus démontre que le travail $W_{12}$ exercé par la
 force $\vec{F}$ est égal à la différence de potentiel entre le point
 de départ et le point d'arrivée. En combinaison avec
-l'équation~\vref{eq-phs1:1}, cela donne la \textbf{loi de
+l'équation~\ref{eq-phs1:1}, cela donne la \textbf{loi de
   conservation de l'énergie}~:
 \begin{displaymath}
   dE_c = dV
@@ -265,7 +267,7 @@ ce qui détermine après intégration \emph{la première intégrale de l'énergi
 où $E$ représente l'énergie totale de l'élément de masse, qui est une
 constante dans un champ de forces conservatif.
 
-L'équation~\vref{eq:p-47} peut également être écrite sous la forme~:
+L'équation~\ref{eq:p-47} peut également être écrite sous la forme~:
 \begin{displaymath}
   E_c + E_p = E
 \end{displaymath}
@@ -274,7 +276,7 @@ Il est important de remarquer qu'en physique, une autre convention de
 signe est adoptée pour la fonction scalaire potentiel, nommément
 $\vec{F}=-\nabla V$. Suivant cette convention, le potentiel est infini
 à une distance infinie. En mécanique céleste
-(chapitre~\vref{sec:ruimtegeodesie}), on adopte la convention que
+(chapitre~\ref{sec:ruimtegeodesie}), on adopte la convention que
 l'énergie est nulle à l'infini, ce qui est interprété comme la
 \emph{liberté} ou l'\emph{indépendance} d'un élément de masse
 par rapport à la force de gravitation d'un corps attractif quand cet
@@ -300,11 +302,11 @@ $m$ est constante en grandeur mais change de direction en
 permanence. Cette variation de vitesse implique une accélération, l'\textbf{accélération centripète}. A l'instant $t$, la vitesse du corps
 est $\vec{v}$. Un intervalle infiniment petit $\Delta t$ plus tard, le
 corps a parcouru un angle de $\Delta\theta$ et a une vitesse de  $\vec{v'}=\vec{v}+\Delta\vec{v}$
-(figure~\vref{fig:middelpuntvliegend}). La grandeur des vitesses
+(figure~\ref{fig:middelpuntvliegend}). La grandeur des vitesses
 $\vec{v}$ et $\vec{v'}$ est $v$.  La trigonométrie montre que~:
 \begin{figure}[htbp]
   \begin{center}
-    \scalebox{0.8}{\input{PHYSGEODESY/FIGS/gravitatienewton.pdf_t}}
+    \scalebox{0.8}{\input{08-PHYSGEODESY/FIGS/gravitatienewton.pdf_t}}
     \caption{Dérivation de la force de gravitation suivant Newton}
     \label{fig:middelpuntvliegend}
   \end{center}
@@ -342,7 +344,7 @@ cas d'une orbite circulaire) par la relation~:
   T^2=kl^3
 \end{displaymath}
 où $k$ est le facteur de proportionnalité. Par substitution des deux
-équations ci-dessus dans l'équation~\vref{eq:p-centrifugaalkracht},
+équations ci-dessus dans l'équation~\ref{eq:p-centrifugaalkracht},
 on obtient~:
 \begin{displaymath}
   F_{cent} = \frac{4\pi^2 m}{kl^2}

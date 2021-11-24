@@ -8,7 +8,7 @@ aussi bien à l'extérieur qu'à l'intérieur de ce corps. En réalité, on ne
 connaît cependant pas la répartition interne de la masse d'un corps comme la
 terre. Et de plus, les géologues désirent déduire la répartition de sa masse
 à partir de mesures du potentiel de la gravité terrestre à sa surface. Le
-théorème de \textsc{Stokes} (Par~\vref{sec:thorme-Stokes}) nous apprend que
+théorème de \textsc{Stokes} (Par~\ref{sec:thorme-Stokes}) nous apprend que
 le champ de potentiel à l'extérieur du corps peut être déterminé à l'aide de
 mesures effectuées à sa surface.  On peut également apprendre de ce théorème
 que plusieurs répartitions
@@ -17,7 +17,7 @@ Les mesures géologiques effectuées à la surface terrestre sont discrètes par
 définition, ce qui introduit une incertitude
 supplémentaire pour la détermination de la fonction de masse volumique interne. \\
 Dans les paragraphes suivants, on va retravailler une solution pour
-l'équation de \textsc{Laplace}~\vref{eq:p-17} qui est valable à l'extérieur
+l'équation de \textsc{Laplace}~\ref{eq:p-17} qui est valable à l'extérieur
 du corps considéré. Cette solution développe le potentiel gravitationnel de
 la terre suivant une série de \textbf{fonctions sphériques orthogonales
   harmoniques}. Cette représentation permet une interprétation physique d'un
@@ -28,7 +28,7 @@ certain nombre de ses éléments.
 \label{sec:oplossing-verg-Laplace}
 
 A l'extérieur de la répartition massique, le potentiel de gravitation est une
-fonction harmonique, exprimée par la relation~\vref{eq:p-17}
+fonction harmonique, exprimée par la relation~\ref{eq:p-17}
 \begin{displaymath}
   \Delta V_P = \nabla^2 V_P = \frac{\partial^2 V}{\partial x^2} +
   \frac{\partial^2 V}{\partial y^2} + \frac{\partial^2 V}{\partial
@@ -51,7 +51,7 @@ géographiques sphériques donne~:
 
 Comme solution de l'équation de \textsc{Laplace}, nous proposons la fonction
 potentiel $V(\theta,\lambda,r) = Y(\theta,\lambda) f(r)$.
-L'équation~\vref{eq:p-19} se ramène à\footnote{Les accents $'$ et $''$
+L'équation~\ref{eq:p-19} se ramène à\footnote{Les accents $'$ et $''$
   représentent respectivement la première et deuxième dérivée de la fonction
   par rapport à son argument}~:
 \begin{eqnarray}
@@ -68,7 +68,7 @@ L'équation~\vref{eq:p-19} se ramène à\footnote{Les accents $'$ et $''$
       \theta} \frac{\partial^2 Y}{\partial \lambda^2}
   \right)
 \end{eqnarray}
-Le membre de gauche de l'équation~\vref{eq:p-20} est uniquement dépendant de
+Le membre de gauche de l'équation~\ref{eq:p-20} est uniquement dépendant de
 la distance géocentrique $r$, de sorte que le membre de droite peut
 uniquement être une constante, par exemple $n(n+1)$. la solution de
 l'équation différentielle de deuxième ordre
@@ -81,7 +81,7 @@ donne~:
   f_1(r) = a r^n \qquad \text{ou} \qquad f_2(r) = b r^{-(n+1)}
 \end{equation}
 
-\noindent Le membre de droite de l'équation~\vref{eq:p-20} devient~:
+\noindent Le membre de droite de l'équation~\ref{eq:p-20} devient~:
 \begin{equation}
   \label{eq:p-25}
   \frac{\partial^2 Y}{\partial\theta^2} +
@@ -132,7 +132,7 @@ La solution de cette équation différentielle détermine les \emph{polynomes
   g(\theta) = P_\nm(\cos\theta)
 \end{displaymath}
 
-\noindent Les solutions de l'équation~\vref{eq:p-25} sont appelées les
+\noindent Les solutions de l'équation~\ref{eq:p-25} sont appelées les
 \emph{fonctions harmoniques de surface de \textsc{Legendre}}~:
 \begin{equation}
   \label{eq:p-26}
@@ -146,7 +146,7 @@ La solution de cette équation différentielle détermine les \emph{polynomes
 \end{equation}
 
 \noindent La solution complète de l'équation de
-\textsc{Laplace}~\vref{eq:p-19} est la combinaison des solutions
+\textsc{Laplace}~\ref{eq:p-19} est la combinaison des solutions
 particulières~:
 \begin{equation}
   \label{eq:p-27}
@@ -165,17 +165,17 @@ et
 \end{equation}
 où $a_\nm$ et $b_\nm$ sont (provisoirement) des constantes quelconques.
 
-Étant donné d'une part que la fonction~\vref{eq:p-27} diverge pour $r
+Étant donné d'une part que la fonction~\ref{eq:p-27} diverge pour $r
 \rightarrow \infty$, elle est exclusivement utilisée pour la représentation
 de la fonction de potentiel dans le vide interne d'une répartition de masse
-déterminée. D'autre part, la fonction~\vref{eq:p-28} diverge pour $r
+déterminée. D'autre part, la fonction~\ref{eq:p-28} diverge pour $r
 \rightarrow 0$ et cette fonction est utilisée pour la représentation du
 potentiel à l'extérieur d'une répartition de masse. Cette dernière fonction
 est utilisée pour la représentation du potentiel du champ de gravitation
 terrestre.
 
 
-L'unité de l'expression~\vref{eq:p-28} du potentiel gravifique est $\left[
+L'unité de l'expression~\ref{eq:p-28} du potentiel gravifique est $\left[
   \text{m}^2/\text{s}^2 \right]$. Nous allons retravailler l'expression
 précédente en effectuant un réarrangement des constantes d'intégration
 $a_{nm}$ et $b_{nm}$. Nous allons ici expliciter l'unité du potentiel à
@@ -292,7 +292,7 @@ fonction est décrite par~:
   \right) P_\nm(\cos\theta)
 \end{equation}
 L'expression peut être vérifiée en tenant compte de la propriété
-d'orthogonalité (voir équation~\vref{eq:p-31}) de la base qui est formée dans
+d'orthogonalité (voir équation~\ref{eq:p-31}) de la base qui est formée dans
 ce cas ci par les fonctions harmoniques sphériques~:
 \begin{equation}
   \label{eq:p-31}
@@ -358,10 +358,10 @@ cependant limitée à la description de la fonction sur une surface
 sphérique. Pour décrire la fonction à l'extérieur de cette surface, il faut
 de plus que $f(\theta,\lambda)$ soit une fonction harmonique en dehors de la
 surface. Suivant le théorème de \textsc{Stokes}
-(paragraphe~\vref{sec:thorme-Stokes}), le potentiel de gravitation de la
+(paragraphe~\ref{sec:thorme-Stokes}), le potentiel de gravitation de la
 terre satisfait à cette condition. La fonction $f(\theta,\lambda)$ devient la
 condition aux limites pour la résolution de l'équation de
-\textsc{Laplace}~\vref{eq:p-19}. Cette condition aux limites, combinée à la
+\textsc{Laplace}~\ref{eq:p-19}. Cette condition aux limites, combinée à la
 solution de l'équation différentielle de \textsc{Laplace}, est suffisante
 pour décrire le potentiel de gravitation dans l'espace à l'extérieur de la
 répartition de masse considérée. Ceci est traité dans le paragraphe suivant.
@@ -371,14 +371,14 @@ répartition de masse considérée. Ceci est traité dans le paragraphe suivant.
 \label{sec:duale-voorstelling-gravpot}
 
 La comparaison de la représentation duale d'une fonction $f(\theta,\lambda)$
-déterminée sur une sphère $S(0,R)$ (équation~\vref{eq:p-30}) avec la solution
-de l'équation de \textsc{laplace}~\vref{eq:3} permet d'identifier les
+déterminée sur une sphère $S(0,R)$ (équation~\ref{eq:p-30}) avec la solution
+de l'équation de \textsc{laplace}~\ref{eq:3} permet d'identifier les
 coefficients suivants~:
 \begin{equation}
   \label{eq:p-33}
   A_\nm = C_\nm \qquad \text{et} \qquad B_\nm = S_\nm
 \end{equation}
-Il est fait référence à cette expression~\vref{eq:p-36} comme la solution
+Il est fait référence à cette expression~\ref{eq:p-36} comme la solution
 du \emph{first boundary problem} ou \emph{Problème de \textsc{Dirichlet}}.
 
 
@@ -445,11 +445,11 @@ La condition d'orthogonalité pour les vecteurs de base normalisés est~:
   \right.
 \end{equation}
 
-\noindent L'équation~\vref{eq:p-37} est la représentation duale ou spectrale
+\noindent L'équation~\ref{eq:p-37} est la représentation duale ou spectrale
 du potentiel gravifique terrestre sur la surface $S$ et à l'extérieur.  Les
 coefficients adimensionnels $\bar{C}_\nm$ et $\bar{S}_\nm$ sont dérivés du
 problème des conditions aux limites pour la fonction donnée
-$f(\theta,\lambda)$ au moyen de l'équation~\vref{eq:p-38}. Ce résultat est en
+$f(\theta,\lambda)$ au moyen de l'équation~\ref{eq:p-38}. Ce résultat est en
 concordance avec le théorème de \textsc{Stokes}.
 
 

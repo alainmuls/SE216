@@ -36,7 +36,7 @@ En astronomie géodésique, les mesures se font en un point $M''$ appartenant à
 % 	\end{center}
 % \end{figure}
 
-% L'accélération gravifique et l'accélération centrifuge peuvent être dérivées de fonctions potentielles (Section~\vref{sec:Fysische-Geodesie})~:
+% L'accélération gravifique et l'accélération centrifuge peuvent être dérivées de fonctions potentielles (Section~\ref{sec:Fysische-Geodesie})~:
 % \begin{eqnarray}
 % 	\label{eq-asge:4} \vec{g}_g = \nabla U \qquad & \Rightarrow & \qquad U = \frac{GM_\oplus}{r} \\
 % 	\label{eq-asge:5} \vec{g}_c = \nabla V \qquad & \Rightarrow & \qquad V = \frac{1}{2} \omega^2 r_p^2
@@ -105,7 +105,7 @@ La figure~\ref{fig:geoid} montre un géoïde déterminé par des observations sa
 % \subsection{La déviation de la verticale}
 % \label{sec:deviation-verticale}
 
-% La déviation de la verticale $\theta$ est l'angle inclus entre la normale $n$ à l'ellipsoïde de révolution au point $M$ et la verticale $v'$ sur le géoïde au point $M'$. La mesure de cet angle $\theta$ se fait au point $M''$ sur la surface topographique. Comme les surfaces équipotentielles ne sont pas parallèles entre elles, la ligne de force est une ligne courbée (Cfr figure~\vref{fig:3oppgeodesie}). Cette courbure introduit une erreur $\theta'$ sur la mesure, que l'on peut en général négliger.
+% La déviation de la verticale $\theta$ est l'angle inclus entre la normale $n$ à l'ellipsoïde de révolution au point $M$ et la verticale $v'$ sur le géoïde au point $M'$. La mesure de cet angle $\theta$ se fait au point $M''$ sur la surface topographique. Comme les surfaces équipotentielles ne sont pas parallèles entre elles, la ligne de force est une ligne courbée (Cfr figure~\ref{fig:3oppgeodesie}). Cette courbure introduit une erreur $\theta'$ sur la mesure, que l'on peut en général négliger.
 
 % Des mesures astronomiques ou gravimétriques permettent de déterminer la valeur de la déviation de la verticale. Le nivellement (de précision) permet d'obtenir la hauteur $H$ du point $M$ au-dessus du géoïde, tandis que la hauteur du géoïde $N$ s'obtient par un nivellement astronomique. Les mesures satellitaires (GPS p.ex.) déterminent la hauteur ellipsoïdale $h=N+H$.
 
@@ -148,9 +148,9 @@ L'observation optique d'une étoile est influencée par des facteurs systématiq
 % \subsubsection{La réfraction astronomique}
 % \label{sec:refr-astronomique}
 
-% Le rayon lumineux provenant d'une étoile traverse l'atmosphère terrestre avant d'atteindre l'instrument de mesure. Ce rayon lumineux rencontre successivement des couches atmosphériques de plus en plus denses et est soumis à une réfraction progressive. Le résultat de ces réfractions est un effet de courbure vers le bas (figure~\vref{fig:refraction}).
+% Le rayon lumineux provenant d'une étoile traverse l'atmosphère terrestre avant d'atteindre l'instrument de mesure. Ce rayon lumineux rencontre successivement des couches atmosphériques de plus en plus denses et est soumis à une réfraction progressive. Le résultat de ces réfractions est un effet de courbure vers le bas (figure~\ref{fig:refraction}).
 
-% La détermination de la valeur de la réfraction part d'un modèle des couches atmosphériques présentant une symétrie radiale. Lorsque la distance zénithale $z$ est inférieure à \degprint{45}, on peut négliger la courbure de la Terre. La figure~\vref{fig:refraction} présente plusieures couches atmosphériques parallèles entre elles, chacune étant caractérisée par son indice de réfraction $n_1,~n_2,~\ldots,~ n=1$. A partir du point $M''$, l'angle zénithal observé est $z_1$, tandis que l'angle d'incidence du rayon lumineux est $z$.
+% La détermination de la valeur de la réfraction part d'un modèle des couches atmosphériques présentant une symétrie radiale. Lorsque la distance zénithale $z$ est inférieure à \degprint{45}, on peut négliger la courbure de la Terre. La figure~\ref{fig:refraction} présente plusieures couches atmosphériques parallèles entre elles, chacune étant caractérisée par son indice de réfraction $n_1,~n_2,~\ldots,~ n=1$. A partir du point $M''$, l'angle zénithal observé est $z_1$, tandis que l'angle d'incidence du rayon lumineux est $z$.
 % \begin{figure}
 % 	[htbp]
 % 	\begin{center}
@@ -165,7 +165,7 @@ L'observation optique d'une étoile est influencée par des facteurs systématiq
 % 	\label{eq-asge:8} r = (n_1 - 1) \kappa \tan z_1
 % \end{equation}
 
-% L'expression~(\vref{eq-asge:8}) montre qu'il suffit de déterminer l'indice de réfraction $n_1$ de la couche inférieure de l'atmosphère. Cet indice $n_1$ dépend principalement de la pression $P$ et de la température $T$, observées aux environs directs de l'observateur. L'indice de réfraction s'obtient par la formule empirique~:
+% L'expression~(\ref{eq-asge:8}) montre qu'il suffit de déterminer l'indice de réfraction $n_1$ de la couche inférieure de l'atmosphère. Cet indice $n_1$ dépend principalement de la pression $P$ et de la température $T$, observées aux environs directs de l'observateur. L'indice de réfraction s'obtient par la formule empirique~:
 % \begin{equation}
 % 	\label{eq-asge:9} (n_1-1) \kappa = 60'',1 \frac{P}{760} \frac{270}{270+T}
 % \end{equation}
@@ -174,11 +174,11 @@ L'observation optique d'une étoile est influencée par des facteurs systématiq
 % 	& $T$ & $\ldots$ & la température en degré Celcius ($^\circ C$)
 % \end{tabular}
 
-% La substitution de~(\vref{eq-asge:9}) dans~(\vref{eq-asge:8}) mène en tenant compte de la courbure terrestre (dernier terme) à~:
+% La substitution de~(\ref{eq-asge:9}) dans~(\ref{eq-asge:8}) mène en tenant compte de la courbure terrestre (dernier terme) à~:
 % \begin{equation}
 % 	\label{eq-asge:10} r = \frac{P}{270+T} \frac{270}{760} \left( 60'',1 \tan z_1 - 0'',072 \tan^3 z_1 \right) + \frac{P}{270+T} R
 % \end{equation}
-% Le facteur $R$ dans l'équation~(\vref{eq-asge:10}) est uniquement fonction de l'angle zénithal et peut être repris dans des tables ou calculé. La table~\vref{tab:corrrefraction} donne quelques valeurs pour la correction $r$ en fonction de la distance zénithale croissante pour une atmosphère standard ($P=\numprint[mmHg]{760}$, $T=\numprint[\ensuremath{^{\mbox{C}}}]{15}$). Remarquons que la correction $r$ est positive et que l'application de la formule est conseillée pour des distances zénithales inférieures à \degprint{60}. Lorsque la distance zénithale devient plus importante, il faut essayer d'utiliser des techniques de mesures qui éliminent l'influence de la réfraction astronomique pour tenir compte des erreurs systématiques toujours croissantes.
+% Le facteur $R$ dans l'équation~(\ref{eq-asge:10}) est uniquement fonction de l'angle zénithal et peut être repris dans des tables ou calculé. La table~\ref{tab:corrrefraction} donne quelques valeurs pour la correction $r$ en fonction de la distance zénithale croissante pour une atmosphère standard ($P=\numprint[mmHg]{760}$, $T=\numprint[\ensuremath{^{\mbox{C}}}]{15}$). Remarquons que la correction $r$ est positive et que l'application de la formule est conseillée pour des distances zénithales inférieures à \degprint{60}. Lorsque la distance zénithale devient plus importante, il faut essayer d'utiliser des techniques de mesures qui éliminent l'influence de la réfraction astronomique pour tenir compte des erreurs systématiques toujours croissantes.
 % \begin{table}
 % 	[htbp]
 % 	\begin{center}
