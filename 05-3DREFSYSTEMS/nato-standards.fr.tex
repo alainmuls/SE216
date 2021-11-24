@@ -1,0 +1,21 @@
+%!TEX root = ../sc021master.tex
+
+
+
+\section{Normes géodésiques \acs{NATO}} % (fold)
+\label{sub:nato_geodetic_standards}
+
+Les normes \ac{NATO} sont~:
+\begin{itemize}
+  \item \textbf{\ac{WGS84}} est l'ellipsoïde de référence défini par~: \\[\baselineskip]
+  \begin{tabular}{lccc}
+    \toprule
+    Ellipsoïde & Demi-grand axe $a$ & Demi-petit axe $b$ & inverse de l'aplatissement  ($1/f$) \\
+    \midrule
+    WGS84 & \mrprint{6378137.0} & $\approx$ \mrprint{6356752.314245} & \numprint{298.257223563} \\
+    \bottomrule
+  \end{tabular}
+
+  \item \textbf{\ac{EGM96}} est le géoïde qui définit la surface nominale du niveau de la mer moyen en une série d'harmoniques sphériques de degré 360. Les écarts du géoïde \ac{EGM96} par rapport à l'ellipsoïde de référence \ac{WGS84} ou l'ondulation du géoïde $N_{\text{EGM96}}$ varie d'environ \mrprint{-105} à environ \mrprint{+85}.
+\end{itemize}
+

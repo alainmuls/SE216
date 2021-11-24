@@ -1,0 +1,97 @@
+
+\subsection{Normes de temps} % (fold)
+\label{sub:time_standards}
+
+
+\subsubsection{Temps dérivé des observations astronomiques} % (fold)
+\label{ssub:time_derived_from_astronomical_observations}
+
+% subsubsection time_derived_from_astronomical_observations (end)
+
+L'heure standard \cite{universal-wiki}, telle que proposée à l'origine par l'écossais-canadien Sir Sandford Fleming en 1879, divisait le monde en vingt-quatre fuseaux horaires (Figure~\ref{fig:time-zones}), chacun de 15 degrés longue. Toutes les horloges de chaque zone seraient réglées à la même heure que les autres, mais différaient d'une heure de celles des zones adjacentes. L'heure locale à l'Observatoire Royal de Greenwich, en Angleterre, a été adoptée comme norme à la clôture de la Conférence internationale des Méridiens le 22 octobre 1884, conduisant à l'utilisation généralisée de \ac{GMT} pour régler les horloges locales. Cet emplacement a été choisi parce qu'en 1884, les deux tiers de toutes les cartes marines et des cartes l'utilisaient déjà comme méridien principal. Entre 1848 et 1972, tous les grands pays ont adopté des fuseaux horaires basés sur le méridien de Greenwich.
+
+\begin{figure}[!ht]
+	\centering
+	\includegraphics[width=.95\textwidth]{./04-GEODMODELS/FIGS/time-zones}
+	\caption{Les fuseaux horaires}
+	\label{fig:time-zones}
+\end{figure}
+
+En 1935, le terme \ac{UT} a été recommandé par l'\ac{IAU} comme terme plus précis que \acf{GMT}, car \ac{GMT} pouvait faire référence à un jour astronomique qui commence à \hmprint{12}{00}  ou un jour civil commençant à minuit. Cependant, le terme \ac{GMT} reste d'usage courant à ce jour en référence au temps civil.
+
+\acf{UT} est une norme de temps basée sur la rotation de la terre et est une continuation moderne de \ac{GMT} ou temps solaire moyen sur le  méridien d'origine de Greenwich. \acl{UT} est basé sur la rotation de la Terre par rapport aux corps célestes éloignés (étoiles et quasars), mais avec un facteur d'échelle et d'autres ajustements pour le rapprocher de l'heure solaire. La précision n'est pas meilleure que quelques secondes par an et ne convient donc plus comme norme de temps internationale.
+
+
+\subsubsection{Temps dérivé de phénomènes physiques} % (fold)
+\label{ssub:time_derived_from_physical_phenomena}
+
+% subsubsection time_derived_from_physical_phenomena (end)
+
+Les échelles de temps modernes, utilisées dans diverses applications scientifiques ou quotidiennes \footnote{Des exemples sont des systèmes de communication ou des réseaux informatiques.}, nécessitent une précision bien supérieure à celle que \ac{UT} peut fournir et ne sont plus basées sur des observations astronomiques telles que la rotation quotidienne de la Terre. Le \acf{BIPM} utilise une moyenne pondérée d'environ 250 horloges atomiques dans plus de 50 laboratoires nationaux pour construire une échelle de temps appelée \acf{TAI} (Figure~\ref{fig:TAI-creation}). le temps \ac{TAI}  est une échelle uniforme et stable, qui ne suit pas la rotation quelque peu irrégulière de la Terre. Par conséquent, le temps \ac{TAI} diffère actuellement à plusieurs secondes des échelles de temps astronomiques telles que \ac{UT}.
+
+\acf{UTC} est le fuseau horaire ``0'' à partir duquel tous les autres fuseaux horaires du monde sont calculés. Elle est similaire à \acf{GMT}, mais contrairement à cette échelle de temps elle n'est pas basée sur la rotation de la Terre, mais sur des mesures d'horloges atomiques les plus précises et surtout les plus stables dans le temps.
+
+En termes simples, l'heure \ac{UTC} divise le temps en jours, heures, minutes et secondes, mais alors qu'un jour est toujours de 24 heures et une heure est toujours de 60 minutes, une minute, alors qu'il est presque toujours 60 secondes, il peut parfois avoir une période de 59 ou 61 secondes. Au 30 juin 2015, une minute avec 61 secondes a été prise en compte~: cette variation dépend du temps de rotation de la terre autour du soleil, qui n'est pas constant en raison des fluctuations de vitesse. Avec ce changement en minutes, on garde le délai entre l'\ac{UTC} et l'heure astronomique \ac{UT} à moins de \numprint{0.9} secondes. Si nécessaire (généralement le 30 juin ou le 31 décembre), sur recommandation de l'\acf{IERS}, qui traite, entre autres, de la mesure de la rotation de la Terre, une minute d'une durée de 59 ou 61 secondes est introduite. En général  une seconde est retirée tous les 36 mois, bien que ce ne soit bien sûr pas une règle sûre et scientifique. Cette seconde est appelée ``seconde intercalaire'' et son introduction se fait depuis 1972.
+
+Parfois, l'heure \ac{UTC} est également appelée "heure Zoulou (Z)", simplement parce que l'heure est appelée ``Z-Time'' dans le secteur maritime et l'alphabet phonétique de l'OTAN prononce ``Z'' par ``Zoulou''
+\begin{figure}[!ht]
+	\centering
+	\includegraphics[width=0.95\textwidth]{./04-GEODMODELS/FIGS/TAI}
+	\caption{Création du \acs{TAI}}
+	\label{fig:TAI-creation}
+\end{figure}
+
+
+\begin{table}
+	\begin{tabular}{ccc}
+		\textbf{Limits of validity (at 0h UTC)} &	\textbf{TAI - UTC (s)} &	\textbf{GPS - UTC (s)} \\
+		\toprule
+		1972-01-01 - 1972-07-01 & 10 & \\
+		1972-07-01 - 1973-01-01 &	11 & \\
+		1973-01-01 - 1974-01-01 & 12 & \\
+		1974-01-01 - 1975-01-01 & 13 & \\
+		1975-01-01 - 1976-01-01 & 14 & \\
+		1976-01-01 - 1977-01-01 & 15 & \\
+		1977-01-01 - 1978-01-01 & 16 & \\
+		1978-01-01 - 1979-01-01 & 17 & \\
+		1979-01-01 - 1980-01-01 & 18 & \\
+		1980-01-01 - 1981-07-01 & 19 &	0 \\
+		1981-07-01 - 1982-07-01 & 20 &	1 \\
+		1982-07-01 - 1983-07-01 & 21 &	2 \\
+		1983-07-01 - 1985-07-01 & 22 &	3 \\
+		1985-07-01 - 1988-01-01 & 23 &	4 \\
+		1988-01-01 - 1990-01-01 & 24 &	5 \\
+		1990-01-01 - 1991-01-01 & 25 &	6 \\
+		1991-01-01 - 1992-07-01 & 26 &	7 \\
+		1992-07-01 - 1993-07-01 & 27 &	8 \\
+		1993-07-01 - 1994-07-01 & 28 &	9 \\
+		1994-07-01 - 1996-01-01 & 29 &	10 \\
+		1996-01-01 - 1997-07-01 & 30 &	11 \\
+		1997-07-01 - 1999-01-01 & 31 &	12 \\
+		1999-01-01 - 2006-01-01 & 32 &	13 \\
+		2006-01-01 - 2009-01-01 & 33 &	14 \\
+		2009-01-01 - 2012-07-01 & 34 &	15 \\
+		2012-07-01 - 2015-07-01 & 35 &	16 \\
+		2015-07-01 - 2017-01-01 &	36 &	17 \\
+		2017-01-01 - ????-??-??	& 37	& 18  \\
+		\bottomrule
+	\end{tabular}
+	\caption{Secondes intercalaires ou Leap seconds}
+	\label{tbl:leap-seconds}
+\end{table}
+
+
+
+\section{Résumé} % (fold)
+\label{sec:samenvatting}
+
+La figure~\ref{fig:3Dsystemen} \cite{Smith2019May} montre les différents systèmes de référence géodésiques spatiaux 3D ainsi que le cours du temps.
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.8\textwidth]{./05-3DREFSYSTEMS/FIGS/ECEF-ECI-frame-and-NED-frame.png}
+	\caption{Les systèmes géodésiques spatiaux 3D}
+	\label{fig:3Dsystemen}
+\end{figure}
+% subsubsection samenvatting (end)
+
+\clearpage
