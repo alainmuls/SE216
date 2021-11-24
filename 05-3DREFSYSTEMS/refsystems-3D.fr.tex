@@ -1,0 +1,390 @@
+%!TEX root = ../sc021master.tex
+
+\section{Systèmes de référence 3D} % (fold)
+\label{sec:drie_dimensionale_referentiesystemen}
+
+
+\subsection{Introduction} % (fold)
+\label{sub:inleiding}
+
+% subsection inleiding (end)
+
+Dans les chapitres précédents, les indicateurs de direction et l'altitude ont été décrits. La fusion des deux conduit à la définition des référentiels 3D.
+
+
+Les satellites artificiels orbitent autour de la Terre et leur mouvement est modélisé sur la base des lois de la mécanique (Section~\ref{cha:spacegeodetic_referencesystems}) tandis que les observations vers les satellites sont (généralement) effectuées sur ou près de la Terre. Les lois de la mécanique sont valables dans un système de référence inertiel solidement connecté aux étoiles. Dans un tel système inertiel, la Terre tourne autour de son axe de rotation. Afin de pouvoir décrire les résultats terrestres des observations satellitaires (ou astronomiques), un système de référence terrestre approprié est nécessaire. La relation entre la référence terrestre et la référence inertielle est déterminée par des mesures de temps. Les observations sont décrites dans une référence associée à la position de l'observateur sur Terre.
+
+
+En géodésie on distingue donc 3 références~ :
+\begin{compactenum}[(a)]
+\item le \textbf{\acf{ECI}} dans lequel les lois de la mécanique sont appliquées,
+\item le \textbf{\acf{ECEF}} pour représenter les positions sur Terre,
+\item le \textbf{\acf{NEU}} dans lequel l'observateur fait les observations.
+\end{compactenum}
+La rotation du système \ac{ECEF} dans le système \ac{ECI} est directement liée au temps.
+
+Les paragraphes suivants définissent ces références sous une forme simplifiée, car une définition exacte repose sur la connaissance des mouvements de la Terre tels que la précession, la nutation et le mouvement polaire et les positions moyennes correspondantes du méridien d'origine, du plan équatorial et de l'équinoxe vernal $\gamma$.
+
+
+
+\subsection{La référence \acf{ECEF}} % (fold)
+\label{sub:de_ecef_referentie}
+
+
+Le système de référence \acf{ECEF}\footnote{Une référence \ac{ECEF} est également désignée par le terme \acf{CTS}.} est utilisé pour décrire l'emplacement d'une station et pour faire des observations satellitaires ou astronomiques sur la surface de la Terre à interpréter. Ce système est un système cartésien droitier $(X, Y, Z)$ (voir Figure~\ref{fig:ECEF}) et est défini par \cite{3DRefSystems}:
+\begin{enumerate}
+\item l'\textbf{origine $O$} coïncide avec le centre de masse $\oplus$ de la terre,
+\item l'\textbf{axe $Z$} coïncide avec l'axe moyen  de rotation $PP'$\footnote{En raison des différents mouvements de la terre, le système est référencé à un moment ou une période de temps spécifique et une orientation moyenne de l'axe de rotation sur cette période est utilisé.}. Le pôle moyen $P$ est, par convention internationale, noté \acf{CIO},
+\item l'\textbf{axe $X$} fait référence au méridien moyen de Greenwich, également connu sous le nom de \emph{méridien d'origine} ou \emph{premier méridien},
+\item l'\textbf{axe $Y$} se trouve dans le plan équatorial moyen, perpendiculaire à l'axe $Z$, et est orienté vers \hdegprint{E}{90} pour compléter le système de référence droitier.
+\end{enumerate}
+
+\begin{figure}[!ht]
+	\centering
+	\scalebox{0.99}{\input{./05-3DREFSYSTEMS/FIGS/ECEF.pdf_t}}
+	\caption{La référence \acf{ECEF}}
+	\label{fig:ECEF}
+\end{figure}
+
+Le système de référence \ac{ECEF} est lié à l'\textbf{indicateur de direction sphérique de coordonnées géographiques} $(\lambda, \varphi) $ et à la hauteur ellipsoïdale $h$. Selon le modèle mathématique de la Terre, les formules de conversion entre les coordonnées cartésiennes $(X, Y, Z)$ et géographique / altitude sont $(\lambda, \varphi, h)$ ~:
+\begin{itemize}
+	\item \textbf{Modèle sphérique} de la terre ($a = b = R_\oplus$)~:
+	\begin{itemize}
+		\item distance géocentrique de $M$~: $r = R_\oplus + h$
+		\item conversion cartésienne vers géographique~:
+		\begin{equation}
+			\label{eq:XYZ2llh-spher}
+			\displaystyle
+			\left[
+				\begin{array}{c}
+					\lambda \\[4mm] \varphi \\[4mm] r
+				\end{array}
+			\right]
+			=
+			\displaystyle
+			\left[
+				\begin{array}{c}
+					\arctan \frac{Y}{X} \\[4mm]
+					\arctan \frac{Z}{\sqrt{X^2 + Y^2}} \\[4mm]
+					\sqrt{X^2 + Y^2 + Z^2}
+				\end{array}
+			\right]
+		\end{equation}
+		\item conversion géographique vers cartésienne~:
+		\begin{equation}
+			\label{eq:llh2XYZ-spher}
+			\displaystyle
+			\left[
+				\begin{array}{c}
+					X \\[4mm] Y \\[4mm] Z
+				\end{array}
+			\right]
+			=
+			\displaystyle
+			\left[
+				\begin{array}{c}
+					r \cos\varphi \cos\lambda \\[4mm]
+					r \cos\varphi \sin\lambda \\[4mm]
+					r \sin\varphi
+				\end{array}
+			\right]
+		\end{equation}
+	\end{itemize}
+	\item \textbf{modèle ellipsoïdale} de la terre $(a, f)$~:
+	\begin{itemize}
+		\item conversion cartésienne vers géographique~:
+		\begin{equation}
+			\label{eq:XYZ2llh-ellipsoid}
+			\displaystyle
+			\left[
+				\begin{array}{c}
+					\lambda \\[4mm] \varphi \\[4mm] h
+				\end{array}
+			\right]
+			=
+			\displaystyle
+			\left[
+				\begin{array}{c}
+					\arctan \frac{Y}{X} \\[4mm]
+					\arctan
+						\left[ \frac{Z}{\sqrt{X^2 + Y^2}
+							\left(
+								1 - e^2 \frac{N}{N + h}
+							\right)}
+						\right] \\[4mm]
+					\frac{\sqrt{X^2 + Y^2}}{\cos\varphi} - N
+				\end{array}
+			\right]
+		\end{equation}
+		\item conversion géographique vers cartésienne~:
+		\begin{equation}
+			\label{eq:llh2XYZ-ellipsoid}
+			\displaystyle
+			\left[
+				\begin{array}{c}
+					X \\[4mm] Y \\[4mm] Z
+				\end{array}
+			\right]
+			=
+			\displaystyle
+			\left[
+				\begin{array}{c}
+					(N + h) \cos\varphi \cos\lambda \\[4mm]
+					(N + h) \cos\varphi \sin\lambda \\[4mm]
+					\left( N (1-e^2) + h \right) \sin\varphi
+				\end{array}
+			\right]
+		\end{equation}
+		où le rayon de courbure suivant la  primaire verticale $N$ (voir Figure~\ref{fig:ECEF}) est donné par~:
+		\begin{equation}
+			\label{eq:N-prime-vertical}
+			N = \frac{a}{\sqrt{1 - e^2 \sin^2 \varphi}}
+		\end{equation}
+		Dans l'équation~\ref{eq:XYZ2llh-ellipsoid}, $\lambda$ et $h$ doivent être résolus par itération. Cependant, le processus d'itération converge rapidement, puisque $h \ll N$\cite{geographic-cartesian}.
+	\end{itemize}
+\end{itemize}
+
+
+\subsection{Le référentiel \acf{ECI}} % (fold)
+\label{sub:eci-reference-system}
+
+
+Le mouvement des satellites suit la mécanique de Newton valable dans un système inertiel. Le \acf{ICRS} ou \acf{ECI} (voir Figure~\ref{fig:ECI-reference-system}) est la référence inertielle internationale utilisée et définie par~:
+\begin{enumerate}
+	\item l'\textbf{origine $O$} coïncide avec le centre de masse $\oplus$ de la terre
+	\item l'\textbf{axe $Z$} est le \acf{CIO},
+	\item l'\textbf{axe $X$} est dirigé vers l'équinoxe vernal $\gamma$ à l'instant J2000.0\footnote{J2000.0 est la date julienne du 1er janvier 2000 à \hrprint{12}\cite{julian-date}.},
+	\item l'\textbf{axe $Y$} situé dans le plan équatorial et complète le système cartésien directe.
+\end{enumerate}
+Ce système suit le mouvement annuel autour du soleil, mais ne tourne pas par rapport au \ac{CIO}. Ce n'est donc pas une centrale inertielle à part entière, mais pour la durée limitée de la description de l'orbite d'un satellite, elle forme un \textbf{système quasi-inertiel}.
+
+\begin{figure}[!ht]
+	\centering
+	\scalebox{0.99}{\input{./05-3DREFSYSTEMS/FIGS/ECI.pdf_t}}
+	\caption{Le référentiel \acf{ECI}}
+	\label{fig:ECI-reference-system}
+\end{figure}
+
+Le système \ac{ECI} est directement lié à l'\textbf{indicateur de direction des coordonnées uranographiques} $(\alpha, \delta)$ qui sert à indiquer la direction d'un corps céleste $\star$. La conversion entre $(X_\text{ECI}, Y_\text{ECI}, Z_\text{ECI})$ et $(\alpha, \delta, r_\star)$ est similaire aux conversions~\ref{ eq:XYZ2llh-spher} et \ref{eq:llh2XYZ-spher}.
+
+\clearpage
+
+\subsection{Le référentiel géodésique local} % (fold)
+\label{sub:het_lokale_geodetische_refsyst}
+
+Le système de référence accessible à l'observateur au point $M$ est un système local associé à l'axe $ZZ'$\footnote{L'axe $ZZ'$ est la verticale locale $v'$ lorsqu'on référence le modèle physique ou géoïde et est la normale locale $n$ en se référant au modèle mathématique ou à l'ellipsoïde de l'observateur.}. Il matérialise la verticale locale (ou normale) et le plan horizontal local de l'observateur et correspond à l'indicateur de direction des coordonnées horizontales $(A_\star, z_\star, r_\star)$\footnote{L'indicateur de direction des coordonnées horizontales utilisent l'angle de hauteur $h$. Pour éviter toute erreur avec la hauteur ellipsoïdale $h$ nous allons représenter l'angle de hauteur par $h_{\star}$ et remplacer $h_{\star}$ dans les formules par son complément, la distance zénithale $z_{\star} = \degprint{90} - h_ {\star}$.}. Le système de référence géodésique local est également noté \acf{NEU}, (voir Figure~\ref{fig:NEU-reference-system}) et est défini par~:
+\begin{enumerate}
+	\item l'\textbf{origine $O$} coïncide avec la position de l'observateur $M$,
+	\item l'\textbf{axe $N$} est orienté vers le Nord et situé dans le plan horizontal local,
+	\item l'\textbf{axe $E$} est orienté vers l'Est et situé dans le plan horizontal local,
+	\item l'\textbf{axe $U$} est orienté vers le zénith $Z$ et coïncide avec la verticale locale $v'$ ou la normale locale $n$.
+\end{enumerate}
+
+\begin{figure}[!ht]
+	\centering
+	\scalebox{1.15}{\input{./05-3DREFSYSTEMS/FIGS/NEU.pdf_t}}
+	\caption{Le référentiel géodésique local \acf{NEU}}
+	\label{fig:NEU-reference-system}
+\end{figure}
+
+On note que le système \ac{NEU} est indirect et détermine donc un système indirect. Les références directes sont obtenues par~:
+\begin{itemize}
+	\item  remplacer l'axe $U$  par l'axe $D$, ce qui nous donne le système direct \textbf{\acf{NED}}, ou
+	\item  changer l'ordre des axes et utiliser le système \textbf{\acf{ENU}}.
+\end{itemize}
+
+
+Le système \ac{NEU} est directement connecté à l'\textbf{indicateur de direction des coordonnées horizontales} $(A, z = \degprint{90} - h)$ par~:
+\begin{itemize}
+	\item conversion de \ac{NEU} vers coordonnées horizontales~:
+	\begin{equation}
+		\label{eq:NEU-horiz}
+		\displaystyle
+		\left[
+			\begin{array}{c}
+				N_{\star} \\ E_{\star} \\ U_{\star}
+			\end{array}
+		\right]
+		=
+		\displaystyle
+		\left[
+			\begin{array}{c}
+				r_{\star} \cos h_{\star} \cos A_{\star} \\
+				r_{\star} \cos h_{\star} \sin A_{\star} \\
+				r_{\star} \sin h_{\star}
+			\end{array}
+		\right]
+		=
+		\displaystyle
+		\left[
+			\begin{array}{c}
+				r_{\star} \sin z_{\star} \cos A_{\star}  \\
+				r_{\star} \sin z_{\star} \sin A_{\star}  \\
+				r_{\star} \cos z_{\star}
+			\end{array}
+		\right]
+	\end{equation}
+	\item conversion des coordonnées horizontales vers \ac{NEU}~:
+	\begin{equation}
+		\label{eq:horiz-NEU}
+		\displaystyle
+		\left[
+			\begin{array}{c}
+				r_{\star} \\ A_{\star} \\ z_{\star}
+			\end{array}
+		\right]
+		=
+		\displaystyle
+		\left[
+			\begin{array}{c}
+				\displaystyle \sqrt{E_{\star}^2 + N_{\star}^2 + U_{\star}^2} \\
+				\displaystyle \arctan{\frac{E_{\star}}{N_{\star}}} \\
+				\displaystyle \arccos{\frac{U_{\star}}{\sqrt{E_{\star}^2 + N_{\star}^2 + U_{\star}^2}}} \\
+			\end{array}
+		\right]
+	\end{equation}
+\end{itemize}
+
+
+\subsubsection{Transformation entre le système \acs{ENU} et \acs{ECEF}} % (fold)
+\label{ssub:transformatie_van_enu_naar_ecef}
+
+La transformation des coordonnées géodésiques $(\lambda, \varphi, h)$ en coordonnées locales \ac{ENU} du système géodésique local s'effectue en 2 phases~ :
+\begin{enumerate}
+	\item conversion des coordonnées géographiques géodésiques $(\lambda, \varphi, h)$ en coordonnées cartésiennes \ac{ECEF} $(X, Y, Z)$, puis
+	\item conversion des coordonnées cartésiennes \ac{ECEF} en coordonnées locales \ac{ENU} $(E_{\star}, N_{\star}, U_{\star})$.
+\end{enumerate}
+
+\begin{compactdesc}
+	\item [Conversion des coordonnées \ac{ECEF} en \ac{ENU}] ~\\
+		Pour passer des coordonnées \ac{ECEF} aux coordonnées géodésiques locales, nous avons besoin d'un point de référence local, qui est l'emplacement de l'observateur.
+
+		Par exemple, l'observateur est un récepteur \acs{GNSS}   $M$ avec des coordonnées géographiques géodésiques $(X_{M}, Y_{M}, Z_{M}) \leftrightarrow (\lambda_{M}, \varphi_{M}, h_{M}) $ qui observe un satellite (le corps céleste $\star$) dont les coordonnées géographiques géodésiques$(X_{\star}, Y_{\star}, Z_{\star}) \leftrightarrow (\lambda_{\star}, \varphi_{\star}, h_{\star})$ zijn.
+
+		Le vecteur $(E_{\star}, N_{\star}, U_{\star})  \leftrightarrow (A_{\star}, z_{\star}, r_{\star})$ qui pointe du récepteur  $M$ vers le satellite $\star$ dans le repère géodésique local \ac{ENU} est obtenu par~:
+
+		\begin{equation}
+			\label{eq:ecef2enu}
+			\begin{bmatrix}
+				E_{\star} \\ N_{\star} \\ U_{\star}
+			\end{bmatrix} =
+			\begin{bmatrix}
+				-\sin \lambda_{M} & \cos \lambda_{M} & 0 \\
+				-\sin \varphi_{M} \cos \lambda_{M} & -\sin \varphi_{M} \sin \lambda_{M} & \cos \varphi_{M} \\
+				\cos \varphi_{M} \cos \lambda_{M} & \cos \varphi_{M} \sin \lambda_{M} & \sin \varphi_{M}
+			\end{bmatrix}
+			\begin{bmatrix}
+				X_{\star} -  X_{M} \\
+				Y_{\star} -  Y_{M} \\
+				Z_{\star} -  Z_{M}
+			\end{bmatrix}
+		\end{equation}
+
+	\item [Conversion des coordonnées \ac{ENU} en \ac{ECEF}] ~\\
+ 		C'est l'inversion de la transformation \ac{ECEF} en \ac{ENU} (\ref{eq:ecef2enu})~:
+
+
+		\begin{equation}
+			\label{eq:enu2ecef}
+			\begin{bmatrix}
+				X_{\star} \\
+				Y_{\star} \\
+				Z_{\star}
+			\end{bmatrix}
+			 =
+			\begin{bmatrix}
+				-\sin \lambda_{M} & -\sin \varphi_{M} \cos \lambda_{M} & \cos \varphi_{M} \cos \lambda_{M} \\
+				\cos \lambda_{M} & -\sin \varphi_{M} \sin \lambda_{M} & \cos \varphi_{M} \sin \lambda_{M} \\
+				0 & \cos \varphi_{M} & \sin \varphi_{M}
+			\end{bmatrix}
+			\begin{bmatrix}
+				E_{\star} \\ N_{\star} \\ U_{\star}
+			\end{bmatrix} +
+			\begin{bmatrix}
+				X_{M} \\
+				Y_{M} \\
+				Z_{M}
+			\end{bmatrix}
+		\end{equation}
+\end{compactdesc}
+
+
+\subsection{Transition du système \acs{ECI} vers le système \acs{ECEF}} % (fold)
+\label{sub:overgang_ECI_ECEF}
+
+La rotation diurne de la Terre est la rotation de la planète Terre autour de son propre axe. La Terre tourne vers l'est, dans un mouvement prograde. Vue depuis l'étoile polaire nord Polaris, la Terre tourne dans le sens inverse des aiguilles d'une montre.
+
+Le pôle nord $P$, également appelé pôle nord géographique ou pôle nord terrestre, est le point de l'hémisphère nord où l'axe de rotation de la Terre $PP'$ coupe la surface. Ce point est différent du pôle nord magnétique de la Terre. Le Pôle Sud $P'$ est l'autre point où l'axe de rotation de la Terre coupe la surface, en Antarctique.
+
+La Terre tourne par rapport au soleil une fois toutes les 24 heures environ, mais une fois toutes les 23 heures, 56 minutes et 4 secondes par rapport aux autres étoiles distantes. La rotation de la Terre ralentit légèrement avec le temps, de sorte qu'une journée était plus courte dans le passé. Cela est dû aux effets de marée que la lune, et dans une moindre mesure le soleil, ont sur la rotation de la Terre. Les horloges atomiques montrent qu'une heure moderne est environ 1,7 milliseconde de plus qu'il y a un siècle, augmentant lentement la vitesse à laquelle \ac{UTC} s'ajuste par seconde intercalaire.
+
+Les scientifiques ont rapporté que la Terre a commencé à tourner plus vite en 2020, après avoir constamment ralenti au cours des décennies précédentes. C'est pourquoi les ingénieurs du monde entier discutent d'une seconde intercalaire négative ainsi que d'autres mesures possibles de chronométrage.
+
+L'\acf{IERS} définit~:
+\begin{itemize}
+	\item un \textbf{jour ``solaire'' moyen} déterminé par la rotation (variable) de la terre autour de son axe de rotation $PP'$ et par rapport au soleil moyen\footnote{L'introduction d'un soleil ``moyen'' a été nécessaire pour définir une échelle de temps uniforme, notée \ac{UT2}. \ac{UT2} a une importance historique et n'est que rarement utilisé.}
+	\item a \textbf{jour sidéral} est déterminé par la rotation quotidienne de la terre et par rapport à l'équinoxe de printemps moyen $\bar{\gamma}$.
+\end{itemize}
+Lors de la translation annuelle de la terre autour du soleil, un observateur voit le point d'équinoxe vernal moyen $\bar{\gamma}$ passer par son méridien supérieur 1 fois plus que le soleil moyen, de sorte que durant cette année 1 jour sidéral est compté plus que le jour moyen (solaire) ( Figure~\ref{fig:durationtropicyear}). L'année tropique moyenne en 2000, définie comme la période pendant laquelle la longitude écliptique du soleil augmente de \degprint{360}, il y a \numprint{365.24219879} jours moyens de \numprint[\second]{86400}.
+
+
+% \begin{figure}[htbp]
+% 	\centering
+% 	\includegraphics[width=0.75\textwidth]{./05-3DREFSYSTEMS/FIGS/sidereal_day.png}
+% 	\caption{Verschil tussen de siderale en middelbare dag}
+% 	\label{fig:sideraal-middelbaar}
+% \end{figure}
+
+
+
+\begin{figure}[h]
+  \begin{center}
+    \vspace{1cm}
+    \scalebox{0.7}{\input{./05-3DREFSYSTEMS/FIGS/duurtijdtropischjaar.pdf_t}}
+    \caption{Durée d'année tropique exprimée en jours sidéraux}
+    \label{fig:duurtijdtropischjaar}
+  \end{center}
+\end{figure}
+
+Après une année tropique, le soleil moyen et l'équinoxe de printemps seront de retour dans la même direction. Pendant cette période, l'observateur a observé une fois de plus l'équinoxe de printemps que le soleil moyen. Donc on a que~:
+\begin{eqnarray*}
+  \numprint[année tropique]{1} & = & \numprint[~middelbare ~ dagen]{365.24219879}
+  \\
+  & = & \numprint[~siderale~ dagen]{366.24219879}
+\end{eqnarray*}
+
+Il s'ensuit que~:
+\begin{displaymath}
+  \alpha = \frac{\degprint{360}}{\numprint{365.24219879}} =
+  \dmsprint{0}{59}{08.330407}
+\end{displaymath}
+
+Le raisonnement précédent permet d'établir la relation entre une échelle de temps exprimée en temps moyen et en temps sidéral~:
+\begin{eqnarray*}
+  \numprint[md]{1} =
+  \frac{\numprint{366.24219879}}{\numprint{365.24219879}} \,\mbox{sd} &
+  = & \numprint[sd]{1.0027379092649} \\
+  & = & \numprint[sd]{1} + \hmsprint{0}{03}{56.55536} \; \ST \\
+\end{eqnarray*}
+\begin{displaymath}
+  \Rightarrow \Delta t_{s} = \Delta t_{m} (1 + \numprint{0.0027379092649})
+\end{displaymath}
+\begin{eqnarray*}
+  1 \; \mbox{sd} =
+  \frac{\numprint{365.24219879}}{\numprint{366.24219879}} \; \mbox{md}
+  & = & \numprint[md]{0.99726956641454} \\
+  & = & \numprint[md]{1} - \hmsprint{0}{03}{55.90946} \; \mbox{MT} \\
+\end{eqnarray*}
+\begin{displaymath}
+  \Rightarrow \Delta t_{m} = \Delta t_{s} (1 -
+  \numprint{0.0027304335855})
+\end{displaymath}
+
+La rotation apparente de l'équinoxe vernal $\gamma$ par rapport au méridien d'origine de Greenwich détermine le \ac{GAST} (Figure~\ref{fig:ECEFvsECI}). Cet angle est directement lié au \textbf{indicateur de direction des coordonnées horaires} $(\delta, \LAST)$.
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.65\textwidth]{./05-3DREFSYSTEMS/FIGS/ECIvsECEFrotation.png}
+	\caption{Le \acs{GAST} et la rotation de \acs{ECEF} par rapport au système \acs{ECI}}
+	\label{fig:ECEFvsECI}
+\end{figure}
+

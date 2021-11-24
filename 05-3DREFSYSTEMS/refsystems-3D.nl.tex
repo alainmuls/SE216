@@ -18,7 +18,7 @@ In de geodesie onderscheiden we daarom 3 referenties~:
 \begin{compactenum}[(a)]
 	\item het \textbf{\acf{ECI}} waarin de wetten van de mechanica toegepast worden,
 	\item het \textbf{\acf{ECEF}} gebruikt om posities op aarde voor te stellen,
-	\item het \textbf{\acf{NEU}} waarin de waarnemer de observaties uitvoert
+	\item het \textbf{\acf{NEU}} waarin de waarnemer de observaties uitvoert.
 \end{compactenum}
 De rotatie van het \ac{ECEF} systeem in het \ac{ECI} systeem staat in rechtstreeks verband met de tijd.
 
@@ -67,7 +67,7 @@ Het referentiesysteem \ac{ECEF} is gerelateerd aan de \textbf{sferische richting
 				\end{array}
 			\right]
 		\end{equation}
-		\item cartesische naar geografische conversie~:
+		\item geografische naar  cartesische conversie~:
 		\begin{equation}
 			\label{eq:llh2XYZ-spher}
 			\displaystyle
@@ -113,7 +113,7 @@ Het referentiesysteem \ac{ECEF} is gerelateerd aan de \textbf{sferische richting
 				\end{array}
 			\right]
 		\end{equation}
-		\item cartesische naar geografische conversie~:
+		\item geografische naar  cartesische conversie~:
 		\begin{equation}
 			\label{eq:llh2XYZ-ellipsoid}
 			\displaystyle
@@ -153,7 +153,7 @@ De beweging van satellieten volgt de mechanica van Newton geldig in een  inertie
 	\item de \textbf{$X$-axis} is gericht naar het lenteequinox $\gamma$ op tijdstip J2000.0\footnote{J2000.0 is de Julian date  voor 1 januari 2000 om \hrprint{12} \cite{julian-date}.},
 	\item de \textbf{$Y$-axis} gelegen in het evenaarsvlak en vervolledigt het rechtsdraaiend cartesisch systeem.
 \end{enumerate}
-Dit systeem beschrijft de jaarlijkse beweging rond de zon, maar draait niet ten opzichte van de  \ac{CIO}. Het is dus geen volwaardig inertieel systeem maar voor de beperkte duur van de beschrijving van het orbiet van een satelliet vormt het een \textbf{quasi-inerieel systeem}.
+Dit systeem volgt de jaarlijkse beweging rond de zon, maar draait niet ten opzichte van de  \ac{CIO}. Het is dus geen volwaardig inertieel systeem maar voor de beperkte duur van de beschrijving van het orbiet van een satelliet vormt het een \textbf{quasi-inerieel systeem}.
 
 
 \begin{figure}[!ht]
@@ -186,7 +186,7 @@ Het referentiesysteem dat toegankelijk is voor een waarnemer in punt $M$ is een 
 
 Merken we op dat het \ac{NEU} systeem linksdraaiend is en dus een onrechtstreeks systeem bepaalt. Rechtstreeks referenties worden bekomen door~:
 \begin{itemize}
-	\item de $U$-as te vervangen door de $D$-as waardoor we het rechtshandige \textbf{\acf{NED}} verkrijgen, of
+	\item de $U$-as te vervangen door de $D$-as waardoor we het rechtshandige \textbf{\acf{NED}} systeem verkrijgen, of
 	\item de volgorde van de assen te veranderen en het \textbf{\acf{ENU}} systeem te gebruiken.
 \end{itemize}
 
@@ -256,9 +256,9 @@ Het transformeren van geodetische coördinaten $(\lambda, \varphi, h)$ naar loka
 	\item [Conversie van \ac{ECEF} naar \ac{ENU} coördinaten] ~\\
 		Om van \ac{ECEF}-coördinaten naar de lokale geodetische coördinaten  te transformeren, hebben we een lokaal referentiepunt nodig, wat de plaats is van de waarnemer.
 
-		De waarnemer is bijvoorbeeld een radar $M$ met geodetische geografische coördinaten $(X_{M}, Y_{M}, Z_{M}) \leftrightarrow (\lambda_{M}, \varphi_{M}, h_{M})$ dat een vliegtuig (het hemellichaam $\star$) waarneemt waarvan de geodetische geografische coördinaten $(X_{\star}, Y_{\star}, Z_{\star}) \leftrightarrow (\lambda_{\star}, \varphi_{\star}, h_{\star})$ zijn.
+		De waarnemer is bijvoorbeeld een \acs{GNSS} ontvanger $M$ met geodetische geografische coördinaten $(X_{M}, Y_{M}, Z_{M}) \leftrightarrow (\lambda_{M}, \varphi_{M}, h_{M})$ dat een satelliet (het hemellichaam $\star$) waarneemt waarvan de geodetische geografische coördinaten $(X_{\star}, Y_{\star}, Z_{\star}) \leftrightarrow (\lambda_{\star}, \varphi_{\star}, h_{\star})$ zijn.
 
-		De vector $(E_{\star}, N_{\star}, U_{\star})  \leftrightarrow (A_{\star}, z_{\star}, r_{\star})$ die van de radar $M$ naar het vliegtuig $\star$ in de lokale geodetische referentie \ac{ENU} wijst, wordt bekomen door~:
+		De vector $(E_{\star}, N_{\star}, U_{\star})  \leftrightarrow (A_{\star}, z_{\star}, r_{\star})$ die van de ontvanger $M$ naar de satelliet $\star$ in de lokale geodetische referentie \ac{ENU} wijst, wordt bekomen door~:
 
 		\begin{equation}
 			\label{eq:ecef2enu}
@@ -309,7 +309,7 @@ Het transformeren van geodetische coördinaten $(\lambda, \varphi, h)$ naar loka
 \subsection{Overgang van het \acs{ECI} naar het \acs{ECEF} systeem} % (fold)
 \label{sub:overgang_ECI_ECEF}
 
-De rotatie of spin van de aarde is de rotatie van planeet aarde om zijn eigen as. De aarde draait oostwaarts, in prograde beweging. Gezien vanaf de noordpoolster Polaris, draait de aarde tegen de klok in.
+De dagelijkse rotatie van de aarde is de rotatie van planeet aarde om zijn eigen as. De aarde draait oostwaarts, in prograde beweging. Gezien vanaf de noordpoolster Polaris, draait de aarde tegen de klok in.
 
 De noordpool $P$, ook wel de geografische noordpool of terrestrische noordpool genoemd, is het punt op het noordelijk halfrond waar de rotatieas $PP'$ van de aarde het oppervlak snijdt. Dit punt verschilt van de magnetische noordpool van de aarde. De zuidpool $P'$ is het andere punt waar de rotatieas van de aarde het oppervlak snijdt, in Antarctica.
 
@@ -319,10 +319,10 @@ Wetenschappers meldden dat de aarde in 2020 sneller is gaan draaien, nadat ze in
 
 Het \acf{IERS} definieert~:
 \begin{itemize}
-	\item een \textbf{gemiddelde ``zonne''dag} bepaalt door de (veranderlijke) rotatie van de aarde om haar rotatieas $PP'$ en ten opzichte van de gemiddelde zon\footnote{De invoering van een ``gemiddelde'' zon was nodig om een uniforme tijdschaal, \ac{UT2} aangeduid, te definiëren. \ac{UT2} is van historisch belang en wordt zelden meer gebruikt.}
-	\item een \textbf{siderale dag} bepaalt door de dagelijkse rotatie van de aarde en ten opzichte van de gemiddelde lenteequinox.
+	\item een \textbf{gemiddelde ``zonne''-dag} bepaalt door de (veranderlijke) rotatie van de aarde om haar rotatieas $PP'$ en ten opzichte van de gemiddelde zon\footnote{De invoering van een ``gemiddelde'' zon was nodig om een uniforme tijdschaal, \ac{UT2} aangeduid, te definiëren. \ac{UT2} is van historisch belang en wordt zelden meer gebruikt.}
+	\item een \textbf{siderale dag} bepaalt door de dagelijkse rotatie van de aarde en ten opzichte van de gemiddelde lenteequinox $\bar{\gamma}$.
 \end{itemize}
-Gedurende de jaarlijkse translatie van de aarde rond de zon, ziet een waarnemer het lenteequinox punt 1 maal meer doorheen zijn bovenmeridiaan gaan dan de gemiddelde zon, zodat gedurende dit jaar er 1 siderale dag meer geteld wordt dan de gemiddelde (zonne)dag (Figuur~\ref{fig:duurtijdtropischjaar}). Het gemiddelde tropische jaar in 2000, gedefinieerd als de tijdspanne gedurende dewelke de ecliptische lengte van de zon toeneemt met \degprint{360}, zijn er \numprint{365.24219879}  gemiddelde dagen van \numprint[\second]{86400}.
+Gedurende de jaarlijkse translatie van de aarde rond de zon, ziet een waarnemer het gemiddelde lenteequinox  $\bar{\gamma}$punt 1 maal meer doorheen zijn bovenmeridiaan gaan dan de gemiddelde zon, zodat gedurende dit jaar er 1 siderale dag meer geteld wordt dan de gemiddelde (zonne)dag (Figuur~\ref{fig:duurtijdtropischjaar}). Het gemiddelde tropische jaar in 2000, gedefinieerd als de tijdspanne gedurende dewelke de ecliptische lengte van de zon toeneemt met \degprint{360}, zijn er \numprint{365.24219879}  gemiddelde dagen van \numprint[\second]{86400}.
 
 
 
