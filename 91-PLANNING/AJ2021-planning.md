@@ -30,5 +30,6 @@
     + Kepler tot aan de wetten van Kepler
 - __Week 11__
     + vanaf wetten kepler tot einde
-
-    
+- __Week 12__
+    + 1 uur: begin graviteitspotentiaal
+    + 2 uur: einde graviteitspotentiaal
