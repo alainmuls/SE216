@@ -1,0 +1,132 @@
+\documentclass[12pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+
+\usepackage[french,dutch]{babel}
+%\usepackage[dutch]{linguabe}
+\usepackage[dutch]{linguabe}
+% \usepackage[french]{taal}
+% \usepackage[dutch]{taal}
+\usepackage{kmssoinc}
+\usepackage{rotating}
+\usepackage{enumerate}
+\usepackage{enumitem}
+\usepackage{paralist}
+\usepackage{array}
+
+\newcommand{\datum}{3 \taal{janvier}{januari} 2022}
+\newcommand{\prom}{175 POL}
+\newcommand{\cursus}{SE115}
+\newcommand{\typetest}{\se}
+\newcommand{\nummer}{}
+
+\newcounter{saveenumi}
+%\newcounter{saveenumi}
+
+\usepackage{array,booktabs,makecell}
+\renewcommand\theadfont{\bfseries}% bold tabular headers
+\renewcommand\theadalign{cc}% centred tabular headers
+\renewcommand\theadgape{}% booktabs rules already add vertical spacing
+
+\begin{document}
+
+% \header{} \ondervraging{\cursus}{\typetest}
+
+\header{} \ondervraging{\cursus}{\typetest}{\nummer}
+
+
+\DeclareGraphicsExtensions{.pdf,.png,.eps,.jpg,.gif}
+
+
+\cbl{ \taal{La cote pour la théorie sera réduite à 12, la cote pour l'exercice à 8 points. \\ Les résultats des calculs seront formatés suivant l'énoncé.}{De kwotering voor de theorie wordt gereduceerd tot 12, de kwotering voor de oefening tot 8 punten. \\ De resultaten van de berekeningen worden geformatteerd volgens de opgave.}}
+
+
+\section*{ \taal{Théorie}{Theorie}}
+
+
+\begin{enumerate}
+
+\item \cbl{\taal{}{(Geodetische) metrologie}} \dotfill{\cbl{3 pt}}
+    \begin{compactenum}[a.]
+        \item \taal{}{Vat bondig samen onder tabelvorm welke de meetschalen en hun karakteristieken zijn}
+        \item \taal{}{Som de fouten in de metrologie op (zonder verdere uitleg)}
+        \item \taal{}{Leg bondig het verschil uit tussen ``precisie'' en ``nauwkeurigheid'' van een serie metingen, eventueel aan de hand van een duidelijke figuur}
+    \end{compactenum}
+
+\item \cbl{\taal{}{Boldriehoeksmeetkunde}} \dotfill{\cbl{4 pt}}
+    \begin{compactenum}[a.]
+        \item \taal{}{Wat zijn elementaire rotatiematrices en onder welke voorwaarden kunnen ze gebruikt worden? Hoe kan een onrechtstreekse referentie aangepast worden?}
+        \item \taal{}{Bewijs de cosinusregel geldig in een sferische boldriehoek}
+        \item \taal{}{Hoeveel elementen dient men te kennen om een boldriehoek op te lossen en welke combinaties zijn mogelijk?}
+    \end{compactenum}
+
+\item \cbl{\taal{}{Sferische richtingsindicatoren}} \dotfill{\cbl{10 pt}}
+    \begin{compactenum}[a.]
+        \item \taal{}{Geef alle definities met betrekking tot de verticaal}
+        \item \taal{}{Som de componenten op van de richtingsindicator van de horizontale coördinaten en geef de gebruikte coördinaten}
+        \item \taal{}{Welke richtingsindicatoren bestaan er en wat is hun nut in de geodesie.}
+        \item \taal{}{Duid op de figuur in bijlage alle componenten aan die betrekking hebben op de richtingsindicatoren. Noteer eveneens het verband tussen de componenten in het evenaarsvlak.}
+    \end{compactenum}
+
+\item \cbl{\taal{}{Geodetische modellen en hoogten}} \dotfill{\cbl{7 pt}}
+    \begin{compactenum}[a.]
+        \item \taal{}{Som de  krachten op die  de zwaartekracht  bepalen}
+        \item \taal{}{Som de verschillende modellen van de aarde op en bepaal welk soort model ze zijn.}
+        \item \taal{}{Geef de exacte definitie van de hoogte van een punt en hoe we deze aanpassen aan een dagelijks gebruik.}
+    \end{compactenum}
+
+\item \cbl{\taal{}{Ruimtegeodetische referenties}} \dotfill{\cbl{7 pt}}
+    \begin{compactenum}[a.]
+        \item \taal{}{In vraag 3.c. werden de sferische richtingsindicatoren opgesomd. Bepaal voor elk van hen hoe deze gecombineerd worden met een hoogte om een 3D referentie te bekomen.}
+        \item \taal{}{Bepaal de overgang tussen de 3D referenties waarvan de oorsprong samenvalt met het massacentrum van de aarde.}
+    \end{compactenum}
+
+\item \cbl{\taal{}{Ruimtegeodesie}} \dotfill{\cbl{10 pt}}
+    \begin{compactenum}[a.]
+        \item \taal{}{De oplossing van het probleem van de 2 lichamen leidt tot de volgende 3 vergelijkingen:}
+        \begin{center}
+            \begin{tabular}{cl}
+                $\displaystyle r =
+                \frac{\frac{h^2}{\mu}}{\frac{h^2}{\mu}A \cos\theta + 1}$ &
+                Vergelijking~1 \\
+                & \\
+                $\displaystyle\vec{H} = \vec{r} \times
+                \vec{V}$ & Vergelijking~2 \\
+                & \\
+                $\displaystyle E_M = \frac{V^2}{2} -
+                \frac{GM}{r} $ &
+                Vergelijking~3 \\
+            \end{tabular}
+        \end{center}
+
+        \taal{}{Geef bondig de interpretatie van ieder van deze vergelijkingen en geef, indien mogelijk, de overeenstemmende veralgemeende wet van Kepler.}
+        \item \taal{}{De vergelijking 1 (zie vraag 6.a.) bepaalt $r = f(\theta)$ waarin de tijd $t$ niet voorkomt. Schets hoe de tijd $t$ weer wordt ingevoerd.}
+        \item \taal{}{De initiële vergelijking $\ddot{\vec{x}} = \nabla V$ van het probleem der 2 lichamen leidt tot een aantal integratieconstanten. Benoem deze integratieconstanten en geef hun interpretatie. Verduidelijk aan de hand van een duidelijke figuur.}
+    \end{compactenum}
+
+\item \cbl{\taal{}{Fysische geodesie}} \dotfill{\cbl{7 pt}}
+    \begin{compactenum}[a.]
+        \item \taal{}{Welke conclusie kunnen we trekken uit de vergelijking van de graviteitspotentiaal $V = \frac{G M_{\text{shell}}}{r_P}$ voor een elementaire massa $m$  in het punt $P$  volledig buiten de bolvormige schil (``shell'') gelegen.}
+        \item \taal{}{Initieel zijn de coördinaten $(\lambda, \theta = \degprint{90} - \varphi)$ enkel onbepaalde sferische coördinaten. Welke aannames laten ons toe te stellen dat deze coördinaten de geografische coördinaten zijn,}
+    \end{compactenum}
+\end{enumerate}
+
+        % \item \taal{}{Welke 3D referentiesystemen zijn }
+
+\newpage{}
+
+\section*{\taal{Exercice}{Oefening}}
+
+Voorstel: oplossen van een loxodroom. Hun oefening was niet goed en ik zou dit als zijnde de ``straf'' geven. Kan zelfs een bijzonder geval zijn zodat ze als ze de coördinaten bekijken eigenlijk al de oplossing hebben. Dat zou hun inzicht in de materie aantonen.
+
+\newpage{}
+
+\cbl{\taal{}{Sferische richtingsindicatoren: NAAM - Voornaam}} \dotfill{\cbl{.}}
+
+\begin{center}
+    \includegraphics{./nav-triangle-2.eps}
+\end{center}
+
+\profsign{}
+
+\end{document}
