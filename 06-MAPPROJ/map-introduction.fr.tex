@@ -1,0 +1,102 @@
+\section{Introduction aux projections cartographiques} % (fold)
+\label{sec:introduction_to_map_projections}
+
+
+En mathématiques, on parle d'une ``image'' ou ``fonction'' lorsque des éléments d'un espace, appelé ``original'', sont ajoutés à des éléments d'un second espace, l'``image'' ou ``destination''. Les dimensions des espaces concernés ne sont pas limitées.
+
+Les projections cartographiques peuvent être interprétées mathématiquement comme des applications où l'original est un ellipsoïde (de révolution) ou une sphère et l'image est un plan (carte). La carte mathématique va de ${\cal {R}}^{2} \rightarrow {\cal {R}}^{2}$.
+
+Lors de la cartographie de petites zones, il suffit souvent de visualiser la Terre localement comme un plan pour obtenir une image sans distorsion. Si la zone à cartographier est plus étendue, la forme de la Terre doit être approchée par une sphère ou un ellipsoïde de révolution, résultant en une image déformée~: les distances, les angles et les surfaces subissent des distorsions et ne sont pas correctement représentés sur l'image ou la carte.
+
+Une image cartographique de la Terre ou d'une zone locale est définie par la représentation graphique d'une surface ellipsoïdale (ou sphérique) ou d'une partie de celle-ci sur un plan plat. La forme de la surface à cartographier est donnée par les coordonnées ellipsoïdales ou sphériques $\left (\lambda, \varphi \right) $ des points sur cette surface.
+
+
+Une projection cartographique (Figure~\ref{fig:map-projection}) définit les coordonnées planes $\left( x \equiv E, y \equiv N \right)$\footnote{Les coordonnées planes de la carte sont de préférence notées $\left( E, N \right)$, pour certaines projections l'axe $x$ représente la direction nord $N$ ce qui peut prêter à confusion.} par la fonction analytique suivante~:
+\begin{equation}
+	\left\{
+		\begin{array}{l}
+			x \equiv E = f_{1} \left( \lambda, \varphi, a, e \right) \\
+			y \equiv N = f_{2} \left( \lambda, \varphi, a, e \right) \\
+		\end{array}
+	\right.
+	\label{eq:map-equations}
+\end{equation}
+\begin{figure}[htbp]
+	\centering
+	\scalebox{0.95}{\input{./06-MAPPROJ/FIGS/cartoproj.pdf_t}}
+	\caption{La projection cartographique}
+	\label{fig:map-projection}
+\end{figure}
+
+
+En superposant des couches thématiques, des éléments tels que les contours, les villes, les routes, le contexte, \ldots{} sont superposés, affichés ou masqués, permettant de passer d'une expérience cartographique très simple à une expérience cartographique très complexe et réaliste (Figure~\ref{fig:map-layers}).
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=.95\textwidth]{./06-MAPPROJ/FIGS/icon-maps-layers2.png}
+	\caption{Couches thématiques}
+	\label{fig:map-layers}
+\end{figure}
+Les couches spécifiques sur les cartes topographiques militaires sont les contours, l'utilisation des terres, les systèmes de coordonnées et les grilles, \ldots{}. Pendant les opérations, l'emplacement des pelotons, des compagnies, des quartiers généraux ou des lignes de communication est ajouté dans une ou plusieurs couches (opérationnelles) distinctes.
+
+
+\section{Développement d'un ellipsoïde ou d'une sphère dans un plan} % (fold)
+\label{sec:unwrapping_the_sphere_to_a_plane}
+
+Les cartographes ont développé des centaines de projections cartographiques sur des centaines d'années. Trois grandes familles de projections cartographiques, ainsi que certaines moins répandues, sont généralement reconnues. Celles-ci sont basées sur les types de formes géométriques utilisées pour transférer des objets d'une sphère ou d'un ellipsoïde à un plan. Les projections cartographiques sont basées sur des surfaces développables et les trois familles traditionnelles sont basées sur des cylindres, des cônes et des plans. Ils sont utilisés pour classer la plupart des projections. La surface développable à utiliser pour une projection dépend de la zone cartographiée, de sa taille géographique et des propriétés géométriques que les zones, les limites et les itinéraires devraient avoir, compte tenu de l'objectif de la carte.
+
+La transformation systématique des latitudes et longitudes des positions de la surface de la Terre vers des positions sur un plan est nécessaire pour ``\emph{aplatir}'' le modèle mathématique de la Terre. Toutes les projections d'une sphère ou d'un ellipsoïde sur un plan déforment nécessairement la surface d'une certaine manière et dans une certaine mesure, car la sphère et l'ellipsoïde sont des \textbf{surfaces non développables}.
+
+Une \textbf{surface développable} est une surface qui peut être dépliée ou déroulée dans un plan sans étirer, déchirer ou rétrécir l'image résultante. Le cylindre, le cône et le plan sont de telles surfaces développables et sont utilisés dans une étape intermédiaire comme surface auxiliaire ou intermédiaire dans les projections cartographiques. Selon la surface développable choisie, la projection cartographique~\ref{eq:map-equations} ne peut pas être réalisée en une seule étape. La projection sur les surfaces développables est conique ou plane via une étape intermédiaire utilisant des coordonnées polaires (Figure~\ref{fig:polar-coordinates})~:
+
+\begin{displaymath}
+	\begin{array}{ll}
+		\text{Étape 1 : Coordonnées géographiques à polaires:} & \left( \lambda, \varphi \right) \rightarrow \left( \rho, \theta \right) \\
+		\text{Étape 2 : Coordonnées polaires vers la carte:} & \left( \rho, \theta \right) \rightarrow \left( E, N \right)
+	\end{array}
+\end{displaymath}
+
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=0.75\textwidth]{./06-MAPPROJ/FIGS/cartorefsyst.eps}
+	\caption{Les coordonnées polaires comme étape intermédiaire}
+	\label{fig:polar-coordinates}
+\end{figure}
+
+
+\section{Classification des systèmes de projection} % (fold)
+\label{sec:classification_of_projection_systems}
+
+\subsection{Généralités sur la classification des projections cartographiques} % (fold)
+\label{sub:algemeenheden_over_classificatie_van_kaartprojecties}
+
+
+Les projections cartographiques sont classées selon~:
+\begin{enumerate}
+	\item \textbf{Propriétés globales} \newline{}
+		Le modèle mathématique de la Terre, que ce soit le modèle sphérique simple ou l'ellipsoïde de révolution plus réaliste, sont des surfaces non développables. Ces surfaces ne peuvent pas être projetées dans un plan sans distorsion. Pour résoudre ce problème, la Terre est d'abord projetée sur une surface développable qui peut être ouverte le long d'une génératrice et posée sur un plan. Les propriétés globales d'une projection cartographique sont basées sur la surface auxiliaire sélectionnée et examinent (généralement) l'orientation relative des méridiens et des parallèles après la projection.
+
+		Les plans auxiliaires les plus couramment utilisés sont~;
+		\begin{enumerate}[a.]
+			\item \textbf{cylindre} (projection cylindrique)
+			\item \textbf{cône} (projection conique)
+			\item \textbf{plan} (projection azimutale).
+		\end{enumerate}
+
+	\item \textbf{Propriétés locales} \newline{}
+		La projection d'une surface non développable sur un plan s'accompagne intrinsèquement de distorsions de directions ou d'angles, de surfaces et de distances. Certaines projections cartographiques conservent l'une de ces distorsions, ce qui signifie que la valeur sur le terrain correspondra à la valeur mesurée sur la carte lorsque l'échelle de la carte est prise en compte~:
+		\begin {enumerate}
+			\item les projections \textbf{conformes} conservent les directions ou les angles,
+			\item les projections \textbf{équivalent ou \emph{equal-area}}  préservent les surfaces,
+			\item les projections \textbf{équidistantes} maintiennent les distances \footnote{Les projections équidistantes ne maintiennent les distances que le long d'une direction préférée.}.
+		\end {enumerate}
+
+	\item \textbf{Aspect de la projection} \newline{}
+		L'aspect d'une projection est déterminé par l'orientation de l'axe de la surface auxiliaire par rapport à l'axe de rotation $PP'$ de la terre.
+		\begin {enumerate}
+			\item \textbf{direct} si l'axe coïncide avec l'axe de rotation $PP'$,
+			\item \textbf{transverse} si l'axe est perpendiculaire à l'axe de rotation $PP'$
+			\item \textbf{oblique (ou skewed)} dans tous les autres cas.
+		\end {enumerate}
+
+\end{enumerate}
+
