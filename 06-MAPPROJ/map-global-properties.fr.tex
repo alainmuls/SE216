@@ -58,7 +58,7 @@ Les propriétés globales des projections cartographiques sont fonctions de la s
 
 		L'une des variantes des projections cylindriques est le Mercator transverse, où le cylindre touche la Terre non pas le long de l'équateur mais le long d'un méridien choisi, un traitement qui présente des avantages lors de l'élaboration de cartes longues dans le sens nord-sud. La projection Transverse Mercator est largement utilisée dans le monde et fonctionne particulièrement bien pour cartographier des zones inférieures à quelques degrés en longitude, comme un état ou une province.
 
-		Le transverse Mercator est une révision de la projection Mercator standard où le cylindre s'étend longitudinalement le long d'un méridien plutôt que le long de l'équateur. Cette projection conforme ne maintient pas la vraie direction (surtout évidente à grande échelle), mais cette distorsion peut être minimisée en plaçant le méridien central dans la zone à projeter~; à cette fin, l'Universal Transverse Mercator (UTM) a été introduit, qui divise la Terre selon sa longitude en différentes zones, chacune avec son propre méridien central (Figure~\ref{fig:transverse-mercator}).
+		Le transverse Mercator est une révision de la projection Mercator standard où le cylindre s'étend longitudinalement le long d'un méridien plutôt que le long de l'équateur. Cette projection conforme ne maintient pas la vraie direction (surtout évidente à grande échelle), mais cette déformation peut être minimisée en plaçant le méridien central dans la zone à projeter~; à cette fin, l'Universal Transverse Mercator (UTM) a été introduit, qui divise la Terre selon sa longitude en différentes zones, chacune avec son propre méridien central (Figure~\ref{fig:transverse-mercator}).
 
 		\begin{figure}[!htbp]
 			\centering
@@ -67,16 +67,16 @@ Les propriétés globales des projections cartographiques sont fonctions de la s
 			\label{fig:transverse-mercator}
 		\end{figure}
 
-	\item[Conische projecties] ~
+	\item[projections coniques] ~
 
-		Een conische of kegelprojectie wordt bekomen door de projectie van de ellipsoïde of  wereldbol op een kegel. Voor het normale aspect ligt de top of het hoogste punt van de kegel op de poolas $PP'$ van de aarde. Kegelvormige projecties geven vaak minder vervorming op middelhoge en hoge breedtegraden dan cilindrische projecties en worden meestal gebruikt voor regionale / nationale kaarten van gebieden op gemiddelde breedtegraden, zoals België.
+		Une projection conique est obtenue en projetant l'ellipsoïde ou le sphère sur un cône. Pour l'aspect normal, le sommet ou le point le plus élevé du cône est sur l'axe polaire de la Terre $PP'$. Les projections coniques montrent souvent moins de déformation aux latitudes moyennes et élevées que les projections cylindriques et sont généralement utilisées pour les cartes régionales/nationales des zones aux latitudes moyennes, comme la Belgique.
 
-		De kegel wordt vervolgens opengesneden langs een van de genererende rechten die overeenkomen met de geprojecteerde meridianen, en uitgerold tot een platte kaart. (Figuren~\ref{fig:conic-projection-1} en \ref{fig:conic-projection-2}).
+		Le cône est ensuite découpé le long d'une des génératrices correspondant aux méridiens projetés, et déroulé en une carte plane. (Figures~\ref{fig:conic-projection-1} et \ref{fig:conic-projection-2}).
 
 		\begin{figure}[!htbp]
 			\centering
 			\includegraphics[width=0.85\textwidth]{./06-MAPPROJ/FIGS/conic1.png}
-			\caption{Projectie op de kegel}
+			\caption{projection sur le cône}
 			\label{fig:conic-projection-1}
 		\end{figure}
 
@@ -84,12 +84,12 @@ Les propriétés globales des projections cartographiques sont fonctions de la s
 		\begin{figure}[!htbp]
 			\centering
 			\includegraphics[width=0.85\textwidth]{./06-MAPPROJ/FIGS/conic2.png}
-			\caption{Projectie op de kaart}
+			\caption{Projection sur la carte}
 			\label{fig:conic-projection-2}
 		\end{figure}
 
 
-		De globale eigenschappen van een conische projectie zijn~:
+		Les propriétés globales d'une projection conique sont~:
 		\begin{displaymath}
 			% \label{eq:conic-properties}
 			\left\{
@@ -101,44 +101,44 @@ Les propriétés globales des projections cartographiques sont fonctions de la s
 		\end{displaymath}
 
 
-		Deze projecties:
+		Ces projections :
 		\begin{itemize}
-			\item zijn waaiervormig en worden gebruikt om grote gebieden in kaart te brengen
-			\item hebben vervormingen die weglopen van de centrale cirkelvormige lijn (de `raaklijn van de kegel')
-			\item heeft zeer kleine vervormingen langs de centrale cirkelvormige lijn (de `raaklijn van de kegel')
-			\item vormen worden correct weergegeven, maar de grootte is vervormd
+			\item sont en forme d'éventail et sont utilisées pour cartographier de grandes zones
+			\item ont des déformations qui s'étendent loin de la ligne circulaire centrale (la ``tangente du cône')
+			\item a de très petites déformations le long de la ligne circulaire centrale (la ``tangente du cône')
+			\item Les formes  s'affichent correctement, mais la taille est déformée
 		\end{itemize}
 
-		Als de kegel de aarde raakt op slechts één bepaalde breedtegraad, wordt dit \emph{rakend (tangent)} genoemd. Indien kleiner gemaakt, zal de kegel de aarde twee keer doorsnijden, in welk geval het \emph{snijdend (secant)} wordt genoemd. De breedtegraad (of lijnen) waar de kegel de aarde raakt (snijdt) wordt(en) de standaardparallel(s) genoemd.
+		Si le cône touche la Terre à une seule latitude, on l'appelle \textbf{tangente}. S'il est plus petit, le cône coupera la terre deux fois, auquel cas il est appelé \textbf{sécant}. La latitude (ou les lignes) où le cône touche (croise) la Terre est(sont) appelée(s) parallèle(s) standard(s).
 
-	\item[Azimuthale projecties] ~
+	\item[Projections azimutales] ~
 
-		Een azimuthale projectie is gebaseerd op een vlak als hulpoppervlak dat de aarde raakt op een punt dat gewoonlijk een pool is ($P$ of $P'$). De azimuthale projectie maakt gebruik van een veranderend projectiepunt van waaruit delen van de aarde op het vlak worden geprojecteerd. De locatie van dit projectiepunt ten opzichte van het gekozen vlak definieert een sub-classificatie van deze azimuthale projecties~:
+		Une projection azimutale est basée sur un plan auxiliaire tangent à la Terre en un point généralement un pôle ($P$ ou $P'$). La projection azimutale utilise un point de projection changeant à partir duquel des parties de la Terre sont projetées sur le plan. La localisation de ce point de projection par rapport au plan choisi définit une sous-classification de ces projections azimutales~:
 		\begin{itemize}
-			\item \textbf{orthografisch}: projectie centrum ligt op oneindig
+			\item \textbf{orthographique}: le centre de projection est à l'infini
 			\begin{figure}[!htbp]
 				\centering
 				\includegraphics[width=0.57\textwidth]{./06-MAPPROJ/FIGS/Orthographic-Projection.png}
-				\caption{Orthografische azimuthale projectie}
+				\caption{Projection azimutale orthographique}
 				\label{fig:orthographic}
 			\end{figure}
-			\item \textbf{stereografisch}: projectie centrum ligt op de tegenovergestelde kant van het raakpunt van het vlak
+			\item \textbf{stereographique}: le centre de projection se trouve du côté opposé au point de tangente du plan
 			\begin{figure}[!htbp]
 				\centering
 				\includegraphics[width=0.57\textwidth]{./06-MAPPROJ/FIGS/Stereographic-Projection.png}
-				\caption{Stereografisch azimuthale projectie}
+				\caption{Projection azimutale stéréographique}
 				\label{fig:stereographic}
 			\end{figure}
-			\item \textbf{gnomonisch}: projectie centrum ligt in het centrum van de aarde
+			\item \textbf{gnomonique}: le centre de projection est au centre de la terre
 			\begin{figure}[!htbp]
 				\centering
 				\includegraphics[width=0.57\textwidth]{./06-MAPPROJ/FIGS/Gnomonic-Projection.png}
-				\caption{Gnomonische azimuthale projectie}
+				\caption{Projection azimutale gnomonique}
 				\label{fig:gnomonic}
 			\end{figure}
 		\end{itemize}
 
-		De globale eigenschappen van azimuthale projecties zijn ~:
+		Les propriétés globales des projections azimutales sont~:
 		\begin{displaymath}
 			% \label{eq:azimuthal-global}
 			\left\{
@@ -149,97 +149,100 @@ Les propriétés globales des projections cartographiques sont fonctions de la s
 			\right.
 		\end{displaymath}
 
-		Deze projecties:
+		Ces projections :
 		\begin{itemize}
-			\item hebben vervormingen die weg van het centrale punt toenemen,
-			\item heeft zeer kleine vervormingen nabij het middelpunt (het `aanraakpunt van het vlak'),
-			\item kompasrichting is alleen correct vanaf het middelpunt naar een ander merkpunt, niet tussen andere merkpunten,
-			\item worden meestal niet gebruikt in de buurt van de evenaar, omdat andere projecties de kenmerken in dit gebied beter weergeven.
+			\item ont des déformations croissantes à partir du point central,
+			\item a de très petites déformations près du centre (le ``point de contact du plan''),
+			\item le cap de la boussole n'est correct que du point central à un autre point de repère, pas entre d'autres points de repère,
+			\item ne sont généralement pas utilisés près de l'équateur, car d'autres projections montrent mieux les caractéristiques de cette zone.
 		\end{itemize}
 
-		De volgende figuur toont een azimuthale projectie van Antarctica.
+		La figure suivante montre une projection azimutale de l'Antarctique.
 		\begin{figure}[!htbp]
 			\centering
 			\includegraphics[width=0.85\textwidth]{./06-MAPPROJ/FIGS/antartica.jpg}
-			\caption{Azimuthale projectie van Antarctica}
+			\caption{projection azimuthale de l'Antarctique}
 			\label{fig:antartica}
 		\end{figure}
 
 	\end{description}
 
 
-\subsection{Meerdere standaard parallellen of centrale meridianen}
+\subsection{Plusieurs parallèles standard ou méridiens centraux}
 
-Zoals vermeld in voorgaande paragrafen, is een veel voorkomende variatie het hebben van meer dan één `contactpunt van het hulpoppervlak' met  de aarde, dit impliceert twee of meer standaardparallellen (of centrale meridianen). De gebieden nabij de standaardparallel (centrale meridiaan) hebben minder vervorming dan die verder weg van het `aanraakpunt van het hulpoppervlak'. Door twee standaardparallellen (centrale meridianen) te hebben, worden de vervormingsniveaus op de kaart tot een minimum in absolute waarde beperkt en wordt de algehele nauwkeurigheid van de kaart vergroot.
+Comme mentionné dans les paragraphes précédents, une variation commune est d'avoir ``plus d'un point de contact de surface auxiliaire'' avec la Terre, ce qui implique deux (ou plusieurs) parallèles standard (ou méridiens centraux). Les zones proches du parallèle standard (méridien central) ont moins de déformation que celles plus éloignées du ``point de contact de la surface auxiliaire''. Le fait d'avoir deux parallèles standard (méridiens centraux) minimise les niveaux de déformation sur la carte en termes absolus et augmente la précision globale de la carte.
 
-Figuur~\ref{fig:standard-parallel}  illustreert hoe de afstand vanaf het 'raakpunt van het hulpoppervlak' tot meer of minder vervorming leidt. Dezelfde figuur projecteert hetzelfde oppervlak met behulp van 2 standaardparallellen die het aardoppervlak snijden. Over de hele lijn is de afstand tot het aardoppervlak veel kleiner en daardoor ook minder vervormingen.
+La figure~\ref{fig:standard-parallel} illustre comment la distance du ``point tangent de la surface auxiliaire'' conduit à plus ou moins de déformation. La même figure projette la même surface en utilisant 2 parallèles standards coupant la surface de la Terre. Globalement, la distance à la surface de la terre est beaucoup plus petite et donc moins de déformation.
 \begin{figure}[!htbp]
 	\centering
-	\scalebox{0.8}{\input{./06-MAPPROJ/FIGS/cylindrical-parts.pdf_t}}
-	\caption{Standaard parallellen}
+	\includegraphics[width=0.65\textwidth]{./06-MAPPROJ/FIGS/secant-tangent.eps}
+	\caption{Parallèles standards}
 	\label{fig:standard-parallel}
 \end{figure}
 
-Figuur~\ref{fig:comparison-tangent-secant} toont een vergelijking van rakende (\emph{tangent}) en snijdende (\emph{secant}) cilindrische, conische en azimuthale kaartprojecties met standaardparallellen in rood weergegeven.
+La figure~\ref{fig:comparison-tangent-secant} montre une comparaison des projections cartographiques cylindriques, coniques et azimutales tangentes et sécante avec des parallèles standard indiqués en rouge.
 \begin{figure}[!htbp]
 	\centering
 	\includegraphics[width=0.85\textwidth]{./06-MAPPROJ/FIGS/map-tangent-secant.png}
-	\caption{Vergelijking van rakende (\emph{tangent}) en snijdende (\emph{secant}) projecties}
+	\caption{Comparaison des projections tangentes  et sécantes}
 	\label{fig:comparison-tangent-secant}
 \end{figure}
 
-Als voorbeeld nemen we een snijdende kegelvormige projectie volgens twee standaardparallellen.
-\begin{figure}[!htbp]
+\clearpage
+
+A titre d'exemple nous prenons une projection conique sécante selon deux parallèles standards.\begin{figure}[!htbp]
 	\centering
 	\includegraphics[width=0.65\textwidth]{./06-MAPPROJ/FIGS/standard-parallels-cone.jpg}
-	\caption{Conische snijdende projectie}
+	\caption{Projection conique sécante}
 	\label{fig:conic-secant}
 \end{figure}
 
-Bij de keuze van de standaardparallellen is aangewezen om ze ongeveer 1/4 tot 1/3 van de rand van de kaart te kiezen, dit minimaliseert de (absolute) vervorming over de kaart. In het geval van een kaart van Australië die zich  uitstrekt van ongeveer \hdegprint{S}{10} tot \hdegprint{S}{45} zijn de meest gebruikte standaardparallellen \hdegprint{S}{18} en \hdegprint{S}{36}.
+Lors du choix des parallèles standard, il est recommandé de les choisir environ 1/4 à 1/3 du bord de la carte, cela minimise la déformation (absolue) sur la carte. Dans le cas d'une carte de l'Australie s'étendant d'environ \hdegprint{S}{10} à \hdegprint{S}{45} les parallèles par défaut les plus couramment utilisés sont \hdegprint{S}{18} et \hdegprint{S}{36}.
 
-Figuur~\ref{fig:australia} stelt twee kaarten voor die beide dezelfde kegelprojectie gebruiken. De eerste gebruikt slechts één standaardparallel en de tweede gebruikt twee standaardparallellen. Het verschil tussen de beide projecties is groot, voor andere projecties (zoals de conforme conische Lambert (Lambert Conformal Conic) projectie) is het verschil niet zo dramatisch.
+La figure~\ref{fig:australia} représente deux cartes qui utilisent toutes les deux la même projection conique. Le premier utilise un seul parallèle par défaut et le second utilise deux parallèles par défaut. La différence entre les deux projections est grande, pour d'autres projections (telles que la projection conique conforme de Lambert (Lambert Conformal Conic)) la différence n'est pas si dramatique.
 \begin{figure}[!htbp]
 	\centering
 	\includegraphics[width=0.95\textwidth]{./06-MAPPROJ/FIGS/australia-standard-parallel.png}
-	\caption{Kegelprojecties van Australië}
+	\caption{Projections coniques de l'Australie}
 	\label{fig:australia}
 \end{figure}
 
-De figuur~\ref{fig:map-families} geeft een overzicht ban de 3 belangrijkste globale kenmerken van kaartprojecties.
+La figure~\ref{fig:map-families} donne un aperçu des 3 principales caractéristiques globales des projections cartographiques.
 \begin{figure}[!htbp]
 	\centering
 	\includegraphics[width=0.75\textwidth]{./06-MAPPROJ/FIGS/projection-families-tr.png}
-	\caption{Families van kaartprojecties}
+	\caption{Familles de projections cartographiques}
 	\label{fig:map-families}
 \end{figure}
 
-\subsection{Het aspect van een projectie}
+\clearpage
+
+\subsection{L'aspect d'une projection}
 \label{ssec:aspect-projection}
 
-Het \textbf{aspect} van een kaartprojectie beschrijft hoe het ontwikkelbare hulpoppervlak georiënteerd is ten opzichte van de aarde (Figuur~\ref{fig:aspect-projection}). Het aspect is~:
+L'\textbf{aspect} d'une projection cartographique décrit comment la surface auxiliaire développable est orientée par rapport à la Terre (Figure~\ref{fig:aspect-projection}). L'aspect est~:
 \begin {itemize}
-\item \textbf{direct} of \textbf{normal} als de as van het hulpvlak samenvalt met de rotatieas $PP'$,
-\item \textbf{transversaal} als de as van het hulpvlak loodrecht staat op de rotatieas $PP'$ en dus in het equatoriale vlak ligt,
-\item \textbf{oblique} voor alle andere oriëntaties.
+	\item \textbf{direct} ou \textbf{normal} si l'axe du plan auxiliaire coïncide avec l'axe de rotation $PP'$,
+	\item \textbf{transverse} si l'axe du plan auxiliaire est perpendiculaire à l'axe de rotation $PP'$ et se situe donc dans le plan équatorial,
+	\item \textbf{oblique} pour toutes les autres orientations.
 \end {itemize}
 \begin{figure}[!htbp]
 	\centering
 	\includegraphics[width=0.70\textwidth]{./06-MAPPROJ/FIGS/aspect-projection.jpg}
-	\caption{Het aspect van een kaartprojecties}
+	\caption{L'aspect d'une projection cartographique}
 	\label{fig:aspect-projection}
 \end{figure}
 
 
-\subsection{Eigenschapsdriehoek van kaartprojecties} % (fold)
+\subsection{Triangle de propriété des projections cartographiques} % (fold)
 \label{sub:property_triangle_of_map_projections}
 
 
-Het combineren van de globale eigenschappen met het aspect van een projectie en de locatie van het projectiepunt leidt tot de eigenschapsdriehoek van kaartprojecties (Figuur~\ref{fig:property-triangle}).
+La combinaison des propriétés globales avec l'aspect d'une projection et l'emplacement du point de projection conduit au triangle de propriétés des projections cartographiques (Figure~\ref{fig:property-triangle}).
 \begin{figure}[!htbp]
 	\centering
 	\includegraphics[width=0.75\textwidth]{./06-MAPPROJ/FIGS/map-projections-triangle.png}
-	\caption{Eigenschapsdriehoek van kaartprojecties}
+	\caption{Triangle de propriété des projections cartographiques}
 	\label{fig:property-triangle}
 \end{figure}
 
