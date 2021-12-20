@@ -33,3 +33,5 @@
 - __Week 12__
     + 1 uur: begin graviteitspotentiaal
     + 2 uur: einde graviteitspotentiaal
+- __Week 13__
+    + oefeningen Kepler
