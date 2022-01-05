@@ -1,0 +1,455 @@
+
+\section{Kepler laws}
+
+\subsection{Generalised laws}
+
+
+
+\begin{frame}
+  \frametitle{Space Geodesy -- Keplerian orbital mechanics}
+
+  \begin{itemize}
+  \item \cbl{Kepler Laws}
+    \begin{itemize}
+    \item applicable to \cgr{point mass}, extensible to bodies with a
+      \cgr{spherical symmetry of mass distribution}
+    \item <2-> Generalised First Law of Kepler
+      \begin{block}{\cyl{Kepler's generalised first law}}
+        a celestial body describes a conic section (circle, ellipse, parabola
+        or hyperbola) under influence of the gravitational pull of another
+        body.
+      \end{block}
+    \end{itemize}
+  \end{itemize}
+\end{frame}
+
+
+
+\begin{frame}
+  \frametitle{Space Geodesy -- Keplerian orbital mechanics}
+
+  \begin{itemize}
+  \item \cbl{Kepler Laws}
+    \begin{itemize}
+    \item Generalised First Law of Kepler
+
+      \only<1>{ \scalebox{0.8}{\input{RUIMTEGEODESIE/FIGS/anomalieE.pdf_t}} }
+
+      \setlength{\MiniPageLeft}{0.25\linewidth}
+      \setlength{\MiniPageRight}{\linewidth}
+      \addtolength{\MiniPageRight}{-\MiniPageLeft}
+      \begin{minipage}{\MiniPageLeft}
+        \visible<2->{
+
+          \hspace*{-8mm}\scalebox{0.4}{\input{RUIMTEGEODESIE/FIGS/anomalieE.pdf_t}} }
+      \end{minipage}%
+      \begin{minipage}{\MiniPageRight}
+        \visible<2->{ \footnotesize{\begin{eqnarray*} |F_2m|^2 &=& |F_1m|^2 +
+              |F_1F_2|^2 \\
+              &~& \qquad - 2|F_1m||F_1F_2| \cos
+              (\degprint{180}-\theta) \\[2\baselineskip]
+              (2a_s-r)^2 &=& r^2 + 4a_s^2e^2 + 2 r a_s e \cos \theta
+            \end{eqnarray*}}
+        } \visible<3>{
+          \begin{displaymath}
+            \cgr{r = \frac{a_s(1-e^2)}{1+e \cos \theta} = \frac{r_P (1+e)}{1+e \cos \theta} }
+          \end{displaymath}
+        }
+
+      \end{minipage}%
+
+    \end{itemize}
+  \end{itemize}
+  
+\end{frame}
+
+
+\begin{frame}
+  \frametitle{Space Geodesy -- Keplerian orbital mechanics}
+
+  \begin{itemize}
+  \item \cbl{Kepler Laws}
+    \begin{itemize}
+    \item Generalised Second Law of Kepler
+      \begin{block}{\cyl{Kepler's generalised second law}}
+        the position vector of a celestial body, submitted to the
+        gravitational pull of a mass $M$, describes equal surfaces during
+        equal time intervals
+      \end{block}
+    \end{itemize}
+  \item <2->Method 1~:
+    $T$~: sidereal period of mass $m$ \\
+    $S$~: surface described by position vector \\
+    \uncover<3->{
+      \begin{displaymath}
+        dS/dt =   S/T \quad \rightarrow \quad
+        \cgr{h = \frac{2\pi a_s b_s}{T} = \frac{2\pi a_s.a_s\sqrt{1-e^2}}{T}}
+      \end{displaymath}
+    } \uncover<4->{
+      \begin{block}{Definition~: \cyl{mean angular velocity $n$}}
+        the mean angular velocity $n$ of a celestial body orbiting the Sun
+        (or a satellite orbiting the Earth) equals $n = \frac{2\pi}{T}$
+      \end{block}
+    }
+
+  \end{itemize}
+\end{frame}
+
+
+\begin{frame}
+  \frametitle{Space Geodesy -- Keplerian orbital mechanics}
+
+  \begin{itemize}
+  \item \cbl{Kepler Laws}
+    \begin{itemize}
+    \item Generalised Second Law of Kepler
+      \begin{block}{\cyl{Kepler's generalised second law}}
+        the position vector of a celestial body, submitted to the
+        gravitational pull of a mass $M$, describes equal surfaces during
+        equal time intervals
+      \end{block}
+    \end{itemize}
+  \item <2->Method 2~: second derivative of equation of the inverse of the
+    equation of orbits with regard to $\theta$ \uncover<2->{
+      \footnotesize{ \begin{eqnarray*}
+          \frac{d(1/r)}{d\theta}     &=& \frac{-e \sin \theta}{r_P (1+e)} \\
+          \frac{d^2(1/r)}{d\theta^2} &=& \frac{-e \cos \theta}{r_P (1+e)} \\
+        \end{eqnarray*}
+      } } \uncover<3->{ \footnotesize{ \begin{eqnarray*}
+          \label{eq:grootteMethode2}
+          \frac{GM}{h^2} &=& \frac{1+e \cos \theta}{r_P (1+e)} - \frac{e
+            \cos \theta}{r_P (1+e)} = \frac{1}{r_P (1+e)}  \\
+          h^2 &=& GM r_P (1+e) = GM a_s (1-e^2)
+        \end{eqnarray*}
+      } }
+
+  \end{itemize}
+\end{frame}
+
+
+\begin{frame}
+  \frametitle{Space Geodesy -- Keplerian orbital mechanics}
+
+  \begin{itemize}
+  \item \cbl{Kepler Laws}
+    \begin{itemize}
+    \item Generalised Third Law of Kepler
+      \begin{block}{\cyl{Kepler's generalised third law}}
+        The square of the sidereal period of a planet is proportional to the
+        third power of the semi-major axis
+      \end{block}
+    \end{itemize}
+  \item <2->Demonstration \footnotesize{\begin{displaymath}
+        \begin{array}{c}
+          h^2 = GM a_s (1-e^2)\qquad \wedge \qquad h = n {a_s}^2
+          \sqrt{1-e^2}  \\
+          \rightarrow GM  = \frac{4 \pi^2}{T^2} {a_s}^3 
+        \end{array}
+      \end{displaymath}}
+    \uncover<3->{
+      \footnotesize{\begin{displaymath}
+          \rightarrow \cgr{\frac{{a_s}^3}{T^2} = \frac{GM}{4 \pi^2}  }
+        \end{displaymath}}
+    }
+  \item <4->Remark~: if not $m \ll M$ \footnotesize{\begin{displaymath}
+        \frac{{a_s}^3}{T^2} = \frac{G(M+m)}{4 \pi^2}
+      \end{displaymath}}
+  \end{itemize}
+\end{frame}
+
+
+\subsection{Intermezzo}
+
+\begin{frame}
+  \frametitle{Space Geodesy -- Keplerian orbital mechanics}
+
+  \begin{itemize}
+  \item \cbl{Universal constant of gravitation $G$}
+    \begin{itemize}
+    \item
+      \begin{tabbing}
+        Units~: \= length~: ~~ \= astronomical unit~~ \= $1 \AU$ \\
+        \> mass~: \> mass of the sun \> $M_{\odot}$ \\
+        \> time~: \> mean day \> $d$
+      \end{tabbing}
+    \item <2->annual revolution of earth around the sun ($m_{\oplus} \ll
+      M_{\odot}$) \uncover<3->{\begin{eqnarray*} \frac{G (M_{\odot} +
+            m_{\oplus})}{4 \pi^2} &=&
+          \frac{a_{\oplus}^3}{T_{\oplus}^2} \\
+          \cbl{G} &=& \frac{a_{\oplus}^3 4 \pi^2}{M_{\odot} T_{\oplus}^2} =
+          \frac{1^3
+            4 \pi^2}{1 T_{\oplus}^2} \\
+          &=& \left( \frac{2 \pi}{T_{\oplus}} \right)^2 =
+          \cbl{(\numprint{0.017202098950})^2 \qquad \left[
+              \frac{\text{AU}^3}{M_{\oplus} . d^2} \right]}
+        \end{eqnarray*}
+      } \uncover<4->{Conversion of units~: \cgr{G =
+          \numprint[\cubic{\meter}\per\kilo\gram\square{\second}]{6.672299e-11}}}
+    \end{itemize}
+  \end{itemize}
+\end{frame}
+
+
+\subsection{Equation of Kepler}
+
+
+\begin{frame}
+  \frametitle{Space Geodesy -- Keplerian orbital mechanics}
+
+  \begin{itemize}
+  \item \cbl{Kepler's equation}
+    \begin{itemize}
+    \item Situation of the problem
+      \begin{itemize}
+      \item \crd{$r = f(\theta)$} \ldots{} \crd{time is gone}
+      \item in search for $\cgr{r = f_1 ( t )} \quad \& \quad \cgr{\theta =
+          f_2 (t)}$ \uncover<2->{\hfill{$\rightarrow$ \crd{\textsc{not
+                possible}}}}
+      \end{itemize}
+    \item <3-> introduction of the \cgr{eccentric anomaly $E$} such that
+      \begin{displaymath}
+        \cgr{r = g_1 ( E )} \quad \& \quad \cgr{\theta = g_2
+          (E)} \quad \& \quad \cgr{E = g_3 (t)}
+      \end{displaymath}
+    \item <4-> Application for elliptical orbit \\
+      \visible<4->{
+        \begin{center}
+          \scalebox{0.5}{\input{RUIMTEGEODESIE/FIGS/anomalieE.pdf_t}}
+        \end{center}
+      }
+    \end{itemize}
+  \end{itemize}
+
+\end{frame}
+
+
+
+\begin{frame}
+  \frametitle{Space Geodesy -- Keplerian orbital mechanics}
+
+  \begin{itemize}
+  \item \cbl{Kepler's equation}
+    \begin{itemize}
+    \item Geocentric distance $r$ as a function of eccentric anomaly $E$\\
+      \uncover<2->{
+        \begin{equation}
+          \label{eq:1}
+          \cgr{r = \sqrt{x^2+y^2} = a_s (1-e \cos E)}
+        \end{equation}
+      }
+    \item <3->True anomaly $\theta$ as a function of eccentric anomaly $E$\\
+      \uncover<4->{
+        \begin{equation}
+          \label{eq:kepler-2}
+          \cgr{\tan\frac{\theta}{2} = \sqrt{\frac{1+e}{1-e}} \tan\frac{E}{2}} 
+        \end{equation}
+      }
+    \item <5->Excentric anomaly $E$ as a function of time $t$\\
+      \uncover<6->{
+        \begin{equation}
+          \label{eq:kepler-4}
+          \cgr{E-e \sin E = n (t-t_P) = \overline{M}} 
+        \end{equation}
+        \begin{tabbing}
+          with~: \= $n =\displaystyle \frac{2\pi}{T} = \sqrt{\frac{GM}{{a_s}^3}}$ \=
+          \ldots{} mean angular velocity \\
+          \> $\overline{M} = n \left( t-t_P \right)$ \> \ldots{} mean anomaly \\
+          \> $t_P$ \> \ldots{} epoch at pericentre passage
+        \end{tabbing}
+      } \uncover<7->{\scriptsize{\underline{Remark~:} $ \overline{M} = n
+          (t-t_P) = n(
+          t-t_0 ) + n ( t_0-t_P ) = n(t-t_0) + \overline{M}_0$ \\
+          so that $ \left\{ \overline{M}_0, t_0 \right\} \equiv \overline{M}$
+        }}
+    \end{itemize}
+  \end{itemize}
+\end{frame}
+
+
+
+\begin{frame}
+  \frametitle{Space Geodesy -- Keplerian orbital mechanics}
+
+  \begin{itemize}
+  \item \cbl{Kepler elements} \visible<2->{
+      \begin{center}
+        \scalebox{0.7}{\input{./RUIMTEGEODESIE/FIGS/keplerelementen.pdf_t}}
+      \end{center}
+    }
+  \end{itemize}
+\end{frame}
+
+
+
+\begin{frame}
+  \frametitle{Space Geodesy -- Keplerian orbital mechanics}
+
+  \begin{itemize}
+  \item \cbl{Solution of ephemeris problem} \scriptsize{
+      \begin{tabular}{ll}
+        \rowcolor{black}~ &
+        \textbf{\color{white}Formula} \\\hline
+
+         Kepler's third law & $\displaystyle\frac{{a_s}^3}{T^2} =
+        \displaystyle\frac{GM}{4 \pi^2}$  \\
+        mean angular velocity & $n = \displaystyle\frac{2 \pi}{T}$  \\
+        mean anomaly & $\overline{M} = n (t-t_P)$  \\
+        eccentric  anomaly & $E-e \sin E = \overline{M}$ \\\hline
+
+        distance to pericentre & $r = a_s (1-e \cos E)$  \\
+        true anomaly & $\tan\frac{\theta}{2} = \sqrt{\frac{1+e}{1-e}}
+        \tan\frac{E}{2}$ \\\hline
+
+        \rowcolor{grijs}
+        orbital coordinates $\left( xyz \right)$ & ~ \\
+        & $x = a_s ( \cos E - e )$  \\
+        & $y = a_s \sqrt{1-e^2} \sin E$  \\
+        & $z = 0$  \\\hline
+
+        \rowcolor{grijs}
+        orbital velocity $\left( \dot x \dot y \dot z \right)$ & ~ \\
+        & $\left[
+          \begin{array}[h]{c}
+            \dot x \\ \dot y \\ \dot z 
+          \end{array} 
+        \right] = \left[
+          \begin{array}[h]{c}
+            -\sin E \\ \sqrt{1-e^2} \cos E \\ 0 
+          \end{array}
+        \right] \frac{n a_s}{1 - e \cos E} $     
+      \end{tabular}
+    }
+  \end{itemize}
+\end{frame}
+
+
+
+\begin{frame}
+  \frametitle{Space Geodesy -- Keplerian orbital mechanics}
+
+  \begin{itemize}
+  \item \cbl{Transforming from \& to the orbital system}
+    \begin{itemize}
+    \item The Euler angles
+      \begin{center}
+        \scalebox{.9}{\input{./RUIMTEGEODESIE/FIGS/eulerangles.pdf_t}}
+      \end{center}
+    \end{itemize}
+  \end{itemize}
+\end{frame}
+
+
+
+
+\begin{frame}
+  \frametitle{Space Geodesy -- Keplerian orbital mechanics}
+
+  \begin{itemize}
+  \item \cbl{Transforming from \& to the orbital system}
+    \begin{itemize}
+    \item Application to orbital system
+      \begin{center}
+        \scalebox{.7}{\input{./RUIMTEGEODESIE/FIGS/orbit2inertial.pdf_t}}
+      \end{center}
+    \end{itemize}
+  \end{itemize}
+\end{frame}
+
+
+
+
+
+\begin{frame}
+  \frametitle{Space Geodesy -- Keplerian orbital mechanics}
+
+  \begin{itemize}
+  \item \cbl{Transforming from \& to the orbital system}
+    \begin{itemize}
+    \item orbital system $\rightarrow$ ECI system
+      \begin{displaymath}
+        \left[
+          \begin{array}[h]{l}
+            X \\ Y \\ Z
+          \end{array}
+        \right] = {\cal R}_3(-\Omega) {\cal R}_1(-i) {\cal R}_3(-\omega)
+        \left[
+          \begin{array}[h]{l} 
+            x \\ y \\ z
+          \end{array}
+        \right]
+      \end{displaymath}
+
+      \uncover<2->{{\tiny{\begin{eqnarray*} {\cal R}_{\text{orb} \rightarrow
+                \text{ECI}} &=& {\cal R}_3(-\omega) {\cal
+                R}_1(-i){\cal R}_3(-\Omega) \\[\parskip]
+              &=& \left[
+                \begin{array}[h]{ccc}
+                  \cos\Omega \cos\omega - \sin\Omega \cos i \sin\omega &
+                  -\sin\Omega \sin\omega - \sin\Omega \cos i \cos\omega &
+                  \sin\Omega \sin i \\
+                  \sin\Omega \cos\omega + \cos\Omega \cos i \sin\omega &
+                  -\sin\Omega \sin\omega + \cos\Omega \cos i \cos\omega &
+                  -\cos\Omega \sin i \\
+                  \sin i \sin\omega &
+                  \sin i \cos\omega &
+                  \cos i
+                \end{array}
+              \right]
+            \end{eqnarray*}}
+        }}
+    \item <3->ECI system $\rightarrow$ orbital system
+      \begin{displaymath}
+        {\cal R}_{\text{ECI} \rightarrow \text{orb}} = {\cal R}_3(\omega) {\cal
+          R}_1(i){\cal R}_3(\Omega) = {\cal R}_{\text{orb} \rightarrow \text{ECI}}^{-1}
+      \end{displaymath}
+    \item <4->ECI system $\rightarrow$ ECEF system
+      \uncover<5->{\begin{displaymath}
+          \begin{array}[h]{l}
+            {\cal R}_{\text{ECI} \rightarrow \text{ECEF}} = {\cal R}_3 (\GAST) \\[\parskip]
+            \left[
+              \begin{array}[h]{l}
+                X \\ Y \\ Z
+              \end{array}
+            \right]_{\text{ECEF}}
+            = {\cal R}_3 (\GAST) 
+            \left[
+              \begin{array}[h]{l}
+                X \\ Y \\ Z
+              \end{array}
+            \right]_{\text{ECI}} 
+          \end{array}
+        \end{displaymath}
+      }
+    \end{itemize}
+  \end{itemize}
+\end{frame}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+%% 
+%% slideskeplerlaws.tex
+%% 
+%% Made by Alain Muls
+%% Login   <amuls@geod02>
+%% 
+%% Started on  Mon Mar  2 10:49:40 2009 Alain Muls
+%% Last update Mon Mar  2 10:49:40 2009 Alain Muls
+%%
+
+%%% Local Variables: 
+%%% mode: latex
+%%% TeX-master: "../as003slidesmaster"
+%%% eval: (ispell-change-dictionary "british")
+%%% eval: (flyspell-mode 1)
+%%% End: 

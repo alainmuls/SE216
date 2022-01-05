@@ -1,0 +1,263 @@
+
+\section{Space geodesy}
+
+\subsection{Model}
+
+
+\begin{frame}
+  \frametitle{Principle of Space Geodesy}
+
+
+  \setlength{\MiniPageLeft}{0.35\linewidth}
+  \setlength{\MiniPageRight}{\linewidth}
+  \addtolength{\MiniPageRight}{-\MiniPageLeft}
+  \begin{minipage}[t]{\MiniPageLeft}
+    \begin{center}
+      \scalebox{0.9}{\input{./RUIMTEGEODESIE/FIGS/ruimtegeodprinc.pdf_t}}
+    \end{center}
+  \end{minipage}%
+  \begin{minipage}[t]{\MiniPageRight}
+    \vspace*{16mm}
+    \begin{itemize}[<2->]
+    \item similar to classic \cbl{multilateration} or \cbl{multiangulation}
+      techniques
+    \item 2 possibilities
+      \begin{itemize}
+      \item $\vec{R}_k = \vec{R}^j - \vec{R}_k^j$ \pointer{} \cgr{position
+          observer}
+      \item $\vec{R}^j = \vec{R}_k + \vec{R}_k^j $ \pointer{} \cgr{position
+          celestial body}
+      \end{itemize}
+    \item <3->\crd{Problem~: no vector measurements} \\
+      scalar distance measurements\\
+      \pointer{} multiple satellites for observer position
+      \uncover<4->{\hfill{}\cgr{GNSS}} \\ 
+      \pointer{} multiple observers/observations for position celestial body
+      \uncover<4->{\hfill{}\cgr{Ephemeris}} \\ 
+    \end{itemize}
+  \end{minipage}%
+\end{frame}
+
+
+
+\begin{frame}
+  \frametitle{Space Geodesy -- Mathematical Model}
+
+  \begin{itemize}
+  \item \cbl{General mathematical model}
+    \begin{itemize}
+    \item System of non-linear equations of observation \\
+      \begin{displaymath}
+        \cgr{\vec{z} = F(x_0,x_1,\ldots,x_n) + \epsilon}
+      \end{displaymath}
+    \item<2-> Linearised observation equations
+      \begin{displaymath}
+        \cgr{\vec{z} = F(x_{0}^0, x_{1}^0,\ldots, x_{n}^0) + \Delta \vec{z} +
+          \epsilon} 
+      \end{displaymath}
+      \begin{tabularx}{\linewidth}{lX}
+        $\vec{x}_0 = (x_{0}^0, \ldots, x_{n}^0)^T$ & \ldots{} 
+        \uncover<3->{approximation of parameters} \\
+        $\Delta \vec{z}$ & \ldots{} \uncover<4->{mismatch between \crd{model --
+          observations}, usual linear terms of Taylor development}
+      \end{tabularx}
+    \end{itemize}
+  \end{itemize}
+\end{frame}
+
+
+\section{Orbital mechanics}
+
+\subsection{2 Body problem}
+
+\begin{frame}
+  \frametitle{Space Geodesy -- Keplerian orbital mechanics}
+
+  \begin{itemize}
+  \item \cbl{Two Body Problem -- \textsc{Kepler}}
+    \begin{itemize}
+    \item determine the \cgr{orbit} of pointmass $m$
+    \item \cgr{gravitational pull} of pointmass $M$
+    \item equation of motion in inertial reference \\
+      \begin{displaymath}
+        \cgr{\ddot{\vec{x}} = \nabla V} + \crd{\sum_i \vec{f}^i}
+      \end{displaymath}
+    \item absence of $\crd{\sum_i \vec{f}^i}$ \pointer{} \cgr{analytical
+        solution} \pointer{} starting point for \crd{perturbed motion}
+    \item <2->transformation to scalar system \\
+      \uncover<3->{
+        \begin{displaymath}
+          \left\{
+            \begin{array}[h]{rcl}
+              \ddot x &=& \frac{\partial V}{\partial x} + \sum_i f_x^i \\
+              \ddot y &=& \frac{\partial V}{\partial y} + \sum_i f_y^i \\
+              \ddot z &=& \frac{\partial V}{\partial z} + \sum_i f_z^i
+            \end{array}
+          \right.
+        \end{displaymath}
+      }
+    \end{itemize}
+  \end{itemize}
+\end{frame}
+
+
+\begin{frame}
+  \frametitle{Space Geodesy -- Keplerian orbital mechanics}
+
+  \begin{itemize}
+  \item \cbl{Two Body Problem -- \textsc{Kepler}}
+    \begin{itemize}
+    \item \textsc{Kepler}~: limit potential function \pointer{} \cgr{central
+        term} of gravitational pull \\
+      \begin{displaymath}
+        \cgr{V=\frac{GM}{r} = \frac{\mu}{r}} \qquad \ldots \qquad GM=\mu
+      \end{displaymath}
+      \crd{Remark~:} convention potential energy Geodesy $\leftrightarrow$
+      Physics
+    \item<2-> transformation to 6 differential equations of order 1
+      \begin{displaymath}
+        \left\{
+          \begin{array}[h]{rclrcl}
+            \frac{\partial x}{\partial t} &=& \dot x \qquad \qquad \qquad &
+            \frac{\partial \dot x}{\partial t} &=& \frac{-\mu x}{r^3} \\ 
+            \frac{\partial y}{\partial t} &=& \dot y \qquad \qquad \qquad &
+            \frac{\partial \dot y}{\partial t} &=& \frac{-\mu y}{r^3} \\ 
+            \frac{\partial z}{\partial t} &=& \dot z \qquad \qquad \qquad &
+            \frac{\partial \dot z}{\partial t} &=& \frac{-\mu z}{r^3} 
+          \end{array}
+        \right.
+      \end{displaymath}
+    \end{itemize}
+  \end{itemize}
+\end{frame}
+
+
+\begin{frame}
+  \frametitle{Space Geodesy -- Keplerian orbital mechanics}
+
+  \begin{itemize}
+  \item \cbl{Solution of the Kepler orbital movement}
+    \begin{itemize}
+    \item Hypothesis~: inertial system \uncover<2->{\pointer{} \crd{$\left(
+            x,y \right)$ in orbital plane and $z=0$ }}
+    \item <2->transformation to polar coordinates $(r,\theta)$ \visible<2->{
+        \setlength{\MiniPageLeft}{0.35\linewidth}
+        \setlength{\MiniPageRight}{\linewidth}
+        \addtolength{\MiniPageRight}{-\MiniPageLeft}
+        \begin{minipage}[t]{\MiniPageLeft}
+          \begin{center}
+            \hspace*{-15mm}\scalebox{0.7}{\input{./RUIMTEGEODESIE/FIGS/poolcoord.pdf_t}}
+          \end{center}
+        \end{minipage}%
+        \begin{minipage}[t]{\MiniPageRight}
+          \begin{itemize}
+          \item Position \uncover<3->{\begin{displaymath} \left\{
+                  \begin{array}[h]{l}
+                    x = r \cos \theta \\
+                    y = r \sin \theta    
+                  \end{array}
+                \right.
+              \end{displaymath}}
+          \item <3->Acceleration \uncover<4->{\begin{displaymath} \left[
+                  \begin{array}[h]{l}
+                    \ddot x \\
+                    \ddot y
+                  \end{array}
+                \right] =
+                \left[
+                  \begin{array}[h]{ll}
+                    \cos\theta & -\sin\theta \\
+                    \sin\theta &  \cos\theta
+                  \end{array}
+                \right]
+                \left[
+                  \begin{array}[h]{l}
+                    \ddot r - r \dot\theta^2 \\
+                    2 \dot r \dot\theta + r \ddot \theta
+                  \end{array}
+                \right]
+              \end{displaymath}
+            }
+          \item <4->Gradient of (gravitational) potential \uncover<5->{
+              \begin{displaymath}
+                \left[
+                  \begin{array}[h]{l}
+                    \frac{\partial V}{\partial x} \\
+                    \frac{\partial V}{\partial y}
+                  \end{array}
+                \right] =
+                \left[
+                  \begin{array}[h]{cc}
+                    \frac{\partial r}{\partial x} & \frac{\partial \theta}{\partial x} \\
+                    \frac{\partial r}{\partial y} & \frac{\partial \theta}{\partial y}
+                  \end{array}
+                \right]
+                \left[
+                  \begin{array}[h]{l}
+                    \frac{\partial V}{\partial r} \\
+                    \frac{\partial V}{\partial \theta}
+                  \end{array}
+                \right]
+              \end{displaymath}
+            }
+          \item <5->Combination \uncover<6->{
+              \begin{displaymath}
+                \left[
+                  \begin{array}[h]{l}
+                    \frac{\partial V}{\partial x} \\
+                    \frac{\partial V}{\partial y}
+                  \end{array}
+                \right] =
+                \left[
+                  \begin{array}[h]{cc}
+                    \cos\theta & \frac{-\sin \theta}{r} \\
+                    \sin\theta & \frac{\cos \theta}{r}
+                  \end{array}
+                \right]
+                \left[
+                  \begin{array}[h]{l}
+                    \frac{-\mu}{r^2} \\
+                    0
+                  \end{array}
+                \right]
+               \end{displaymath}
+            }
+          \end{itemize}
+        \end{minipage}%
+      }
+    \end{itemize}
+  \end{itemize}
+\end{frame}
+
+
+
+\begin{frame}
+  \frametitle{Space Geodesy -- Keplerian orbital mechanics}
+
+  \begin{itemize}
+  \item \cbl{Differential equations describing Keplerian orbital motion}
+    \begin{eqnarray}
+      \label{eq-rmtg:36} \ddot r - r \dot\theta^2 &=& \frac{-\mu}{r^2} \\
+      \label{eq-rmtg:37} 2 \dot r \dot\theta + r \ddot\theta &=& 0
+    \end{eqnarray}
+  \end{itemize}
+\end{frame}
+
+
+
+%%
+%% slideskepler.tex
+%% 
+%% Made by Alain Muls
+%% Login   <amuls@geod02>
+%% 
+%% Started on  Thu Feb 26 10:41:25 2009 Alain Muls
+%% Last update Thu Feb 26 10:41:25 2009 Alain Muls
+%%
+
+%%% Local Variables: 
+%%% mode: latex
+%%% TeX-master: "../as003slidesmaster"
+%%% eval: (ispell-change-dictionary "british")
+%%% eval: (flyspell-mode 1)
+%%% End: 
