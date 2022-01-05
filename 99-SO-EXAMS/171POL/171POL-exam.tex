@@ -1,0 +1,172 @@
+\documentclass[12pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+
+\usepackage[frenchb,dutch]{babel}
+%\usepackage[french]{linguabe}
+\usepackage[french]{taal}
+\usepackage{kmssoinc}
+\usepackage{texcmds}
+\usepackage{rotating}
+\usepackage{enumerate}
+\usepackage{enumitem}
+\usepackage{paralist}
+\usepackage{array}
+
+\newcommand{\datum}{5 \taal{Janvier}{januari} 2017}
+\newcommand{\prom}{171 POL}
+\newcommand{\cursus}{SE115}
+\newcommand{\typetest}{\se}
+\newcommand{\nummer}{}
+
+\newcounter{saveenumi}
+%\newcounter{saveenumi}
+
+\usepackage{array,booktabs,makecell}
+\renewcommand\theadfont{\bfseries}% bold tabular headers
+\renewcommand\theadalign{cc}% centred tabular headers
+\renewcommand\theadgape{}% booktabs rules already add vertical spacing
+
+\begin{document}
+
+% \header{} \ondervraging{\cursus}{\typetest}
+
+\header{} \ondervraging{\cursus}{\typetest}{\nummer}
+
+
+\DeclareGraphicsExtensions{.pdf,.png,.eps,.jpg,.gif}
+
+
+\cbl{ \taal{La cote pour la théorie sera réduite à 12, la cote pour l'exercice à 8 points. \\ Les résultats des calculs seront formatés suivant l'énoncé.}{De kwotering voor de theorie wordt gereduceerd tot 12, de kwotering voor de oefening tot 8 punten. \\ De resultaten van de berekeningen worden geformatteerd volgens de opgave.}}
+
+
+\section*{ \taal{Théorie}{Theorie}}
+
+
+\begin{description}
+\item[\taal{Triangulation sphérique}{Boldriehoeksmeetkunde}] ~
+    \begin{enumerate}
+        \item \taal{Convertissez l'angle}{Converteer de hoek} $\alpha = \dmsprint{134}{05}{17}$ \taal{vers toutes les autres unités d'angle utilisées en géodésie.} %
+        {naar alle andere hoekeenheden gebruikt in de geodesie.} \\
+        \taal{Remarque}{Opmerking}~: \taal{tenez compte de la précision lors des conversions} %
+        {hou rekening met de nauwkeurigheid tijdens de conversies}
+
+        \item \taal{Donnez la définition d'un triangle sphérique (y compris les propriétés géométriques définissantes).} %
+        {Geef de definitie van een boldriehoek (met inbegrip van de definiërende geometrische eigenschappen).}
+
+        \item \taal{Définissez l'excès sphérique d'un triangle sphérique.} %
+        {Definieer het sferich exces.}
+
+        \item \taal{Démontrez la formule fondamentale d'un triangle sphérique.} %
+        {Bewijs de fundamentele formule van de boldriehoeksmeetkunde.}
+
+    \end{enumerate}
+
+
+\item[\taal{Les références géodésiques}{Geodetische referentiesystemen}] ~
+
+    \begin{enumerate}
+        \item \taal{Clarifiez sur base d'une figure les 4 points cardinaux et dénommez tous les éléments utilisés.} %
+        {Verduidelijk aan de hand van een figuur de ligging van de 4 windrichtingen en benoem de gebruikte elementen.}
+
+        \item \taal{Représentez le triangle de position permettant de calculer la distance la plus courte et l'azimuth entre 2 stations terrestres} %
+        {Stel de positiedriehoek voor die toelaat de kortste afstand te berekenen tussen 2 grondstations} $Z_1 = (\hdmprint{W}{30}{00}, \hdmprint{S}{20}{00})$ en $Z_2 = (\hdmprint{W}{110}{00}, \hdmprint{N}{40}{00})$.
+        \taal{Représentez et établissez également la relation (figure et relation mathématique) qui existe dans le plan équatorial.} {Stel eveneens de relatie voor die bestaat in het evenaarsvlak (figuur en wiskundig verband).}
+
+        \item\taal{Enumérez toutes les directions sur la sphère céleste géocentrique pour lesquelles la loxodromie correspond à l’orthodromie.} %
+        {Som alle richtingen op de geocentrische hemelsfeer op waarvoor de loxodroom overeenstemt met de orthodroom.}
+
+        \item \taal{Donnez les composantes et les coordonnées (indiquez le domaine des coordonnées) de l'indicatrice de direction des coordonnées horaires.  Montrez ces éléments sur une figure claire.}{Geef de componenten en de coördinaten (geef het bereik van de coördinaten) van de richtingsindicator der uurcoördinaten. Toon deze elementen op een duidelijke figuur.}
+
+    \end{enumerate}
+\newpage
+\item[\taal{Projections cartographiques}{Cartografische projecties}] ~
+    \begin{enumerate}
+        \item \taal{Enumérez les différentes classifications des projections cartographiques.}{Som de verschillende indelingen van een cartografische projectie op.}
+
+        \item \taal{Qu'entend-on par les directions principales d'une projection cartographique et comment détermine-t-on ces directions principales~?}{Wat verstaat men onder de hoofdrichtingen van een cartografische projectie en hoe indentificeert men deze hoofdrichtingen~?}
+
+        \item \taal{Comment les caractéristiques locales d'une projection cartographique se traduisent-elles par l'indicatrice de Tissot~?}{Hoe vertalen de lokale karakteristieken van een cartografische projectie zich in de indicatrix van Tissot~?}
+
+        \item \taal{Etablissez les formules différentielles d'une projection conforme, directe de Mercator.}{Stel de differentiaalvergelijkingen op voor een conforme, directe Mercator projectie.}
+    \end{enumerate}
+
+
+\item[\taal{Géodésie physique}{Fysische geodesie}] ~
+    \begin{enumerate}
+        \item \taal{Quelle est la différence entre le potentiel gravifique utilisé par la géodésie et l'énergie potentielle de la physique~? Donnez également les formules de l'énergie totale valable pour la géodésie et la physique.}{Wat is het verschil tussen de gravitatiepotentiaal gebruikt door de geodesie en de potentiële energie uit de fysica~? Geef ook de formules voor de totale energie gebruikt in de geodesie en de fysica.}
+
+        \item \taal{Donnez la formule de la force de gravitation universelle. Clarifiez les symboles utilisés par une figure simple.}{Geef de formule van de universele gravitatiewet. Verduidelijk de gebruikte symbolen door een eenvoudige figuur.}
+
+        \item \taal{Le laplacien du potentiel gravifique pour un point $P$ en dehors d'un volume $\mathcal{V}$ est~:}{De laplaciaan van de gravitatiepotentiaal voor een punt $P$ volledig buiten een volume $\mathcal{V}$ is~:} $\Delta V_P = \nabla^2 V_P = 0$ \taal{pour}{voor} $r_P > R_o$. \taal{Quelles sont les différentes conclusions à tirer de cette constatation~?}{Wat zijn de verschillende conclusies hieraan verbonden~?}
+
+        \item \taal{Expliquez (brièvement) comment on arrive à identifier les coordonnées sphériques  $(\lambda, \varphi=\degprint{90}-\theta)$ avec les coordonnées de l'indicateur des directions géographiques.}{Leg (bondig) uit waarom we de sferische coördinaten $(\lambda, \varphi=\degprint{90}-\theta)$ kunnen identificeren met de coördinaten van de geografische richtingsindicator.}
+    \end{enumerate}
+
+\end{description}
+
+
+
+
+
+
+\newpage{}
+
+\section*{\taal{Exercice}{Oefening}}
+% \section*{\taal{Exercice}{Oefening}}
+
+
+\begin{enumerate}
+
+
+    \item \taal{Un F16 belge part de sa base \texttt{Al-Azraq Air Base (Jordanie)} pour une intervention rapide à \texttt{Karbala (Irak)}. Pour éviter les radars ennemis le pilote suit la route la plus courte à très basse altitude à une vitesse de \numprint[\kilo\meter\per\hour]{800}. Après 35 minutes tout contact avec le pilote est perdu. Une action de sauvetage est organisée et on attend votre réponse ASAP.} %
+        {Een Belgische F16 vertrekt vanuit zijn basis \texttt{Al-Azraq Air Base (Jordanië)}   voor een snelle interventie te \texttt{Karbala (Irak)}. Om de vijandelijke radars te vermijden volgt hij grondscherend de kortste route aan een snelheid van \numprint[\kilo\meter\per\hour]{800}. Na 35 minuten wordt elk contact met de piloot verloren. Een reddingsactie wordt  opgestart. Uw antwoord wordt ASAP verwacht.}
+
+    \underline{\taal{Données~:}{Gegevens~:} }
+
+    \begin{center}
+        \begin{tabular}{l|c|cc}
+            & \taal{Symbole} %
+            {Symbool} & \textbf{$\varphi$} & \textbf{$\lambda$} \\\hline
+            Al-Azraq Air Base & J  & \hdegprint{N}{31.8284} & \hdegprint{E}{36.7821} \\
+            Karbala & K & \hdegprint{N}{32.6068} & \hdegprint{E}{44.0104} \\\hline
+        \end{tabular}
+    \end{center}
+
+
+
+    \underline{\taal{On demande~:}{Gevraagd~:} }
+
+            \taal{Calculez les coordonnées géographiques les plus probables vers où l'hélicoptère de sauvetage doit être guidé.} %
+            {Bereken de waarschijnlijke geografische coördinaten waarnaar de reddingshelikopter gestuurd moet worden.}
+
+
+\item \taal{On vous donne les coordonnées 19EEL735000. Vous pouvez considérer que ces coordonnées existent bien}{Men geeft U de coördinaat 11ENL735000. U mag er van uitgaan dat de coördinaat wel degelijk bestaat}.
+            \begin{compactenum}
+            \item{\taal{A quelle précision près, ces coordonnées vous sont-elles données (en mètres)}{ Tot op welke precisie is deze coördinaat u gegeven (in meter)}}~?
+            \item{\taal{Sur quelle projection cartographique est-ce que ce système de coordonnées est construit (en toutes lettres, pas d’abbréviation)}{Op welke kaartprojectie is dit coördinaatsysteem opgebouwd (voluit geschreven, geen afkorting)}}~?
+            \item{\taal{Donnez la longitude du méridien central de la}{Geef de lengtegraad van de centrale meridiaan van de} \textit{Zone} \taal{dans laquelle ces coordonnées se situent}{waarin deze coördinaat ligt}}.
+            \item{\taal{Est-ce que cette position se trouve dans l’hémisphère Nord ou dans l’hémisphère Sud}{Ligt deze positie in het Noordelijk of Zuidelijk halfrond}}~?
+            \item{\taal{A quelle distance exactement se trouve cette position de l’équateur (exprimé en kilomètres)}{Hoe ver van de evenaar ligt deze positie exact (uitgedrukt in kilometer)}}~?
+            \end{compactenum}
+    \end{enumerate}
+
+
+
+
+\subsection*{\taal{Formules valable pour un loxodrome/orthodrome}{Formules geldig voor een loxodroom/orthodroom}}
+
+\taal{Relation entre 2 points d'un loxodrome }{Formule geldig tussen 2 punten van een loxodroom}~: $ \ln \left[ \tan \left( \frac{\varphi}{2} + \frac{\pi}{4} \right) \right] = \frac{\lambda}{\tan A} + \mbox{C} $
+
+\taal{Distance mesurée suivant un loxodrome}{Afstand gemeten volgens een loxodroom}~: $ s_{AB} = \frac{R_{\oplus}}{\cos A} \left| \varphi_B - \varphi_A \right| $
+
+\taal{Distance mesurée suivant un orthodrome}{Afstand gemeten volgens een orthodroom}~:
+\begin{displaymath}
+    D_{AB}^{\mbox{ortho}} =  \frac{1}{\sin\numprint[']{1}} \times \arccos \left[ \cos \left( \lambda_A - \lambda_B \right) \cos\varphi_A \cos\varphi_B + \sin\varphi_A \sin\varphi_B \right] \qquad [\mbox{nmi}]
+\end{displaymath}
+
+
+
+\profsign{}
+
+\end{document}
