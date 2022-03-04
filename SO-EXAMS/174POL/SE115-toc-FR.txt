@@ -1,0 +1,35 @@
+# Chapitre 1 Introduction à la Géodésie
+
+1.4 La métrologie
+1.4.1 Les échelles de mesure
+1.4.3.3 Les erreurs dans la métrologie
+1.4.3.4 La probabilité et la géodésie (!!!cfr slides)
+
+
+# Chapitre 2 Trigonométrie sphérique 
+
+tout
+
+
+# Chapitre 3 Systèmes de référence géodésiques
+
+3.1 Les éléments de la géodésie  \newline
+3.1.1  Les surfaces de la géodésie  \newline
+    __ATTNETION__: la définition des hauteurs a été adaptées (cfr slides pour les hauteurs $H^P$, $H$, $N$ en $h$)  \newline
+3.1.2 Les systèmes de référence de l’astronomie géodésique \newline
+    &rarr; uniquement la toute première partie qui spécifie les systèmes et leur utilisation  \newline
+3.2 La sphère céleste et les systèmes de référence sphériques  \newline
+    &rarr; tout  \newline
+    __ATTENTION__ je ne fais plus la différence entre un système "astronomique" et un système "géodésique". Apprends uniquement les systèmes géodésiques si une différence est faite.  \newline
+    __A NE PAS CONNAITRE__:  \newline
+        &rarr; 3.2.6 Les conséquences de l'existence des surfaces géodésiques  \newline
+        &rarr; 3.2.11 L'indicatrice des coordonnées écliptiques  \newline
+        &rarr; 3.5 Description générale des mouvements de la terre
+
+# Chapitre 4 Les projections utilisées en cartographie
+
+Tout sauf 4.4 Les projections conformes les plus utilisées
+
+# Chapitre 5 La géodésie spatiale
+
+Tout

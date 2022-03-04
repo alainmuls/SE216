@@ -1,0 +1,131 @@
+\documentclass[12pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+
+\usepackage[french,dutch]{babel}
+\usepackage[french]{linguabe}
+\usepackage[french]{taal}
+% \usepackage[dutch]{taal}
+\usepackage{kmssoinc}
+\usepackage{rotating}
+\usepackage{enumerate}
+\usepackage{enumitem}
+\usepackage{paralist}
+\usepackage{array}
+
+\newcommand{\datum}{04 \taal{Novembre}{November} 2020}
+\newcommand{\prom}{174 POL}
+\newcommand{\cursus}{SE115}
+\newcommand{\typetest}{\so}
+\newcommand{\nummer}{1}
+
+\newcounter{saveenumi}
+%\newcounter{saveenumi}
+
+\usepackage{array,booktabs,makecell}
+\renewcommand\theadfont{\bfseries}% bold tabular headers
+\renewcommand\theadalign{cc}% centred tabular headers
+\renewcommand\theadgape{}% booktabs rules already add vertical spacing
+
+\begin{document}
+
+% \header{} \ondervraging{\cursus}{\typetest}
+
+\header{} \ondervraging{\cursus}{\typetest}{\nummer}
+
+
+\DeclareGraphicsExtensions{.pdf,.png,.eps,.jpg,.gif}
+
+
+% \cbl{ \taal{La cote pour la théorie sera réduite à 12, la cote pour l'exercice à 8 points. \\ Les résultats des calculs seront formatés suivant l'énoncé.}{De kwotering voor de theorie wordt gereduceerd tot 12, de kwotering voor de oefening tot 8 punten. \\ De resultaten van de berekeningen worden geformatteerd volgens de opgave.}}
+
+
+\section*{ \taal{Théorie}{Theorie}}
+
+
+\begin{enumerate}
+
+\item \taal{Récrivez la conversion angulaire qui suit et corrigez les erreurs}{Herschrijf de onderstaande hoekconversie en verbeter de fouten}:
+    $$\dmsprint{134}{9}{36.5} = \degprint{134.16014} = \gmsprint{149}{6}{68.2} = \radprint{2.3415361}$$
+
+\item \taal{Enumérez les indicateurs de direction principaux, donnez le nom correct pour chacun, donnez les symbôles utilisés et leur portée et clarifiez à quelle fin ces indicateurs de direction sont utilisés}{Som de belangrijkste richtingsindicatoren op, geef voor ieder de correcte benaming, de gebruikte symbolen en hun bereik en verduidelijk waartoe deze richtingsindicatoren gebruikt worden.}
+
+\item \taal{Donnez la définition du mille nautique et donnez la distance correspondante en\kilo\meter. Comment peut-on transformer une distance en radians dans la distance correspondante en milles nautique?}{Geef de definitie van de nautische mijl en geef de overeenstemmende lengte in \kilo\meter. Hoe kan men een afstand uitgedrukt in radialen omvormen tot de overeenstemmende afstand in nautische mijl?}
+
+\item \taal{Indiquez sur la figure en annexe tous les éléments du triangle de position (vous pouvez ajouter de éléments supplémentaires mais ceux-ci ne sont pas strictement nécessaires)}{Duid op de figuur in bijlage alle elementen aan van de positiedriehoek (u kan bijkomende elementen aanbrengen maar deze zijn niet strikt nodig)}.
+
+
+\item \taal{Distances sur terre}{Afstanden op aarde}:
+    \begin{itemize}[a.]
+        \item \taal{Quelle est la différence entre un loxodrome}{Wat is het verschil tussen een loxodroom} (\emph{rhumb-line}) \taal{et un orthodrome}{en een orthodroom} (\emph{geodesic})?}
+        \item \taal{Etant donnée l'équation différentielle correspondant au loxodrome}{Gegeven de differentiaal vergelijking geldig voor een loxodroom:}
+        \begin{displaymath}
+          \ln
+          \left[
+            \tan
+            \left(
+              \frac{\varphi}{2} + \frac{\pi}{4}
+            \right)
+          \right] = \frac{\lambda}{\tan A} + \mbox{C}
+        \end{displaymath}
+        \taal{Elaborez de façon théorique de quelle façon l'azimut pour le loxodrome qui navigue à partir de la position $M$ vers la position $N$ sur terre est déterminée, et calculez celui-ci, et calculez }{Werk theoretisch uit hoe het azimuth voor de loxodroom die vanuit positie $M$ naar de positie $N$ op aarde navigeert wordt bepaald, en bereken deze:}
+        \begin{displaymath}
+            \begin{array}{lcc}
+                \toprule
+                \text{\taal{Position}{Positie}} & \lambda & \varphi \\ \midrule
+                M & \hdmsprint{W}{34}{50}{19} & \hdmsprint{S}{21}{57}{45} \\
+                N & \gonprint{-38.7095679} & \gonprint{-87.4027778} \\
+                \bottomrule
+            \end{array}
+        \end{displaymath}
+        \taal{Quelle est la distance en milles nautique le long de ce loxodrome si le rayon de la terre est de}{Wat is de afstand in nautische mijl volgens deze loxodroom als de straal van de aarde} $R_\oplus = \numprint[\kilo\meter]{6371}$\taal{~?}{bedraagt~?}
+    \end{itemize}
+
+\end{enumerate}
+
+
+\newpage{}
+
+\begin{figure}[!h]
+    \centering
+    \includegraphics[width=0.85\textwidth]{./nav-triangle.eps}
+    \caption{\taal{Le triangle de position}{De positiedriehoek}}
+    \label{fig:nav-triangle}
+\end{figure}
+
+\newpage{}
+\section*{ \taal{Exercice}{Oefening}}
+
+\taal{La frégate belge}{Het Belgisch fregat} \textsc{Leopold I} \taal{est amarrée au port de}{ligt aangemeerd in de haven van} \textsc{Halifax} (\textsc{Nova Scotia, Canada}) ($\hdmsprint{N}{44}{39}{33.8}$, $\hdmsprint{W}{063}{35}{23.2}$) \taal{pour participer à un exercice OTAN}{om deel te nemen aan een NAVO oefening}. \textsc{ComOpsNav} \taal{anticipe pour la projection potentielle de moyen de la Défence vers la région frontalière de la \textsc{Côte d'Ivoire}}{anticipeert voor de mogelijke projectie van Defensie middelen naar de grensstreek van \textsc{Ivoorkust}} ($\hdmsprint{N}{04}{21}{44.8}$, $\hdmsprint{W}{007}{31}{40.9}$), \taal{pour un déploiement ultérieur au}{voor een latere ontplooiing in} \textsc{Mali}.\\ \taal{La priorité absolue est de faire arriver le navire ASAP en \textsc{Côte d'Ivoire}, donc dans aucun cas, sa navigation déviera de la route la plus courte. Il peut être nécessaire que du matériel spécifique pour le}{De topprioriteit is om het schip ASAP in \textsc{Ivoorkust} te laten aankomen, dus onder geen enkel beding zal zijn navigatie afwijken van de kortste route. Het kan noodzakelijk zijn om specifiek materieel voor de} \textsc{SFGp} \taal{soit amené à bord, avant que la navire atteigne sa destination. Afin de réaliser ceci, un des nouveaux}{aan boord te krijgen, alvorens het schip zijn bestemming bereikt. Teneinde dit te verwezenlijken, zou één van nieuwe} \textsc{A400M} \taal{serait prépositionné à}{voorgepositioneerd worden te} \textsc{Praia} (\textsc{Cape Verde}) ($\hdmsprint{N}{14}{54}{37.0}$, $\hdmsprint{W}{023}{29}{56.4}$) \taal{avec l'équipement requis. L'avion décollerait à partir de là pour intercepter le navire durant sa navigation, mais l'avion effectuera cette navigation strictement en suivant le cercle parallèle de la base aérienne de départ. Une fois que l'endroit d'interception est atteint, le}{met het benodigde materieel. Het vliegtuig zou van daar uit opstijgen om het schip gedurende zijn navigatie te onderscheppen, maar het vliegtuig zal zijn navigatie uitvoeren door strikt de parallelcirkel van de vliegbasis van vertrek te volgen. Eens de onderscheppingslocatie wordt bereikt, zou de} \textsc{A400M} \taal{effectuerait un}{een} \emph{heavy equipment drop} \taal{dans la mer, après quoi le matériel serait traîner à bord par l'équipage}{uitvoeren in de zee, waarna de bemanning het materieel aan boord zou hijsen}.
+
+\taal{Vous pouvez supposez que le}{U mag veronderstellen dat de} \textsc{Leopold I} \taal{navigue à une vitesse constante de}{aan een constante snelheid van} $\numprint{27}$ knots (i.e. NM/\taal{h}{u})\taal{, et que le}{ navigeert, en dat de} \textsc{A400M} \taal{vole à une vitesse constante de}{aan een constante snelheid van} $\numprint{420}$ knots\taal{. On accepte que l'avoin vole au niveau moyen de la mer}{ vliegt. We aanvaarden dat het vliegtuig op het gemiddeld zeeniveau vliegt}.
+
+\begin{enumerate}
+\item{[0.25 pts] \taal{Avec quelle précision (exprimée en mètres) est-ce que les positions vous sont données}{Met welke nauwkeurigheid (uitgedrukt in meter) worden de posities u gegeven}~?}
+\item{[0.75 pts] \taal{Expliquez brièvement mais clairement pourquoi la réponse formulée pour la question précédente n'est que strictement valable pour une des deux composantes des coordonnées (et mentionnez laquelle des deux)}{Leg kort maar duidelijk uit waarom het op vorige vraag geformuleerde antwoord enkel strikt geldig is voor één van beide coördinaat-componenten (en vermeld hetwelke van beiden)}.}
+\item{[0.75 pts] \taal{Combien de jours, heures et minutes est-ce que le navire mettre pour atteindre la région frontalière de la \textsc{Côte d'Ivoire}}{Hoeveel dagen, uren en minuten heeft het schip nodig om het grensgebied van \textsc{Ivoorkust} te bereiken}~?}
+\item{[0.75 pts] \taal{Quel est l'azimut à partir de}{Hoeveel bedraagt de azimut vanuit} \textsc{Halifax}, \taal{au début de la navigation vers \textsc{Côte d'Ivoire}}{bij de aanvang van de navigatie naar \textsc{Ivoorkust}}~?}
+\item{[1.75 pts] \taal{A quelle longitude est-ce que les deux platformes se rencontrent}{Op welke lengteligging ontmoeten beide platformen elkaar}~?}
+\item{[1.5 pts] \taal{Combien de temps à l'avance (heures et minutes) est-ce que le}{Hoelang op voorhand (uren en minuten) moet de} \textsc{A400M} \taal{doit décoller pour intercepter le navire au bon moment}{opstijgen om het schip op het juiste moment te onderscheppen}~?}
+\item{[0.5 pts] \taal{Est-ce que le}{Moet de} \textsc{A400M} \taal{doit suivre un azimut de}{een azimut volgen van} $\degprint{090}$ \taal{ou un azimut de}{of een azimut van} $\degprint{270}$~?}
+\item{[0.75 pts] \taal{Pour convenablement pouvoir organiser le}{Om de} \emph{equipment drop}, \taal{le}{degelijk te kunnen organiseren, moet de} \emph{loadmaster} \taal{doit connaître l'azimut sous lequel le navire se présentera au moment de l'interception ; calculez cet azimut}{de azimut kennen waaronder het schip zal presenteren op het moment van de onderschepping ; bereken deze azimut}.}
+\item{[1 pts] \taal{Donnez le \emph{temps local théorique}\footnote{la notion de \emph{temps local (théorique)} decrit le décalage horaire, \textbf{purement} dû à la différence en position entre deux endroits sur terre} (heures et mintues) quand l'avion intercepte le navire, sachant que l'avion a décollé à exactement}{Geef de \emph{theoretische lokale tijd}\footnote{het begrip \textit{(theoretische) lokale tijd} beschrijft het tijdsverschil dat \textbf{zuiver} berust op een verschil in positie tussen twee locaties op aarde} (uren en minuten) van het tijdstip waarop het vliegtuig het schip onderschept, wetende dat het vliegtuig exact om} \textsc{09\taal{h}{u}00} \taal{(heure locale de la base aérienne de départ)}{is opgestegen (lokale tijd van de vliegbasis van vertrek)}).}
+\end{enumerate}
+
+\section*{\taal{Hypothèses et informations supplémentaires}{Hypotheses en bijkomende inlichtingen}}
+
+\begin{compactitem}
+
+\item{\taal{La Terre est supposée être une sphère parfaite avec une circonférence d'exactement}{De Aarde is verondersteld een perfecte bol te zijn met een omtrek van exact} \numprint[\kilo\meter]{40000}.}
+
+\item{\taal{Quand une navigation est décrite comme suivant le \emph{niveau moyen de la mer}, cela signifie que la surface décrite dans le point précédent est scrupuleusement suivie}{Wanneer een navigatie wordt beschreven als op het \emph{gemiddeld zeeniveau}, wordt er bedoeld dat het oppervlak dat in vorig punt werd beschreven strikt wordt gevolgd}.}
+
+\end{compactitem}
+
+\section*{\taal{Solution de back-up}{Back-up oplossing}}
+
+\taal{Au cas où vous seriez complètement bloqué à la question 5, vous pouvez utiliser}{In het geval dat u volledig vast zou zitten voor vraag 5, mag u} \cbl{$\lambda_{\mbox{intercept}}=\hdmsprint{W}{020}{00}{00,0}$} \taal{comme longitude au point d'interception}{gebruiken als lengteligging voor het onderscheppingspunt}.\\ \taal{Vous servant de cette réponse de back-up, vous pouvez essayer de solutionner les questions qui suivent, cependant \textbf{pour une fraction des points}}{Gebruik makend van dit back-up antwoord, kan u proberen de daaropvolgende vragen te beantwoorden, zij het wel \textbf{voor een fractie van de punten}}.
+
+\profsign{}
+
+\end{document}

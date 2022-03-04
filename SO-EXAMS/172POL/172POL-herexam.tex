@@ -1,0 +1,107 @@
+\documentclass[12pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+
+\usepackage[frenchb,dutch]{babel}
+\usepackage[french]{linguabe}
+%\usepackage[dutch]{taal}
+\usepackage{kmssoinc}
+\usepackage{texcmds}
+\usepackage{rotating}
+\usepackage{enumerate}
+\usepackage{enumitem}
+\usepackage{paralist}
+\usepackage{array}
+
+\newcommand{\datum}{14 \taal{août}{} 2018}
+\newcommand{\prom}{172 POL}
+\newcommand{\cursus}{SE115 Examen de passage}
+\newcommand{\typetest}{\se}
+\newcommand{\nummer}{}
+
+\newcounter{saveenumi}
+%\newcounter{saveenumi}
+
+\usepackage{array,booktabs,makecell}
+\renewcommand\theadfont{\bfseries}% bold tabular headers
+\renewcommand\theadalign{cc}% centred tabular headers
+\renewcommand\theadgape{}% booktabs rules already add vertical spacing
+
+\begin{document}
+
+% \header{} \ondervraging{\cursus}{\typetest}
+
+\header{} \ondervraging{\cursus}{\typetest}{\nummer}
+
+
+\DeclareGraphicsExtensions{.pdf,.png,.eps,.jpg,.gif}
+
+% \cbl{ \taal{La cote pour la théorie sera réduite à 12, la cote pour l'exercice à 8 points. \\ Les résultats des calculs seront formatés suivant l'énoncé.}{De kwotering voor de theorie wordt gereduceerd tot 12, de kwotering voor de oefening tot 8 punten. \\ De resultaten van de berekeningen worden geformatteerd volgens de opgave.}}
+
+%\section*{ \taal{Théorie}{Theorie}}
+
+
+
+\section*{\taal{Exercices}{Oefeningen}}
+% \section*{\taal{Exercice}{Oefening}}
+
+\taal{Ne perdez pas de temps à tirer en longueur vos calculs, mais donnez une séquence efficace et univoque de calculs qui mène à votre solution}{Verlies geen tijd met uw berekening volledig uit te spinnen, maar geef een efficiënte en eenduidige opeenvolging van berekeningen die tot uw oplossing leidt}.
+
+\begin{enumerate}
+
+\item \textsc{ACOS Ops \& Trg} \taal{envisage d'organiser un exercise arctique pour les Special Forces en Norvège, plus précisement à}{overweegt een arctische oefening te organiseren voor de Special Forces in Noorwegen, meer bepaald in} \textsc{Holandsvika (\hdmprint{N}{65}{56}, \hdmprint{E}{013}{08})}.
+\taal{L'exercice se tiendrait le 03 décembre, date à laquelle le}{De oefening zou op 03 december plaatsvinden, datum waarop} $\delta_{\odot}=\degprint{-22.41}$. \taal{Vu que l'endroit prévu semble être très isolé, l'Etat-Major envisage l'utilisation de panneaux photovoltaïques deployables pour recharger les équipements critiques à la mission.}{Aangezien de locatie nogal afgezonderd blijkt te zijn, overweegt de Staf het gebruik van fotovoltaïsche panelen om de uitrustingen op te laden die kritiek zijn voor de opdracht.} 
+
+\taal{Vu la latitude très nordique, on vous demande de contrôler si le jour dure suffisament longtemps pour mettre en oeuvre utilement ces panneaux solaires. Les équipements à recharger demanderaient environ}{Gezien de heel noordelijke breedtegraad, vraagt men u om na te kijken of de dag wel voldoende lang duurt om deze zonnepanelen nuttig te kunnen inplaatsstellen. De op te laden uitrustingen zouden ongeveer} \numprint{2.5} \taal{heures de temps de chargement}{uren vergen om te laden}.
+
+ \begin{compactenum}
+            \item {[1.5pts] \taal{Calculez la durée du jour pour la date de l'entraînement (à la minute près), pour voir si le temps de chargement nécessaire peut être atteint, ou non}{Bereken de duur van de dag op de trainingsdatum (op een minuut na), om na te kijken of de nodige oplaadduur kan gehaald worden, of niet}.
+
+            \emph{\taal{Remarque~: a cette fin, vous pouvez considérer un soleil sans dimension, donc vos calculs peuvent se limiter au point central du disque solaire}{Opmerking~: Hiertoe mag u een dimensieloze zon beschouwen, dus uw berekeningen mogen zich beperken tot het middelpunt van de zonschijf}.}
+
+ \item {[1.5pts] \taal{Calculez l'azimut du lever et du coucher du soleil pour estimer les directions dans lesquelles les panneaux peuvent être installés}{Bereken het azimut van het opkomen en ondergaan van de zon, teineinde de richtingen te kunnen inschatten waarin de panelen kunnen worden geïnstalleerd}.
+
+ \item {[0.5pts] \taal{Estimez à un jour près quelle autre date de l'année aurait le même}{Schat op een dag na welke andere datum van het jaar dezelfde} $\delta_{\odot}$ \taal{que dans l'énoncé}{heeft als in de opgave}.
+
+            \end{compactenum}
+\newpage
+
+\item \taal{Le 25 Juillet dernier, 4 satellites européens de navigation}{} \textsc{Galileo} \taal{supplémentaires fûrent lançés à partir de la base de}{} \textsc{Kourou}, \taal{dont le}{} \textsc{GSAT0222} \taal{qui est le $26^{\mbox{ième}}$ satellite de la constellation avec les caractéristiques suivantes}{}
+
+ \begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+    a &=& \numprint{29277}\kilo\meter \\
+    e &=& \numprint{0.0627} \mbox{ \taal{(valeur exagérée d'un facteur \numprint{1000} par rapport à la réalité)}{}}\\
+    i &=& \degprint{56.32}\\
+    \Omega &=& \degprint{59.91}\\
+    \omega_p &=& \degprint{119}\\
+    t_p &=& \textsc{01\emph{\cbl{233146}}aug2018} \mbox{ (DTG)}
+      \end{array}
+  \end{eqnarray*}
+
+  \taal{Nous supposons qu'il y a eu un problème significatif de mise en orbite, et que cela a engendré un}{} \emph{e} \taal{qui est \numprint{1000} fois trop grand. C'est bien avec cette valeur (trop grande) de l'énoncé qu'il faut travailler dans ce qui suit}{}.
+
+\begin{compactenum}
+            \item {[0.5pt] \taal{Démontrez brièvement (avec un calcul) que ce satellite n'entre pas en collision avec la Terre}{Toon kort aan (met een berekening) dat deze satelliet niet tegen de Aarde botst}.}
+            \item {[1.25pts] \taal{Déterminez l'instant (à la seconde près) où le satellite croise le plan équatorial \textbf{pour la première fois après l'instant $t_p$}}{Bepaal het tijdstip (tot op een seconde na) waarop de satelliet \textbf{een eerste keer na het tijdstip $t_p$} het evenaarsvlak kruist}.}
+                 \item {[1.25pts] \taal{Déterminez l'instant (à la seconde près) où le satellite atteint le périgée \textbf{pour la première fois après l'instant DTG 041200aug2018}}{Bepaal het tijdstip (tot op een seconde na) waarop de satelliet \textbf{een eerste keer na het tijdstip DTG 041200aug2018} het perigeum bereikt}.}
+            \end{compactenum}
+
+\item {[1.5pts] \taal{Seulement une des coordonnées MGRS suivantes existe}{Slechts één van de volgende MGRS-coördinaten bestaat~:} \textbf{07WBF}, \textbf{07WBT}, \textbf{07WDF} \taal{et}{en} \textbf{07WDT}. \\
+\taal{Indiquez laquelle, et indiquez brièvement mais clairement (!) pourquoi les 3 autres n'existent pas}{Duid aan dewelke, en geef kort maar duidelijk (!) aan waarom de 3 andere niet bestaan}.}
+
+
+
+
+    \end{enumerate}
+
+
+
+
+
+
+
+
+\repsign{}
+
+\end{document}
