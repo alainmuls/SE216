@@ -1,0 +1,105 @@
+%!TEX root = ../sc021master.tex
+
+
+\section{Introduction} % (fold)
+\label{sec:introduction}
+
+Il existe traditionnellement un nombre limité de surfaces reconnues en géodésie, sur lesquelles des mesures pratiques sur le terrain
+ sont effectuées, ou sur lesquelles des coordonnées horizontales ou verticales sont référencées. Deux de ces surfaces sont réelles et peuvent être mesurées. La troisième constitue un modèle mathématique conceptuel, utilisé pour s'affranchir des difficultés à réaliser
+Two of the surfaces are real and can be measured, the third is a conceptual mathematical model used to overcome the difficulty of performing survey computations and referencing on the other two. These are known as the \textbf{Terrestrial surface}, \textbf{Geoid} and \textbf{Ellipsoidal surface} respectively~\cite{geo4layman}. This chapter will introduce geodetic these surfaces, define their relation and connect them to 3D reference systems.
+
+
+\section{Earth's gravitation} % (fold)
+\label{sec:earth_s_gravitation}
+
+Earth's gravitation\footnote{A difference is made between ``gravitation'' and ``gravity'', the translation to \begin{inparaenum}[(a)]
+\item Dutch: gravitation = zwaartekracht, gravity = graviteit, and
+\item French: gravitation = pesanteur, gravity = gravité
+\end{inparaenum}} is composed of 2 forces\footnote{For these formulae earth is supposed to be a perfect sphere with a homogeneous mass distribution}~:
+\begin{compactitem}
+ 	\item \textbf{gravity} which is oriented towards earth's gravitational centre~:
+	  \begin{equation}
+	    \label{eq-asge:2}
+	    \vec{F}_g = -\frac{GM_{\oplus} m}{r^2} \vec{u}_r \qquad \Rightarrow
+	    \qquad g_g = \frac{GM_{\oplus}}{r^2}
+	  \end{equation}
+    Gravity has its origin in the (non uniform) mass distribution internal to earth. In a perfect spherical earth with homogeneous mass distribution, the gravity force would point to the centre of mass of the earth.
+
+	\item \textbf{centrifugal force} which is oriented away from the rotation axis $PP'$ and located in a parallel plane
+	  \begin{equation}
+	    \label{eq-asge:3}
+	    \vec{F}_c = m \omega^2 r_p \vec{u}_p \qquad \Rightarrow
+	    \qquad g_c = \omega^2 r_p = \omega^2 r \cos \varphi
+	  \end{equation}
+    The centrifugal force has its origin in the daily anti-clockwise rotation  of the earth around its polar axis and is located in a parallel plane.
+\end{compactitem}
+\begin{figure}[!ht]
+	\centering
+	\scalebox{0.95}{\input{./04-GEODMODELS/FIGS/earth-gravitation.pdf_t}}
+	\caption{Earth's gravitational force}
+	\label{fig:gravitation-force}
+\end{figure}
+
+The acceleration of gravity $g_g$ and of centrifugal force $g_c$ can be derived from potential functions~:
+\begin{eqnarray}
+  \label{eq-asge:4}
+  \vec{g}_g = \nabla U \qquad & \Rightarrow & \qquad U = \frac{GM_{\oplus}}{r} \\
+  \label{eq-asge:5}
+  \vec{g}_c = \nabla V \qquad & \Rightarrow & \qquad V = \frac{1}{2} \omega^2 r_p^2
+\end{eqnarray}
+One easily demonstrates  that the laplacian of the potential function $U$ of gravity is given by $\nabla^2 U = 0$, while the laplacian of the potential function $V$ of centrifugal force is given by $\nabla^2 V \neq 0$. The potential function $U$ is therefore a harmonic function, meaning that when its value is known on the limits of the earth, its values can be calculated in each point outside this volume.
+
+In reality one cannot assume that the earth is a perfect spherical body with homogeneous mass distribution. The  potential functions of gravity is described by a series of harmonic functions~:
+\begin{equation}
+  \label{eq-asge:6}
+  U = \frac{GM_{\oplus}}{r}
+  \left[
+    1 + \sum_{n=2}^\infty \sum_{k=0}^n \;
+    \left(
+      \frac{a}{r}
+    \right)^n
+    \left(
+      C_{nk} \cos k\lambda + S_{nk} \sin k\lambda
+    \right) P_{nk}(\cos \theta)
+  \right]
+\end{equation}
+\begin{tabular}[h]{lrl}
+  where~: & $\lambda$ & \ldots longitude\\
+        & $\theta = 90^\circ - \varphi$ & \ldots co-latitude \\
+        & $M_\oplus$ & \ldots mass of the earth \\
+        & $a$ & \ldots semi-major axis of (revolution) ellipsoid (See chapter~\ref{cha:geodetic_models_of_the_earth}) \\
+        & $n$ & \ldots degree of development where $n \in [0 \ldots \infty]$ \\
+        & $k$ & \ldots order of development where $k \in [0 \ldots n]$ \\
+        & $P_{nk}$ & \ldots associated functions of \textsc{Legendre} \\
+        & $C_{nk}, S_{nk}$ & \ldots harmonic coefficients.
+\end{tabular}
+
+The first term in this series development corresponds to the ideal earth, the other terms are combined under the title \textbf{gravitational perturbing potentials} $\mathbf{R}$
+
+The potential of gravitation is thus determined by :
+\begin{equation}
+  \label{eq-asge:7}
+  W = \frac{GM_{\oplus}}{r} + R + V
+\end{equation}
+
+
+Any object in the earth’s gravitational field has potential energy derived from being pulled toward the earth. Quantifying this potential energy is one way to talk about height, because the amount of potential energy an object derives from the force of gravity is related to its height~\cite{equipot-surfaces}. There are an infinite number of surfaces where the potential of gravitation is always the same. They are known as equipotential surfaces of $W$ (see Figure~\ref{fig:gravity-equipot}).
+
+\begin{figure}[!ht]
+  \centering
+  \scalebox{0.85}{\input{./04-GEODMODELS/FIGS/gravity-equipot.pdf_t}}
+  \caption{Equipotential surfaces of gravitation}
+  \label{fig:gravity-equipot}
+\end{figure}
+
+
+The equipotential surfaces are not parallel (see figure ~\ref{fig:gravity-equipot}) which implies that the force lines of gravity are curved lines. The tangent to the force line in a point $M$ is called the vertical. \\
+
+\begin{defen}
+  The \textbf{vertical} or \textbf{plumb line} of $M$ is defined as the line tangent to the  force line of gravity in the point $M$.
+\end{defen}
+The vertical is therefore not necessarily perpendicular to the earth's surface, especially in or near mountainous areas.
+
+The shape of the Earth is a result of the gravitation force.
+
+

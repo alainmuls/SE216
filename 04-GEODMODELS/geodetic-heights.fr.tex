@@ -1,0 +1,50 @@
+section{The geodetic heights} % (fold)
+\label{sec:the_geodetic_heights}
+
+To determine heights of earth points, an origin surface with zero height must be described and the (vertical\footnote{The notion ``vertical'' is not always used while determining heights or depths}) distance of points from this surface must be determined. For heights, a variety of surfaces can be taken as reference. Of these, the most important surface is the geoid. Reference surfaces and (vertical) distances of points from the surfaces have different physical and geometric meanings. Geodetic heights also have different physical and geometric meanings. Thus, several height systems have been introduced: \textbf{geopotential},  \textbf{orthometric} and \textbf{ellipsoidal} height systems (see Figure~\ref{fig:geodetic-heights}).
+\begin{figure}[!ht]
+  \centering
+  \scalebox{1.15}{\input{./04-GEODMODELS/FIGS/geodetic-heights.pdf_t}}
+  \caption{The geodetic heights}
+  \label{fig:geodetic-heights}
+\end{figure}
+
+\begin{description}
+  \item[Geopotential height] $\mathbf{H^p}$ or geopotential number is a  point’s potential difference to the geoid potential.
+
+  The geopotential height $H^P$ of point $M''$ on the terrestrial surface is the difference between the gravitational potential $W_{M'}$ of the corresponding point $M'$ on the geoid and its own gravitational potential $W_{M''}$~:
+  \begin{equation}
+     H^P = W_{M'} - W_{M''} = - \int_{M'}^{M''} \, dW = \int_{M'}^{M''} \, g ds
+  \end{equation}
+  \begin{tabularx}{\linewidth}{lrlX}
+    where~: & $W_{M'}$ & \ldots & gravitational potential on geoid (point $M'$), \\
+    & $W_{M''}$ & \ldots & gravitational potential at point $M''$, \\
+    & $g$ & \ldots &  value of gravitational acceleration along force line of gravitation, \\
+    & $ds$ & \ldots & elementary distance measured along force line of gravitation.
+  \end{tabularx}
+
+  The geopotential height is measured\footnote{The \gal{}, sometimes called galileo after Galileo Galilei, is a unit of acceleration used  in the science of gravimetry defined as 1 centimeter per second squared (\numprint[\centi\meter\per\second\squared]{1}). The gal is not part of the \acf{SI}.} in \kilo\gal.\meter{} and  is equal on the same equipotential surface. The geopotential height is a measure for the labor one has to perform to elevate a mass of \numprint[\kilo\gram]{1} from the geoid to the equipotential surface of point $M''$.
+
+  Although it has no distance dimension and  is measured along the curved force line of gravitation, it is the natural criterion for heights.
+
+  \item[Orthometric height] $\mathbf{H}$ is the distance of a  point $M''$ (on the terrestrial surface) along the plumb line to the geoid, which is taken as the reference surface. It is obtained as follows~:
+  \begin{equation}
+    H = \frac{H^p}{\overline{g}}
+  \end{equation}
+  \begin{tabularx}{\linewidth}{lrlX}
+    where~: & $\overline{g}$ & \ldots & mean value of gravitational acceleration along the vertical $v''$ of point $M''$.
+  \end{tabularx}
+
+  For the computation of actual average gravitational acceleration $\overline{g}$ along the plumb line, actual gravity is required between the geoid and point $M''$. However, gravity inside the earth can not be measured  so a hypothesis regarding the mass distribution must be formed and $\overline{g}$ is computed on this basis. The orthometric height $H$ can not be determined without this hypothesis.
+
+  Orthometric heights are the natural ``heights above sea level'', that is, heights above the geoid. Therefore, they have an unequalled geometrical and physical significance.
+
+  \item[Geoid undulation] $\mathbf{N}$ is the height of the geoid relative to a given ellipsoid of reference and is measured along the normal between the points $M'$ on the geoid and the corresponding point $M$ on the ellipsoid.
+
+  \item[Ellipsoidal height] $\mathbf{h}$ is the sum of the orthometric height $H$ and the geoid undulation $N$. This is a strictly theoretical concept.
+  \begin{equation}
+    h = H + N
+  \end{equation}
+
+  \acfp{GNSS}, such as \ac{GPS} or Galileo, receivers used in a point $M''$ perform their calculations on the ellipsoid. The obtained height $h_\text{GNSS}$ is thus determined along the normal to the ellipsoid passing through the point $M''$ and is a good approximation of the theoretical concept of (true but unknown) ellipsoidal height.
+\end{description}

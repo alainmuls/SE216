@@ -1,0 +1,75 @@
+%!TEX root = ../sc021master.tex
+
+
+\section{The geodetic reference surfaces} % (fold)
+\label{sec:the_geodetic_reference_surfaces}
+
+
+\subsection{Definition of the geodetic reference surfaces} % (fold)
+\label{sub:definition_of_the_geodetic_reference_surfaces}
+
+% subsection definition_of_the_geodetic_reference_surfaces (end)
+
+Traditionally there are a small number of different surfaces recognized in geodesy on which survey observations are made or against which horizontal and vertical coordinates are referenced.  Two of the surfaces are real and can be measured, the third is a conceptual mathematical model used to overcome the difficulty of performing survey computations and referencing on the other two. These are known as the \textbf{Terrestrial Surface}, \textbf{Geoid} and \textbf{Ellipsoidal Surface} respectively~\cite{geodetic-surfaces}. \\
+
+\begin{defen}
+  The geodetic reference surfaces of the earth are (see figure~\ref{fig:geodetic-models})~:
+  \begin{itemize}
+    \item The \textbf{terrestrial surface} is the real surface of the Earth.
+    \item  The \textbf{geoid (surface)} or the \textbf{physical model} is defined as an equipotential surface of the earth’s Gravity field, that on average closely approximates \ac{MSL} in the open oceans.
+    \item The \textbf{(revolution) ellipsoidal (surface)} or the \textbf{mathematical model} is the enclosed mathematical surface created by rotating an ellipse 180 degrees around its short (symmetry-)axis.
+  \end{itemize}
+\end{defen}
+
+\begin{figure}[!ht]
+  \centering
+  \scalebox{0.85}{\input{./04-GEODMODELS/FIGS/geodetic-models.pdf_t}}
+  \caption{The geodetic reference surfaces}
+  \label{fig:geodetic-models}
+\end{figure}
+
+
+The following paragraphs describes these different geodetic models of the earth and their relations in more detail.
+
+\subsection{Description of the geodetic reference surfaces} % (fold)
+\label{sub:the_geodetic_reference_surfaces}
+
+
+\begin{description}
+  \item[The terrestrial surface] is the surface on which our survey observations are made. It is a complex surface and one that cannot be modelled mathematically.  As such it cannot be used as a surface against which coordinates can be referenced or computations reduced. The terrestrial surface is best viewed in mountainous regions where the surface rises against the flatter coastal plains.  These mountain areas are generated due to the collision of tectonic plates.  The Himalayas result from the collision of the Indian Plate and the Eurasian Plate and the Andes result from the collision of the Nazca Plate and the South American Plate.  The terrestrial surface also includes the seabed of all oceanic areas and describes such features as the deep ocean trenches of the Pacific rim. The highest mountain (Mount Everest) is little over \numprint[\kilo\meter]{8} and the deepest sea trenches (Marianas Trench) a little under \numprint[\kilo\meter]{8}.  For ease, round the variation of the extremities to \numprint[\kilo\meter]{20}.  Compare this figure to the approximate value of the earth’s radius (\numprint[\kilo\meter]{6371}), a ratio as a percentage and \numprint[\%]{0.314}.
+
+  The main direction for a point $M''$ on the terrestrial surface is the local vertical $v''$. Geodesist perform measurements on this terrestrial surface and they align the primary axis of the measurement instrument with the local vertical $v''$.
+
+  \item[The geoid] is the actual measurable equipotential surface within the earth’s gravitation field that closest represents \acf{MSL}. Traditionally the equipotential surface that can be ``visualized'' is that of the \ac{MSL} seen looking over an open ocean, undisturbed by winds and tides. \ac{MSL} appears to be a continuous even surface with a slight curvature induced by the earth’s natural curvature. \ac{MSL} surface is formally used as a vertical reference plane against which heights and depths are measured.
+
+  Today the geoid is used as reference for height and depth measurements. Since the geoid is directly related to the earth’s gravity field and thus all elevations referenced to it are known as \textbf{gravity-related heights} or \textbf{gravity-related depths}. These heights and depths can only be used in conjunction with local 2D\footnote{By ``2D'' a  representation of the local or regional horizontal plane of earth is meant.} projected or local 2D geographic \ac{CRS}.
+
+  From the point $M''$ on the terrestrial surface the corresponding point $M'$ on the geoid is found by following the local force line of gravity which intersects the geoid perpendicularly. The main direction defined by the geoid is the vertical $v'$ in point $M'$ which is in all points of the geoid perpendicular to the geoid.
+
+  The geoid still has a irregular form (see Figure~\ref{fig:geoid-views}).
+  \begin{figure}[!ht]
+    \centering
+    \includegraphics[width=0.85\textwidth]{./04-GEODMODELS/FIGS/540-geoid-nga.jpg}
+    \caption{The shape of the Earth, known as a geoid, is shown here with colors and exaggerated heights from multiple points of view. \copyright{} National Geospatial-Intelligence Agency}
+    \label{fig:geoid-views}
+  \end{figure}
+
+  Terrestrial and Geoid surfaces are real and can be physically measured.  However, neither can be used for purposes of computation or coordinate referencing, largely due to the complex nature of the surfaces and that neither can be mathematically described.
+
+  \item[The (revolution) ellipsoid] is a simple, repeatable mathematical shape introduced to perform mathematical calculations such as distance measurements or azimuth determination.  The ellipsoid is the surface against which coordinates can be referenced and survey computations can be performed. Global 3D geographic \acf{CRS} elevations are referenced to the ellipsoidal surface. The ellipsoid is created by rotating an ellipse through \degprint{180}, whose semi-major $a$ and semi-minor axes $b$ are selected to closely mirror the shape of the geoid surface for either part or the whole of the Earth. The minor axis defines the rotation axis from the mathematical model of earth, closely approximating the physical rotation axis of earth, while the semi-major axis determines the radius of the ellipsoidal equator (see Figure~\ref{fig:ellipsoid}).
+  \begin{figure}[!ht]
+    \centering
+    \scalebox{0.85}{\input{./04-GEODMODELS/FIGS/ellipsoid.pdf_t}}
+    \caption{The (revolution) ellipsoid}
+    \label{fig:ellipsoid}
+  \end{figure}
+
+The main direction for each point of the ellipsoid is the normal $n$, perpendicular to the mathematical shape in these points. Lowering from the geoid point $M'$ the normal $n$ onto the ellipsoid defines the corresponding point $M$ on the ellipsoid.
+
+  Some useful formulae for an ellipse are~:
+  \begin{eqnarray}
+    \text{numerical eccentricity} & e = \sqrt{\frac{a^2 - b^2}{a^2}} \\
+    \text{flattening} & f = \frac{a - b}{a}
+  \end{eqnarray}
+\end{description}
+
