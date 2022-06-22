@@ -1,14 +1,14 @@
 ## Transformation entre datums géodésiques
 
 - __(Geodetic) Datum__
-    + Définition d'un \alerte{datum (géodésique)}
+    + Définition d'un \alert{datum (géodésique)}
         + \alert{est un système qui peut identifier l'emplacement des latitudes, longitudes et altitudes sur la surface de la Terre}
     - Un datum comprend :
         + un \alert{modèle mathématique} de la terre
         + un modèle du \alert{geoid} &rarr; calcul de l'ondulation du géoïde $N$
         + un repère standard $(\lambda, \varphi)$ et $h = H + N$ lié à un repère ECEF $(X, Y, Z)_{\text{ECEF}}$
         + un système de projection (optionnel)
-        + est lié à une \alerte{certaine époque}
+        + est lié à une \alert{certaine époque}
     - différentes manières d'ajuster le modèle mathématique à la surface de la Terre
         + il y a \alert{beaucoup de datums différentes} (nationales, régionales ou internationales)
         + \alert{Conversion de datum} &rarr; convertir les coordonnées d'un système de référence à un autre (en utilisant \alert{formule Helmert})
