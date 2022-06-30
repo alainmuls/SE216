@@ -1,13 +1,13 @@
-\subsection{Local properties of a map projection} % (fold)
+\subsection{Propriétés locales d'une projection cartographique} % (fold)
 \label{sub:local_properties_of_a_map_projection}
 
-Pour le géodésien, la classification suivant les propriétés locales est de plus grand intérêt que celle suivant les propriétés globales. Cette classification est basée sur la qualité de la projection dans les environs immédiat du point sur la carte.
+Pour le géodésien, la classification suivant les propriétés locales est de plus grand intérêt que celle suivant les propriétés globales. Cette classification est basée sur la qualité de la projection dans les environs immédiats du point sur la carte.
 
-L'application entre des surfaces avec un degré de courbure différent (une sphere ou une éllipsoïde de révolution versus une carte plane) est accompagniées de déformations. Suivant la nature de ces déformations,on distingue les différents types de systèmes de projections suivants:
+L'application entre des surfaces avec un degré de courbure différent (une sphère ou une éllipsoïde de révolution versus une carte plane) est accompagniée de déformations. Suivant la nature de ces déformations, on distingue les différents types de systèmes de projections suivants:
 
 \begin{itemize}
-	\item \textbf{conforme} (orthogonal or orthomorphique) lorsque les angles sont préservés,
-	\item \textbf{equivalente} lorsques les surfaces restent constantes
+	\item \textbf{conforme} (orthogonale ou orthomorphique) lorsque les angles sont préservés,
+	\item \textbf{equivalente} lorsques les surfaces restent constantes,
 	\item \textbf{équidistante} lorsque la projection reste fidèle aux distances dans une direction privilégiée. 
 	% \item \textbf{aphylactic} is a compromise between conform and equivalent, trying to minimise both angular and surface deformations simultaneously.
 \end{itemize}
@@ -24,7 +24,7 @@ La notion de \textbf{correspondance} est utilisée lorsque l'on effectue une app
 	\label{fig:correspondance}
 \end{figure}
 
-Des éléments correspondants\footnote{Les éléments correspondants sont indiqués par la même lettre, l'élément du côté image est indiqué par l'ajout du symbole $_P$ afin d'indiquer que l'élément a été projeté.}sont des points, des lignes ou segments de lignes, des courbes, des surfaces, des angles ou des tangentes, \ldots{}. L'application est telle que le point $N$ sur la surface originale correspond exactement à un point $N_P$ sur l'image. Une ligne formée par deux points adjacents a donc également une ligne correspondante formée par les deux points adjacents correspondants sur l'image. Ce principe peut être ainsi répété pour chaque élément correspondant. De ceci découle donc que lorsqu'une surface $S$ sur l'originale converge vers un point $O$, alors la surface $S_P$ converge vers le point correspondant $O_P$. 
+Des éléments correspondants\footnote{Les éléments correspondants sont indiqués par la même lettre, l'élément du côté image est indiqué par l'ajout du symbole $_P$ afin d'indiquer que l'élément a été projeté.} sont des points, des lignes ou segments de lignes, des courbes, des surfaces, des angles ou des tangentes, \ldots{} L'application est telle que le point $N$ sur la surface originale correspond exactement à un point $N_P$ sur l'image. Une ligne formée par deux points adjacents a donc également une ligne correspondante formée par les deux points adjacents correspondants sur l'image. Ce principe peut être ainsi répété pour chaque élément correspondant. De ceci découle donc que lorsqu'une surface $S$ sur l'originale converge vers un point $O$, alors la surface $S_P$ converge vers le point correspondant $O_P$. 
 
 En prenant en compte l'échelle de la projection, des éléments correspondants, tels que des longueurs, des angles et des surfaces, ne sont pas égaux entre l'originale et l'image. Cela est appelé la \textbf{déformation des éléments}. On distingue~:
 
@@ -34,7 +34,7 @@ En prenant en compte l'échelle de la projection, des éléments correspondants,
 		\label{eq:linear-deformation}
 		m = \lim_{s \rightarrow 0} \frac{s_P}{s} = \frac{ds_P}{ds}
 	\end{equation}
-	duquel la \textbf{déformation linéaire} $\epsilon = m -1$ est derivée~:
+	à partir duquel la \textbf{déformation linéaire} $\epsilon = m -1$ est derivée~:
 	\begin{displaymath}
 		\epsilon = \frac{ds_P-ds}{ds} = m - 1
 	\end{displaymath}
@@ -62,6 +62,7 @@ En prenant en compte l'échelle de la projection, des éléments correspondants,
 		La détermination des déformations est basée sur le lemme de Tisso qui établit que \emph{\textbf{pour chaque paire de points, il existe au moins une paire de courbes correspondantes qui sont perpendiculaires et le restent sur la surface image}}.
 
 		La figure~\ref{fig:tissot-lemme} montre d'une manière intuitive que le lemme de Tissot est vrai. 
+
 		\begin{figure}[!htbp]
 			\centering
 			\includegraphics[width=0.8\textwidth]{./06-MAPPROJ/FIGS/lemmatissot.eps}
@@ -69,42 +70,43 @@ En prenant en compte l'échelle de la projection, des éléments correspondants,
 			\label{fig:tissot-lemme}
 		\end{figure}
 
-		On choisit deux courbes arbitrairement dans le point M, $\Gamma_1$ et $\Gamma_1$, qui sont perpendiculaires. Nous définissons également les 3 tangentes $\vec{t}_1$, $\vec{t}_2$ et $\vec{t}_3$ respectivement à la courbe $\Gamma_1$, à la courbe $\Gamma_2$ and de nouveau à la $\Gamma_2$ mais en sens opposé de \vec{t}_1$. De part la continuité de la projection cartographique, les tangentes $\vec{t}_1$ et$\vec{t}_3$ forment un angles de \degprint{180}. Puisque $\vec{t}_2$  est tangente à la deuxième courbe $\Gamma_2$, elle-même perpendiculaire à $\Gamma_1$, il s'ensuit que \vec{t}_2 \perp \vec{t}_1$ et $\vec{t}_2 \perp \vec{t}_3$.
+		On choisit deux courbes arbitrairement dans le point M, $\Gamma_1$ et $\Gamma_1$, qui sont perpendiculaires. Nous définissons également les 3 tangentes $\vec{t}_1$, $\vec{t}_2$ et $\vec{t}_3$ respectivement à la courbe $\Gamma_1$, à la courbe $\Gamma_2$ and de nouveau à la $\Gamma_2$ mais en sens opposé de $\vec{t}_1$. De part la continuité de la projection cartographique, les tangentes $\vec{t}_1$ et$\vec{t}_3$ forment un angles de \degprint{180}. Puisque $\vec{t}_2$  est tangente à la deuxième courbe $\Gamma_2$, elle même perpendiculaire à $\Gamma_1$, il s'ensuit que $\vec{t}_2 \perp \vec{t}_1$ et $\vec{t}_2 \perp \vec{t}_3$.
 
-		 Les courbes choisies arbitrairement sont projetée sur leur courbes correspondantes $\Gamma_{P,1}$ et $\Gamma_{P,2}$, qui ne sont pas perpendiculaires. Les vecteurs des tangentes projetées $\vec{t}_{P,1}$, $\vec{t}_{P,2}$  et $\vec{t}_{P,3}$ ont les propriétés suivantes~:
+		 Les courbes choisies arbitrairement sont projetées sur leur courbes correspondantes $\Gamma_{P,1}$ et $\Gamma_{P,2}$, qui ne sont pas perpendiculaires. Les vecteurs des tangentes projetées $\vec{t}_{P,1}$, $\vec{t}_{P,2}$  et $\vec{t}_{P,3}$ ont les propriétés suivantes~:
 
 		\begin{itemize}
-			\item $\vec{t}_{P,1}$ et $\vec{t}_{P,3}$ continuent de former un angle de\degprint{180} puisqu'elles sont toutes deux tangentes de la même courbe $\Gamma_1$s, mais de sens opposés.
+			\item $\vec{t}_{P,1}$ et $\vec{t}_{P,3}$ continuent de former un angle de \degprint{180} puisqu'elles sont toutes deux tangentes de la même courbe $\Gamma_1$s, mais de sens opposés.
 
-			\item $\vec{t}_{P,2}$  n'est plus perpendiculaire $\vec{t}_{P,1}$ et $\vec{t}_{P,3}$. L'angle $\widehat{\vec{t}_{P,1}, \vec{t}_{P,2}}$  est soit obtu ou aigu, et inversément pour l'angle \widehat{\vec{t}_{P,2}, \vec{t}_{P,3}}$.
+			\item $\vec{t}_{P,2}$  n'est plus perpendiculaire $\vec{t}_{P,1}$ et $\vec{t}_{P,3}$. L'angle $\widehat{\vec{t}_{P,1}, \vec{t}_{P,2}}$  est soit obtu ou aigu, et inversément pour l'angle $\widehat{\vec{t}_{P,2}, \vec{t}_{P,3}}$.
 		\end{itemize}
-		Sur la surface originale, nous laissons tourner l'angle $\widehat{\vec{t}_{1}, \vec{t}_{2}}$ jusqu'à ce qu'il coïncide avec $\widehat{\vec{t}_{2}, \vec{t}_{3}}$. Par continuité, l'angle' $\widehat{\vec{t}_{P,1}, \vec{t}_{P,2}}$ jusqu'à ce qu'il coïncide avec l'angle $\widehat{\vec{t}_{P,2}, \vec{t}_{P,3}}$.  Cela signifie donc que l'angle projeté varie de manière continue, d'un angle obtu vers un angle aigu (et inversément), d'un telle manière que les angles projetés $\widehat{\vec{t}_{P,1}, \vec{t}_{P,2}}$ et $\widehat{\vec{t}_{P,2}, \vec{t}_{P,3}}$ sont tout deux égal à \degprint{90}\footnote{Cela correspond à la position dessinée en vert sur la figure~\ref{fig:tissot-lemme}}.
+		Sur la surface originale, nous laissons tourner l'angle $\widehat{\vec{t}_{1}, \vec{t}_{2}}$ jusqu'à ce qu'il coïncide avec $\widehat{\vec{t}_{2}, \vec{t}_{3}}$. Par continuité, l'angle $\widehat{\vec{t}_{P,1}, \vec{t}_{P,2}}$ jusqu'à ce qu'il coïncide avec l'angle $\widehat{\vec{t}_{P,2}, \vec{t}_{P,3}}$.  Cela signifie donc que l'angle projeté varie de manière continue, d'un angle obtu vers un angle aigu (et inversément), d'un telle manière que les angles projetés $\widehat{\vec{t}_{P,1}, \vec{t}_{P,2}}$ et $\widehat{\vec{t}_{P,2}, \vec{t}_{P,3}}$ sont tout deux égal à \degprint{90}\footnote{Cela correspond à la position dessinée en vert sur la figure~\ref{fig:tissot-lemme}}.
 
 		Les courbes pour lesquelles cette deux vecteurs sont les tangentes respectives, maintiennent dès lors leur perpendicularité après la projection. 
 
 		Ceci est valide pour tout point $M$, ce qui nous permet de conclure que nous pouvons toujours identifier deux courbes, qui sont perpendiculaires sur la surface originale, et qui maintiennent leur perpendicularité après projection. 
-		Ces tangentes à ces courbes sont appelée les \textbf{directions principales} et les modules linéaires le long de ces directions sont appelés les modules principaux $m_1$ and $m_2$.
+		Les tangentes à ces courbes sont appelées les \textbf{directions principales} et les modules linéaires le long de ces directions sont appelés les modules principaux $m_1$ and $m_2$.
 
 	\item[Lien entre le le module linéaire et les modules principaux] ~
 
-		Le module linéaire $m$ est défini le long d'une direction indiquée par l'angle $\alpha$, tandis que les modules principaux sont mesurés le long des deux direction principales orthogonales. La figure~\ref{fig:linear-modulus-relation} montre le lien entre $m$, le long d'une direction arbitraire, et $m_1$ et $m_2$.
+		Le module linéaire $m$ est défini le long d'une direction indiquée par l'angle $\alpha$, tandis que les modules principaux sont mesurés le long des deux directions principales orthogonales. La figure~\ref{fig:linear-modulus-relation} montre le lien entre $m$, le long d'une direction arbitraire, et $m_1$ et $m_2$.
 		\begin{figure}[!htbp]
 			\centering
 			\includegraphics[width=0.65\textwidth]{./06-MAPPROJ/FIGS/lineairevergroting.eps}
 			\caption{Détermination du module linéaire $m$}
 			\label{fig:linear-modulus-relation}
 		\end{figure}
+
 		On peut démontrer que~:
 		\begin{equation}
 			% m^2 &=& {m_1}^2 \cos^2 \alpha + {m_2}^2 \sin^2 \alpha \\
 			\label{eq:tissot-polar-ellips}
 			\frac{1}{m^2} = \frac{1}{{m_1}^2} \cos^2 \alpha_P + \frac{1}{{m_2}^2} \sin^2 \alpha_P
 		\end{equation}
-		L'équation~\ref{eq:tissot-polar-ellips} a comme variable supplémentaire l'angle $\alpha_P$qui est donc déterminé sur l'image.
+		L'équation~\ref{eq:tissot-polar-ellips} a comme variable supplémentaire l'angle $\alpha_P$ qui est donc déterminé sur l'image.
 
-		Sur l'originale, une cercle unitaire est obtenu en faisant tourner une distance infinitsimale $ds$, prise comme unité de distance, pour tous les angles$\alpha \in [\degprint{0} \ldots{} \degprint{180}]$. Pour chaque direction $\alpha$, l'équation~\ref{eq:tissot-polar-ellips} est valide dans l'image, dans la direction de l'angle projeté $\alpha_P$.
+		Sur l'originale, une cercle unitaire est obtenu en faisant tourner une distance infinitésimale $ds$, prise comme unité de distance, pour tous les angles $\alpha \in [\degprint{0} \ldots{} \degprint{180}]$. Pour chaque direction $\alpha$, l'équation~\ref{eq:tissot-polar-ellips} est valide dans l'image, dans la direction de l'angle projeté $\alpha_P$.
 
-		L'équation d'une éllipse, exprimée en coordonées polaires \left( \rho, \theta \right)$ est données par~:
+		L'équation d'une éllipse, exprimée en coordonées polaires $\left( \rho, \theta \right)$ est données par~:
 		\begin{displaymath}
 			\frac{1}{\rho^2} = \frac{1}{a^2} \cos^2 \theta + \frac{1}{b^2} \sin^2 \theta
 		\end{displaymath}
@@ -159,9 +161,9 @@ En prenant en compte l'échelle de la projection, des éléments correspondants,
 			\mu = \frac{\pi m_1 m_2}{\pi} = m_1 m_2
 		\end{equation}
 
-		Les équations \ref{eq:tissot-polar-ellips}, \ref{eq:angular-modulus} et \ref{eq:surface-modulus-2} peuvent être traduite visuellement comme des caractéristiques de l'indicatrice de Tissot.
+		Les équations \ref{eq:tissot-polar-ellips}, \ref{eq:angular-modulus} et \ref{eq:surface-modulus-2} peuvent être traduites visuellement comme des caractéristiques de l'indicatrice de Tissot.
 		\begin{enumerate}
-			\item Les \textbf{projections conformes} conservent les angles, tel que \Delta\alpha = 0 \ldots \forall \alpha$. Cela est uniquement possible si $m_1 = m_2$. L'indicatrice de Tissot est un \textbf{cercle} en tout point.
+			\item Les \textbf{projections conformes} conservent les angles, tel que $\Delta\alpha = 0 \ldots \forall \alpha$. Cela est uniquement possible si $m_1 = m_2$. L'indicatrice de Tissot est donc un \textbf{cercle} en tout point.
 
 			\item Les \textbf{projections équivalentes} conservent les surfaces, en prenant en compte l'échelle de la carte, tel que $\mu = \text{C}^{\text{te}}$ en tout point. Cela est seulement possible si $\pi m_1  m_2 = \text{C}^{\text{te}}$. L'indicatrice de Tissot a la \textbf{même surface} en tout point.
 
