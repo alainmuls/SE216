@@ -25,55 +25,57 @@ On peut distinguer plusieurs types de cartes utilisées en opérations\footnote{
 
  	\item [Joint Operations Graphics] ~
 
- 		Ce sont des cartes militaires topographiques au format standard 1:\numprint{250000},et donc à échelle moyenne, et contenant des informations supplémentaires nécessaires à l'exécution d'opération joint air-ground.  
- 		Joint operations graphics are based on the format of standard 1:\numprint{250000} medium-scale military topographic maps, but they contain additional information needed in joint air-ground operations. Along the north and east edges of the graphic, detail is extended beyond the standard map sheet to provide overlap with adjacent sheets. These maps are produced both in ground and air formats. Each version is identified in the lower margin as either joint operations graphic (air) or joint operations graphic (ground). The topographic information is identical on both, but the ground version shows elevations and contour in meters and the air version shows them in feet. Layer (elevation) tinting and relief shading are added as an aid to interpolating relief. Both versions emphasize airlanding facilities (shown in purple), but the air version has additional symbols to identify aids and obstructions to air navigation.
+ 		Ce sont des cartes militaires topographiques au format standard 1:\numprint{250000} à une échelle moyenne, et contenant des informations supplémentaires nécessaires à l'exécution d'opérations joint air-ground. Des détails supplémentaires sont présents le long des bords nord et est de la carte afin de permettre de faire correspondre les extrémités avec des cartes adjacentes. Ces cartes sont produits en deux formats \textit{air} et \textit{ground}. Chaque version est identifiée par un dans la marge du dessous par \textit{Joint operations graphic (air)} ou \textit{Joint operations graphic (ground)}.
+ 		Les informations topographiques sont identiques sur les deux versions, à la seule différence que la version \textit{ground} affiche les élévations et lignes de niveaux en mètre, et la version \textit{air} les affiche en pieds (feets - ft). Les élévations et le relief sont mis en évidence par l'utilisation de code couleurs afin d'aider à interpoler le relief. Les deux versions mettent également les zones d'atterissages (identifée en mauve), et la version \textit{air} ajoute en plus certains symboles pour identifier les moyens d'aide à la navigation et les obstacles. 
 
-	\item [Foreign maps] ~
 
-		Foreign maps have been compiled by nations other than our own. When they must be used, the marginal information and grids are changed to conform to our standards, if time permits. The scales may differ from our maps, but they do express the ratio of map distance to ground distance and can be used in the same way. The legend must be used since the map symbols almost always differ from ours. Because the accuracy of foreign maps varies considerably, they are usually evaluated in regard to established accuracy standards before they are issued to our troops.
+	\item [Les cartes étrangères (Foreign maps)] ~
+
+		Les cartes étrangères ont été établies par des nations autre que la nôtre. Lorsqu'elles sont utilisée, les informations dans les marges sont, si le temps le permet, adaptées à nos propres standards. Bien que l'échelle peut différer de nos cartes standards, elle exprime toujours bien le ratio entre la distance sur la carte et la distance sur le terrain, et peuvent donc être utilisée de manière similaire. La légende propre à la carte devra être utilisée puisqu'elle serait en générale différente de nos cartes standards. Puisque la précision de ces cartes étrangères peut varier de manière non négligeable, celle-ci est généralement évaluée par rapport à nos propres standards avant d'être distribuée au troupes. 
 \end{description}
 
 
-Military maps are categorized by scale and type (Table~\ref{tbl:military-maps}).
+Les cartes militaires sont classées par échelle et par type Table~\ref{tbl:military-maps}).
 \begin{longtable}{ll} \toprule
-	\textbf{Map scale} & \textbf{Characteristics} \\ \midrule
+	\textbf{Échelle} & \textbf{Charactéristiques} \\ \midrule
 	\endfirsthead
-	\textbf{Map scale} & \textbf{Characteristics} \\ \midrule
+	\textbf{Échelle}} & \textbf{Charactéristiques} \\ \midrule
 	\endhead
-	Small scale maps &
+	Cartes de petite échelle &
 	\begin{minipage}[t]{0.7\textwidth}
 		\begin{itemize}
-			\item Used for general planning and for strategic studies.
-			\item Covers a large area at the expense of detail.
-			\item Small-scale maps are 1:\numprint{1000000} and smaller.
+			\item Utilisées pour le planning général et les analyses stratégiques.
+			\item Couvrent une large surface, au dépens du niveau de détail.
+			\item Elles
+			 sont généralement à l'échelle  1:\numprint{1000000} ou plus petites. 
 		\end{itemize}
 	\end{minipage} \\ \midrule
 
-	Medium scale maps &
+	Cartes d'échelle moyenne &
 	\begin{minipage}[t]{0.7\textwidth}
 		\begin{itemize}
-			\item Used for operational planning.
-			\item Contain moderate amount of detail, but terrain analysis is best done with the large-scale maps.
-			\item Medium-scale maps are between 11:\numprint{75000} and 1:\numprint{1000000}.
+			\item Utilisée pour le planning opérationnel
+			\item Contient un niveau modéré de détail, bien que l'analyse du terrain est à préférré sur une carte de grande échelle.  
+			\item Ces cartes ont une échelle comprise entre 1:\numprint{75000} et 1:\numprint{1000000}.
 		\end{itemize}
 	\end{minipage} \\ \midrule
 
-	Large scale maps &
+	Carte de grande échelle&
 	\begin{minipage}[t]{0.7\textwidth}
 		\begin{itemize}
-			\item UAre used for tactical, administrative, and logistical planning.
-			\item These are the maps a Marine or junior leader are most likely to encounter.
-			\item Large-scale maps are 1:\numprint{75000} and larger.
+			\item Utilisé pour la planification tactique, logistique et administrative.
+			\item Ce sont les cartes qu'un jeune officier utilisera prinicipalement.
+			\item Les cartes de grande échelle sont des cartes 1:\numprint{75000} ou plus grande. 
 		\end{itemize}
 	\end{minipage} \\ \bottomrule
 	\caption{Categories of military maps}
 	\label{tbl:military-maps}
 \end{longtable}
 
-The NATO map standards are based on:
+Les standards des cartes OTAN sont basés sur  are based on:
 \begin{itemize}
-	\item \acf{WGS84} revolution ellipsoid,
-	\item \acf{UTM}  cartographic projection or \acf{UPS} for polar regions,
-	\item \acf{MGRS} coordinate grid reference,
-	\item \acf{EGM96} geoid model.
+	\item  L'éllispsoïde de révolution \acf{WGS84}
+	\item  La projection cartographique \acf{UTM} ou \acf{UPS} pour les régions polaires
+	\item  Le système de référence de carroyage militaire \acf{MGRS} (Military Grid Reference System)
+	\item  Le géoïde de référence \acf{EGM96}. 
 \end{itemize}
