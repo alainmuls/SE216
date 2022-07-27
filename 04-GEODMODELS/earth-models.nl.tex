@@ -1,0 +1,76 @@
+%!TEX root = ../sc021master.tex
+
+
+\section{De geodetische referentievlakken} % (fold)
+\label{sec:the_geodetic_reference_surfaces}
+
+
+\subsection{Definitie van de geodetische referentievlakken} % (fold)
+\label{sub:definition_of_the_geodetic_reference_surfaces}
+
+% subsection definition_of_the_geodetic_reference_surfaces (end)
+
+\begin{defen}
+  De geodetische referentievlakken van de aarde zijn (cfr figuur~\ref{fig:geodetic-models})~:
+  \begin{itemize}
+    \item Het \textbf{terrestrische (of topografische) oppervlak} is het werkelijke oppervlak van de aarde.
+     \item De \textbf{geoïde} of het \textbf{fysische model} wordt gedefinieerd als een equipotentiaaloppervlak van het zwaartekrachtveld van de aarde, dat in de open oceanen  \ac{MSL} benaderd.
+     \item De \textbf{(omwentelings) ellipsoïde (oppervlak)} of het \textbf{mathematische model} is het ingesloten oppervlak dat ontstaat door een ellips 180 graden rond zijn korte (symmetrie-)as te draaien.
+  \end{itemize}
+\end{defen}
+
+\begin{figure}[!ht]
+  \centering
+  \scalebox{0.85}{\input{./04-GEODMODELS/FIGS/geodetic-models.pdf_t}}
+  \caption{De geodetische referentievlakken}
+  \label{fig:geodetic-models}
+\end{figure}
+
+De volgende paragrafen beschrijven deze verschillende geodetische modellen van de aarde en hun relaties in meer detail.
+
+\subsection{Beschrijving van de geodetische referentievlakken} % (fold)
+\label{sub:the_geodetic_reference_surfaces}
+
+
+\begin{description}
+  \item[Het terrestrische oppervlak] is het oppervlak waarop waarnemingen worden uitgevoerd. Het is een complex oppervlak dat niet wiskundig kan worden gemodelleerd. Als zodanig kan het niet worden gebruikt als een oppervlak waartegen coördinaten kunnen worden gerefereerd of berekeningen kunnen worden uitgevoerd. Het terrestrische oppervlak is het best te zien in bergachtige gebieden waar het oppervlak oprijst tegen de vlakkere kustvlaktes. Deze berggebieden ontstaan door de botsing van tektonische platen. De Himalaya's zijn het gevolg van de botsing van de Indiase plaat en de Euraziatische plaat en de Andes zijn het gevolg van de botsing van de Nazca-plaat en de Zuid-Amerikaanse plaat. Het terrestrische oppervlak omvat ook de zeebodem van alle oceanen en bevat dus ook kenmerken als de diepe oceaantroggen van de Pacifische rand. 
+
+  De hoogste berg (Mount Everest) is iets meer dan \numprint[\kilo\meter]{8} en de diepste zeetroggen (Marianas Trench) iets minder dan \numprint[\kilo\meter]{12}. Rond voor het gemak de variatie van de extremiteiten af zodat het maximale hoogteverschil ongeveer \numprint[\kilo\meter]{20} is. Vergelijk dit cijfer met de geschatte waarde van de straal van de aarde (\numprint[\kilo\meter]{6371}), een verhouding van  \numprint[\%]{0.314}.
+
+  De hoofdrichting voor een punt $M''$ op het terrestrische oppervlak is de lokale verticaal $v''$. Geodeten voeren metingen uit op dit terrestrische oppervlak en brengen de primaire as van het meetinstrument in lijn met de lokale verticaal $v''$.
+
+  \item[De geoïde] is het werkelijke meetbare equipotentiaaloppervlak van het zwaartekrachtveld van de aarde dat het dichtst bij \acf{MSL} staat. Traditioneel is de geoïde het equipotentiaaloppervlak dat kan worden ``gevisualiseerd'' over een open oceaan, ongestoord door wind en getijden. \ac{MSL} lijkt een doorlopend vlak oppervlak te zijn met een lichte kromming veroorzaakt door de natuurlijke kromming van de aarde. \ac{MSL} oppervlak wordt formeel gebruikt als een verticaal referentievlak waartegen hoogten en diepten worden gemeten.
+
+  Tegenwoordig wordt de geoïde gebruikt als referentie voor hoogte- en dieptemetingen. Omdat de geoïde direct gerelateerd is aan het zwaartekrachtveld van de aarde zodat alle hoogten en diepten die ernaar verwijzen, bekend als \textbf{zwaartekrachtgerelateerde hoogten} of \textbf{zwaartekrachtgerelateerde diepten} (cfr \ref{sec:the_geodetic_heights}. Deze hoogten en diepten kunnen alleen worden gebruikt in combinatie met lokale 2D\footnote{Met ``2D'' wordt een representatie van het lokale of regionale horizontale aardvlak bedoeld.} geprojecteerde of lokale 2D geografische \acf{CRS} (zie \ref{cha:ruimtegeodetische_referentiesystemen}).
+
+  Vanaf het punt $M''$ op het aardoppervlak wordt het corresponderende punt $M'$ op de geoïde gevonden door de lokale krachtlijn van de zwaartekracht te volgen die de geoïde (steeds) loodrecht snijdt. De hoofdrichting gedefinieerd op de geoïde is de verticaal $v'$ in punt $M'$ die zich in alle punten van de geoïde loodrecht op de geoïde staat.
+
+  De geoïde heeft nog steeds een onregelmatige vorm (zie figuur~\ref{fig:geoid-views}).
+  \begin{figure}[!ht]
+    \centering
+    \includegraphics[width=0.85\textwidth]{./04-GEODMODELS/FIGS/540-geoid-nga.jpg}
+    \caption{De vorm van de aarde, bekend als de geoïde, wordt hier weergegeven met kleuren en overdreven hoogten vanuit meerdere gezichtspunten. \copyright{} National Geospatial-Intelligence Agency}
+    \label{fig:geoid-views}
+  \end{figure}
+
+  Het terrestrische oppervlak en de  geoïde zijn reële oppervlakken en kunnen fysiek worden gemeten. Geen van beide kan echter worden gebruikt voor het uitvoeren van berekeningen of coördinatenreferentie, grotendeels vanwege de complexe aard van de oppervlakken en omdat geen van beide wiskundig kan worden beschreven.
+
+  \item[De (omwentelings)ellipsoïde] is een eenvoudige, herhaalbare wiskundige vorm die toelaat wiskundige berekeningen, zoals afstandsmetingen of azimut bepalingen,  uit te voeren. De ellipsoïde is het oppervlak waarnaar coördinaten kunnen worden verwezen en berekeningen worden uitgevoerd. Globale 3D geografische \acf{CRS} hoogten (zie \ref{cha:ruimtegeodetische_referentiesystemen}) zijn gedefinieerd ten opzichte van dit ellipsoïde oppervlak. 
+
+  De ellipsoïde wordt bekomen door een ellips over \degprint{180} te roteren rond de halve kleine as $b$, de grootte van de halve grote $a$ en de halve kleine as $b$ zijn gekozen zodat de geoïde een deel of de hele aarde nauwkeurig weerspiegeld . De korte as definieert de rotatie-as $PP'$ voor het wiskundige model van de aarde, die de fysieke rotatie-as van de aarde  benadert, terwijl de halve lange as de straal van de ellipsvormige evenaar bepaalt (zie figuur~\ref{fig:ellipsoid}).
+  \begin{figure}[!ht]
+    \centering
+    \scalebox{0.85}{\input{./04-GEODMODELS/FIGS/ellipsoid.pdf_t}}
+    \caption{De (omwentelings)ellipsoïde}
+    \label{fig:ellipsoid}
+  \end{figure}
+
+  De hoofdrichting voor elk punt van de ellipsoïde is de normaal $n$, loodrecht op de ellipsoïde in al zijn punten. Het verband tussen het punt $M'$ op de geoïde en het corresponderende punt $M$ op de ellipsoïde wordt bekomen door  de normaal $n$ vanuit de geoïde neer te laten op de  ellipsoïde.
+
+   Enkele handige formules voor een ellips zijn~:
+  \begin{eqnarray}
+    \text{(numerieke) excentriciteit} & e = \sqrt{\frac{a^2 - b^2}{a^2}} \\
+    \text{afplatting} & f = \frac{a - b}{a}
+  \end{eqnarray}
+\end{description}
+

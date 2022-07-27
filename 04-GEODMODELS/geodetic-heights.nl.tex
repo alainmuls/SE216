@@ -1,0 +1,60 @@
+%!TEX root = ../sc021master.tex
+
+
+\section{De geodetische hoogten} % (fold)
+\label{sec:the_geodetic_heights}
+
+Om de hoogte van punten te bepalen dient een oorsprongsoppervlak met hoogte \mrprint{0} worden gekozen en moet de (verticaal\footnote{Het begrip ``verticaal'' wordt niet altijd gebruikt bij het bepalen van hoogten of diepten}) afstand van punten tot dit oppervlak worden bepaald. Verschillende oppervlakken kunnen als referentie worden gebruikt, de \textbf{geoïde} is het belangrijkste oppervlak door haar fysieke betekenis\footnote{De geoïde is rechtsreeks verbonden met de zwaartekrachtpotentiaal van de aarde}. 
+
+Referentievlakken en (verticale) afstanden van punten tot het gekozen referentievlak hebben verschillende fysieke en geometrische betekenissen, zodat de geodetische hoogten ook verschillende fysieke en geometrische betekenissen hebben. Verschillende hoogtesystemen werden geïntroduceerd: \textbf{geopotentiale}, \textbf{ortometrische} en \textbf{ellipsoïdale} hoogtesystemen (zie figuur~\ref{fig:geodetic-heights}).
+\begin{figure}[!ht]
+  \centering
+  \scalebox{1.15}{\input{./04-GEODMODELS/FIGS/geodetic-heights.pdf_t}}
+  \caption{De geodetische hoogten}
+  \label{fig:geodetic-heights}
+\end{figure}
+
+\begin{description}
+  \item[Geopotentiaalhoogte] $\mathbf{H^p}$ of \textbf{geopotentiaalgetal} is het potentiaalverschil van dit punt ten opzichte van de geoïde.
+
+   De geopotentiaalhoogte $H^P$ van punt $M''$ op het aardoppervlak is het verschil tussen de zwaartekracht $W_{M'}$ van het corresponderende punt $M'$ op de geoïde en zijn eigen zwaartekracht $W_{M''}$~:
+  \begin{equation}
+     H^P = W_{M'} - W_{M''} = - \int_{M'}^{M''} \, dW = \int_{M'}^{M''} \, g ds
+  \end{equation}
+  \begin{tabularx}{\linewidth}{lrlX}
+    met~: & $W_{M'}$ & \ldots & zwaartekrachtpotentiaal op de geoïde (punt $M'$), \\
+    & $W_{M''}$ & \ldots & zwaartekrachtpotentiaal van het punt $M''$, \\
+    & $g$ & \ldots &  waarde van de zwaartekrachtversnelling gemeten langs de krachtlijn van de zwaartekracht, \\
+    & $ds$ & \ldots & elementaire afstand gemeten langs de krachtlijn van de zwaartekracht.
+  \end{tabularx}
+
+  De geopotentiaalhoogte wordt gemeten\footnote{De \gal{}, ``galileo'' genoemd naar Galileo Galilei, is een eenheid van versnelling die in de gravimetrie wordt gebruikt, gedefinieerd als 1 centimeter per seconde kwadraat (\numprint[\centi\meter\per\second\square]{1}). De gal maakt geen deel uit van het \acf{SI}.} in \kilo\gal{}.\meter{} en bezit dezelfde waarde  op hetzelfde equipotentiaaloppervlak. De geopotentiaalhoogte is een maat voor de arbeid die men moet verrichten om een massa van \numprint[\kilo\gram]{1} van de geoïde naar het equipotentiaaloppervlak van punt $M''$ te brengen.
+
+   Hoewel de geopotentiaalhoogte geen afstandsdimensie heeft en wordt gemeten langs de gekromde krachtlijn van de zwaartekracht, is ze het natuurlijke of \textbf{fysisch criterium voor hoogtes}.
+
+  \item[Orthometrische hoogte] $\mathbf{H}$ is de afstand van een punt $M''$ (op het aardoppervlak) gemeten langs de loodlijn $v''$ tot de geoïde, die als referentieoppervlak wordt genomen. De ortometrische hoogte wordt berekend volgens ~:
+  \begin{equation}
+    H = \frac{H^p}{\overline{g}}
+  \end{equation}
+  \begin{tabularx}{\linewidth}{lrlX}
+    met~: & $\overline{g}$ & \ldots & gemiddelde waarde van zwaartekrachtversnelling langs de verticaal $v''$ van punt $M''$.
+  \end{tabularx}
+
+  Voor de berekening van de  gemiddelde zwaartekrachtversnelling $\overline{g}$ langs de loodlijn is de kennis van de werkelijke zwaartekracht nodig in ieder punt tussen de geoïde en het punt $M''$. De zwaartekracht in de aarde kan echter niet worden gemeten, dus er moet een hypothese over de massaverdeling worden gevormd en $\overline{g}$ wordt op basis hiervan berekend. Zonder deze hypothese kan de orthometrische hoogte $H$ niet worden bepaald.
+
+   Orthometrische hoogten zijn de vertrouwde ``\textbf{hoogten boven zeeniveau}'' die we dagelijks gebruiken en hebben een  geometrische en fysieke betekenis.
+
+  \item[Geoïde ondulatie] $\mathbf{N}$ is de hoogte van de geoïde ten opzichte van de llipsoïde en wordt gemeten langs de normaal tussen de punten $M'$ op de geoïde en het corresponderende punt $M$ op de ellipsoïde.
+
+  \item[Ellipsoïdale hoogte] $\mathbf{h}$ is de som van de orthometrische hoogte $H$ en de geoïde ondulatie $N$. Het is een strikt theoretisch concept en heeft geen enkel verband met de zwaartekracht.
+  \begin{equation}
+    h = H + N
+  \end{equation}
+
+  \acfp{GNSS}, zoals \ac{GPS} of Galileo, ontvangers die in een punt $M''$ worden gebruikt, voeren hun berekeningen uit ten opzcihte van de ellipsoïde. De berekende hoogte $h_\text{GNSS}$ wordt dus bepaald langs de normaal op de ellipsoïde die door het punt $M''$ gaat en is een goede benadering van het theoretische concept van (ware maar onbekende) ellipsoïde hoogte.
+\end{description}
+
+
+
+
+
