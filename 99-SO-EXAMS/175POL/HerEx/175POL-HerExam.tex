@@ -1,0 +1,65 @@
+\documentclass[12pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+
+\usepackage[french,dutch]{babel}
+%\usepackage[dutch]{linguabe}
+\usepackage[french]{linguabe}
+% \usepackage[french]{taal}kms
+% \usepackage[dutch]{taal}
+\usepackage{kmssoinc}
+\usepackage{rotating}
+\usepackage{enumerate}
+\usepackage{enumitem}
+\usepackage{paralist}
+\usepackage{array}
+
+\newcommand{\datum}{19 \taal{août}{augustus} 2022}
+\newcommand{\prom}{175 POL}
+\newcommand{\cursus}{SE115}
+\newcommand{\typetest}{\se}
+\newcommand{\nummer}{2 – \taal{Examen de passage}{Herexamen}}
+
+\newcounter{saveenumi}
+%\newcounter{saveenumi}
+
+\usepackage{array,booktabs,makecell}
+\renewcommand\theadfont{\bfseries}% bold tabular headers
+\renewcommand\theadalign{cc}% centred tabular headers
+\renewcommand\theadgape{}% booktabs rules already add vertical spacing
+
+\begin{document} 
+
+% \header{} \ondervraging{\cursus}{\typetest}
+
+\header{} \ondervraging{\cursus}{\typetest}{\nummer}
+
+
+\DeclareGraphicsExtensions{.pdf,.png,.eps,.jpg,.gif}
+
+
+\cbl{ \taal{Ne perdez pas votre temps expliquer vos calculs en longueur, priviligiez une séquence efficace et univoque de vos calculs, qui me permèt d'arriver à votre solution}{ Het is niet nodezaklijk om de berekeningen extensief te schrijven: een klein, efficient en duidelijk reeks van uw berekeningen tot de oplossing is verwacht}}
+
+
+\section*{\taal{Exercices}{Oefeningen}}
+
+\begin{enumerate}
+
+\item \cbl{\taal{}{}} \dotfill{\cbl{3 pt}}
+    \begin{compactenum}[a.]
+        \item \taal{}{}
+        \item \taal{}{}
+        \item \taal{}{}
+    \end{compactenum}
+
+\item \cbl{\taal{}{}} \dotfill{\cbl{4 pt}}
+    \begin{compactenum}[a.]
+        \item \taal{}{Wat zijn elementaire rotatiematrices en onder welke voorwaarden kunnen ze gebruikt worden? Hoe kan een onrechtstreekse referentie aangepast worden?}
+        \item \taal{}{Bewijs de cosinusregel geldig in een sferische boldriehoek}
+        \item \taal{}{Hoeveel elementen dient men te kennen om een boldriehoek op te lossen en welke combinaties zijn mogelijk?}
+    \end{compactenum}
+\end{enumerate}
+
+\repsign{}
+
+\end{document}
