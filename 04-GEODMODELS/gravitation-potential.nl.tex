@@ -1,0 +1,98 @@
+%!TEX root = ../sc021master.tex
+
+
+\section{Inleiding} % (fold)
+\label{sec:introduction}
+
+Traditioneel is er een beperkt aantal verschillende oppervlakken erkend in geodesie waarop landmeetkundige waarnemingen worden gedaan of als referentie dienen voor horizontale en verticale coördinaten. Twee van deze oppervlakken zijn reële oppervlakken en kunnen worden gemeten, de derde is een conceptueel wiskundig model dat wordt gebruikt om het uitvoeren van landmeetkundige berekeningen toe te laten en dat  en dat verbonden wordt met de beide reële oppervlakken. Deze staan bekend als respectievelijk het \textbf{Terrestrische oppervlak}, de \textbf{Geoïde} en het \textbf{Ellipsoïdaal oppervlak} ~\cite{geo4layman}. Dit hoofdstuk introduceert deze geodetische  oppervlakken, definieert hun relatie terwijl hoofdstuk~\ref{cha:ruimtegeodetische_referentiesystemen} deze oppervlakken verbindt met 3D-referentiesystemen.
+
+
+\section{Het zwaartekrachtveld van de aarde} % (fold)
+\label{sec:earth_s_gravitation}
+
+Het zwaartekrachtveld van de aarde\footnote{Er bestaat een verschil tussen de ``zwaartekracht'' en ``gravitatiekracht'', de overeenstemmende termen zijn \begin{inparaenum}[(a)]
+\item NL: gravitation = zwaartekracht, gravity = gravitatiekracht, en
+\item FR: gravitation = pesanteur, gravity = force de gravité
+\end{inparaenum}} bestaat uit 2 krachten\footnote{Voor deze formules wordt de aarde verondersteld een perfecte bol te zijn met een homogene massaverdeling}~:
+\begin{compactitem}
+  \item \textbf{gravitatiekracht} is gericht naar het gravitatiecentrum van de aarde~:
+    \begin{equation}
+      \label{eq-asge:2}
+      \vec{F}_g = -\frac{GM_{\oplus} m}{r^2} \vec{u}_r \qquad \Rightarrow
+      \qquad g_g = \frac{GM_{\oplus}}{r^2}
+    \end{equation}
+     De gravitatiekracht vindt zijn oorsprong in de (niet uniforme) massaverdeling binnen de aarde. In een perfecte bolvormige aarde met een homogene massaverdeling, wijst de gravitatiekracht naar het massamiddelpunt van de aarde.
+
+  \item \textbf{centrifugaalkracht} die van de rotatie-as $PP'$ af is georiënteerd en zich in een parallel vlak bevindt
+  \begin{equation}
+    \label{eq-asge:3}
+    \vec{F}_c = m \omega^2 r_p \vec{u}_p \qquad \Rightarrow
+    \qquad g_c = \omega^2 r_p = \omega^2 r \cos \varphi
+  \end{equation}
+   De centrifugaalkracht (of middelpuntvliedende) kracht vindt zijn oorsprong in de dagelijkse rotatie van de aarde in onrechtstreekse zin om zijn poolas en bevindt zich in een parallel vlak.
+\end{compactitem}
+\begin{figure}[!ht]
+	\centering
+	\scalebox{0.95}{\input{./04-GEODMODELS/FIGS/earth-gravitation.pdf_t}}
+	\caption{De zwaartekracht van de aarde}
+	\label{fig:gravitation-force}
+\end{figure}
+
+De versnelling van de gravitatiekracht $g_g$ en van de middelpuntvliedende kracht $g_c$ kunnen worden afgeleid uit potentiaalfuncties~:
+\begin{eqnarray}
+  \label{eq-asge:4}
+  \vec{g}_g = \nabla U \qquad & \Rightarrow & \qquad U = \frac{GM_{\oplus}}{r} \\
+  \label{eq-asge:5}
+  \vec{g}_c = \nabla V \qquad & \Rightarrow & \qquad V = \frac{1}{2} \omega^2 r_p^2
+\end{eqnarray}
+Men kan eenvoudig aantonen dat de laplaciaan van de potentiaalfunctie $U$ van de zwaartekracht wordt gegeven door $\nabla^2 U = 0$, terwijl de laplaciaan van de potentiaalfunctie $V$ van de middelpuntvliedende kracht wordt gegeven door $\nabla^2 V \neq 0$. De potentiaalfunctie $U$ is daarom een harmonische functie, wat betekent dat wanneer de waarde ervan gekend is op de grenzen van de aarde, de waarden kunnen worden berekend in elk punt buiten dit volume (cfr hoofdstuk~\ref{sec:Fysische-Geodesie}). In werkelijkheid kan men niet aannemen dat de aarde een perfect bolvormig lichaam is met een homogene massaverdeling. De potentiaalfuncties van zwaartekracht worden beschreven door een reeks harmonische functies (cfr hoofdstuk~\ref{sec:Fysische-Geodesie})~:
+\begin{equation}
+  \label{eq-asge:6}
+  U = \frac{GM_{\oplus}}{r}
+  \left[
+    1 + \sum_{n=2}^\infty \sum_{k=0}^n \;
+    \left(
+      \frac{a}{r}
+    \right)^n
+    \left(
+      C_{nk} \cos k\lambda + S_{nk} \sin k\lambda
+    \right) P_{nk}(\cos \theta)
+  \right]
+\end{equation}
+\begin{tabular}[h]{lrl}
+  where~: & $\lambda$ & \ldots lengte\\
+        & $\theta = 90^\circ - \varphi$ & \ldots co-breedte \\
+        & $M_\oplus$ & \ldots massa van de aarde \\
+        & $a$ & \ldots halve grote as van de ellipsoïde (cfr~\ref{sec:the_geodetic_reference_surfaces}) \\
+        & $n$ & \ldots graad van de reeksontwikkeling $n \in [0 \ldots \infty]$ \\
+        & $k$ & \ldots orde van de reeksontwikkeling $k \in [0 \ldots n]$ \\
+        & $P_{nk}$ & \ldots geassocieerde functies van \textsc{Legendre} \\
+        & $C_{nk}, S_{nk}$ & \ldots harmonische coëfficiënten.
+\end{tabular}
+
+De eerste term in deze reeks ontwikkeling komt overeen met de ideale aarde, de andere termen zijn gecombineerd onder de titel \textbf{gravitationele stoorpotentialen} $\mathbf{R}$
+
+De potentiaal van de zwaartekracht wordt dus bepaald door:
+\begin{equation}
+  \label{eq-asge:7}
+  W = \frac{GM_{\oplus}}{r} + R + V
+\end{equation}
+
+
+Elk object in het zwaartekrachtveld van de aarde bezit een potentiële energie doordat de aarde het object naar zich toetrekt. Het kwantificeren van deze potentiële energie is een manier het \textbf{begrip hoogte} te definiëren:  de hoeveelheid potentiële energie die een object ontleent aan de zwaartekracht is gerelateerd aan zijn hoogte~\cite{equipot-surfaces}. 
+
+Er zijn oneindig veel oppervlakken waar de zwaartekracht altijd hetzelfde is, ze worden aangeduid  als equipotentiaaloppervlakken van de zwaartekracht $W$ (zie figuur~\ref{fig:gravity-equipot}).
+\begin{figure}[!ht]
+  \centering
+  \scalebox{0.85}{\input{./04-GEODMODELS/FIGS/gravity-equipot.pdf_t}}
+  \caption{Equipotentiaaloppervlakken van de zwaartekracht}
+  \label{fig:gravity-equipot}
+\end{figure}
+De equipotentiaaloppervlakken zijn niet evenwijdig, wat impliceert dat de krachtlijnen van de zwaartekracht gekromd zijn. De raaklijn aan de krachtlijn in een punt $M$ wordt \textbf{de verticaal} genoemd.
+
+\begin{defnl}
+  De \textbf{verticaal} of \textbf{loodlijn} van $M$ wordt gedefinieerd als de lijn die raakt aan de krachtlijn van de zwaartekracht in het punt $M$.
+\end{defnl}
+De verticaal staat daarom niet per se loodrecht op het aardoppervlak, vooral niet in of nabij bergachtige gebieden. De vorm van de aarde is het resultaat van de zwaartekracht.
+
+

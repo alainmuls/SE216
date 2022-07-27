@@ -277,3 +277,5 @@ TSWLatexianTemp*
 
 *.mkv
 *.sublime-workspace
+
+.osync_workdir
