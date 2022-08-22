@@ -222,9 +222,21 @@
           * \darkgreen{de \alert{loxodromie} of \alert{loxodroom} is een kromme op het oppervlak van een bol die alle meridianen onder dezelfde hoek snijdt}
           * de koers van een schip of vliegtuig volgens een loxodroom volgt  een constant azimut
 
-               \centering ![](./03-REFSYSTEMS/FIGS/lox292d5.png ""){width=50%}
+::: columns
 
+:::: {.column width=45%}
 
+![](./03-REFSYSTEMS/FIGS/lox292d5.png "")
+
+::::
+
+:::: {.column width=53%}
+
+![](./03-REFSYSTEMS/FIGS/orto-loxo-3.jpg "")
+
+::::
+
+:::
 
 ## Grootcirkel navigatie
 
@@ -303,7 +315,7 @@
           * integratie \dotfill{$s_{MN}^{\text{loxo}} = \int_M^B ds_{PQ} = \frac{R_\oplus}{\cos A} \int_M^B d\varphi$} 
 
           \darkgreen{$$s_{MN}^{\text{loxo}} = \frac{R_\oplus}{\cos A} \left| \varphi_N - \varphi_M \right|$$}\newline
-               &rarr; \scriptsize  Opmerking: _absolute waarde van  breedteverschil, aangezien een afstand steeds positief is en we niet a priori weten of de breedte van het vertrekpunt $M$ groter of kleiner is dan de breedte van het eindpunt $N$_ \normalsize
+               &rarr; \scriptsize  Opmerking: _absolute waarde van  breedteverschil !!_ \normalsize
           
 
 ## Grootcirkel navigatie

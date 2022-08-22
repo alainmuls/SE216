@@ -1,4 +1,4 @@
-# De referentiesystemen in de geodesie 
+# Inleiding tot geodetische systemen
 
 ## Eenheden van hoek en boog
 
@@ -46,6 +46,9 @@
 :::
 
 - Positievector in \alert{3-dimensionale ruimte} 
+
+    . . .
+
     + bolvormige aspect aarde &rarr; \alert{sferische voorstelling $(\alpha,\beta,r)$}
         $$\left\{ \begin{array}[!ht]{lll} 
             x &=& r \cos\alpha \cos\beta \\
