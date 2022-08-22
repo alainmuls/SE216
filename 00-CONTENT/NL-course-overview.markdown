@@ -35,6 +35,12 @@
         * Definities in verband met de verticaal $ZZ'$
         * Definities in verband met de rotatieas $PP'$ en de verticaal $ZZ'$
 
+            . . .
+
+    + Bewegingen van de zon \alert{\dotfill{Niet in theorie}}
+        * Dagelijkse beweging van de zon
+        * Jaarlijkse beweging van de zon
+
 ## SE115 Cursus Overzicht
 
 - __Hfdst 3: Sferische richtingsindicatoren & Grootcirkel navigatie__
@@ -185,7 +191,7 @@
         * `+32 244 13936`
     + Cdt Dany Crépin
         * `olivier.boland@mil.be`
-        <!-- * `+32 2 44 XXXXX` -->
+        * `+32 2 44 13944`
     + Cursusnota's en slides via BELADL
 
 
