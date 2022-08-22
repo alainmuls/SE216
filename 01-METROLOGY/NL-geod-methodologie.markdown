@@ -1,4 +1,4 @@
-<!-- ## Het onderwerp van de Geodesie
+<!-- ## Inleiding tot de Geodesie
 
 - __De Geodetische Methodologie__
     + Combinatie van elementen
@@ -17,7 +17,7 @@
         2. de \alert{geometrische informatie}: waar bevindt deze installatie zich ?
 
  -->
-## Het onderwerp van de Geodesie
+## Inleiding tot de Geodesie
 
 - __De (Geodetische) Metrologie__
     + Een \alert{meting} is:
@@ -34,7 +34,7 @@
     + Toegelaten operaties per meetschaal
         ![](./01-METROLOGY/FIGS/measurement-scales.png "")
 
-## Het onderwerp van de Geodesie
+## Inleiding tot de Geodesie
 
 - __De (Geodetische) Metrologie__
     + Variabele \alert{Officier}
@@ -46,7 +46,7 @@
         * Welke schaal toekennen aan deze attributen?
 
 
-## Het onderwerp van de Geodesie
+## Inleiding tot de Geodesie
 
 - __De (Geodetische) Metrologie__
     + __\alert{Meten} is het uitdrukken van een waargenomen grootheid in een \alert{code of getal op een meetschaal}__
@@ -62,7 +62,7 @@
             &rarr; stemmen overeen met de \alert{variabiliteit} die men vaststelt in een reeks metingen
             
 
-## Het onderwerp van de Geodesie
+## Inleiding tot de Geodesie
 
 - __De (Geodetische) Metrologie__
     + De begrippen \alert{precisie} en \alert{nauwkeurigheid}
@@ -74,19 +74,19 @@
             &rarr; hoe groot is de \darkgreen{afwijking} tussen de gemeten en ware of exacte waarde
 
 
-## Het onderwerp van de Geodesie
+## Inleiding tot de Geodesie
 
 - __De (Geodetische) Metrologie__
     + De begrippen \alert{precisie} en \alert{nauwkeurigheid}
         ![](./01-METROLOGY/FIGS/accuracy-precision.png ""){width=80%}
 
-## Het onderwerp van de Geodesie
+## Inleiding tot de Geodesie
 
 - __De (Geodetische) Metrologie__
     + De begrippen \alert{precisie} en \alert{nauwkeurigheid}
         ![](./01-METROLOGY/FIGS/schietschijf2.png "")
 
-## Het onderwerp van de Geodesie
+## Inleiding tot de Geodesie
 
 - __De (Geodetische) Metrologie__
     + De begrippen \alert{precisie} en \alert{nauwkeurigheid}
@@ -98,3 +98,17 @@
                 $$\bar x \doteq \frac{1}{n} \sum_{i=1}^n (x)_i$$ \newline
             &rarr; \alert{de grootheid $s^2$} is de \alert{beste schatter van de variantie} $\sigma^2$ 
                 $$s^2 \doteq \frac{\sum_{i=1}^n \left[ (x)_i - \bar x \right] ^2 }{n-1}$$
+
+
+## Inleiding tot de Geodesie - Ter Info
+
+- __De (Geodetische) Metrologie__
+    + Wet voortplanting fouten
+        * functie $f(x_1, x_2, \ldots{}, x_n)$ \ldots $x_i$: veranderlijken (bvb gemeten waarden)
+        * onzekerheden veranderlijken $\forall x_i~: x_i \pm \sigma_i$
+        * niet gecorreleerde veranderlijken \newline
+            &rarr; $\sigma_f = \sqrt{\displaystyle\sum_{i=1}^n \; \left( \frac{ \partial f}{ \partial x_i} \sigma_i \right)^2}$
+        * gecorreleerde veranderlijken \newline
+            &rarr; $\sigma_f = \sqrt{\displaystyle\sum_{i=1}^n \; \sum_{j=1}^n \; \left( \frac{ \partial f}{ \partial x_i} \frac{ \partial f}{
+    \partial x_j} \sigma_{i,j}^2 \right)}$
+
