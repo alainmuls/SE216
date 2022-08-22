@@ -38,26 +38,41 @@
 \DeclareGraphicsExtensions{.pdf,.png,.eps,.jpg,.gif}
 
 
-\cbl{ \taal{Ne perdez pas votre temps expliquer vos calculs en longueur, priviligiez une séquence efficace et univoque de vos calculs, qui me permèt d'arriver à votre solution}{ Het is niet nodezaklijk om de berekeningen extensief te schrijven: een klein, efficient en duidelijk reeks van uw berekeningen tot de oplossing is verwacht}}
-
-
 \section*{\taal{Exercices}{Oefeningen}}
 
+\taal{Hypothèse: La terre est supposée être un sphère parfaite avec une circonférence exactement égale à 40~000 km (ou un rayon de 6366.2 km)}{Veronderstelling~: De aarde is verondersteld een volmaakte bol te zijn met een omtrek van exact 40~000 km (of een een straal van 6366.2 km)}.
 \begin{enumerate}
-
-\item \cbl{\taal{}{}} \dotfill{\cbl{3 pt}}
+\item \taal{Un avion vole suivant un orthodrome de l'aéroport de \textsc{Los Angeles} (N $033^\circ$ $56'$ $34.16$'',$W118^\circ$ $24'$ $29.62$'') vers l'aéroport de \textsc{Sydney} (S $033^\circ$ $56'$ $44.63$'', $E151^\circ$ $10'$ $38.12$''). On considère que le vol entier se déroule au niveau de la mer, c'est à dire qu'il ne faut pas prendre en compte l'altitude de navigation.}
+{Een vliegtuig vliegt volgens een orthodroom vanuit de luchthaven van \textsc{Los Angeles} (N $033^\circ$ $56'$ $34.16$'',$W118^\circ$ $24'$ $29.62$'') naar de luchthaven van \textsc{Sydney} (S $033^\circ$ $56'$ $44.63$'',  $E151^\circ$ $10'$ $38.12$''). We veronderstellen dat de volledige vlucht plaatsgrijpt op zeeniveau, dus men hoeft geen vlieghoogte in rekening te brengen.} \\ \hfill {\cbl{[2.5 pt]}}
     \begin{compactenum}[a.]
-        \item \taal{}{}
-        \item \taal{}{}
-        \item \taal{}{}
+        \item \taal{Donnez la précision(exprimée en mètres) avec laquelle les positions sont données}{Geef de precisie (uitgedrukt in meters) waarmee de posities u worden gegeven}.
+        \item \taal{Calculez la distance entre les deux aéroports, en Miles Nautiques et en kilomètres}{Bereken de afstand tussen beide posities, zowel in Nautical Miles als in kilometers}.
+        \item \taal{Déterminez l'azimut de départ pour la navigation décrite}{Bereken de vertrek azimut voor de beschreven navigatie}.
+        \item \taal{Quel serait le temps local théorique à \textsc{Sydney} lorsqu'il est exactement midi à \textsc{Los Angeles} (c'est à dire le temps local théorique basé uniquement sur les coordonnées des positions)}{ Welke zou de theoretische lokale tijd zijn in \textsc{Sydney} als het exact middag is in \textsc{Los Angeles} (hetgeen wilt zeggen, lokale tijd, enkel gebaseerd op de coördinaten van de locaties)}.
     \end{compactenum}
 
-\item \cbl{\taal{}{}} \dotfill{\cbl{4 pt}}
+\item \taal{\textit{Starlink} est un fournisseur de service internet par satellite, opéré par SpaceX. Celui-ci repose sur une constellation de satellites à basse altitude. Une incident est arrivé pendant le dernier lancement, un des satellites n'a pas été exactement placé sur une orbite circulaire, et a les caractéristiques suivantes:}{\textit{Starlink} is een satellienetwerk voor het aanbieden van internettoegang, opgebouwd door SpaceX in lage aardbanen. Een incident gebeurt tijdens de laatste lancering: een van satellieten werd niet precies op een circulair orbiet geplaatst, en heeft de volgende kenmerken:} \\ \hfill{\cbl{[3 pt]}}
+        \begin{itemize}[noitemsep,topsep=0pt,parsep=0pt,partopsep=0pt]
+            \item $a= 6920$ km
+            \item $e=0.05 $
+            \item $i=97.6^\circ$
+            \item $\Omega = 169^\circ$
+            \item $\omega_p= 34^\circ$
+            \item $t_p=$ $19$ $100000$AUG$2022$
+        \end{itemize}
+
+\taal{Le satellite se consumera directement dans l'atmosphère si sa trajectoire entre dans la mésosphère (couche de l'atmosphère comprise entre 50km et 90km d'altitude).}
+{De satelliet zal rechtstreeks in de atmosfeer verbranden als zijn baan de mesosfeer binnenkomt (gedeelte van de atmosfeer tussen 50km en 90km hoogte). }
     \begin{compactenum}[a.]
-        \item \taal{}{Wat zijn elementaire rotatiematrices en onder welke voorwaarden kunnen ze gebruikt worden? Hoe kan een onrechtstreekse referentie aangepast worden?}
-        \item \taal{}{Bewijs de cosinusregel geldig in een sferische boldriehoek}
-        \item \taal{}{Hoeveel elementen dient men te kennen om een boldriehoek op te lossen en welke combinaties zijn mogelijk?}
+        \item \taal{Démontrer que le satellite n'entre pas dans la mésosphère, et par conséquent ne se consumera pas dans l'atmosphère directement.}{Lever het berekende bewijs dat de satelliet niet binnen de mesosfeer gaat komen, en dus niet rechtstreeks gaat verbranden in de atmosfeer.}
+        \item \taal{Déterminer l'instant (à la seconde près) où le satellite croise le plan équatorial au noeud descendant pour la première fois après l'instant \textbf{$t_p$}.}
+        {Geef op de seconde na het uur waarop de satelliet de dalende knoop bereikt (voor de eerste keer na het ogenblik $t_p$ ).}
+        \item \taal{Calculer la vitesse absolue du satellite à cet endroit là de l'orbite, ainsi que la composante radiale de cette vitesse (c’est à dire, la composante orienté vers la terre).}{Bereken de absolute snelheid van de satelliet op die positie in het orbiet, alsook de radiale component van die snelheid (namelijk de component geöriënteerd naar de aarde).}
+        \item \taal{Est-ce que la composante radiale de la vitesse (de la question précédente) pointe vers la terre, ou pointe dans le sens opposé}{Is de radiale component van de snelheid (van de vorige vraag) gericht naar de aarde, of in de tegengestelde richting}~?
     \end{compactenum}
+
+    \item \taal{On vous donne les coordonnées MGRS suivantes: \textbf{35VKL, 35LJJ, 36VLL} et \textbf{36LTA}. Une seule de ces coordonnées existe réellement. \\ Indiquer laquelle, et expliquer brièvement, mais clairement,  pourquoi les 3 autres n'existent pas.}{ Men geeft u de volgende MGRS coördinaten: \textbf{35VKL, 35LJJ, 36VLL} en \textbf{36LTA}. Enkel één van de coördinaten bestaat. \\
+    Duid aan hetwelke en toon bondig maar duidelijk aan waarom de 3 andere niet mogelijk zijn.} \\ \hfill{\cbl{[2.5 pt]}}
 \end{enumerate}
 
 \repsign{}
