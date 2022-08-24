@@ -4,27 +4,22 @@
 
 - __Ch 1: Introduction à la géodésie__
     + L'objet de la Géodesie
-    + Aperçu succint de la géodesie
-    + ~~L'approche géodésique~~
-        * ~~Relation entre modèle, mesure et qualité~~
-        * ~~Les notions de calibration et d'étalonnage en métrologie~~
-        * ~~Influences sur les mesures topographiques~~
+    + Aperçu historique succint de la géodesie
     + La métrologie
         * Les échelles de mesure
-        * ~~La métrologie géodésique~~
-        * ~~Le modèle et la qualité dans la métrologie géodésique~~
+        * Les erreurs dans la métrologie
+        * Le calcul de probabilité dans la Géodésie
         * La loi de propagation des erreurs
-    + ~~La base géodésique~~
+
 
 ## SE115 Aperçu du cours
 
 - __Ch 2: Trigonométrie sphérique__
-    + Généralités à propos des systèmes de coordonnées
-        * De quelles références a-t-on besoin ?
-        * Généralités sur les systèmes de référence
     + Les unités d'angles et d'arcs
-    + Les références de l'astronomie
-        * Généralités sur les système de coordonnées
+    + Généralités sur les systèmes de référence géodésiques et la navigation orthodromique:
+        * De quelles références a t'on besoin? 
+        * Généralités sur les systèmes de coordonnées
+        * Généralités sur les systèmes de référence
         * Systèmes cartésiens de coordonnées et transformations de coordonnées
     + La trigonométrie sphérique
         * Le triangle sphérique
@@ -35,38 +30,53 @@
 ## SE115 Aperçu du cours
 
 - __Ch 3: Systèmes de Référence Géodésiques__
-    + \alert{Remarque}: la différence entre "\alert{astronomique}" et "\alert{géodésique}" surfaces / directions / coordonnées / ... n'est plus à envisager
-    + Les éléments de la géodesie
-        * Les surfaces géodésiques 
-        * Les systèmes de référence dans l'astronomie géodésique
     + La sphère céleste
         * La sphère céleste géocentrique
         * Définitions relatives à l'axe de rotation $PP'$
         * Définitions relatives à la verticale $ZZ'$
         * Définitions relatives à l'axe de rotation $PP'$ et à la verticale $ZZ'$
 
+            . . .
+    * Les mouvements du soleil \alert{\dotfill{Pas dans la théorie}}
+        * Mouvements du soleil durant un jour
+        * Mouvements du soleil durant l'année        
+
 ## SE115 Aperçu du cours
 
 - __Ch 3: Systèmes de Référence Géodésiques__
     + Les indicateurs de direction sphériques
         * Les composants d'un indicateurs de direction sphérique
-        * ~~Les conséquences de l'existence des surfaces géodésiques~~
         * L'indicateur de direction des coordonnées géographiques
         * L'indicateur de direction des coordonnées uranographiques ou les coordonnées équatoriales universelles 
         * L'indicateur de direction des coordonnées de temps ou les coordonnées équatoriales locales
         * L'indicateur de direction des coordonnées horizontales
         * L'indicateur de direction des coordonnées écliptiques
-        * ~~Quelques réflexions au sujet des indicateurs de direction sphériques~~
         * Le triangle de position: relation entre les indicateurs de direction
-
-    + La navigation grand cercle
-        * La distance euclidienne entre 2 points sur terre
-        * L'orthodromie, la plus courte distance entre 2 points sur terre
-        * La loxodromie
 
 ## SE115 Aperçu du cours
 
 - __Ch 3: Systèmes de Référence Géodésiques__
+    + La navigation grand cercle
+        * La distance euclidienne entre 2 points sur terre
+        * L'orthodromie, la plus courte distance entre 2 points sur terre
+        * La loxodromie
+    
+## SE115 Aperçu du cours
+
+- __Ch 4: Modèles géodésiques et hauteurs de référence de la terre__
+    - Le champ de force gravitationnel de la terre
+        * Les plans de référence en géodésie
+        * Définition des plans de référence géodésiques
+        * Description des plans de référence géodésiques
+        * De geodetische hoogten \newline
+            &rarr; La hauteur géopotentielle $H^p$ ou le nombre géopotentiel \newline
+            &rarr; La hauteur orthométrique $H$ \newline
+            &rarr; L'ondulation du géoide $N$ \newline
+            &rarr; La hauteur ellipsoïdale $h$
+
+## SE115 Aperçu du cours
+
+- __Ch 5: Systèmes de référence de la géodésie spatiale__
     + \alert{Remarque}: des simplifications sont d'application !
     + Systèmes de référence géodésiques spatiaux tridimensionnels
         * Introduction
@@ -182,15 +192,14 @@
 
 ## SE115 Aperçu du cours
 
-- __Praktische Informatie__
+- __Informations pratiques__
     + Prof Alain MULS
         * `alain.muls@gmail.com` ou `alain.muls@mil.be`
         * `+32 244 13936`
-    + Cdt Dany Crépin
-        * `dany.crepin@mil.be`
-        * `+32 244 61803`
-    + Notes de cours et slides via BELADL \dotfill{work in progress}
-
+    + 1LT d'Avi Olivier Boland
+        * `olivier.boland@mil.be`
+        * `+32 2 44 13944``
+    + Notes de cours et slides via BELADL
 
 ## SE115 Aperçu du cours
 
@@ -202,4 +211,4 @@
     + Examen écrit
         * Tout
         * Théorie (12/20) et exercices (8/20)
-        * type d'exercice = function des résultats de l'interrogation
+        * type d'exercices = function des résultats de l'interrogation

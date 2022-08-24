@@ -189,7 +189,7 @@
     + Prof Alain MULS
         * `alain.muls@gmail.com` or `alain.muls@mil.be`
         * `+32 244 13936`
-    + Cdt Dany Crépin
+    + 1LT v/h Vlw Olivier Boland
         * `olivier.boland@mil.be`
         * `+32 2 44 13944`
     + Cursusnota's en slides via BELADL
