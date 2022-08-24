@@ -35,38 +35,44 @@
 				"auto",
 				".svn"
 			],
-			"path": "~/Documents/CURSUSSEN/SE115ng"
+			"path": "~/Documents/CURSUSSEN/SE115ng",
 		}
 	],
    "build_systems":
     [
         {
                 "name": "NL: create course PDF",
-                "shell_cmd": "make -C ~/Documents/CURSUSSEN/SE115ng -f Makefile.NLtex2pdf"
+                "shell_cmd": "make -C ~/Documents/CURSUSSEN/SE115ng -f Makefile.NLtex2pdf",
         },
         {
                 "name": "NL: clean course PDF",
-                "shell_cmd": "make -C ~/Documents/CURSUSSEN/SE115ng -f Makefile.NLtex2pdf cleanall"
+                "shell_cmd": "make -C ~/Documents/CURSUSSEN/SE115ng -f Makefile.NLtex2pdf cleanall",
         },
         {
                 "name": "FR: create course PDF",
-                "shell_cmd": "make -C ~/Documents/CURSUSSEN/SE115ng -f Makefile.FRtex2pdf"
+                "shell_cmd": "make -C ~/Documents/CURSUSSEN/SE115ng -f Makefile.FRtex2pdf",
         },
         {
                 "name": "FR: clean course PDF",
-                "shell_cmd": "make -C ~/Documents/CURSUSSEN/SE115ng -f Makefile.FRtex2pdf cleanall"
+                "shell_cmd": "make -C ~/Documents/CURSUSSEN/SE115ng -f Makefile.FRtex2pdf cleanall",
         },
         {
                 "name": "SE115ng: create all slides",
-                "shell_cmd": "cd ~/Documents/CURSUSSEN/SE115ng; make -f Makefile slides"
+                "shell_cmd": "cd ~/Documents/CURSUSSEN/SE115ng; make -f Makefile slides",
         },
         {
                 "name": "SE115ng: create all handouts",
-                "shell_cmd": "cd ~/Documents/CURSUSSEN/SE115ng; make -f Makefile handout"
+                "shell_cmd": "cd ~/Documents/CURSUSSEN/SE115ng; make -f Makefile handout",
         },
-    ],
+		{
+			"file_regex": "^[ ]*File \"(...*?)\", line ([0-9]*)",
+			"name": "Anaconda Python Builder",
+			"selector": "source.python",
+			"shell_cmd": "\"/usr/bin/env python3\" -u \"$file\""
+		},
+	],
     "settings": {
 		"buildview.enabled": true,
-		"buildview.scroll": "bottom"
-	}
+		"buildview.scroll": "bottom",
+	},
 }
