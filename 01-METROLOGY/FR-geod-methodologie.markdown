@@ -17,7 +17,7 @@
         2. l'\alert{information géométrique}: où se trouve l'installation ?
  -->
 
-## L'objet de la Géodésie
+## Introduction à la Géodésie
 
 - __La Métrologie (géodésique)__
     + Une \alert{mesure} est:
@@ -41,8 +41,7 @@
             
  -->
 
-## L'objet de la Géodésie
-
+## Introduction à la Géodésie
 - __La Métrologie (géodésique)__
     + Variable \alert{Officier}
         * Attributs \newline
@@ -52,7 +51,7 @@
             &rarr; __Salaire__: Lt - Maj - Col
         * Quelle échelle attribuer à ces attributs ?
 
-## L'objet de la Géodésie
+## Introduction à la Géodésie
 
 - __La Métrologie (géodésique)__
     + __\alert{Mesurer} est l'expression d'une quantité observée dans un \alert{code ou nombre sur une échelle de mesure}__ 
@@ -67,7 +66,7 @@
         * les erreurs \alert{accidentelles} ou \alert{residuelles} \dotfill{\darkgreen{modèle mathématique}} \newline
             &rarr; correspondent à la \alert{variabilité} observée dans une série de mesures
 
-## L'objet de la Géodésie
+## Introduction à la Géodésie
 
 - __La Métrologie (géodésique)__
     + Les concepts \alert{précision} et \alert{exactitude}
@@ -78,7 +77,7 @@
              &rarr; \darkgreen{reproductibilité}, ou dans quelle mesure le même résultat est-il obtenu \newline
              &rarr; quelle est la \darkgreen{déviation} entre la valeur mesurée et la valeur vraie ou exacte
 
-## L'objet de la Géodésie
+## Introduction à la Géodésie
 
 - __La Métrologie (géodésique)__
     + Les concepts \alert{précision} et \alert{exactitude}
@@ -90,7 +89,7 @@
     + Les concepts \alert{précision} et \alert{exactitude}
         ![](./01-METROLOGY/FIGS/schietschijf2.png "")
 
-## L'objet de la Géodésie
+## Introduction à la Géodésie
 
 - __La Métrologie (géodésique)__
     + Les concepts \alert{précision} et \alert{exactitude}
@@ -102,3 +101,15 @@
                  $$\bar x \doteq \frac{1}{n} \sum_{i=1}^n (x)_i$$ \newline
              &rarr; \alert{la quantité $s^2$} est le \alert{meilleur estimateur de la variance} $\sigma^2$
                  $$s^2 \doteq \frac{\sum_{i=1}^n \left[ (x)_i - \bar x \right] ^2 }{n-1}$$
+
+## Introduction à la Géodésie - Pour info
+
+- __La Métrologie (géodésique)__
+    + La loi de la propagation des erreurs
+        * fonction $f(x_1, x_2, \ldots{}, x_n)$ \ldots $x_i$: variables (ex: valeurs mesurées)
+        * incertitudes sur les variables $\forall x_i~: x_i \pm \sigma_i$
+        * variables non corrélées \newline
+            &rarr; $\sigma_f = \sqrt{\displaystyle\sum_{i=1}^n \; \left( \frac{ \partial f}{ \partial x_i} \sigma_i \right)^2}$
+        * variables corrélées \newline
+            &rarr; $\sigma_f = \sqrt{\displaystyle\sum_{i=1}^n \; \sum_{j=1}^n \; \left( \frac{ \partial f}{ \partial x_i} \frac{ \partial f}{
+    \partial x_j} \sigma_{i,j}^2 \right)}$

@@ -4,7 +4,7 @@
 
 - __Ch 1: Introduction à la géodésie__
     + L'objet de la Géodesie
-    + Aperçu historique succint de la géodesie
+    + Aperçu historique succinct de la géodesie
     + La métrologie
         * Les échelles de mesure
         * Les erreurs dans la métrologie
@@ -29,7 +29,8 @@
 
 ## SE115 Aperçu du cours
 
-- __Ch 3: Systèmes de Référence Géodésiques__
+- __Ch 3: Indicatrices de direction sphériques et
+navigation en grand cercle__
     + La sphère céleste
         * La sphère céleste géocentrique
         * Définitions relatives à l'axe de rotation $PP'$
@@ -37,13 +38,16 @@
         * Définitions relatives à l'axe de rotation $PP'$ et à la verticale $ZZ'$
 
             . . .
+
+
     * Les mouvements du soleil \alert{\dotfill{Pas dans la théorie}}
         * Mouvements du soleil durant un jour
         * Mouvements du soleil durant l'année        
 
 ## SE115 Aperçu du cours
 
-- __Ch 3: Systèmes de Référence Géodésiques__
+- __Ch 3: Indicatrices de direction sphériques et
+navigation en grand cercle__
     + Les indicateurs de direction sphériques
         * Les composants d'un indicateurs de direction sphérique
         * L'indicateur de direction des coordonnées géographiques
@@ -55,7 +59,8 @@
 
 ## SE115 Aperçu du cours
 
-- __Ch 3: Systèmes de Référence Géodésiques__
+- __Ch 3: Indicatrices de direction sphériques et
+navigation en grand cercle__
     + La navigation grand cercle
         * La distance euclidienne entre 2 points sur terre
         * L'orthodromie, la plus courte distance entre 2 points sur terre
@@ -68,7 +73,7 @@
         * Les plans de référence en géodésie
         * Définition des plans de référence géodésiques
         * Description des plans de référence géodésiques
-        * De geodetische hoogten \newline
+        * Les hauteurs géodésiques \newline
             &rarr; La hauteur géopotentielle $H^p$ ou le nombre géopotentiel \newline
             &rarr; La hauteur orthométrique $H$ \newline
             &rarr; L'ondulation du géoide $N$ \newline
@@ -77,46 +82,35 @@
 ## SE115 Aperçu du cours
 
 - __Ch 5: Systèmes de référence de la géodésie spatiale__
-    + \alert{Remarque}: des simplifications sont d'application !
-    + Systèmes de référence géodésiques spatiaux tridimensionnels
+    - Systèmes de référence géodésiques spatiaux tridimensionnels
         * Introduction
-        * Terminologie
-        * Le système de référence idéal et les systèmes de coordonnées
-        * L'"International Celestial Reference System" et l'"International Terrestrial Reference System"
-    + Description générale des mouvements de la terre
-        * Généralités
-        * Relation entre l'ICRS en l'ITRS
-        * Précession et nutation de la terre
-        * Les paramètres d'orientation de la terre
-        * Le rôle joué par l'"International Earth Rotation Service"
-        * Les systèmes "True of Date"
-
-
+        * Le référentiel Earth Centered Earth Fixed (ECEF)
+        * Le référentiel Earth Centered Inertial (ECI)
+        * Le référentiel géodésique local (NEU)
+        * Les standards de temps
+    - Synthèse
+    - Les standards internationnaux
+        * Les standards géodésiques OTAN
 
 ## SE115 Aperçu du cours
 
-- __Ch 4: Les projections utilisées en cartographie__
-    + \alert{Remarque}: des simplifications sont d'application !
-    + Projections cartographiques
-        * Introduction
-        * Classification des systèmes de projection
-    + La théorie approximative des déformations
-        * L'indicatrice de Tissot
-        * Applications aux projections cartographiques conformes
-    + Les projections cartographiques pour la Belgique
-        * Les dates géodésiques (planimétriques) de 1950 et de 1972
-        * Détermination des paramètres de transformation
-        * Les équations de projection cartographique standardisées pour la projection belge
-        * La base géodésique actuelle pour la Belgique
-
-
+- __Ch 6: Les projections utilisées en cartographie__
+    - Introduction aux projections cartographiques
+    - Développement d'un ellipsoïde ou d'une sphère dans un plan
+    - Classification des systèmes de projection
+        * Généralités sur la classification des projections cartographiques
+        * Propriétés globales d'une projection cartographique
+        * Plusieurs parallèles standards ou méridiens centraux
+        * L'aspect d'un projection
+        * Triangle de propriétés des projections cartographiques
+        * Propriétés locales d'une projection cartographique
+    - Les cartes militaires
 
 ## SE115 Aperçu du cours
 
-- __Ch 5: Géodésie Spatiale__
-    + Introduction
-    + Modèle mathématique de la Géodésie spatiale
-    + Le problème de Kepler
+- __Ch 7: Géodésie Spatiale__
+    - Modèle mathématique de la Géodésie spatiale
+    - Le problème de Kepler
         * Le problème des deux corps
         * Résolution du problème de Kepler
         * La loi des impulsions
@@ -127,13 +121,13 @@
 
 ## SE115 Aperçu du cours
 
-- __Ch 5: Géodésie Spatiale__
-    + Généralisation des lois de Kepler
+- __Ch 7: Géodésie Spatiale__
+    - Généralisation des lois de Kepler
         * Première loi de Kepler généralisée
         * Deuxième loi de Kepler généralisée
         * Troisième loi de Kepler généralisée
         * La constante universelle de gravitation $G$
-    + L'équation de Kepler
+    - L'équation de Kepler
         * La distance géocentrique en fonction de l'anomalie excentrique
         * L'anomalie réelle en fonction de l'anomalie excentrique
         * L'anomalie excentrique en fonction du temps
@@ -141,10 +135,10 @@
 
 ## SE115 Aperçu du cours
 
-- __Ch 5: Géodésie Spatiale__
-    + Les paramètres orbitaux de Kepler
-    + La résolution d'un problème d'éphéméride
-    + Matrice de transformation vers et à partir du repère de coordonnées orbitales
+- __Ch 7: Géodésie Spatiale__
+    - Les paramètres orbitaux de Kepler
+    - La résolution d'un problème d'éphémérides
+    - Matrice de transformation vers et à partir du système de coordonnées orbitales
         * Les angles d'Euler
         * Application au mouvement d'un corps céleste
     
@@ -152,35 +146,31 @@
 
 ## SE115 Aperçu du cours
 
-- __Ch 6: Géodesie Physique__
-    + La mécanique selon Newton
+- __Ch 8: Géodesie Physique__
+    - La mécanique selon Newton
         * Les pierres angulaires de la mécanique newtonienne
         * La mécanique selon Newton
         * Conservation de l'énergie
         * Formulation de la loi de la gravitation universelle selon Newton
-    + Le potentiel gravitationnel et l'accélération d'une écorce sphérique
+    - Le potentiel de gravitation et l'accélération d'une écorce sphérique
         * Analyse de la distance $l_{PQ}$
-        * Le potentiel gravitationnel
-    + Le théorème de Stokes
+        * Le potentiel gravifique
+    - Le théorème de Stokes
 
 ## SE115 Aperçu du cours
 
-- __Ch 6: Fysische Geodesie__
-    + Développement en série du champ gravitationnel terrestre
-        * La solution de l'équation de Laplace
+- __Ch 8: Géodesie Physique__
+    - Développement en série du champ de gravité terrestre
+        * La solution de l’équation de Laplace
         * La représentation duale d'une fonction
-        * La dualité de la représentation du potentiel gravitationnel
-    + Interprétation physique de développement en série
-    + Interprétation géométrique et physique des coefficients harmoniques
+        * La représentation duale du potentiel de gravitation
+    - Interprétation physique du développement en série
+    - Interprétation géométrique et physique  des coefficients harmoniques
         * Interprétation géométrique des fonctions sphériques
         * Interprétation physique des coefficients harmoniques
-    + Un modèle géopotentiel pour la Terre
+    - Un modèle géopotentiel de la terre
 
 
-
-
-    
-    
 ## SE115 Aperçu du cours
 
 - __Annexe: Session Pratique__
@@ -196,9 +186,9 @@
     + Prof Alain MULS
         * `alain.muls@gmail.com` ou `alain.muls@mil.be`
         * `+32 244 13936`
-    + 1LT d'Avi Olivier Boland
+    + 1LT d'Avi Olivier BOLAND
         * `olivier.boland@mil.be`
-        * `+32 2 44 13944``
+        * `+32 244 13944`
     + Notes de cours et slides via BELADL
 
 ## SE115 Aperçu du cours
@@ -211,4 +201,4 @@
     + Examen écrit
         * Tout
         * Théorie (12/20) et exercices (8/20)
-        * type d'exercices = function des résultats de l'interrogation
+        * type d'exercices = fonction des résultats de l'interrogation

@@ -1,6 +1,6 @@
 # Inleiding tot de Geodesie
 
-## Het onderwerp van de Geodesie \dotfill{Ter Info}
+## Inleiding tot de Geodesie \dotfill{Ter Info}
 
 \begin{block}{\color{yellow}{Klassieke definitie volgens Helmert (1880)}} 
     De Geodesie is de wetenschap die zich bezighoudt met de bepaling van de vorm en de afmetingen van de aarde
@@ -21,7 +21,7 @@
         * toegenomen meetprecisie &rarr; \alert{tijdsgebonden} variaties
         * \alert{ruimtegeodesie} neemt een steeds belangrijkere rol in
 
-## Het onderwerp van de Geodesie \dotfill{Ter Info}
+## Inleiding tot de Geodesie \dotfill{Ter Info}
 
 - __Opdrachten van de Geodesie__
     1. bepalen van een \alert{3D netwerk van punten} op globaal, regionaal of lokaal niveau en het \alert{verband} tussen deze referenties rekening houdend met de variaties in functie van de \alert{tijd}
@@ -29,7 +29,7 @@
     1. uitvoeren van de metingen en de modellering van \alert{geodynamische fenomenen} (bvb. de beweging van de polen, platentektoniek, ...)
 
 
-## Het onderwerp van de Geodesie \dotfill{Ter Info}
+## Inleiding tot de Geodesie \dotfill{Ter Info}
 
 - __Beknopt historisch overzicht van de geodesie__
     + Zoektocht naar de \alert{vorm} en \alert{afmetingen} van de aarde
@@ -39,7 +39,7 @@
         \hspace*{10mm} ![](./01-METROLOGY/FIGS/syene.gif "Erastohenes"){width=50%}
 
 
-## Het onderwerp van de Geodesie \dotfill{Ter Info}
+## Inleiding tot de Geodesie \dotfill{Ter Info}
 
 - __Beknopt historisch overzicht van de geodesie__
     + Zoektocht naar de \alert{vorm} en \alert{afmetingen} van de aarde
