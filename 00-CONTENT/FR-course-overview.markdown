@@ -21,6 +21,9 @@
         * Généralités sur les systèmes de coordonnées
         * Généralités sur les systèmes de référence
         * Systèmes cartésiens de coordonnées et transformations de coordonnées
+
+            . . .
+
     + La trigonométrie sphérique
         * Le triangle sphérique
         * Le triangle polaire d'un triangle sphérique
@@ -38,7 +41,6 @@ navigation en grand cercle__
         * Définitions relatives à l'axe de rotation $PP'$ et à la verticale $ZZ'$
 
             . . .
-
 
     * Les mouvements du soleil \alert{\dotfill{Pas dans la théorie}}
         * Mouvements du soleil durant un jour
@@ -70,7 +72,7 @@ navigation en grand cercle__
 
 - __Ch 4: Modèles géodésiques et hauteurs de référence de la terre__
     - Le champ de force gravitationnel de la terre
-        * Les plans de référence en géodésie
+    - Les plans de référence en géodésie
         * Définition des plans de référence géodésiques
         * Description des plans de référence géodésiques
         * Les hauteurs géodésiques \newline
