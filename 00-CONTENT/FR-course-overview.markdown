@@ -21,6 +21,9 @@
         * Généralités sur les systèmes de coordonnées
         * Généralités sur les systèmes de référence
         * Systèmes cartésiens de coordonnées et transformations de coordonnées
+
+            . . .
+
     + La trigonométrie sphérique
         * Le triangle sphérique
         * Le triangle polaire d'un triangle sphérique
@@ -37,6 +40,7 @@
         * Définitions relatives à l'axe de rotation $PP'$ et à la verticale $ZZ'$
 
             . . .
+
     * Les mouvements du soleil \alert{\dotfill{Pas dans la théorie}}
         * Mouvements du soleil durant un jour
         * Mouvements du soleil durant l'année        
@@ -65,7 +69,7 @@
 
 - __Ch 4: Modèles géodésiques et hauteurs de référence de la terre__
     - Le champ de force gravitationnel de la terre
-        * Les plans de référence en géodésie
+    + Les plans de référence en géodésie
         * Définition des plans de référence géodésiques
         * Description des plans de référence géodésiques
         * De geodetische hoogten \newline
@@ -77,7 +81,6 @@
 ## SE115 Aperçu du cours
 
 - __Ch 5: Systèmes de référence de la géodésie spatiale__
-    + \alert{Remarque}: des simplifications sont d'application !
     + Systèmes de référence géodésiques spatiaux tridimensionnels
         * Introduction
         * Terminologie
@@ -96,7 +99,6 @@
 ## SE115 Aperçu du cours
 
 - __Ch 4: Les projections utilisées en cartographie__
-    + \alert{Remarque}: des simplifications sont d'application !
     + Projections cartographiques
         * Introduction
         * Classification des systèmes de projection
@@ -198,7 +200,7 @@
         * `+32 244 13936`
     + 1LT d'Avi Olivier Boland
         * `olivier.boland@mil.be`
-        * `+32 2 44 13944``
+        * `+32 2 44 13944`
     + Notes de cours et slides via BELADL
 
 ## SE115 Aperçu du cours

@@ -20,6 +20,9 @@
         * Algemeenheden over coördinaatsystemen
         * Algemeenheden over referentiesystemen
         * Cartesische coördinatensystemen en coördinaattransformaties
+
+            . . .
+
     + De boldriehoeksmeetkunde
         * De sferische boldriehoek
         * De pooldriehoek van een boldriehoek
@@ -66,7 +69,7 @@
 
 - __Hfdst 4: Geodetische modellen en hoogtesystemen van de aarde__
     - Het zwaartekrachtveld van de aarde
-        * De geodetische referentievlakken
+    + De geodetische referentievlakken
         * Definitie van de geodetische referentievlakken
         * Beschrijving van de geodetische referentievlakken
         * De geodetische hoogten \newline
