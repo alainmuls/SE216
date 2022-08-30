@@ -177,17 +177,3 @@
 
 \centering ![](./05-3DREFSYSTEMS/FIGS/NEU.eps ""){width=60%}
 
-## 3D Referentie Systemen
-
-- __\alert{ECI}, \darkblue{ECEF}, \darkgreen{ENU}__
-
-\centering ![](./05-3DREFSYSTEMS/FIGS/ECI-ECEF-NEU-3.eps "")
-
-
-## 3D Referentie Systemen
-
-- __\alert{ECI}, \darkblue{ECEF}, \darkgreen{ENU}__
-
-
-\centering ![](./05-3DREFSYSTEMS/FIGS/ECEF-ECI-ENU.eps ""){width=75%}
-
