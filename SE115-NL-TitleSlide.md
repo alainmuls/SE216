@@ -4,6 +4,7 @@ title: "Militaire Geodesie"
 institute: "RMA -- CISS"
 subtitle: "SE115"
 lang: nl
+aspectratio: 169
 header-includes:
     \usepackage{eqnarray}
     \usepackage{numprint}
