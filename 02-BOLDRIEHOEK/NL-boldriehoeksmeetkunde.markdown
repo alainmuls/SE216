@@ -37,7 +37,7 @@
     + verschil  tussen de som van de 3 hoeken $A+B+C$ en de waarde $\pi$
     \alert{$$\epsilon = A+B+C - \pi$$}
 
-        \centering ![](./02-BOLDRIEHOEK/FIGS/sferischexces.eps ""){width=50%}
+        \centering ![](./02-BOLDRIEHOEK/FIGS/sferischexces.eps ""){width=35%}
 
 ## De sferische driehoek of boldriehoek
 
