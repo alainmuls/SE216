@@ -35,7 +35,7 @@
 - __elementen van de positiedriehoek__
     + \alert{$\theta = \degprint{90} -\varphi$} \dotfill{co-breedte van de waarnemer}
     + \alert{$z = \degprint{90} - h$} \dotfill{zenitale afstand hemellichaam $\star$}
-    + \alert{$\delta' = \degprint{90} - \delta$} \dotfill{polaire afstand hemellichaam $\star$}
+    + \alert{$\delta' = \degprint{90} - \delta$} \dotfill{poolafstand hemellichaam $\star$}
     + \alert{$A$} \dotfill{azimut van hemellichaam $\star$}
     + \alert{$\LHA$} \dotfill{lokale uurhoek van hemellichaam $\star$}
     + \alert{$\omega$} \dotfill{hoek aan het hemellichaam $\star$ (zonder enige interesse)} \newline
@@ -44,11 +44,11 @@
 
 - __verband in het evenaarsvlak__
     + introduceert de sterrenhoek van Greenwich __\alert{$\GST$}__ of __\alert{$\GAST$}__
-        * is de hoek gemeten \darkgreen{op de evenaar} tussen de \darkgreen{bovenmeridiaan van GR} en de \darkgreen{halfuurcirkel van het hemellichaam $\star$} in \darkgreen{indirecte zin}
+        * is de lokale uurhoek gemeten \darkgreen{op de evenaar} tussen de \darkgreen{bovenmeridiaan van GR} en de \darkgreen{halfuurcirkel van het hemellichaam $\star$} in \darkgreen{indirecte zin}
 
         . . .
 
-    + \alert{$\GAST + \lambda = \alpha + \LHA$}
+    + \alert{$\GAST + \lambda = \alpha + \LHA$} \dotfill{enkel grootte hoeken!!}
 
 ## Grootcirkel navigatie
 
@@ -89,7 +89,7 @@
      > De zeemijl of nautische mijl is de afstand gemeten volgens een boogsegment van een meridiaan die overeenstemt met een booglengte van één minuut (\mindegprint{1}). 
      
      + Internationaal is men overeengekomen dat de nautische mijl gelijk is aan \darkgreen{\numprint[m]{1852}}
-     + deze eenheid wordt veelal aangeduid door de afkorting \texttt{nmi}
+     + wordt veelal aangeduid door de afkorting \texttt{nmi} (of \texttt{NM})
      + de \burntorange{geografische mijl} 
           * lengte van boogsegment van \mindegprint{1} gemeten volgens de evenaar
           * \darkgreen{\numprint[m]{1855.4}}
@@ -98,11 +98,10 @@
 ## Grootcirkel navigatie
 
 - __Euclidische afstand tussen $M$ en $N$__
-     + Definitie
-          * \darkgreen{De euclidische afstand tussen  $M$ en $N$  wordt gedefinieerd door rechtlijnige segment of koorde $MN$}
-          * deze meting is enkel functie van het lengte- en breedteverschil
+     + \darkgreen{De euclidische afstand tussen  $M$ en $N$  wordt gedefinieerd door rechtlijnige segment of koorde $MN$}
+     + deze meting is enkel functie van het lengte- en breedteverschil
 
-               ![](./03-REFSYSTEMS/FIGS/euclidAB.eps ""){width=50%}
+          ![](./03-REFSYSTEMS/FIGS/euclidAB.eps ""){width=60%}
 
 
 ## Grootcirkel navigatie
@@ -154,10 +153,9 @@
 ## Grootcirkel navigatie
 
 - __De \darkgreen{orthodroom} of kortste afstand tussen twee punten__
-     + Definitie
-          * \darkgreen{de orthodroom tussen  $M$ en $N$ wordt gevormd door het boogsegment van de grootcirkel die beide punten met elkaar verbindt}
-          * De lengte van deze boog, uitgedrukt in nautische mijl, stemt overeen met de grootte van de hoek $\widehat{MON}$ gemeten in het centrum $O$ van de aarde en uitgedrukt in eenheden van boogminuten. 
-          * aangeduid door $D_{MN}^{\text{ortho}}$
+     + \darkgreen{de orthodroom tussen  $M$ en $N$ wordt gevormd door het boogsegment van de grootcirkel die beide punten met elkaar verbindt}
+     + De lengte van deze boog, uitgedrukt in nautische mijl, stemt overeen met de grootte van de hoek $\widehat{MON}$ gemeten in het centrum $O$ van de aarde en uitgedrukt in eenheden van boogminuten. 
+     + aangeduid door $D_{MN}^{\text{ortho}}$
 
 ## Grootcirkel navigatie
 
@@ -218,9 +216,8 @@
 ## Grootcirkel navigatie
 
 - __Loxodromie of loxodroom__
-     + Definitie
-          * \darkgreen{de \alert{loxodromie} of \alert{loxodroom} is een kromme op het oppervlak van een bol die alle meridianen onder dezelfde hoek snijdt}
-          * de koers van een schip of vliegtuig volgens een loxodroom volgt  een constant azimut
+     + \darkgreen{de \alert{loxodromie} of \alert{loxodroom} is een kromme op het oppervlak van een bol die alle meridianen onder dezelfde hoek snijdt}
+     + de koers van een schip of vliegtuig volgens een loxodroom volgt  een constant azimut
 
 ::: columns
 
@@ -246,6 +243,9 @@
           * tussen twee punten $M$ en $N$ &rarr; verschillende loxodromen als functie gekozen (constante) aanvangsazimut 
           * slechts \alert{1 enkele loxodroom} die rechtstreeks de 2 punten verbindt zonder minstens 1 wenteling rond de aarde te beschrijven
      + twee bijzondere gevallen van loxodromen waarbij alle punten van  loxodroom in één enkel vlak liggen
+     
+          . . .
+
           * het vertrek- en eindpunt liggen op een zelfde parallel of op de evenaar en het ingestelde azimut $A = \pm\degprint{90}$
           * de beide punten liggen op eenzelfde meridiaan en het ingestelde azimut bedraagt $A = \degprint{0}$ of $A = \degprint{180}$, zodat de loxodroom overeenstemt met een boogsegment van de meridiaan.
 
@@ -253,7 +253,7 @@
 
 - __Loxodromie of loxodroom__
      + reductie van de afstand volgens de breedtegraad
-          * bolvormige aarde &rarr; lengte van een parallel $\varphi$ \alert{krimpt} ten opzichte van de evenaar gekrompen volgens de factor \alert{$\cos\varphi$}
+          * bolvormige aarde &rarr; lengte van een parallel $\varphi$ \alert{krimpt} ten opzichte van de evenaar volgens de factor \alert{$\cos\varphi$}
 
 
 \centering ![](./03-REFSYSTEMS/FIGS/breedteschrink.eps "")
@@ -262,9 +262,9 @@
 
 - __Loxodromie of loxodroom__
      + reductie van de afstand volgens de breedtegraad
-          * bolvormige aarde &rarr; lengte van een parallel $\varphi$ \alert{krimpt} ten opzichte van de evenaar gekrompen volgens de factor \alert{$\cos\varphi$}
-          * lengteverschil \burntorange{$d\lambda$} tussen meridianen is \burntorange{constant}
-               $$d\lambda = \lambda_N - \lambda_M = \lambda_D - \lambda_C$$
+          * bolvormige aarde &rarr; lengte van een parallel $\varphi$ \alert{krimpt} ten opzichte van de evenaar  volgens de factor \alert{$\cos\varphi$}
+          * lengteverschil \burntorange{$\Delta\lambda$} tussen meridianen is \burntorange{constant}
+               $$\Delta\lambda = \lambda_N - \lambda_M = \lambda_D - \lambda_C$$
           * afstandsverschil neemt af met stijgende (absolute) waarde van de breedte $\varphi$
 
                . . .
@@ -326,15 +326,13 @@
           $ln \left[ \tan \left( \frac{\varphi}{2} + \frac{\pi}{4} \right) \right] = \frac{\lambda}{\tan A} + \text{C}$ \newline
           toe te passen in het vertrek- en eindpunt $M$ en $N$ waardoor de constante $\text{C}$ weggewerkt wordt
           * vervolgens berekent men de \darkgreen{loxodromische afstand $D^{\text{loxo}}_{MN}$}
+     + Opmerking
+          * deling door $tan A$ en $cos A$ 
 
                . . .
                
-     + Opmerking
-          * deling door $tan A$ en $cos A$ \newline
                &rarr; \burntorange{loxodroom $\equiv$ parallel}: $A = \pm\degprint{90}$ \newline
-
                \darkgreen{$$ds_{MN}^{\text{loxo}} = R_\oplus \cos\varphi \left| \lambda_M - \lambda_N \right|$$ }
                
                &rarr; \burntorange{loxodroom $\equiv$ meridiaan}: $A = \degprint{0}$ of $A = \degprint{180}$
-
                \darkgreen{$$ds_{MN}^{\text{loxo}} = R_\oplus \left| \varphi_M - \varphi_N \right|$$}

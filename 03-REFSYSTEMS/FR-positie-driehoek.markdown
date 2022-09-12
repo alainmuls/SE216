@@ -44,11 +44,11 @@
 
 - __relation dans le plan équatorial__
      + introduit le Greenwich (Apparent) Sidereal Time __\alert{$\GST$}__ ou __\alert{$\GAST$}__
-         * est l'angle mesuré \darkgreen{sur l'équateur} entre le \darkgreen{méridien supérieur de GR} et le \darkgreen{(demi-)cercle horaire du corps céleste $\star$} suivant \darkgreen{sens indirect}
+         * est l'angle horaire local mesuré \darkgreen{sur l'équateur} entre le \darkgreen{méridien supérieur de GR} et le \darkgreen{(demi-)cercle horaire du corps céleste $\star$} suivant \darkgreen{sens indirect}
 
          . . .
 
-     + \alert{$\GAST + \lambda = \alpha + \LHA$}
+     + \alert{$\GAST + \lambda = \alpha + \LHA$} \dotfill{uniquement grandeur des angles!!}
 
 ## Navigation sur le grand cercle
 
@@ -87,7 +87,7 @@
     > Le mille nautique ou nautique mile est la distance mesurée le long d'un segment d'arc de méridien correspondant à une longueur d'arc d'une minute (\mindegprint{1}). 
     
     + par convention le mille nautique est égal à \darkgreen{\numprint[m]{1852}}
-    + cette unité est souvent désignée par l'abréviation \texttt{nmi}
+    + souvent désignée par l'abréviation \texttt{nmi} (ou \texttt{NM})
     + le \burntorange{mile géographique}
         * longueur du segment d'arc de \mindegprint{1} mesuré le long de l'équateur
         * \darkgreen{\numprint[m]{1855.4}}
@@ -96,10 +96,9 @@
 ## Navigation sur le grand cercle
 
 - __Distance euclidienne entre $M$ et $N$__
-    + Définition
-        * \darkgreen{La distance euclidienne entre $M$ et $N$ est définie par un segment ou une corde rectiligne $MN$}
-        * cette mesure est uniquement fonction de la différence des longitudes et des latitudes
-            ![](./03-REFSYSTEMS/FIGS/euclidAB.eps ""){width=50%}
+   + \darkgreen{La distance euclidienne entre $M$ et $N$ est définie par un segment ou une corde rectiligne $MN$}
+   + cette mesure est uniquement fonction de la différence des longitudes et des latitudes
+       ![](./03-REFSYSTEMS/FIGS/euclidAB.eps ""){width=60%}
 
 
 ## Navigation sur le grand cercle
@@ -151,10 +150,9 @@
 ## Navigation sur le grand cercle
 
 - __L'\darkgreen{orthodromie} ou distance la plus courte entre deux points__
-     + Définition
-          * \darkgreen{l'orthodromie entre $M$ et $N$ est formée par le segment d'arc du grand cercle reliant les deux points}
-          * La longueur de cet arc, exprimée en milles nautiques, correspond à la grandeur de l'angle $\widehat{MON}$ mesuré au centre $O$ de la Terre et exprimé en minutes d'arc.
-          * noté $D_{MN}^{\text{ortho}}$
+     + \darkgreen{l'orthodromie entre $M$ et $N$ est formée par le segment d'arc du grand cercle reliant les deux points}
+     + La longueur de cet arc, exprimée en milles nautiques, correspond à la grandeur de l'angle $\widehat{MON}$ mesuré au centre $O$ de la Terre et exprimé en minutes d'arc.
+     + noté $D_{MN}^{\text{ortho}}$
 
 ## Navigation sur le grand cercle
 
@@ -216,11 +214,10 @@
 ## Navigation sur le grand cercle
 
 - __Loxodromie__
-     + Définition
-          * \darkgreen{\alert{loxodromie (loxodromy)} est une courbe à la surface d'une sphère qui coupe tous les méridiens sous le même angle}
-          * la trajectoire d'un navire ou d'un aéronef selon une loxodromie suit un azimut constant
+     + \darkgreen{\alert{loxodromie (loxodromy)} est une courbe à la surface d'une sphère qui coupe tous les méridiens sous le même angle}
+     + la trajectoire d'un navire ou d'un aéronef selon une loxodromie suit un azimut constant
 
-               \centering ![](./03-REFSYSTEMS/FIGS/lox292d5.png ""){width=50%}
+          \centering ![](./03-REFSYSTEMS/FIGS/lox292d5.png ""){width=50%}
 
 
 
@@ -232,6 +229,9 @@
           * entre deux points $M$ et $N$ &rarr; différentes loxodromies choisies en fonction de l'azimut initial (constant) 
           * \alert{1 seule loxodromie} reliant directement les 2 points sans décrire au moins 1 orbite autour de la terre
      + deux cas particuliers de loxodromie où tous les points de la loxodromie se situent dans un même plan
+     
+          . . .
+
           * les points de départ et d'arrivée sont sur le même parallèle ou sur l'équateur et l'azimut $A = \pm\degprint{90}$
           * les deux points se trouvent sur le même méridien et l'azimut  est $A = \degprint{0}$ ou $A = \degprint{180}$, de sorte que la loxodromie correspond à un segment d'arc du méridien.
 
@@ -248,8 +248,8 @@
 - __Loxodromie__
      + réduction de la distance selon la latitude
           * terre sphérique &rarr; longueur d'un parallèle $\varphi$ \alert{rétrécit} par rapport à l'équateur selon le facteur \alert{$\cos\varphi$}
-          * la différence de longueur \burntorange{$d\lambda$} entre les méridiens est \burntorange{constant}
-                $$d\lambda = \lambda_N - \lambda_M = \lambda_D - \lambda_C$$
+          * la différence de longueur \burntorange{$\Delta\lambda$} entre les méridiens est \burntorange{constant}
+                $$\Delta\lambda = \lambda_N - \lambda_M = \lambda_D - \lambda_C$$
           * la différence de distance diminue avec l'augmentation de la valeur (absolue) de la latitude $\varphi$
 
                . . .
@@ -311,15 +311,13 @@
           $ln \left[ \tan \left( \frac{\varphi}{2} + \frac{\pi}{4} \right) \right] = \frac{\lambda}{\tan A} + \text{C}$ \newline
           à appliquer aux points de départ et d'arrivée $M$ et $N$, en éliminant la constante $\text{C}$
           * puis on calcule la \darkgreen{distance loxodromique $D^{\text{loxo}}_{MN}$}
+     + Remarque
+          * division par $tan A$ et $cos A$ 
 
                . . .
                
-     + Remarque
-          * division par $tan A$ et $cos A$ \newline
                &rarr; \burntorange{loxodromie $\equiv$ parallèle}: $A = \pm\degprint{90}$ \newline
-
                \darkgreen{$$ds_{MN}^{\text{loxo}} = R_\oplus \cos\varphi \left| \lambda_M - \lambda_N \right|$$ }
                
                &rarr; \burntorange{loxodromie $\equiv$ méridien}: $A = \degprint{0}$ of $A = \degprint{180}$
-
                \darkgreen{$$ds_{MN}^{\text{loxo}} = R_\oplus \left| \varphi_M - \varphi_N \right|$$}
