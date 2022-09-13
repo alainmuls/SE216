@@ -31,9 +31,9 @@ L'expression de distances entre deux points $M$ et $N$ sur la sphère céleste f
 	Le mille marin ou mille nautique est la distance mesurée suivant un segment d'arc de méridien qui correspond à une longueur d'arc d'une minute (\numprint[']{1}). On s'accorde internationalement à dire qu'un mille nautique est égal à \numprint[m]{1852}. Cette unité est souvent indiquée par l'abréviation \emph{\texttt{nmi}}.
 \end{deffr}
 \normalfont
-
+\begin{remfr}
 Cette unité est souvent confondue avec le \textbf{mille géographique} qui correspond à la longueur d'un segment d'arc d'\numprint[']{1} mesurée suivant l'équateur et égale à \numprint[m]{1855.4}. La différence entre les deux valeurs est due à l'aplatissement de la terre aux pôles $P$ et $P'$.
-
+\end{remfr}
 % WEGGECOMMENTARIEERD IOM NL VERSIE VAN ALAIN :
 
 % \asssmw{
@@ -182,11 +182,7 @@ La distance suivant l'orthodromie peut être calculée de deux manières différ
 
 Le triangle de position est formé par les angles $M$, $N$ et le pôle nord $P$ (figure~\ref{fig:orthoAB}). On reconnaît les éléments suivants~:
 \begin{displaymath}
-	\begin{array}{l}
-		b = \frac{\pi}{2} - \varphi_M \\
-		c = \frac{\pi}{2} - \varphi_N \\
-		A = \lambda_N - \lambda_M
-	\end{array}
+	b = \frac{\pi}{2} - \varphi_M \qquad c = \frac{\pi}{2} - \varphi_N \qquad A = \lambda_N - \lambda_M
 \end{displaymath}
 de sorte que le côté $a$ du triangle de position représente la distance orthodromique entre les deux points. Par l'application de la formule fondamentale~(\ref{eq:cosregel}) à ce côté, on obtient~:
 \begin{eqnarray*}
