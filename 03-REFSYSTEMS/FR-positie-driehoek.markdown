@@ -217,7 +217,21 @@
      + \darkgreen{\alert{loxodromie (loxodromy)} est une courbe à la surface d'une sphère qui coupe tous les méridiens sous le même angle}
      + la trajectoire d'un navire ou d'un aéronef selon une loxodromie suit un azimut constant
 
-          \centering ![](./03-REFSYSTEMS/FIGS/lox292d5.png ""){width=50%}
+::: columns
+
+:::: {.column width=45%}
+
+![](./03-REFSYSTEMS/FIGS/lox292d5.png "")
+
+::::
+
+:::: {.column width=53%}
+
+![](./03-REFSYSTEMS/FIGS/orto-loxo-3.jpg "")
+
+::::
+
+:::
 
 
 
@@ -297,7 +311,7 @@
           * combinaison \dotfill{$\cos\varphi d\lambda = d\varphi \tan A$ $\rightarrow$ \burntorange{$ \displaystyle\frac{d\varphi}{\cos\varphi} = \frac{d\lambda}{\tan A}$}}
           * intégration \dotfill{\darkgreen{$ln \left[ \tan \left( \frac{\varphi}{2} + \frac{\pi}{4} \right) \right] = \frac{\lambda}{\tan A} + \text{C}$}}
           * distance élémentaire \dotfill{$ds_{PQ} = \frac{ds_m}{\cos A} = \frac{R_\oplus d\varphi}{\cos A}$}
-          * intégration \dotfill{$s_{MN}^{\text{loxo}} = \int_M^B ds_{PQ} = \frac{R_\oplus}{\cos A} \int_M^B d\varphi$} 
+          * intégration \dotfill{$s_{MN}^{\text{loxo}} = \int_M^N ds_{PQ} = \frac{R_\oplus}{\cos A} \int_M^N d\varphi$} 
 
           \darkgreen{$$s_{MN}^{\text{loxo}} = \frac{R_\oplus}{\cos A} \left| \varphi_N - \varphi_M \right|$$} \newline
                &rarr; \scriptsize Remarque : _valeur absolue de la différence des latitudes, puisqu'une distance est toujours positive et on ne sait pas à priori si la latitude du point de départ $M$ est supérieure ou inférieure à la latitude du point d'arrivée $N$_ \normalsize

@@ -312,7 +312,7 @@
           * combinatie \dotfill{$\cos\varphi d\lambda = d\varphi \tan A$ $\rightarrow$ \burntorange{$ \displaystyle\frac{d\varphi}{\cos\varphi} = \frac{d\lambda}{\tan A}$}}
           * integratie \dotfill{\darkgreen{$ln \left[ \tan \left( \frac{\varphi}{2} + \frac{\pi}{4} \right) \right] = \frac{\lambda}{\tan A} + \text{C}$}}
           * elementaire afstand \dotfill{$ds_{PQ} = \frac{ds_m}{\cos A} = \frac{R_\oplus d\varphi}{\cos A}$}
-          * integratie \dotfill{$s_{MN}^{\text{loxo}} = \int_M^B ds_{PQ} = \frac{R_\oplus}{\cos A} \int_M^B d\varphi$} 
+          * integratie \dotfill{$s_{MN}^{\text{loxo}} = \int_M^N ds_{PQ} = \frac{R_\oplus}{\cos A} \int_M^N d\varphi$} 
 
           \darkgreen{$$s_{MN}^{\text{loxo}} = \frac{R_\oplus}{\cos A} \left| \varphi_N - \varphi_M \right|$$}\newline
                &rarr; \scriptsize  Opmerking: _absolute waarde van  breedteverschil !!_ \normalsize
