@@ -1,4 +1,4 @@
-# Les systèmes de référence en géodésie 
+# Les systèmes de référence en géodésie
 
 ## Unités d'angle et d'arc
 
