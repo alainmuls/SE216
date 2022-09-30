@@ -144,10 +144,11 @@ On obtient la matrice de rotation élémentaire ${\mathcal{R}}_1(\alpha)$ autour
 \end{displaymath}
 Ces matrices de rotation élémentaire sont valables pour des systèmes de référence cartésiens directs. Un passage quelconque d'un premier système d'axes cartésiens $\vec{e} = (O,x,y,z)$ vers un deuxième système d'axes cartésiens $\vec{e}''' = (O,x''',y''',z''')$ avec une origine identique peut être décomposé en une série de maximum 3 rotations élémentaires. La transformation complète (l'ordre de succession des matrices élémentaires dépend du problème à traiter)~:
 \begin{equation}
-	\label{eq-rmtg:3} \vec{x}'''_P = {\mathcal{R}}_1(\alpha) {\mathcal{R}}_2(\beta) {\mathcal{R}}_3(\gamma) \vec{x}_P = {\mathcal{R}}(\alpha,\beta,\gamma) \vec{x}_P
+	\label{eq-rmtg:3} \vec{x}'''_P = {\mathcal{R}}_i(\alpha) {\mathcal{R}}_j(\beta) {\mathcal{R}}_k(\gamma) \vec{x}_P = {\mathcal{R}}(\alpha,\beta,\gamma) \vec{x}_P \quad{}\ldots{}\quad{} i,j,k \in (1, 2, 3)
 \end{equation}
+le choix des axes autour desquels les rotations successives sont effectuées est fonction du problème.
 
-\noindent Le traitement de cette transformation donne~:
+\noindent Le traitement de cette transformation donne (avec $i=1, j=2, k=3$)~:
 \begin{equation}
 	\label{eq:1} \vec{x}'''_P = \left[
 	\begin{array}
