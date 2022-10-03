@@ -8,9 +8,13 @@
         naar moderne 3D-systemen
 
     + Verschillende referentiesystemen (RS) nodig
-        - \burntorange{Inertieel RS} &rarr; waarin de wetten van de mechanica geldig zijn
-        - \burntorange{terrestrisch of aardvast RS} &rarr; gebruikt om de resultaten van de waarnemingen weer te geven
-        - \burntorange{lokaal RS} &rarr; direct toegankelijk voor de waarnemer
+        - \burntorange{inertieel RS} &rarr; waarin de wetten van de mechanica geldig zijn \only<3>{\dotfill{\darkgreen{uranografisch}}}
+        - \burntorange{terrestrisch of aardvast RS} &rarr; gebruikt om de resultaten van de waarnemingen weer te geven \only<3>{\dotfill{\darkgreen{geografisch}}}
+        - \burntorange{lokaal RS} &rarr; direct toegankelijk voor de waarnemer \only<3>{\dotfill{\darkgreen{horizontaal}}}
+        
+            . . .
+
+        * \alert{Overeenstemming met soort / aantal 2D richtingsindicatoren ?}
     
 ## 3D Referentie Systemen
 
@@ -33,7 +37,7 @@
 
 - __Earth Centered Earth Fixed (ECEF) referentiesysteem__
 
-\centering ![](./05-3DREFSYSTEMS/FIGS/ECEF.eps ""){width=80%}
+\centering ![](./05-3DREFSYSTEMS/FIGS/ECEF.eps ""){width=60%}
 
 
 ## 3D Referentie Systemen
@@ -148,7 +152,7 @@
 
 - __Earth Centered Inertial (ECI) referentiesysteem__
 
-\centering ![](./05-3DREFSYSTEMS/FIGS/ECI.eps ""){width=65%}
+\centering ![](./05-3DREFSYSTEMS/FIGS/ECI.eps ""){width=50%}
 
 
 ## 3D Referentie Systemen
@@ -164,7 +168,7 @@
          * \burntorange{$E$-as} is gericht naar $E$, ligt in het lokale horizontale vlak
          * \burntorange{$U$-as} is gericht naar het zenit $Z$ en ligt op \newline
             &rarr; de lokale verticale $v'$ (fysisch model aarde)  \newline
-            &rarr; lokale normale $n$ (mathematisc model aarde)
+            &rarr; lokale normale $n$ (mathematisch model aarde)
      + gerelateerd aan
          * richtingaanwijzer van horizontale coördinaten $(A_\star, \delta_\star, r_\star)$
          * NEU systeem is linkshandig, dus een \alert{indirect systeem}
@@ -175,5 +179,4 @@
 
 - __Het lokale geodetische of topocentrische frame__
 
-\centering ![](./05-3DREFSYSTEMS/FIGS/NEU.eps ""){width=60%}
-
+\centering ![](./05-3DREFSYSTEMS/FIGS/NEU.eps ""){width=45%}

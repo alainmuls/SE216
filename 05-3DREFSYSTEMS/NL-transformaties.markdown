@@ -1,14 +1,25 @@
 ## Transformaties tussen 3D Referentie Systemen
 
-- __Transformatie tussen ECEF $\rightarrow$ ENU systeem__
+- __Transformatie tussen ECEF $\leftrightarrow$ \alert{ENU (!) systeem}__
+	![](./05-3DREFSYSTEMS/FIGS/ECEF2ENU.eps "")
+
+
+## Transformaties tussen 3D Referentie Systemen
+
+- __Transformatie tussen ECEF $\leftrightarrow$ \alert{ENU (!) systeem}__
 	1. conversie geodetisch $(\lambda, \varphi, h)$ naar cartesisch $(X, Y, Z)$
 		+ waarnemer $M$:  $(X_{M}, Y_{M}, Z_{M}) \leftrightarrow (\lambda_{M}, \varphi_{M}, h_{M})$
 		+ satelliet (het hemellichaam $\star$): $(X_{\star}, Y_{\star}, Z_{\star}) \leftrightarrow (\lambda_{\star}, \varphi_{\star}, h_{\star})$
 	2. transformatie $(X, Y, Z)_{\star} \rightarrow (E, N, U)_{\star}$
-		\begin{equation}
+	
+		. . . 
+
+		\scriptsize
+		\begin{equation*}
 			\begin{bmatrix}
 				E_{\star} \\ N_{\star} \\ U_{\star}
 			\end{bmatrix} =
+			R_1(\frac{\pi}{2} - \varphi) R_3(\frac{\pi}{2} + \lambda) =
 			\begin{bmatrix}
 				-\sin \lambda_{M} & \cos \lambda_{M} & 0 \\
 				-\sin \varphi_{M} \cos \lambda_{M} & -\sin \varphi_{M} \sin \lambda_{M} & \cos \varphi_{M} \\
@@ -19,7 +30,8 @@
 				Y_{\star} -  Y_{M} \\
 				Z_{\star} -  Z_{M}
 			\end{bmatrix}
-		\end{equation}
+		\end{equation*}
+		\normalsize
 
 	3. conversie  in lokaal systeem
 		+ $(E_{\star}, N_{\star}, U_{\star})  \rightarrow (A_{\star}, z_{\star}, r_{\star})$
@@ -27,20 +39,18 @@
 
 ## Transformaties tussen 3D Referentie Systemen
 
-- __Transformatie tussen ENU $\rightarrow$ ECEF systeem__
+- __Transformatie tussen ENU $\leftrightarrow$ ECEF systeem__
 	1. conversie geodetisch $(\lambda, \varphi, h)$ naar cartesisch $(X, Y, Z)$
 		+ waarnemer $M$:  $(X_{M}, Y_{M}, Z_{M}) \leftrightarrow (\lambda_{M}, \varphi_{M}, h_{M})$
 	2. $(E, N, U)_{\star} \rightarrow (X, Y, Z)_{\star}$
-
-		. . .
-
-		\begin{equation}
+		\scriptsize
+		\begin{equation*}
 			\begin{bmatrix}
 				X_{\star} \\
 				Y_{\star} \\
 				Z_{\star}
 			\end{bmatrix}
-		 	=
+		 	= R_3(-(\frac{\pi}{2} + \lambda)) R_1(-(\frac{\pi}{2} - \varphi))  =
 			\begin{bmatrix}
 				-\sin \lambda_{M} & -\sin \varphi_{M} \cos \lambda_{M} & \cos \varphi_{M} \cos \lambda_{M} \\
 				\cos \lambda_{M} & -\sin \varphi_{M} \sin \lambda_{M} & \cos \varphi_{M} \sin \lambda_{M} \\
@@ -54,26 +64,26 @@
 				Y_{M} \\
 				Z_{M}
 			\end{bmatrix}
-		\end{equation}
-
+		\end{equation*}
+		\normalsize
 	3. satelliet (het hemellichaam $\star$)
 		+ $(X_{\star}, Y_{\star}, Z_{\star}) \rightarrow (\lambda_{\star}, \varphi_{\star}, h_{\star})$
 
 
 ## Transformaties tussen 3D Referentie Systemen
 
-- __Transformatie tussen ENU $\rightarrow$ ECI systeem__
+- __Transformatie tussen ECEF $\leftrightarrow$ ECI systeem__
 	+ Dagelijkse rotatie van de aarde
 		* definities volgens IERS \newline
-			&rarr; \burntorange{gemiddelde ``zonne''-dag} bepaalt door  (veranderlijke) rotatie   aarde om   $PP'$ en ten opzichte van  gemiddelde zon $\odot_m$  \dotfill{\burntorange{$24^h$}} \newline
-			&rarr; \burntorange{siderale dag} bepaalt door  dagelijkse rotatie   aarde  ten opzichte van  gemiddelde lenteequinox $\bar{\gamma}$ \dotfill{\burntorange{$23^h56^m03^s$}}
+			&rarr; \burntorange{gemiddelde zonnedag} bepaalt door  (veranderlijke) rotatie   aarde om   $PP'$ en ten opzichte van  gemiddelde zon $\odot_m$  \only<2>{\dotfill{\burntorange{$24^h$}}} \newline
+			&rarr; \burntorange{siderale dag} bepaalt door  dagelijkse rotatie   aarde  ten opzichte van  gemiddelde lenteequinox $\bar{\gamma}$ \only<2>{\dotfill{\burntorange{$23^h56^m04^s$}}}
 
-			![](./05-3DREFSYSTEMS/FIGS/duurtijdtropischjaar.eps "")
+			![](./05-3DREFSYSTEMS/FIGS/duurtijdtropischjaar.eps ""){width=65%}
 
 
 ## Transformaties tussen 3D Referentie Systemen
 
-- __Transformatie tussen ENU $\rightarrow$ ECI systeem__
+- __Transformatie tussen ECEF $\leftrightarrow$ ECI systeem__
 	+ Dagelijkse rotatie van de aarde
 		* definities volgens IERS \newline
 			&rarr; \burntorange{tropisch jaar}  is tijdspanne waarin ecliptische lengte  zon toeneemt met $\degprint{360}$

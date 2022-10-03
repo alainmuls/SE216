@@ -10,4 +10,4 @@
 
 - __\alert{ECI}, \darkblue{ECEF}, \terre{ENU}__
 
-\centering ![](./05-3DREFSYSTEMS/FIGS/ECEF-ECI-ENU.eps ""){width=75%}
+\centering ![](./05-3DREFSYSTEMS/FIGS/ECEF-ECI-ENU.eps ""){width=50%}

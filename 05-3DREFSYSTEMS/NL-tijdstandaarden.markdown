@@ -3,11 +3,11 @@
 
 - __Tijd afgeleid uit astronomische waarnemingen__
 	+ 1879: invoering \burntorange{standaardtijd}
-		* wereld verdeeld in vierentwintig tijdzones $\Delta \lambda_{\text{1 zone}} = \degprint{15}$
+		* wereld verdeeld in vierentwintig tijdzones $\Delta \lambda_{\text{zone}} = \degprint{15}$
 		* lokale tijd \burntorange{Royal Greenwich Observatory} (22-10-1884) standaard referentie \newline
 			&rarr; \darkgreen{Greenwich Mean Time} (GMT)
 
-			![](./05-3DREFSYSTEMS/FIGS/time-zones.png "")
+			![](./05-3DREFSYSTEMS/FIGS/time-zones.png ""){width=60%}
 
 
 ## Internationale tijd standaarden
@@ -30,16 +30,16 @@
 			. . .
 
 		- \burntorange{Universal Time Coordinated} (UTC) \newline
-			&rarr; is de tijdzone ``0'' van waaruit alle andere tijdzones worden afgeleid \newline
+			&rarr; is de tijdzone '0' van waaruit alle andere tijdzones worden afgeleid \newline
 			&rarr; verdeeld in \burntorange{uren}, \burntorange{minuten} en \burntorange{seconden} \newline
-			&rarr; $\numprint[m]{1} = \numprint[s]{59}, \numprint[s]{60}, \numprint[s]{61}$ \pointer{} variabiliteit rotatie aarde \newline
+			&rarr; $\numprint[m]{1} = \numprint[s]{60}, \numprint[s]{59}, \numprint[s]{61}$ \pointer{} variabiliteit rotatie aarde \newline
 			&rarr; \burntorange{schrikkelseconde} doorgevoerd op 1 januari / 1 juni
 
 
 ## Internationale tijd standaarden
 
 - __Tijd afgeleid van fysische fenomenen__
-	![](./05-3DREFSYSTEMS/FIGS/TAI.png 	""){width=80%}
+	![](./05-3DREFSYSTEMS/FIGS/TAI.png 	""){width=60%}
 
 
 ## Internationale tijd standaarden
@@ -47,7 +47,7 @@
 - __Tijd afgeleid van fysische fenomenen__
 
 \tiny
-
+\centering
 \begin{tabular}{ccc}
 	\textbf{Limits of validity (at 0h UTC)} &	\textbf{TAI - UTC (s)} &	\textbf{GPS - UTC (s)} \\
 	\toprule
@@ -55,11 +55,7 @@
 	1972-07-01 - 1973-01-01 & 11 & \\
 	1973-01-01 - 1974-01-01 & 12 & \\
 	1974-01-01 - 1975-01-01 & 13 & \\
-	1975-01-01 - 1976-01-01 & 14 & \\
-	1976-01-01 - 1977-01-01 & 15 & \\
-	1977-01-01 - 1978-01-01 & 16 & \\
-	1978-01-01 - 1979-01-01 & 17 & \\
-	1979-01-01 - 1980-01-01 & 18 & \\
+	... \\
 	1980-01-01 - 1981-07-01 & 19 &	0 \\
 	1981-07-01 - 1982-07-01 & 20 &	1 \\
 	1982-07-01 - 1983-07-01 & 21 &	2 \\
