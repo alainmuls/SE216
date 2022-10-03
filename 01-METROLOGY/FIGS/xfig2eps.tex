@@ -3,20 +3,13 @@
 \usepackage{color}
 \usepackage{wasysym}
 \usepackage{numprint}
-\usepackage{numprint}
+\usepackage{hyperref}
 \usepackage[squaren]{SIunits}
+\usepackage{texcmds}
 \setlength{\textwidth}{100cm}
 \setlength{\textheight}{100cm}
-\graphicspath{./KEPLER/FIGS/}
-\newcommand{\degprint}[1]{\numprint[\degree]{#1}}
-\newcommand{\secdegprint}[1]{\numprint{#1}}
-\newcommand{\dmprint}[2]{\numprint[\degree]{#1}\numprint{#2}}
 \newcommand{\taal}[2]{#1 / #2}
-\newcommand{\ITRS}{\text{ITRS}}
-\newcommand{\ITRF}{\text{ITRF}}
-\newcommand{\ICRS}{\text{ICRS}}
-\newcommand{\ICRF}{\text{ICRF}}
 \begin{document}
 \pagestyle{empty}
-\input{histogram.pstex_t}
+\input{driehoek.pstex_t}
 \end{document}
