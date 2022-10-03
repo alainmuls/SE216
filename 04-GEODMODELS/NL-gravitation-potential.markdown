@@ -6,7 +6,7 @@
 
      . . .
 
-    + \burntorange{gravitatie}  is gericht naar het zmassacentrum van de aarde:
+    + \burntorange{gravitatie}  is gericht naar het massacentrum van de aarde:
         * voor ideale aarde
             $$\vec{F}_g = -\frac{GM_{\oplus} m}{r^2} \vec{u}_r \quad \Rightarrow \quad g_g = \frac{GM_{\oplus}}{r ^2}$$
         * oorsprong in de (niet uniforme) massaverdeling van de aarde
@@ -79,4 +79,3 @@
         . . .
  
     + De verticaal staat dus \alert{niet noodzakelijk loodrecht} op het aardoppervlak
-     

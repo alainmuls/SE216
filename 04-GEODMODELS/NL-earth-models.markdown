@@ -19,7 +19,7 @@
 
     + \alert{1 (conceptueel) wiskundig model} basis voor berekeningen
         * \darkgreen{ellipsoïdaal oppervlak} \dotfill{wiskundig model}\newline
-            &rarr;  is het ingesloten wiskundige oppervlak dat wordt gecreëerd door een ellips 180 graden rond zijn korte (symmetrie-)as, samenvallend met de ppolas $PP'$, te draaien
+            &rarr;  is het ingesloten wiskundige oppervlak dat wordt gecreëerd door een ellips 180 graden rond zijn korte (symmetrie-)as, samenvallend met de poolas $PP'$, te draaien
 
 
 ## Geodetische referentieoppervlakken
@@ -52,7 +52,7 @@
     + de geoïde is de referentie voor \alert{hoogte} / \alert{diepte metingen}
         * direct gerelateerd aan het zwaartekrachtveld van de aarde
         * alle elevaties (hoogte / diepte) die ernaar verwijzen, staan bekend als \alert{zwaartekrachtgerelateerde hoogten} of \alert{zwaartekrachtgerelateerde diepten}
-        * deze elevaties (hoogte / diepte) kunnen worden gebruikt in combinatie met lokale 2D\only<2-3>\footnote[frame,1]{\tiny Met "2D" wordt een weergave van het lokale of regionale horizontale vlak van de aarde bedoeld}} referentiesystemen
+        * deze elevaties (hoogte / diepte) kunnen worden gebruikt in combinatie met lokale 2D\only<2-3>\footnote[frame,1]{\tiny Met "2D" wordt een weergave van het lokale of regionale horizontale vlak van de aarde bedoeld} referentiesystemen
 
             . . .
 
@@ -68,7 +68,7 @@
 
 - de __\darkgreen{(omwentelings)ellipsoïde}__
     + een eenvoudige, herhaalbare wiskundige vorm
-        * geïntroduceerd om wiskundige berekeningen uit te voeren, zoals afstandsmetingen of azimutbepalingen
+        * geïntroduceerd om wiskundige berekeningen uit te voeren, zoals afstanden of azimutbepalingen
         * waartegen coördinaten kunnen worden gerefereerd en
         * geodetische berekeningen kunnen worden uitgevoerd
 
@@ -89,7 +89,7 @@
 
 - de __\darkgreen{(omwentelings)ellipsoïde}__
 
-    \centering ![](./04-GEODMODELS/FIGS/ellipsoid.eps ""){width=40%}
+    \centering ![](./04-GEODMODELS/FIGS/ellipsoid.eps ""){width=35%}
 
     . . .
 
@@ -117,7 +117,7 @@
 | Bessel (1841)        | 6377397.155 | 6356078.963  | 299.1528128   | Europe, Japan     |
 | Clarke (1878)        | 6378190     | 6356456      | 293.4659980   | North America     |
 | International (1924) | 6378388     | 6356911.946  | 297           | Europe            |
-| WGS-84 (1984)        | 6378137     | 6356752.3142 | 298.257223563 | Global GPS        |
+| \burntorange{WGS-84 (1984)}        | \burntorange{6378137}     | \burntorange{6356752.3142} | \burntorange{298.257223563} | \burntorange{Global GPS}        |
 | GRS-80 (1979)        | 6378137     | 6356752.3141 | 298.257222101 | Global ITRS       |
 
 \normalsize
@@ -134,6 +134,4 @@
 
 - De __\darkblue{geoïde}__ gerefereerd naar de  __\darkgreen{ellipsoïde}__
     
-    \centering ![](./04-GEODMODELS/FIGS/540-geoid-nga.jpg ""){width=70%}
-
-
+    \centering ![](./04-GEODMODELS/FIGS/540-geoid-nga.jpg ""){width=50%}

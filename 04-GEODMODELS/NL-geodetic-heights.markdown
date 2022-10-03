@@ -23,11 +23,11 @@
 \end{exampleblock}
 
 - Geopotentiaalhoogte $H^P$ van punt $M''$ op het aardoppervlak
-    + is het verschil tussen de zwaartekracht $W_{M'}$ van het corresponderende punt $M'$ op de geoïde en zijn eigen zwaartekracht $W_{M''}$
+    + is het verschil tussen de zwaartekrachtpotentiaal $W_{M'}$ van het corresponderende punt $M'$ op de geoïde en zijn eigen zwaartekrachtpotentiaal $W_{M''}$
      $$H^P = W_{M'} - W_{M''} = - \int_{M'}^{M''} dW = \int_{M'}^{M''} g ds$$
     + gemeten in `kgal.m` en constant op hetzelfde equipotentiaaloppervlak \newline
          \tiny De "gal" (galileo) is  eenheid van versnelling (1 centimeter per seconde kwadraat) \small
-    + Hoewel het \alert{geen lengtedimensie} heeft en \alert{langs de gebogen krachtlijn} van de zwaartekracht wordt gemeten, is ze het natuurlijke criterium voor hoogtes
+    + Hoewel het \alert{geen lengtedimensie} heeft en \alert{langs de gebogen krachtlijn} van de zwaartekracht wordt gemeten, is ze het enig correcte criterium voor hoogtes
      
 
 ## De geodetische hoogten
@@ -42,7 +42,7 @@
      $$H = \frac{H^p}{\overline{g}}$$
      waarbij $\overline{g}$ de gemiddelde waarde is van de zwaartekrachtversnelling langs de verticale $v''$ van punt $M''$ en de geoïde
     + berekening van $\overline{g}$ is gebaseerd op \alert{hypothesen}
-    + zijn de natuurlijke \alert{"hoogten boven zeeniveau"}, dat wil zeggen, hoogten boven de geoïde. Daarom hebben ze een ongeëvenaarde \alert{geometrische} en \alert{fysieke} betekenis
+    + zijn de natuurlijke of vertrouwde \alert{"hoogten boven zeeniveau"}, dat wil zeggen, hoogten boven de geoïde. Daarom hebben ze een ongeëvenaarde \alert{geometrische} en \alert{fysieke} betekenis
 
 
 
@@ -64,4 +64,4 @@ $$h = H + N$$
 
 ## De geodetische hoogten
 
-\centering ![](./04-GEODMODELS/FIGS/geodetic-heights.eps ""){width=85%}
+\centering ![](./04-GEODMODELS/FIGS/geodetic-heights.eps ""){width=65%}
