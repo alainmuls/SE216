@@ -10,15 +10,11 @@
 - Détermination des __Hauteurs géodésiques__
      + ont des significations \alert{physique} et \alert{géométrique} différentes
      + plusieurs systèmes de hauteur existent
-         * systèmes de hauteur \alert{géopotentielle} \dotfill{geoid}
-         * systèmes de hauteur \alert{orthometrique} \dotfill{géoid}
-         * systèmes de hauteur \alert{ellipsoidale} \dotfill{ellipsoïde}
+         * systèmes de hauteur géopotentielle \dotfill{geoid}
+         * systèmes de hauteur orthométrique \dotfill{géoid}
+         * systèmes de hauteur \darkgreen{ellipsoidale} \darkgreen{\dotfill{ellipsoïde}}
 
  
-## Hauteurs géodésiques
-
-\centering ![](./04-GEODMODELS/FIGS/geodetic-heights.eps ""){width=85%}
-
 
 ## Hauteurs géodésiques
 

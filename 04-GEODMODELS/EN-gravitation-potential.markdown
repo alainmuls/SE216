@@ -26,7 +26,7 @@ $$\vec{F}_c = m \omega^2 r_p \vec{u}_p \quad \Rightarrow \quad g_c = \omega^2 r_
 ![](./04-GEODMODELS/FIGS/earth-gravitation.eps "")
 
 
-## Potential of Earth's Gravitation 
+## Potential of Earth's Gravitation
 
 - The acceleration of gravity $g_g$ and of centrifugal force $g_c$ can be derived from __potential functions__:
     + $\vec{g}_g = \nabla U \quad  \Rightarrow  \quad U = \frac{GM_{\oplus}}{r} \quad$ ... for ideal earth
@@ -58,7 +58,7 @@ $$W = \frac{GM_{\oplus}}{r} + R + V$$
 \normalfont
  
 
-## Potential of Earth's Gravitation 
+## Potential of Earth's Gravitation
 
 - Consider an object $M$ with mass $m$:
     + derives __potential energy__ from earth's gravitational attraction pulling it to earth
@@ -71,7 +71,7 @@ $$W = \frac{GM_{\oplus}}{r} + R + V$$
         ![](./04-GEODMODELS/FIGS/gravity-equipot.eps "")
     + equipotential surfaces are __not__ parallel
 
-## Potential of Earth's Gravitation 
+## Potential of Earth's Gravitation
 
 
 \begin{exampleblock}{Definition of vertical or plumb line}

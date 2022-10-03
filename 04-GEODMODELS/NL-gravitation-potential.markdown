@@ -2,7 +2,7 @@
 
 ## Zwaartekracht van de aarde
 
-- __De zwaartekracht van de aarde__ bestaat uit 2 krachten\footnote{\tiny Er wordt onderscheid gemaakt tussen ``gravitation'' en ``gravity'', de vertaling EN $\pointer$ NL / FR: gravitation = zwaartekracht / pesanteur, gravity = gravitatie(kracht) / (force de la) gravité}
+- __De zwaartekracht van de aarde__ bestaat uit 2 krachten\footnote[frame,1]{\tiny Er wordt onderscheid gemaakt tussen ``gravitation'' en ``gravity'', de vertaling EN naar NL / FR: gravitation = zwaartekracht / pesanteur, gravity = gravitatie(kracht) / (force de la) gravité}
 
      . . .
 
@@ -20,7 +20,7 @@
 
 ## Zwaartekracht van de aarde
 
-![](./04-GEODMODELS/FIGS/earth-gravitation.eps "")
+ \centering ![](./04-GEODMODELS/FIGS/earth-gravitation.eps ""){width=72%}
 
 
 ## Potentiaal van de zwaartekracht van de aarde

@@ -5,6 +5,7 @@
      + contre lesquelles des \alert{coordonnées horizontales} et \alert{verticales} sont déterminées
 - les \alert{3 surfaces de la géodésie}
      + \alert{2 surfaces physiques ou réelles} accessibles pour effectuer des observations
+     
         . . .
 
         * \terre{Surface terrestre (Terrestrial Surface)} \dotfill{surface réelle de la terre}
@@ -13,16 +14,14 @@
 
         * \darkblue{Géoïde (geoid)} \dotfill{modèle physique} \newline
             &rarr; est défini comme une surface équipotentielle du champ gravitationnel de la Terre, qui en moyenne se rapproche étroitement du MSL dans les océans ouverts
+
             . . .
 
     + \alert{1 modèle mathématique (conceptuel)} base de calcul
         * \darkgreen{ellipsoïde de révolution} \dotfill{modèle mathématique} \newline
             &rarr; est la surface mathématique fermée créée en faisant pivoter une ellipse de 180 degrés autour de son axe mineur (de symétrie), coïncidant avec l'axe des pôles $PP'$
 
-## Surfaces de référence géodésiques
 
-- les \alert{3 surfaces} de la géodésie
-    ![](./04-GEODMODELS/FIGS/geodetic-models.eps "")
 
 
 ## Surfaces de référence géodésiques
@@ -55,7 +54,7 @@
     + le géoïde est la référence pour les mesures de \alert{hauteur} / \alert{profondeur}
          * directement lié au champ de pesanteur de la Terre
          * toutes les élévations (hauteur/profondeur) s'y référant sont appelées \alert{hauteurs liées à la pesanteur} ou \alert{profondeurs liées à la pesanteur}
-         * ces élévations (hauteur/profondeur) peuvent être utilisées en combinaison avec le local 2D\footnote{\tiny. Par "2D", on entend une représentation du plan horizontal local ou régional de la Terre} des systèmes de référence
+         * ces élévations (hauteur/profondeur) peuvent être utilisées en combinaison avec le local 2D\only<2-3>{\footnote[frame,1]{\tiny Par "2D", on entend une représentation du plan horizontal local ou régional de la Terre}} des systèmes de référence
 
             . . .
 

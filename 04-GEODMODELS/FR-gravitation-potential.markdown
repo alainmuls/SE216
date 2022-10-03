@@ -2,12 +2,10 @@
 
 ## Pesanteur de la terre
 
-- __La pesanteur de la terre__ se compose de 2 forces
-    + distinction est faite entre "gravitation" & "gravity", la traduction EN &rarr; NL / FR:
-        * gravitation = zwaartekracht / pesanteur,
-        * gravity = gravitatie(kracht) / (force de la) gravité
+- __La pesanteur de la terre__ se compose de 2 forces\footnote[frame,1]{\tiny La distinction est faite entre "gravitation" et "gravity", la traduction EN vers NL / FR: gravitation = zwaartekracht / pesanteur, gravity = gravitatie(kracht) / (force de la) gravité}
 
      . . .
+
 
     + \burntorange{gravité} est dirigée vers le centre de masse de la terre :
         * pour une terre idéale
@@ -23,7 +21,7 @@
 
 ## Pesanteur de la terre
 
-![](./04-GEODMODELS/FIGS/earth-gravitation.eps "")
+ \centering ![](./04-GEODMODELS/FIGS/earth-gravitation.eps ""){width=72%}
 
 
 ## Le potentiel de la pesanteur de la Terre

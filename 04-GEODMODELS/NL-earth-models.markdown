@@ -52,7 +52,7 @@
     + de geoïde is de referentie voor \alert{hoogte} / \alert{diepte metingen}
         * direct gerelateerd aan het zwaartekrachtveld van de aarde
         * alle elevaties (hoogte / diepte) die ernaar verwijzen, staan bekend als \alert{zwaartekrachtgerelateerde hoogten} of \alert{zwaartekrachtgerelateerde diepten}
-        * deze elevaties (hoogte / diepte) kunnen worden gebruikt in combinatie met lokale 2D\footnote{\tiny. Met "2D" wordt een weergave van het lokale of regionale horizontale vlak van de aarde bedoeld} referentiesystemen
+        * deze elevaties (hoogte / diepte) kunnen worden gebruikt in combinatie met lokale 2D\only<2-3>\footnote[frame,1]{\tiny Met "2D" wordt een weergave van het lokale of regionale horizontale vlak van de aarde bedoeld}} referentiesystemen
 
             . . .
 
