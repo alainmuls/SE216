@@ -21,26 +21,45 @@
 ## Internationale tijd standaarden
 
 - __Tijd afgeleid van fysische fenomenen__
-	+ precisie UT is \alert{onvoldoende} voor wetenschappelijke doeleinden
-	+ \burntorange{Temps Atomique International} (TAI)
-		* gewogen gemiddelde van ongeveer 250 atoomklokken (50 laboratoria)
+	+ precisie UT is \alert{onvoldoende} voor wetenschappelijke doeleinden \dotfill{\alert{astronomisch}}
+		* afgeleid uit de dagelijkse / jaarlijkse beweging van de aarde rond de zon
+	+ \burntorange{Temps Atomique International} (TAI) \dotfill{\alert{fysisch}}
+		* gewogen gemiddelde van meer dan 500 atoomklokken (>50 laboratoria)
 		* een uniforme en stabiele schaal
-		* actueel \alert{meerdere seconden}  van de astronomische tijdschalen zoals UT
+		* actueel \alert{meerdere seconden}  verschil met de astronomische tijdschalen zoals UT
 
 			. . .
 
 		- \burntorange{Universal Time Coordinated} (UTC) \newline
 			&rarr; is de tijdzone '0' van waaruit alle andere tijdzones worden afgeleid \newline
 			&rarr; verdeeld in \burntorange{uren}, \burntorange{minuten} en \burntorange{seconden} \newline
-			&rarr; $\numprint[m]{1} = \numprint[s]{60}, \numprint[s]{59}, \numprint[s]{61}$ \pointer{} variabiliteit rotatie aarde \newline
+			&rarr; $\numprint[m]{1} = \numprint[s]{60}, \numprint[s]{59}, \numprint[s]{61}$ om rekening te houden met de variabiliteit rotatie aarde \newline
 			&rarr; \burntorange{schrikkelseconde} doorgevoerd op 1 januari / 1 juni
 
 
 ## Internationale tijd standaarden
 
-- __Tijd afgeleid van fysische fenomenen__
-	![](./05-3DREFSYSTEMS/FIGS/TAI.png 	""){width=60%}
+- __Tijd afgeleid van astronomische en fysische fenomenen__
 
+	\centering
+	![](./05-3DREFSYSTEMS/FIGS/time-scales.png 	""){width=60%}
+
+
+## Internationale tijd standaarden
+
+- __Tijd afgeleid van astronomische en fysische fenomenen__
+
+	\centering
+	![](./05-3DREFSYSTEMS/FIGS/utc-tai.png 	""){width=60%}
+
+## Internationale tijd standaarden
+
+- __GNSS Tijdschalen__
+
+	\centering
+	![](./05-3DREFSYSTEMS/FIGS/gnss-times.png 	""){width=60%}
+
+	+ Galileo tijd is dezelfde als GPSt
 
 ## Internationale tijd standaarden
 
