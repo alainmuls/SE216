@@ -91,7 +91,7 @@
 
 - L'__\darkgreen{éllipsoïde de révolution}__
 
-    \centering ![](./04-GEODMODELS/FIGS/ellipsoid.eps ""){width=40%}
+    \centering ![](./04-GEODMODELS/FIGS/ellipsoid.eps ""){width=30%}
 
     . . .
 
@@ -119,7 +119,7 @@
 | Bessel (1841)        | 6377397.155 | 6356078.963  | 299.1528128   | Europe, Japan     |
 | Clarke (1878)        | 6378190     | 6356456      | 293.4659980   | North America     |
 | International (1924) | 6378388     | 6356911.946  | 297           | Europe            |
-| WGS-84 (1984)        | 6378137     | 6356752.3142 | 298.257223563 | Global GPS        |
+| \burntorange{WGS-84 (1984)}        | \burntorange{6378137}     | \burntorange{6356752.3142} | \burntorange{298.257223563} | \burntorange{Global GPS}        |
 | GRS-80 (1979)        | 6378137     | 6356752.3141 | 298.257222101 | Global ITRS       |
 
 \normalsize
@@ -136,6 +136,6 @@
 
 - Le __\darkblue{geoïde}__ référencé à l'__\darkgreen{ellipsoïde}__
     
-    \centering ![](./04-GEODMODELS/FIGS/540-geoid-nga.jpg ""){width=70%}
+    \centering ![](./04-GEODMODELS/FIGS/540-geoid-nga.jpg ""){width=50%}
 
 

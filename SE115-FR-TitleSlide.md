@@ -4,6 +4,7 @@ author: "Alain Muls (version \\today)"
 title: "Géodésie militaire"
 institute: "RMA -- CISS"
 subtitle: "SE115"
+aspectratio: 169
 header-includes:
    \usepackage{eqnarray}
    \usepackage{numprint}
