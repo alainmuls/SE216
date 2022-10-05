@@ -27,20 +27,26 @@ En 1935, le terme \ac{UT} a été recommandé par l'\ac{IAU} comme terme plus pr
 
 % subsubsection time_derived_from_physical_phenomena (end)
 
-Les échelles de temps modernes, utilisées dans diverses applications scientifiques ou quotidiennes \footnote{Des exemples sont des systèmes de communication ou des réseaux informatiques.}, nécessitent une précision bien supérieure à celle que \ac{UT} peut fournir et ne sont plus basées sur des observations astronomiques telles que la rotation quotidienne de la Terre. Le \acf{BIPM} utilise une moyenne pondérée d'environ 250 horloges atomiques dans plus de 50 laboratoires nationaux pour construire une échelle de temps appelée \acf{TAI} (Figure~\ref{fig:TAI-creation}). le temps \ac{TAI}  est une échelle uniforme et stable, qui ne suit pas la rotation quelque peu irrégulière de la Terre. Par conséquent, le temps \ac{TAI} diffère actuellement à plusieurs secondes des échelles de temps astronomiques telles que \ac{UT}.
+Les échelles de temps modernes, utilisées dans diverses applications scientifiques ou quotidiennes \footnote{Des exemples sont des systèmes de communication ou des réseaux informatiques.}, nécessitent une précision bien supérieure à celle que \ac{UT} peut fournir et ne sont plus basées sur des observations astronomiques telles que la rotation quotidienne de la Terre. Le \acf{BIPM} utilise une moyenne pondérée d'environ 250 horloges atomiques dans plus de 50 laboratoires nationaux pour construire une échelle de temps appelée \acf{TAI} (Figure~\ref{fig:echelles-de-temps}). le temps \ac{TAI}  est une échelle uniforme et stable, qui ne suit pas la rotation quelque peu irrégulière de la Terre. Par conséquent, le temps \ac{TAI} diffère actuellement à plusieurs secondes des échelles de temps astronomiques telles que \ac{UT}.
 
 \acf{UTC} est le fuseau horaire ``0'' à partir duquel tous les autres fuseaux horaires du monde sont calculés. Elle est similaire à \acf{GMT}, mais contrairement à cette échelle de temps elle n'est pas basée sur la rotation de la Terre, mais sur des mesures d'horloges atomiques les plus précises et surtout les plus stables dans le temps.
 
-En termes simples, l'heure \ac{UTC} divise le temps en jours, heures, minutes et secondes, mais alors qu'un jour est toujours de 24 heures et une heure est toujours de 60 minutes, une minute, alors qu'il est presque toujours 60 secondes, il peut parfois avoir une période de 59 ou 61 secondes. Au 30 juin 2015, une minute avec 61 secondes a été prise en compte~: cette variation dépend du temps de rotation de la terre autour du soleil, qui n'est pas constant en raison des fluctuations de vitesse. Avec ce changement en minutes, on garde le délai entre l'\ac{UTC} et l'heure astronomique \ac{UT} à moins de \numprint{0.9} secondes. Si nécessaire (généralement le 30 juin ou le 31 décembre), sur recommandation de l'\acf{IERS}, qui traite, entre autres, de la mesure de la rotation de la Terre, une minute d'une durée de 59 ou 61 secondes est introduite. En général  une seconde est retirée tous les 36 mois, bien que ce ne soit bien sûr pas une règle sûre et scientifique. Cette seconde est appelée ``seconde intercalaire'' et son introduction se fait depuis 1972.
+En termes simples, l'heure \ac{UTC} divise le temps en jours, heures, minutes et secondes, mais alors qu'un jour est toujours de 24 heures et une heure est toujours de 60 minutes, une minute, alors qu'il est presque toujours 60 secondes, il peut parfois avoir une période de 59 ou 61 secondes. Au 30 juin 2015, une minute avec 61 secondes a été prise en compte~: cette variation dépend du temps de rotation de la terre autour du soleil, qui n'est pas constant en raison des fluctuations de vitesse. Avec ce changement en minutes, on garde le délai entre l'\ac{UTC} et l'heure astronomique \ac{UT} à moins de \numprint{0.9} secondes. Si nécessaire (généralement le 30 juin ou le 31 décembre), sur recommandation de l'\acf{IERS}, qui traite, entre autres, la mesure de la rotation de la Terre, une minute d'une durée de 59 ou 61 secondes est introduite (cfr figure~\ref{fig:secondes-intercalaires}). En général  une seconde est retirée tous les 36 mois, bien que ce ne soit bien sûr pas une règle sûre et scientifique. Cette seconde est appelée ``seconde intercalaire'' et son introduction se fait depuis 1972 (zie tabel~\ref{tbl:leap-seconds}).
 
 Parfois, l'heure \ac{UTC} est également appelée "heure Zoulou (Z)", simplement parce que l'heure est appelée ``Z-Time'' dans le secteur maritime et l'alphabet phonétique de l'OTAN prononce ``Z'' par ``Zoulou''
 \begin{figure}[!ht]
 	\centering
-	\includegraphics[width=0.95\textwidth]{./05-3DREFSYSTEMS/FIGS/TAI}
-	\caption{Création du \acs{TAI}}
-	\label{fig:TAI-creation}
+	\includegraphics[width=0.95\textwidth]{./05-3DREFSYSTEMS/FIGS/time-scales.png}
+	\caption{Echelles de temps astronomiques (blue) et physique (rouge)}
+	\label{fig:echelles-de-temps}
 \end{figure}
 
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.95\textwidth]{./05-3DREFSYSTEMS/FIGS/utc-tai.png}
+	\caption{Introduction des secondes intercalaires dans l'UTC}
+	\label{fig:secondes-intercalaires}
+\end{figure}
 
 \begin{table}
 	\begin{tabular}{ccc}
@@ -80,8 +86,19 @@ Parfois, l'heure \ac{UTC} est également appelée "heure Zoulou (Z)", simplement
 	\label{tbl:leap-seconds}
 \end{table}
 
-
 \clearpage
+
+\acf{GNSS}\footnote{Le \acf{GPS} américain a été le premier système \acs{GNSS}, suivi par \acs{GLONASS} (RU), Galileo (EU) et Beidou (CH).} dépendent du temps mesures nécessitant une grande précision. Chaque \acs{GNSS} implémente sa propre échelle de temps dont la précision correspond à celle du \acs{TAI}. Les caractéristiques de ces échelles de temps sont :
+\begin{itemize}
+	\item  \textbf{\ac{GPSt}} est assimilé à \acs{UTC}(\acs{USNO}) le 6 janvier 1980 mais n'applique pas les secondes intercalaires. La différence constante entre \acs{GPSt} et \acs{TAI} est \numprint[\second]{19} ($\acs{GPSt} - \acs{TAI} = \numprint[\second]{19}$) , tandis que la différence entre \acs{GPSt} et \acs{UTC} augmente à chaque introduction d'une seconde intercalaire dans \acs{UTC}. L'utilisateur du \acs{GPS} obtient cette différence dans le message de navigation envoyé.
+
+	\item \textbf{\acf{GLONASSt}} est déterminé par le segment de contrôle \acs{GLONASS} et est aligné sur \acs{UTC}(\acs{SU}) ($\acs{UTC}(\acs{SU }) = \acs{UTC} + \numprint[\hour]{3}$) et applique la seconde intercalaire.
+
+	\item \textbf{\acf{GalST}} serait initialement assimilé à \acs{TAI} mais finalement il a été décidé de l'assimiler à \acs{UTC}(\acs{EU}) avec un offset de \numprint[\second]{19} par rapport à \acs{TAI}, faisant coïncider \acs{GalST} et \acs{GPSt}. Cette échelle de temps a été introduite le dimanche 22 août 1999 à \numprint[\hour]{0}\acs{UTC}.
+
+	\item \textbf{\acf{BDSt}} a été introduit le 1er janvier 2006 et est synchronisé avec \acs{UTC}(\acs{CH}) sans utiliser de secondes intercalaires. La différence constante avec \acs{TAI} est \numprint[\second]{33}.
+\end{itemize}
+
 
 \section{Résumé} % (fold)
 \label{sec:samenvatting}

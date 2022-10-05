@@ -29,21 +29,27 @@ In 1935 werd de term \ac{UT} door de \ac{IAU} aanbevolen als een preciezere term
 
 % subsubsection time_derived_from_physical_phenomena (end)
 
-Moderne tijdschalen, gebruikt binnen verschillende wetenschappelijke of dagelijkse \footnote{Voorbeelden zijn communicatiesystemen of computernetwerken.} toepassingen, hebben een veel hogere precisie nodig dan \ac{UT} kan bieden en zijn niet langer gebaseerd op astronomische waarnemingen zoals de dagelijkse rotatie van de aarde. Het \acf{BIPM} gebruikt een gewogen gemiddelde van ongeveer 250 atoomklokken in meer dan 50 nationale laboratoria om een tijdschaal te construeren met de naam \acf{TAI} (Figuur~\ref{fig:TAI-creation}). De \ac{TAI} tijd is een uniforme en stabiele schaal, die geen gelijke tred houdt met de enigszins onregelmatige rotatie van de aarde. Daarom verschilt de \ac{TAI}-tijd actueel meerdere seconden  van de astronomische tijdschalen zoals \ac{UT}.
+Moderne tijdschalen, gebruikt binnen verschillende wetenschappelijke of dagelijkse \footnote{Voorbeelden zijn communicatiesystemen of computernetwerken.} toepassingen, hebben een veel hogere precisie nodig dan \ac{UT} kan bieden en zijn niet langer gebaseerd op astronomische waarnemingen zoals de dagelijkse rotatie van de aarde. Het \acf{BIPM} gebruikt een gewogen gemiddelde van ongeveer 250 atoomklokken in meer dan 50 nationale laboratoria om een tijdschaal te construeren met de naam \acf{TAI} (Figuur~\ref{fig:echelles-de-temps}). De \ac{TAI} tijd is een uniforme en stabiele schaal, die geen gelijke tred houdt met de enigszins onregelmatige rotatie van de aarde. Daarom verschilt de \ac{TAI}-tijd actueel meerdere seconden  van de astronomische tijdschalen zoals \ac{UT}.
 
 \acf{UTC} is de tijdzone ``0'' van waaruit alle andere tijdzones over de hele wereld worden berekend. Het is vergelijkbaar met \acf{GMT}, maar in tegenstelling tot deze tijdschaal is het niet gebaseerd op de rotatie van de aarde, maar op metingen van atoomklokken die het nauwkeurigst en vooral stabieler zijn in de tijd.
 
-Simpel gezegd, de \ac{UTC}-tijd verdeelt de tijd in dagen, uren, minuten en seconden, maar terwijl een dag altijd 24 uur is en een uur altijd 60 minuten, een minuut, terwijl het bijna altijd uit 60 seconden bestaat, kan het soms een periode zijn van 59 of 61 seconden. Op 30 juni 2015 is er rekening gehouden met een minuut met 61 seconden~: deze variatie hangt af van de rotatietijd van de aarde rond de zon, die door fluctuaties in de snelheid niet constant is. Met deze wijziging in minuten, houdt men de vertraging tussen de \ac{UTC} en de astronomische tijd \ac{UT} binnen \numprint{0.9}  seconden te houden. Indien nodig (typisch op 30 juni of 31 december), op aanbeveling van de \acf{IERS}, die onder meer de maat van de rotatie van de aarde behandelt, wordt  een minuut met een duur van 59 of 61 seconden ingevoerd. Algemeen wordt elke 36 maanden een seconde verwijderd, hoewel dit natuurlijk geen zekere en wetenschappelijke regel is. Deze seconde heet ``schrikkelseconde'' en de invoering begon vanaf 1972.
+Simpel gezegd, de \ac{UTC}-tijd verdeelt de tijd in dagen, uren, minuten en seconden, maar terwijl een dag altijd 24 uur is en een uur altijd 60 minuten, een minuut, terwijl het bijna altijd uit 60 seconden bestaat, kan het soms een periode zijn van 59 of 61 seconden. Op 30 juni 2015 is er rekening gehouden met een minuut met 61 seconden~: deze variatie hangt af van de rotatietijd van de aarde rond de zon, die door fluctuaties in de snelheid niet constant is. Met deze wijziging in minuten, houdt men de vertraging tussen de \ac{UTC} en de astronomische tijd \ac{UT} binnen \numprint{0.9}  seconden te houden. Indien nodig (typisch op 30 juni of 31 december), op aanbeveling van de \acf{IERS}, die onder meer de maat van de rotatie van de aarde behandelt, wordt  een minuut met een duur van 59 of 61 seconden ingevoerd (cfr figuur~\ref{fig:secondes-intercalaires}). Algemeen wordt elke 36 maanden een seconde verwijderd, hoewel dit natuurlijk geen zekere en wetenschappelijke regel is. Deze seconde heet ``schrikkelseconde'' en de invoering begon vanaf 1972 (zie tabel~\ref{tbl:leap-seconds}).
 
 Soms wordt de \ac{UTC}-tijd ook wel "Zoeloe-tijd" genoemd, simpelweg vanwege het feit dat deze tijd aangeduid wordt door ``Z-time''  in de zeevaart en de letter Z wordt uitgedrukt als ``Zoeloe'' in het fonetische alfabet van de NAVO.
 
 \begin{figure}[!ht]
 	\centering
-	\includegraphics[width=0.95\textwidth]{./05-3DREFSYSTEMS/FIGS/TAI}
-	\caption{Creatie van \acs{TAI}}
-	\label{fig:TAI-creation}
+	\includegraphics[width=0.95\textwidth]{./05-3DREFSYSTEMS/FIGS/time-scales}
+	\caption{Astronomische (blauw) en fysische (rood) tijdschalen}
+	\label{fig:echelles-de-temps}
 \end{figure}
 
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.95\textwidth]{./05-3DREFSYSTEMS/FIGS/utc-tai.png}
+	\caption{Introductie van schrikkelseconden in UTC}
+	\label{fig:secondes-intercalaires}
+\end{figure}
 
 \begin{table}
 	\begin{tabular}{ccc}
@@ -84,6 +90,19 @@ Soms wordt de \ac{UTC}-tijd ook wel "Zoeloe-tijd" genoemd, simpelweg vanwege het
 \end{table}
 
 \clearpage
+
+\acf{GNSS}\footnote{Het Amerikaanse \acf{GPS} was het eerste \acs{GNSS} systeem, gevolgd door \acs{GLONASS} (RU), Galileo (EU) en Beidou (CH).} steunen op tijdsmetingen die een hoge nauwkeurigheid vereisen. Elk \acs{GNSS} implementeert zijn een eigen tijdschaal waarvan de nauwkeurigheid overeenstemt met deze van \acs{TAI}. De karakteristieken van deze tijdschalen zijn:
+\begin{itemize}
+	\item \textbf{\ac{GPSt}} is gelijkgesteld aan \acs{UTC}(\acs{USNO}) op 6 januari 1980 maar past geen schrikkelseconden toe. Het constante verschil tussen \acs{GPSt} en \acs{TAI} bedraagt \numprint[\second]{19} ($\acs{GPSt} - \acs{TAI} = \numprint[\second]{19}$), terwijl het verschil tussen \acs{GPSt} en \acs{UTC} toeneemt bij iedere introductie van een schrikkelseconde in \acs{UTC}. De gebruiker van het \acs{GPS} bekomt dit verschil in het uitgestuurde navigatiebericht.
+
+	\item \textbf{\acf{GLONASSt}} wordt bepaald door het \acs{GLONASS} controle segment en wordt opgelijnd met \acs{UTC}(\acs{SU}) ($\acs{UTC}(\acs{SU}) = \acs{UTC} + \numprint[\hour]{3}$) en past de schrikkelseconde toe.
+
+	\item \textbf{\acf{GalST}} zou initieel gelijkgesteld worden aan \acs{TAI} maar uiteindelijk werd beslist om ze gelijk te stellen met \acs{UTC}(\acs{EU}) met een offset van \numprint[\second]{19} ten opzichte van \acs{TAI}, waardoor \acs{GalST} en \acs{GPSt} samenvallen. Deze tijdschaal werd ingevoerd op zondag 22 augustus 1999 om \numprint[\hour]{0}\acs{UTC}.
+
+	\item \textbf{\acf{BDSt}} werd ingevoerd op 1 januari 2006 en wordt gesynchroniseerd met \acs{UTC}(\acs{CH}) zonder toepassing van schrikkelseconden. Het constante verschil met \acs{TAI} bedraagt \numprint[\second]{33}.
+\end{itemize}
+
+% \clearpage
 
 \section{Samenvatting} % (fold)
 \label{sec:samenvatting}

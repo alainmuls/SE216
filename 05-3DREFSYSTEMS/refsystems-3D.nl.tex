@@ -265,6 +265,7 @@ Het transformeren van geodetische coördinaten $(\lambda, \varphi, h)$ naar loka
 			\begin{bmatrix}
 				E_{\star} \\ N_{\star} \\ U_{\star}
 			\end{bmatrix} =
+			R_1(\frac{\pi}{2} - \varphi) R_3(\frac{\pi}{2} + \lambda) =
 			\begin{bmatrix}
 				-\sin \lambda_{M} & \cos \lambda_{M} & 0 \\
 				-\sin \varphi_{M} \cos \lambda_{M} & -\sin \varphi_{M} \sin \lambda_{M} & \cos \varphi_{M} \\
@@ -288,7 +289,7 @@ Het transformeren van geodetische coördinaten $(\lambda, \varphi, h)$ naar loka
 				Y_{\star} \\
 				Z_{\star}
 			\end{bmatrix}
-			 =
+		 	= R_3(-(\frac{\pi}{2} + \lambda)) R_1(-(\frac{\pi}{2} - \varphi))  =
 			\begin{bmatrix}
 				-\sin \lambda_{M} & -\sin \varphi_{M} \cos \lambda_{M} & \cos \varphi_{M} \cos \lambda_{M} \\
 				\cos \lambda_{M} & -\sin \varphi_{M} \sin \lambda_{M} & \cos \varphi_{M} \sin \lambda_{M} \\
