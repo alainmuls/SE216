@@ -1,12 +1,12 @@
 
-## 3D Referentie Systemen
+## Systèmes de référence 3D
 
 - __\alert{ECI}, \darkblue{ECEF}, \terre{ENU}__
 
 \centering ![](./05-3DREFSYSTEMS/FIGS/ECI-ECEF-NEU-3.eps "")
 
 
-## 3D Referentie Systemen
+## Systèmes de référence 3D
 
 - __\alert{ECI}, \darkblue{ECEF}, \terre{ENU}__
 
