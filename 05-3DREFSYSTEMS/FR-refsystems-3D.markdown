@@ -27,11 +27,11 @@
             . . .
         
     + Définiton
-        -L'\burntorange{origine} coïncide avec le centre de masse $\oplus$ de la terre
-        -L'\burntorange{axe $Z$} coïncide avec l'axe moyen de rotation $PP'$\newline
+        -l'\burntorange{origine} coïncide avec le centre de masse $\oplus$ de la terre
+        -l'\burntorange{axe $Z$} coïncide avec l'axe moyen de rotation $PP'$\newline
             &rarr; Le pôle moyen $P$ est, par convention internationale, noté \burntorange{CIO (Conventional International Origin)}
-        - L'\burntorange{axe $X$} fait référence au méridien moyen de Greenwich, également connu sous le nom de \burntorange{meridian of origin} ou \burntorange{primier méridien}
-        - L'\burntorange{axe $Y$} se trouve dans le plan équatorial moyen et est orienté vers E90
+        -l'\burntorange{axe $X$} fait référence au méridien moyen de Greenwich, également connu sous le nom de \burntorange{meridian of origin} ou \burntorange{primier méridien}
+        -l'\burntorange{axe $Y$} se trouve dans le plan équatorial moyen et est orienté vers E90
 
 ## Systèmes de référence 3D
 
@@ -131,51 +131,52 @@
             $$N = \frac{a}{\sqrt{1 - e^2 \sin^2 \varphi}}$$
 
 
-## 3D Referentie Systemen
+## Systèmes de référence 3D
 
 - __Le référentiel Earth Centered Inertial (ECI)__
     + aussi connu comme le \darkgreen{Conventional Celestial Reference System (CCRS)}
     + utilisé pour
-        * beschrijven van de beweging van kunstmatige satellieten
-        * beschrijving van de locatie van hemellichamen
-    + Definitie
-        * \burntorange{oorsprong} valt samen met het massamiddelpunt $\oplus$ van de aarde
-        * \burntorange{$Z$-as} is de CIO
-        * \burntorange{$X$-as} wijst naar de lente-equinox $\gamma$ van J2000.0
-        * \burntorange{$Y$-as} ligt in het equatoriale vlak en voltooit het rechtshandige cartesiaanse systeem
-    + gerelateerd aan
-        * de richtingaanwijzer van uranografische coördinaten $(\alpha, \delta, r_\star)$
+        * description du mouvement d'un satellite 
+        * indiquer la direction d'un corps céleste
+    + Définition
+        -l'\burntorange{origine} coïncide avec le centre de masse $\oplus$ de la terre
+        -l'\burntorange{axe $Z$} est le CIO
+        -l'\burntorange{axe $X$} fait référence au méridien moyen de Greenwich, également connu sous le nom de \burntorange{meridian of origin} ou \burntorange{primier méridien}
+        - l'\burntorange{axe $Y$} est situé dans le plan équatorial et complète le système cartésien directe.
+        
+    + lié à
+        * l'indicateur de direction des coordonnées uranographiphes $(\alpha, \delta, r_\star)$
 
 
-## 3D Referentie Systemen
+## Systèmes de référence 3D
 
-- __Earth Centered Inertial (ECI) referentiesysteem__
+- __Le référentiel Earth Centered Inertial (ECI)__
 
 \centering ![](./05-3DREFSYSTEMS/FIGS/ECI.eps ""){width=50%}
 
 
-## 3D Referentie Systemen
+## Systèmes de référence 3D
 
-- __Het lokale geodetische of topografische frame__
-     + ook bekend als het \darkgreen{Local Geodetic (North, East, Up) System (NEU)}
-     + handig voor
-         * toegankelijk voor een waarnemer in punt $M$
-         * lokaal systeem gekoppeld aan de $ZZ'$-as
-     + Definitie
-         * \burntorange{oorsprong} valt samen met de lokale positie van de waarnemer $M$
-         * \burntorange{$N$-as} is gericht naar $N$, ligt in het lokale horizontale vlak
-         * \burntorange{$E$-as} is gericht naar $E$, ligt in het lokale horizontale vlak
-         * \burntorange{$U$-as} is gericht naar het zenit $Z$ en ligt op \newline
-            &rarr; de lokale verticale $v'$ (fysisch model aarde)  \newline
-            &rarr; lokale normale $n$ (mathematisch model aarde)
-     + gerelateerd aan
-         * richtingaanwijzer van horizontale coördinaten $(A_\star, \delta_\star, r_\star)$
-         * NEU systeem is linkshandig, dus een \alert{indirect systeem}
-         * Lokaal Geodetisch (North, East, Down) Systeem (NED) is \alert{direct systeem}
+- __Le référentiel géodésique local__
+     + aussi connu sous le nom \darkgreen{Local Geodetic (North, East, Up) System (NEU)}
+     + utilisé car
+         * accessible pour un observateur au point $M$
+         * système local associé à l'axe $ZZ'$
+     + Défintion
+         * l'\burntorange{origine} coïncide avec la position locale de l'observateur $M$
+         * l'\burntorange{axe $N$} est orienté vers $N$ et situé dans le plan horizontal local
+         * l'\burntorange{axe $E$} est orienté vers $E$ et situé dans le plan horizontal local
+         * l'\burntorange{axe $U$} est orienté vers le zénith $Z$ et coïncide avec \newline
+            &rarr; la verticale locale $v'$ (modèle physique de la terre)  \newline
+            &rarr; normale locale $n$ (modèle mathématique de la terre)
+     + lié à
+         * l'indicateur de direction des coordonnées horizontales $(A_\star, \delta_\star, r_\star)$
+         * le système NEU systeem est un \alert{système indirect}
+         * le référentiel géodésique local NED (North, East, Down) est un \alert{système direct}
          
 
-## 3D Referentie Systemen
+## Systèmes de référence 3D
 
-- __Het lokale geodetische of topocentrische frame__
+- __Le référentiel géodésique local__
 
 \centering ![](./05-3DREFSYSTEMS/FIGS/NEU.eps ""){width=45%}
