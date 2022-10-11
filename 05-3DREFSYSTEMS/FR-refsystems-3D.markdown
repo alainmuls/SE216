@@ -1,6 +1,6 @@
 ## Systèmes de référence 3D
 
-- Des \alert{indicateurs de direction 2D} &rarr; les \alert{référentiels 3D}
+- des \alert{indicateurs de direction 2D} &rarr; les \alert{référentiels 3D}
     + Évolution séparée de:
         - la planimétrie 2D
         - la composante de hauteur
