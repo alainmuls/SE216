@@ -41,7 +41,7 @@
      $$H = \frac{H^p}{\overline{g}}$$
      où $\overline{g}$ est la valeur moyenne de l'accélération de la pesanteur le long de la verticale $v''$ du point $M''$ et du géoïde
     + le calcul de $\overline{g}$ est basé sur des \alert{hypothèses}
-    + sont les \alert{"hauteurs au-dessus du niveau de la mer" (MSL)} naturels, c'est-à-dire les hauteurs au-dessus du géoïde. Par conséquent, elles ont une signification \alert{géométrique} et \alert{physique} inégalée
+    + sont les \alert{"hauteurs au-dessus du niveau de la mer" (MSL)} naturelles, c'est-à-dire les hauteurs au-dessus du géoïde. Par conséquent, elles ont une signification \alert{géométrique} et \alert{physique} bien différentes
 
 
 ## Hauteurs géodésiques
@@ -56,11 +56,11 @@ $$h = H + N$$
 \end{exampleblock}
 
 - les récepteurs GNSS, tels que GPS ou Galileo
-     + utilisé en un point $M''$ sur surface terrestre
+     + utilisés en un point $M''$ sur surface terrestre
      + effectuent leurs calculs sur l'ellipsoïde
      + obtiennent la \alert{hauteur $h_\text{GNSS}$} déterminée le long de la normale à l'ellipsoïde passant par $M''$ $\approx$ hauteur ellipsoïdale $h$
 
 
 ## Hauteurs géodésiques
 
-\centering ![](./04-GEODMODELS/FIGS/geodetic-heights.eps ""){width=65%}
+\centering ![](./04-GEODMODELS/FIGS/geodetic-heights.eps ""){width=60%}

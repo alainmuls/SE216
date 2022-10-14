@@ -21,7 +21,7 @@
 
 ## Pesanteur de la terre
 
- \centering ![](./04-GEODMODELS/FIGS/earth-gravitation.eps ""){width=72%}
+ \centering ![](./04-GEODMODELS/FIGS/earth-gravitation.eps ""){width=52%}
 
 
 ## Le potentiel de la pesanteur de la Terre
@@ -62,13 +62,13 @@
 - __Surfaces équipotentielles__
     + Considérons un objet $M$ avec une masse $m$
          * dérive son \alert{énergie potentielle} de l'attraction gravitationnelle de la Terre qui l'attire vers la Terre
-         * \alert{quantifier} cette énergie potentielle $\Leftrightarrow$ \burntorange{Hauteur}
+         * \alert{quantification} de cette énergie potentielle $\Leftrightarrow$ \burntorange{Hauteur}
 
             . . .
 
     + \darkgreen{Surfaces équipotentielles} de la pesanteur $W$
         * \alert{nombre infini} de surfaces de même potentiel \alert{$W = \text{C}^\text{te}$}
-             ![](./04-GEODMODELS/FIGS/gravity-equipot.eps "")
+             ![](./04-GEODMODELS/FIGS/gravity-equipot.eps ""){width=58%}
         * Surfaces équipotentielles  \alert{ne sont pas} parallèles
 
 ## Le potentiel de la pesanteur de la Terre

@@ -64,4 +64,4 @@ $$h = H + N$$
 
 ## De geodetische hoogten
 
-\centering ![](./04-GEODMODELS/FIGS/geodetic-heights.eps ""){width=65%}
+\centering ![](./04-GEODMODELS/FIGS/geodetic-heights.eps ""){width=60%}

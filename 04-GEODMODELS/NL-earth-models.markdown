@@ -126,7 +126,8 @@
 
 - __de 3 oppervlakken van de geodesie__ 
     
-    \centering ![](./04-GEODMODELS/FIGS/geodetic-models.eps "")
+    \centering ![](./04-GEODMODELS/FIGS/geodetic-models.eps ""){width=60%}
+
 
 
 
@@ -134,4 +135,4 @@
 
 - De __\darkblue{geoïde}__ gerefereerd naar de  __\darkgreen{ellipsoïde}__
     
-    \centering ![](./04-GEODMODELS/FIGS/540-geoid-nga.jpg ""){width=50%}
+    \centering ![](./04-GEODMODELS/FIGS/540-geoid-nga.jpg ""){width=45%}

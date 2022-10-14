@@ -68,7 +68,7 @@
 
 ## Surfaces de référence géodésiques
 
-- L'__\darkgreen{éllipsoïde de révolution}__
+- L'__\darkgreen{éllipsoïde (de révolution)}__
     + une forme mathématique simple et reproductible
         * introduit pour effectuer des calculs mathématiques tels que des mesures de distance ou des déterminations d'azimut
         * contre laquelle les coordonnées peuvent être référencées et
@@ -89,9 +89,9 @@
 
 ## Surfaces de référence géodésiques
 
-- L'__\darkgreen{éllipsoïde de révolution}__
+- L'__\darkgreen{éllipsoïde (de révolution)}__
 
-    \centering ![](./04-GEODMODELS/FIGS/ellipsoid.eps ""){width=30%}
+    \centering ![](./04-GEODMODELS/FIGS/ellipsoid.eps ""){width=35%}
 
     . . .
 
@@ -105,7 +105,7 @@
 
 ## Surfaces de référence géodésiques
 
-- L'__\darkgreen{éllipsoïde de révolution}__
+- L'__\darkgreen{éllipsoïde (de révolution)}__
     + quelques relations mathématiques utiles pour une ellipse:
         \begin{eqnarray*}
             e = \sqrt{\frac{a^2 - b^2}{a^2}} & \text{excentricité (numérique)  (excentricity)}  \\
@@ -128,7 +128,8 @@
 
 - __les 3 surfaces de la géodésie__
     
-    \centering ![](./04-GEODMODELS/FIGS/geodetic-models.eps "")
+    \centering ![](./04-GEODMODELS/FIGS/geodetic-models.eps ""){width=60%}
+
 
 
 
@@ -136,6 +137,6 @@
 
 - Le __\darkblue{geoïde}__ référencé à l'__\darkgreen{ellipsoïde}__
     
-    \centering ![](./04-GEODMODELS/FIGS/540-geoid-nga.jpg ""){width=50%}
+    \centering ![](./04-GEODMODELS/FIGS/540-geoid-nga.jpg ""){width=45%}
 
 

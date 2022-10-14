@@ -20,7 +20,7 @@
 
 ## Zwaartekracht van de aarde
 
- \centering ![](./04-GEODMODELS/FIGS/earth-gravitation.eps ""){width=72%}
+ \centering ![](./04-GEODMODELS/FIGS/earth-gravitation.eps ""){width=52%}
 
 
 ## Potentiaal van de zwaartekracht van de aarde
@@ -67,7 +67,7 @@
 
     + \darkgreen{Equipotentiaaloppervlakken} van zwaartekracht $W$
         * \alert{oneindig aantal} oppervlakken met dezelfde potentiaal \alert{$W = \text{C}^\text{te}$}
-             ![](./04-GEODMODELS/FIGS/gravity-equipot.eps "")
+             ![](./04-GEODMODELS/FIGS/gravity-equipot.eps ""){width=58%}
         * equipotentiaaloppervlakken zijn \alert{niet} evenwijdig
 
 ## Potentiaal van de zwaartekracht van de aarde
