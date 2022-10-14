@@ -61,7 +61,7 @@
 
 - __Surfaces équipotentielles__
     + Considérons un objet $M$ avec une masse $m$
-         * dérive son \alert{énergie potentielle} de l'attraction gravitationnelle de la Terre qui l'attire vers la Terre
+         * dérivation de son \alert{énergie potentielle} de l'attraction gravitationnelle de la Terre qui l'attire vers la Terre
          * \alert{quantification} de cette énergie potentielle $\Leftrightarrow$ \burntorange{Hauteur}
 
             . . .

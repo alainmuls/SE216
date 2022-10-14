@@ -1,8 +1,8 @@
 ## Surfaces de référence géodésiques
 
 - Différentes surfaces en géodésie
-     + sur lesquelles \alert{mesures ou observations} sont effectuées
-     + contre lesquelles des \alert{coordonnées horizontales} et \alert{verticales} sont déterminées
+     + sur lesquelles des \alert{mesures ou observations} sont effectuées
+     + à partir desquelles des \alert{coordonnées horizontales} et \alert{verticales} sont déterminées
 - les \alert{3 surfaces de la géodésie}
      + \alert{2 surfaces physiques ou réelles} accessibles pour effectuer des observations
      
@@ -46,7 +46,7 @@
 
 - Le __\darkblue{géoïde}__
     + \alert{surface équipotentielle mesurable} du champ de pesanteur le plus proche du MSL
-         * peut être "visualisé" en regardant un océan ouvert et non perturbé
+         * peut être "visualisée" en regardant un océan ouvert et non perturbé
          * semble être une surface lisse continue avec une légère courbure
 
             . . .
@@ -59,7 +59,7 @@
             . . .
 
     + transition \terre{surface terrestre} &rarr; \darkblue{géoïde}
-         * à partir de $M'' \rightarrow M'$ selon la ligne de pesanteur qui coupe le géoïde \alert{perpendiculaire}
+         * à partir de $M'' \rightarrow M'$ selon la ligne de pesanteur qui coupe le géoïde \alert{perpendiculairement}
 
             . . .
 
@@ -71,12 +71,12 @@
 - L'__\darkgreen{éllipsoïde (de révolution)}__
     + une forme mathématique simple et reproductible
         * introduit pour effectuer des calculs mathématiques tels que des mesures de distance ou des déterminations d'azimut
-        * contre laquelle les coordonnées peuvent être référencées et
+        * par rapport à laquelle les coordonnées peuvent être référencées et
         * des calculs géodésiques peuvent être effectués
 
              . . .
 
-    + base pour \alert{régional/global 3D RS}
+    + base pour le \alert{RS 3D régional/global}
 
          . . .
 
@@ -84,7 +84,7 @@
         * dont le demi-grand axe $a$ et le demi-petit axe $b$ sont sélectionnés pour s'adapter \alert{étroitement} à la forme du géoïde
         * le \alert{demi petit axe $b$} définit l'\alert{axe de rotation du modèle mathématique} de la terre, _proche de l'axe de rotation physique $PP'$ de la terre_
         * le \alert{demi grand axe $a$} détermine le rayon de l'équateur
-        * en faisant pivoter cette ellipse de \alert{180 degrés}
+        * en faisant pivoter cette éllipse de \alert{180 degrés}
 
 
 ## Surfaces de référence géodésiques
@@ -95,18 +95,18 @@
 
     . . .
 
-    * du \darkblue{geoid} &rarr; \darkgreen{ellipsoïde}
+    * du \darkblue{géoide} &rarr; \darkgreen{ellipsoïde}
          - à partir du point $M'$ du géoïde selon la normale $n$ sur l'ellipsoïde on obtient le point correspondant $M$ sur l'ellipsoïde
 
              . . .
 
-    * \alert{direction principale} pour chaque point de l'ellipsoïde est la \darkgreen{normale $n$}, perpendiculaire à l'ellipsoïde
+    * la \alert{direction principale} pour chaque point de l'ellipsoïde est la \darkgreen{normale $n$}, perpendiculaire à l'ellipsoïde
 
 
 ## Surfaces de référence géodésiques
 
 - L'__\darkgreen{éllipsoïde (de révolution)}__
-    + quelques relations mathématiques utiles pour une ellipse:
+    + quelques relations mathématiques utiles pour une éllipse:
         \begin{eqnarray*}
             e = \sqrt{\frac{a^2 - b^2}{a^2}} & \text{excentricité (numérique)  (excentricity)}  \\
             f = \frac{a - b}{a} & \text{aplatissement (flattening)}

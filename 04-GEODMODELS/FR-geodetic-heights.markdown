@@ -3,16 +3,16 @@
 - Généralités sur la définition des __Hauteurs__ (ou _Profondeurs_)
      + référencé à une surface d'origine (avec une hauteur nulle)
      + une variété de surfaces de référence existent
-     + la surface de référence la plus importante est le \textcolor{blue}{géoid} définissant une \alert{hauteur physique}
+     + la surface de référence la plus importante est le \textcolor{blue}{géoïde} définissant une \alert{hauteur physique}
 
      . . .
 
 - Détermination des __Hauteurs géodésiques__
-     + ont des significations \alert{physique} et \alert{géométrique} différentes
+     + ont des significations \alert{physiques} et \alert{géométriques} différentes
      + plusieurs systèmes de hauteur existent \dotfill{référence}
-         * systèmes de hauteur géopotentielle \dotfill{geoid}
-         * systèmes de hauteur orthométrique \dotfill{géoid}
-         * systèmes de hauteur \darkgreen{ellipsoidale} \darkgreen{\dotfill{ellipsoïde}}
+         * systèmes de hauteur géopotentielle \dotfill{géoïde}
+         * systèmes de hauteur orthométrique \dotfill{géoïde}
+         * systèmes de hauteur \darkgreen{éllipsoidale} \darkgreen{\dotfill{éllipsoïde}}
 
  
 
@@ -26,8 +26,8 @@
     + est la différence entre le potentiel de la pesanteur $W_{M'}$ du point correspondant $M'$ sur le géoïde et son propre potentiel de la pesanteur $W_{M''}$
      $$H^P = W_{M'} - W_{M''} = - \int_{M'}^{M''} dW = \int_{M'}^{M''} g dn$$
     + mesurée en `kgal.m` et constante sur la même surface équipotentielle. \newline
-       \tiny Le "gal" (galileo) unité d'accélération (1 centimètre par seconde au carré) \small
-    + Bien qu'elle n'ait \alert{pas de dimension de distance} et qu'elle soit mesurée \alert{le long de la ligne de force courbé} de la gravitation, c'est le critère naturel pour les hauteurs
+       \tiny Le "gal" (galileo) est une unité d'accélération (1 centimètre par seconde au carré) \small
+    + Bien qu'elle n'ait \alert{pas de dimension de distance} et qu'elle soit mesurée \alert{le long de la ligne de force courbée} de la gravitation, c'est la seule qui permet de naturellement définir le concept de hauteur
 
 
 ## Hauteurs géodésiques
