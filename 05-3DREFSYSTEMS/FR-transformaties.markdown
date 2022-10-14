@@ -1,16 +1,16 @@
-## Transformaties tussen 3D Referentie Systemen
+## Transformations entre les systèmes de référence 3D
 
-- __Transformatie tussen ECEF $\leftrightarrow$ \alert{ENU (!) systeem}__
+- __Transformation entre les systèmes ECEF $\leftrightarrow$ \alert{ENU (!)}__
 	![](./05-3DREFSYSTEMS/FIGS/ECEF2ENU.eps "")
 
 
-## Transformaties tussen 3D Referentie Systemen
+## Transformations entre les systèmes de référence 3D
 
-- __Transformatie tussen ECEF $\leftrightarrow$ \alert{ENU (!) systeem}__
-	1. conversie geodetisch $(\lambda, \varphi, h)$ naar cartesisch $(X, Y, Z)$
-		+ waarnemer $M$:  $(X_{M}, Y_{M}, Z_{M}) \leftrightarrow (\lambda_{M}, \varphi_{M}, h_{M})$
-		+ satelliet (het hemellichaam $\star$): $(X_{\star}, Y_{\star}, Z_{\star}) \leftrightarrow (\lambda_{\star}, \varphi_{\star}, h_{\star})$
-	2. transformatie $(X, Y, Z)_{\star} \rightarrow (E, N, U)_{\star}$
+- __Transformation entre les systèmes ECEF $\leftrightarrow$ \alert{ENU (!)}__
+	1. conversion coordonées géodésiques $(\lambda, \varphi, h)$ vers cartésiennes $(X, Y, Z)$
+		+ observateur $M$:  $(X_{M}, Y_{M}, Z_{M}) \leftrightarrow (\lambda_{M}, \varphi_{M}, h_{M})$
+		+ satellite (le corps céleste $\star$): $(X_{\star}, Y_{\star}, Z_{\star}) \leftrightarrow (\lambda_{\star}, \varphi_{\star}, h_{\star})$
+	2. transformation $(X, Y, Z)_{\star} \rightarrow (E, N, U)_{\star}$
 	
 		. . . 
 
@@ -33,15 +33,15 @@
 		\end{equation*}
 		\normalsize
 
-	3. conversie  in lokaal systeem
+	3. conversion en coordonnées locales
 		+ $(E_{\star}, N_{\star}, U_{\star})  \rightarrow (A_{\star}, z_{\star}, r_{\star})$
 
 
-## Transformaties tussen 3D Referentie Systemen
+## Transformations entre les systèmes de référence 3D
 
 - __Transformatie tussen ENU $\leftrightarrow$ ECEF systeem__
-	1. conversie geodetisch $(\lambda, \varphi, h)$ naar cartesisch $(X, Y, Z)$
-		+ waarnemer $M$:  $(X_{M}, Y_{M}, Z_{M}) \leftrightarrow (\lambda_{M}, \varphi_{M}, h_{M})$
+	1. conversion coordonées géodésiques $(\lambda, \varphi, h)$ vers cartésiennes $(X, Y, Z)$
+		+ observateur $M$:  $(X_{M}, Y_{M}, Z_{M}) \leftrightarrow (\lambda_{M}, \varphi_{M}, h_{M})$
 	2. $(E, N, U)_{\star} \rightarrow (X, Y, Z)_{\star}$
 		\scriptsize
 		\begin{equation*}
@@ -66,31 +66,31 @@
 			\end{bmatrix}
 		\end{equation*}
 		\normalsize
-	3. satelliet (het hemellichaam $\star$)
+	3. satellite (un corps céleste $\star$)
 		+ $(X_{\star}, Y_{\star}, Z_{\star}) \rightarrow (\lambda_{\star}, \varphi_{\star}, h_{\star})$
 
 
-## Transformaties tussen 3D Referentie Systemen
+## Transformations entre les systèmes de référence 3D
 
-- __Transformatie tussen ECEF $\leftrightarrow$ ECI systeem__
-	+ Dagelijkse rotatie van de aarde
-		* definities volgens IERS \newline
-			&rarr; \burntorange{gemiddelde zonnedag} bepaalt door  (veranderlijke) rotatie   aarde om   $PP'$ en ten opzichte van  gemiddelde zon $\odot_m$  \only<2>{\dotfill{\burntorange{$24^h$}}} \newline
-			&rarr; \burntorange{siderale dag} bepaalt door  dagelijkse rotatie   aarde  ten opzichte van  gemiddelde lenteequinox $\bar{\gamma}$ \only<2>{\dotfill{\burntorange{$23^h56^m04^s$}}}
+- __Transformation entre les systèmes ECEF $\leftrightarrow$ ECI__
+	+ Rotation quotidienne de la terre
+		* définitions de l'IERS \newline
+			&rarr; \burntorange{jour moyen} déterminé par la rotation (variable) de la terre autour de $PP'$ et par rapport au soleil moyen $\odot_m$  \only<2>{\dotfill{\burntorange{$24^h$}}} \newline
+			&rarr; \burntorange{jour sidéral} déterminé par la rotation quotidienne de la terre   par rapport à l'équinoxe de printemps moyen $\bar{\gamma}$ \only<2>{\dotfill{\burntorange{$23^h56^m04^s$}}}
 
 			![](./05-3DREFSYSTEMS/FIGS/duurtijdtropischjaar.eps ""){width=65%}
 
 
-## Transformaties tussen 3D Referentie Systemen
+## Transformations entre les systèmes de référence 3D
 
 - __Transformatie tussen ECEF $\leftrightarrow$ ECI systeem__
-	+ Dagelijkse rotatie van de aarde
-		* definities volgens IERS \newline
-			&rarr; \burntorange{tropisch jaar}  is tijdspanne waarin ecliptische lengte  zon toeneemt met $\degprint{360}$
+	+ rotation quotidienne de la terre
+		* définitions de l'IERS \newline
+			&rarr; \burntorange{l'année tropique}  période pendant laquelle la longitude écliptique du soleil augmente de $\degprint{360}$
 			\begin{eqnarray*}
-  			\numprint[tropisch~ jaar]{1} & = & \numprint[~middelbare ~ dagen]{365.24219879}
+  			\numprint[année~ tropique]{1} & = & \numprint[~jours ~ moyens]{365.24219879}
   			\\
-  			& = & \numprint[~siderale~ dagen]{366.24219879}
+  			& = & \numprint[~jours~ sidéraux]{366.24219879}
 			\end{eqnarray*}
 
 			&rarr; $\alpha = \frac{\degprint{360}}{\numprint{365.24219879}} = \dmsprint{0}{59}{08.330407} = \hmsprint{0}{03}{56.5554}$ \newline
