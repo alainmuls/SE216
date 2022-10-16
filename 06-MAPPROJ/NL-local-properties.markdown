@@ -57,7 +57,7 @@
     + Indicatrix van Tissot is een \alert{tool om de vervorming te karakteriseren} door het projecteren van een bolvormige / ellipsoïdale weergave van de aarde op een plat oppervlak
         * tweede vergelijking vertegenwoordigt \alert{een ellips na projectie} wat de projectie is van de \alert{eerste vergelijking} die een \alert{eenheidscirkel op de aarde} voorstelt
 
-            \centering ![](./06-MAPPROJ/FIGS/tissot2.eps ""){width=60%}
+            \centering ![](./06-MAPPROJ/FIGS/tissot2.eps ""){width=50%}
 
 
 ## Lokale eigenschappen van kaartprojecties

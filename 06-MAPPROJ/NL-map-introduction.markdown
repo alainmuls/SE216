@@ -39,7 +39,8 @@
     + Definitie van een \alert{ontwikkelbaar oppervlak}
         + is een oppervlak dat kan worden _uitgevouwen_ of _uitgerold_ tot een vlak of blad zonder \alert{uitrekken}, \alert{scheuren} of \alert{krimpen}
         + de \alert{cilinder}, \alert{kegel} en het \alert{vlak} zijn ontwikkelbare oppervlakken
-             ![](./06-MAPPROJ/FIGS/developable-surfaces.jpeg ""){width=60%}
+
+             \centering ![](./06-MAPPROJ/FIGS/developable-surfaces.jpeg ""){width=60%}
 
 ## Inleiding
 
@@ -53,7 +54,7 @@
             \text{Stap 2: \alert{conversie} polaire naar kaartcoördinaten:} & \left( \rho, \theta \right) \rightarrow \left( E, N \right)
         \end{array}$$
 
-        ![](./06-MAPPROJ/FIGS/cartorefsyst.eps ""){width=60%}
+        \centering ![](./06-MAPPROJ/FIGS/cartorefsyst.eps ""){width=55%}
 
 
 ## Inleiding

@@ -18,23 +18,27 @@
 ## Transformatie tussen geodetische datums
 
 - __Helmert transformatie tussen (Geodetische) Datums__
+
     \centering ![](./06-MAPPROJ/FIGS/datum-diff.png ""){width=80%}
 
 
 ## Transformatie tussen geodetische datums
 
 - __Helmert transformatie tussen (Geodetische) Datums__
+
     \centering ![](./06-MAPPROJ/FIGS/local-wgs84-datum.png "")
 
 ## Transformatie tussen geodetische datums
 
 - __Helmert transformatie tussen (Geodetische) Datums__
-    \centering ![](./06-MAPPROJ/FIGS/coordshift.gif ""){width=80%}
+
+    \centering ![](./06-MAPPROJ/FIGS/coordshift.gif ""){width=60%}
 
 ## Transformatie tussen geodetische datums
 
 - __Helmert transformatie tussen (Geodetische) Datums__
-    \hspace*{-10mm} ![](./06-MAPPROJ/FIGS/coordtransf.eps ""){width=90%}
+
+    \centering ![](./06-MAPPROJ/FIGS/coordtransf.eps ""){width=70%}
 
 
 ## Transformatie tussen geodetische datums
@@ -129,10 +133,12 @@
 ## Transformatie tussen geodetische datums
 
 - __Helmert transformatie tussen (Geodetische) Datums__
+
     \centering ![](./06-MAPPROJ/FIGS/helmert.eps "")
 
 
 ## Transformatie tussen geodetische datums
 
 - __Transformatie tussen (Geodetische) Datums__
-    \centering ![](./06-MAPPROJ/FIGS/coordtransf.eps ""){width=90%}
+
+    \centering ![](./06-MAPPROJ/FIGS/coordtransf.eps ""){width=70%}

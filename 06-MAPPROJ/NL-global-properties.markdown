@@ -2,7 +2,7 @@
 
 - __Cylindrische kaartprojectie__
     + ontwikkelbaar oppervlak is een \alert{cilinder} (rakend of snijdend)
-        ![](./06-MAPPROJ/FIGS/cylindrical1.png "")
+        \centering ![](./06-MAPPROJ/FIGS/cylindrical1.png ""){width=80%}
 
         . . .
 
@@ -18,7 +18,7 @@
 - __Cylindrische kaartprojectie__
     + ontwikkelbaar oppervlak is een \alert{cilinder} (rakend of snijdend)
 
-        \centering ![](./06-MAPPROJ/FIGS/cylindrical.jpg ""){width=40%}
+        \centering ![](./06-MAPPROJ/FIGS/cylindrical.jpg ""){width=37%}
 
 
 ## Globale eigenschappen van kaartprojecties
@@ -44,14 +44,14 @@
      + conische en azimuthale projectie worden in 2 fasen uitgevoerd
         + van \alert{geografische coördinaten} &rarr; \alert{polaire coördinaten}: $(\lambda, \varphi) \rightarrow (\theta, \rho)$
         + gevolgd door \alert{polaire coördinaten} &rarr; \alert{kaartcoördinaten}: $(\theta, \rho) \rightarrow (E, N)$
-            ![](./06-MAPPROJ/FIGS/cartorefsyst.eps ""){width=80%}
+            \centering ![](./06-MAPPROJ/FIGS/cartorefsyst.eps ""){width=80%}
 
 ## Globale eigenschappen van kaartprojecties
 
 - __Conische of kegelkaartprojectie__
     + ontwikkelbaar oppervlak is een \alert{kegel} (rakend of snijdend)
 
-        ![](./06-MAPPROJ/FIGS/conic_12.eps ""){width=90%}
+        \centering ![](./06-MAPPROJ/FIGS/conic_12.eps ""){width=90%}
 
     + Globale eigenschappen
         $$\begin{array}{rcl}
@@ -104,7 +104,7 @@
 
 - __Azimuthale kaartprojectie__
     + \alert{stereografische} projectie &rarr; projectiepunt bevindt zich aan de andere kant van de aarde dan het vlak
-        ![](./06-MAPPROJ/FIGS/Stereographic-Projection.png "")
+        ![](./06-MAPPROJ/FIGS/Stereographic-Projection.png ""){width=80%}
 
 
 ## Globale eigenschappen van kaartprojecties
@@ -116,7 +116,7 @@
 ## Globale eigenschappen van kaartprojecties
 
 - __Azimuthale kaartprojectie__
-    ![](./06-MAPPROJ/FIGS/antartica.jpg "")
+    ![](./06-MAPPROJ/FIGS/antartica.jpg ""){width=80%}
 
 
 ## Globale eigenschappen van kaartprojecties
