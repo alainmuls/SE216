@@ -29,7 +29,7 @@
         . . .
 
         - ajouté en tant que \alert{couche} de \alert{données cartographiques thématiques} &rarr; donc \alert{non projeté}
-        
+
         ![](./06-MAPPROJ/FIGS/icon-maps-layers2.png ""){width=80%}
 
 
@@ -44,17 +44,17 @@
 ## Introduction
 
 - __Projections cartographiques ou cartographie__
-    - le \alert{sphere} et l'\alert{ellipsoïde (de révolution)}
+    - la \alert{sphere} et l'\alert{ellipsoïde (de révolution)}
         + sont des surfaces \alert{non} développables
-        + toute projection de celui-ci sur un plan introduit des \alert{déformations}
+        + toute projection de celle-ci sur un plan introduit des \alert{déformations}
 
         $$\begin{array}{ll}
-             \text{Étape 1: coord. géographiques vers polaires:} & \left( \lambda, \varphi \right) \rightarrow \left( \rho, \theta \right) \\
-             \text{Étape 2: coord. polaires vers cartographiques:} & \left( \rho, \theta \right) \rightarrow \left( E, N \right)
+             \text{Étape 1: \alert{projection} coordonnées géographiques vers polaires:} & \left( \lambda, \varphi \right) \rightarrow \left( \rho, \theta \right) \\
+             \text{Étape 2: \alert{conversion} coordonnées polaires vers cartographiques:} & \left( \rho, \theta \right) \rightarrow \left( E, N \right)
         \end{array}$$
 
-        ![](./06-MAPPROJ/FIGS/cartorefsyst.eps ""){width=70%}
-    
+        ![](./06-MAPPROJ/FIGS/cartorefsyst.eps ""){width=60%}
+
 
 ## Introduction
 
@@ -75,6 +75,6 @@
              . . .
 
         * __\alert{Aspect de la projection cartographique}__: basé sur l'orientation de l'axe de la surface auxiliaire \newline
-            &rarr; \blue{direct} \dotfill{$PP' \simeq$ as AS} \newline
-            &rarr; \blue{transverse} \dotfill{$PP' \perp$ as AS} \newline
+            &rarr; \blue{direct} \dotfill{$PP' \simeq$ axe AS} \newline
+            &rarr; \blue{transverse} \dotfill{$PP' \perp$ axe AS} \newline
             &rarr; \blue{oblique} \dotfill{other}

@@ -18,29 +18,33 @@
 ## Transformation entre datums géodésiques
 
 - __Transformation de Helmert entre les datums (géodésiques)__
-    \centering ![](./06-MAPPROJ/FIGS/datum-diff.png "")
+
+    \centering ![](./06-MAPPROJ/FIGS/datum-diff.png ""){width=80%}
 
 
 ## Transformation entre datums géodésiques
 
 - __Transformation de Helmert entre les datums (géodésiques)__
+
     \centering ![](./06-MAPPROJ/FIGS/local-wgs84-datum.png "")
 
 ## Transformation entre datums géodésiques
 
 - __Transformation de Helmert entre les datums (géodésiques)__
-    \centering ![](./06-MAPPROJ/FIGS/coordshift.gif "")
+
+    \centering ![](./06-MAPPROJ/FIGS/coordshift.gif ""){width=60%}
+{width=80%}
+## Transformation entre datums géodésiques
+
+- __Transformation de Helmert entre les datums (géodésiques)__
+
+    \centering ![](./06-MAPPROJ/FIGS/coordtransf.eps ""){width=70%}
+
 
 ## Transformation entre datums géodésiques
 
 - __Transformation de Helmert entre les datums (géodésiques)__
-    \hspace*{-10mm} ![](./06-MAPPROJ/FIGS/coordtransf.eps ""){width=110%}
-
-
-## Transformation entre datums géodésiques
-
-- __Transformation de Helmert entre les datums (géodésiques)__
-    + \alert{Bursa-Wolf} se fait autour du centre de l'ellipsoïde 
+    + \alert{Bursa-Wolf} se fait autour du centre de l'ellipsoïde
 
     \scriptsize
 
@@ -84,7 +88,7 @@
     + \alert{Molodensky-Badekas} forme de la transformation de Helmert qui introduit un centre de gravité local autour duquel la transformation est effectuée
 
     \tiny
-    
+
     $$\hspace*{-16mm}\left[
       \begin{array}[h]{c}
         X \\ Y \\ Z
@@ -129,10 +133,12 @@
 ## Transformation entre datums géodésiques
 
 - __Transformation de Helmert entre les datums (géodésiques)__
+
     \centering ![](./06-MAPPROJ/FIGS/helmert.eps "")
 
 
 ## Transformation entre datums géodésiques
 
 - __Transformation de Helmert entre les datums (géodésiques)__
-    \hspace*{-10mm} ![](./06-MAPPROJ/FIGS/coordtransf.eps ""){width=110%}
+
+    \centering ![](./06-MAPPROJ/FIGS/coordtransf.eps ""){width=70%}

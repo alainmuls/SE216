@@ -18,29 +18,33 @@
 ## Transformatie tussen geodetische datums
 
 - __Helmert transformatie tussen (Geodetische) Datums__
-    \centering ![](./06-MAPPROJ/FIGS/datum-diff.png "")
+
+    \centering ![](./06-MAPPROJ/FIGS/datum-diff.png ""){width=80%}
 
 
 ## Transformatie tussen geodetische datums
 
 - __Helmert transformatie tussen (Geodetische) Datums__
+
     \centering ![](./06-MAPPROJ/FIGS/local-wgs84-datum.png "")
 
 ## Transformatie tussen geodetische datums
 
 - __Helmert transformatie tussen (Geodetische) Datums__
-    \centering ![](./06-MAPPROJ/FIGS/coordshift.gif "")
+
+    \centering ![](./06-MAPPROJ/FIGS/coordshift.gif ""){width=60%}
 
 ## Transformatie tussen geodetische datums
 
 - __Helmert transformatie tussen (Geodetische) Datums__
-    \hspace*{-10mm} ![](./06-MAPPROJ/FIGS/coordtransf.eps ""){width=110%}
+
+    \centering ![](./06-MAPPROJ/FIGS/coordtransf.eps ""){width=70%}
 
 
 ## Transformatie tussen geodetische datums
 
 - __Helmert transformatie tussen (Geodetische) Datums__
-    + \alert{Bursa-Wolf} implementatie is rond het centrum van de ellipsoïde 
+    + \alert{Bursa-Wolf} implementatie is rond het centrum van de ellipsoïde
 
     \scriptsize
 
@@ -84,7 +88,7 @@
     + \alert{Molodensky-Badekas} vorm van de Helmert-transformatie introduceert een lokaal zwaartekrachtcentrum waaromheen de transformatie wordt uitgevoerd
 
     \tiny
-    
+
     $$\hspace*{-16mm}\left[
       \begin{array}[h]{c}
         X \\ Y \\ Z
@@ -129,10 +133,12 @@
 ## Transformatie tussen geodetische datums
 
 - __Helmert transformatie tussen (Geodetische) Datums__
+
     \centering ![](./06-MAPPROJ/FIGS/helmert.eps "")
 
 
 ## Transformatie tussen geodetische datums
 
 - __Transformatie tussen (Geodetische) Datums__
-    \hspace*{-10mm} ![](./06-MAPPROJ/FIGS/coordtransf.eps ""){width=110%}
+
+    \centering ![](./06-MAPPROJ/FIGS/coordtransf.eps ""){width=70%}

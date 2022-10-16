@@ -14,8 +14,8 @@
 
 - __Qualité des projections cartographiques__
     + éléments correspondants
-        
-        ![](./06-MAPPROJ/FIGS/correspondentie.eps ""){width=60%}
+
+        \centering ![](./06-MAPPROJ/FIGS/correspondentie.eps ""){width=60%}
 
         . . .
 
@@ -30,8 +30,8 @@
 - __Qualité des projections cartographiques__
     + Lemme de Tissot
         * dans \alert{deux points correspondants} existe au moins \alert{une paire de tangentes correspondantes} à \alert{courbes correspondantes} qui sont et restent \alert{perpendiculaires}
-            
-            ![](./06-MAPPROJ/FIGS/lemmatissot.eps "")
+
+            \centering ![](./06-MAPPROJ/FIGS/lemmatissot.eps "")
 
         * tangentes à ces courbes &rarr; \alert{directions principales}
         * module linéaire le long des directions principales &rarr; \alert{modules principaux $m_1$}, \alert{$m_2$}
@@ -41,14 +41,14 @@
 
 - __Qualité des projections cartographiques__
     + relation entre \alert{module linéaire $m$} le long d'une direction arbitraire et \alert{modules principaux}
-        
-        ![](./06-MAPPROJ/FIGS/lineairevergroting.eps ""){width=70%}
-            
+
+        \centering ![](./06-MAPPROJ/FIGS/lineairevergroting.eps ""){width=60%}
+
         . . .
 
         + analyse des déformations locales en $M$
             $$m^2 = {m_1}^2 \cos^2 \alpha + {m_2}^2 \sin^2 \alpha$$
-            $$\frac{1}{m^2} = \frac{1}{{m_1}^2} \cos^2 \alpha_P + \frac{1}{{m_2}^2} \sin^2 \alpha_P$$  
+            $$\frac{1}{m^2} = \frac{1}{{m_1}^2} \cos^2 \alpha_P + \frac{1}{{m_2}^2} \sin^2 \alpha_P$$
 
 
 ## Propriétés locales des projections cartographiques
@@ -56,8 +56,8 @@
 - __Qualité des projections cartographiques__
     + L'Indicatrix de Tissot est un \alert{outil pour caractériser la déformation} en projetant une représentation sphérique/ellipsoïdale de la Terre sur une surface plane
         * la deuxième équation représente \alert{une ellipse après projection} qui est la projection de la \alert{première équation} représentant un \alert{cercle unitaire sur la terre}
-        
-            ![](./06-MAPPROJ/FIGS/tissot2.eps ""){width=60%}
+
+            \centering ![](./06-MAPPROJ/FIGS/tissot2.eps ""){width=60%}
 
 
 ## Propriétés locales des projections cartographiques
@@ -68,7 +68,7 @@
         * déformation d'angle &rarr; \alert{$\displaystyle \Delta \alpha = \frac{m_2-m_1}{m_2+m_1} \sin (2 \alpha)$} \newline
         * déformation de surface &rarr; \alert{$\displaystyle \mu = \frac{\pi m_1 m_2}{\pi} = m_1 m_2$}
 
-        . . . 
+        . . .
 
     + Interprétation de l'indicatrix de Tissot
         * projection \alert{conforme}  &rarr; \alert{Indicatrix $\doteq$ cercle}
