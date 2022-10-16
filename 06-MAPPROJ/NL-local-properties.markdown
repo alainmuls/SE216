@@ -14,8 +14,8 @@
 
 - __Kwaliteit van kaartprojecties__
     + corresponderende elementen
-        
-        ![](./06-MAPPROJ/FIGS/correspondentie.eps ""){width=60%}
+
+        \centering ![](./06-MAPPROJ/FIGS/correspondentie.eps ""){width=60%}
 
         . . .
 
@@ -30,7 +30,9 @@
 - __Kwaliteit van kaartprojecties__
     + Lemma van Tissot
         * in \alert{twee corresponderende punten} bestaat tenminste \alert{een paar corresponderende raaklijnen} aan \alert{corresponderende krommen} die \alert{loodrecht} zijn en blijven
-            ![](./06-MAPPROJ/FIGS/lemmatissot.eps "")
+
+            \centering ![](./06-MAPPROJ/FIGS/lemmatissot.eps "")
+
         * raaklijnen aan deze krommen &rarr; \alert{hoofdrichtingen}
         * lineaire modulus langs hoofdrichtingen &rarr; \alert{hoofdmoduli $m_1$}, \alert{$m_2$}
 
@@ -39,14 +41,14 @@
 
 - __Kwaliteit van kaartprojecties__
     + verband tussen \alert{lineaire modulus $m$} langs willekeurige richting en \alert{hoofdmoduli}
-        
-        ![](./06-MAPPROJ/FIGS/lineairevergroting.eps ""){width=70%}
-            
+
+        \centering ![](./06-MAPPROJ/FIGS/lineairevergroting.eps ""){width=60%}
+
         . . .
 
         + analyse van lokale vervormingen rond $M$
             $$m^2 = {m_1}^2 \cos^2 \alpha + {m_2}^2 \sin^2 \alpha$$
-            $$\frac{1}{m^2} = \frac{1}{{m_1}^2} \cos^2 \alpha_P + \frac{1}{{m_2}^2} \sin^2 \alpha_P$$  
+            $$\frac{1}{m^2} = \frac{1}{{m_1}^2} \cos^2 \alpha_P + \frac{1}{{m_2}^2} \sin^2 \alpha_P$$
 
 
 ## Lokale eigenschappen van kaartprojecties
@@ -54,8 +56,8 @@
 - __Kwaliteit van kaartprojecties__
     + Indicatrix van Tissot is een \alert{tool om de vervorming te karakteriseren} door het projecteren van een bolvormige / ellipsoïdale weergave van de aarde op een plat oppervlak
         * tweede vergelijking vertegenwoordigt \alert{een ellips na projectie} wat de projectie is van de \alert{eerste vergelijking} die een \alert{eenheidscirkel op de aarde} voorstelt
-        
-            ![](./06-MAPPROJ/FIGS/tissot2.eps ""){width=60%}
+
+            \centering ![](./06-MAPPROJ/FIGS/tissot2.eps ""){width=60%}
 
 
 ## Lokale eigenschappen van kaartprojecties
@@ -66,7 +68,7 @@
         * hoekvervorming &rarr; \alert{$\displaystyle \Delta \alpha = \frac{m_2-m_1}{m_2+m_1} \sin (2 \alpha)$} \newline
         * oppervlaktevervorming &rarr; \alert{$\displaystyle \mu = \frac{\pi m_1 m_2}{\pi} = m_1 m_2$}
 
-        . . . 
+        . . .
 
     + Interpretatie van Tissot's indicatrix
         * \alert{conforme} projectie &rarr; \alert{Indicatrix $\doteq$ cirkel}

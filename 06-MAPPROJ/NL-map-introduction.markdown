@@ -29,7 +29,7 @@
         . . .
 
         * toegevoegd als \alert{laag} van \alert{thematische kaartgegevens} &rarr; dus \alert{niet geprojecteerd}
-        
+
         ![](./06-MAPPROJ/FIGS/icon-maps-layers2.png ""){width=80%}
 
 
@@ -49,12 +49,12 @@
         + elke projectie ervan op een vlak zal het beeld \alert{vervormen}
 
         $$\begin{array}{ll}
-            \text{Stap 1: geografische naar polaire coördinaten:} & \left( \lambda, \varphi \right) \rightarrow \left( \rho, \theta \right) \\
-            \text{Stap 2: polaire naar kaartcoördinaten:} & \left( \rho, \theta \right) \rightarrow \left( E, N \right)
+            \text{Stap 1: \alert{projectie} geografische naar polaire coördinaten:} & \left( \lambda, \varphi \right) \rightarrow \left( \rho, \theta \right) \\
+            \text{Stap 2: \alert{conversie} polaire naar kaartcoördinaten:} & \left( \rho, \theta \right) \rightarrow \left( E, N \right)
         \end{array}$$
 
-        ![](./06-MAPPROJ/FIGS/cartorefsyst.eps "")
-    
+        ![](./06-MAPPROJ/FIGS/cartorefsyst.eps ""){width=60%}
+
 
 ## Inleiding
 
@@ -78,4 +78,3 @@
          &rarr; \blue{direct} \dotfill{$PP' \simeq$ as AS} \newline
          &rarr; \blue{transversaal} \dotfill{$PP' \perp$ as AS} \newline
          &rarr; \blue{schuin} \dotfill{overig}
-
