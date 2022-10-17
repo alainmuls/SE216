@@ -25,7 +25,7 @@
 	+ \burntorange{Temps Atomique International} (TAI) \dotfill{\alert{fysisch}}
 		* moyenne pondérée de plus de 500 horloges atomiques (>50 laboratoria)
 		* échelle uniforme et stable
-		* différence actuelle de \alert{plusieurs secondes}  avec les échelles de temps astronomique telle que l'UT
+		* différence actuelle de \alert{plusieurs secondes}  avec les échelles de temps astronomique telles que l'UT
 
 			. . .
 
