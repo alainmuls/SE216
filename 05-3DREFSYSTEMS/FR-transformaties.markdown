@@ -76,14 +76,14 @@
 	+ Rotation quotidienne de la terre
 		* définitions de l'IERS \newline
 			&rarr; \burntorange{jour moyen} déterminé par la rotation (variable) de la terre autour de $PP'$ et par rapport au soleil moyen $\odot_m$  \only<2>{\dotfill{\burntorange{$24^h$}}} \newline
-			&rarr; \burntorange{jour sidéral} déterminé par la rotation quotidienne de la terre   par rapport à l'équinoxe de printemps moyen $\bar{\gamma}$ \only<2>{\dotfill{\burntorange{$23^h56^m04^s$}}}
+			&rarr; \burntorange{jour sidéral} déterminé par la rotation quotidienne de la terre par rapport à l'équinoxe de printemps moyen $\bar{\gamma}$ \only<2>{\dotfill{\burntorange{$23^h56^m04^s$}}}
 
 			![](./05-3DREFSYSTEMS/FIGS/duurtijdtropischjaar.eps ""){width=65%}
 
 
 ## Transformations entre les systèmes de référence 3D
 
-- __Transformatie tussen ECEF $\leftrightarrow$ ECI systeem__
+- __Transformation entre les systèmes ECEF $\leftrightarrow$ ECI__
 	+ rotation quotidienne de la terre
 		* définitions de l'IERS \newline
 			&rarr; \burntorange{l'année tropique}  période pendant laquelle la longitude écliptique du soleil augmente de $\degprint{360}$
