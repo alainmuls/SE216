@@ -1,0 +1,116 @@
+\documentclass[12pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+
+\usepackage[french,dutch]{babel}
+%\usepackage[dutch]{linguabe}
+% \usepackage[dutch]{linguabe}
+% \usepackage[french]{taal}
+\usepackage[dutch]{taal}
+
+\usepackage{kmssoinc}
+\usepackage{rotating}
+\usepackage{enumerate}
+\usepackage{enumitem}
+\usepackage{paralist}
+\usepackage{array}
+
+\newcommand{\datum}{3 \taal{Novembre}{November} 2022}
+\newcommand{\prom}{176 POL}
+\newcommand{\cursus}{SE115}
+\newcommand{\typetest}{\so}
+\newcommand{\nummer}{1}
+
+\newcounter{saveenumi}
+%\newcounter{saveenumi}
+
+\usepackage{array,booktabs,makecell}
+\renewcommand\theadfont{\bfseries}% bold tabular headers
+\renewcommand\theadalign{cc}% centred tabular headers
+\renewcommand\theadgape{}% booktabs rules already add vertical spacing
+
+\begin{document}
+
+% \header{} \ondervraging{\cursus}{\typetest}
+
+\header{} \ondervraging{\cursus}{\typetest}{\nummer}
+
+
+\DeclareGraphicsExtensions{.pdf,.png,.eps,.jpg,.gif}
+
+
+% \cbl{ \taal{La cote pour la théorie sera réduite à 12, la cote pour l'exercice à 8 points. \\ Les résultats des calculs seront formatés suivant l'énoncé.}{De kwotering voor de theorie wordt gereduceerd tot 12, de kwotering voor de oefening tot 8 punten. \\ De resultaten van de berekeningen worden geformatteerd volgens de opgave.}}
+
+
+\section*{ \taal{Théorie}{Theorie}}
+
+
+\begin{enumerate}
+
+
+\item \taal{Enumérez les indicateurs de direction principaux, donnez le nom correct pour chacun, donnez les symbôles utilisés et leur portée et clarifiez à quelle fin ces indicateurs de direction sont utilisés}{Som de belangrijkste richtingsindicatoren op, geef voor ieder de correcte benaming, de gebruikte symbolen en hun bereik en verduidelijk waartoe deze richtingsindicatoren gebruikt worden.}
+
+
+\item \taal{
+    \begin{enumerate}[label=\alph*.]
+        \item xxx.
+        \item Déterminez la relation entre les éléments dans le plan équatorial.
+    \end{enumerate}
+}{
+    \begin{enumerate}[label=\alph*.]
+        \item Vervolledig de figuur~\ref{fig:navtriangle} in bijlage, zowel op de hemelsfeer als in het evenaarsvlak (vergeet niet uw naam te vermelden op de figuur).
+        \item Bepaal het verband tussen de elementen in het evenaarsvlak.
+    \end{enumerate}
+}
+
+% \item \taal{Quels plans interviennent dans le détermination des points cardinaux? Comment détermine-t-on les points cardinaux?}{Welke vlakken komen tussen bij de bepaling van de windrichtingen? Hoe worden de windrichtingen bepaald?}
+
+% \item \taal{Discuter des cas où la loxodromie coïncide avec l'orthodromie.}{}
+
+\item \taal{FR}{Geef alle definities van het meridiaanvlak van een waarnemer en geef alle mogelijke opdelingen van dit meridiaanvlak.}
+
+\item \taal{FR}{
+    \begin{enumerate}
+        \item De bepaling van een loxodroom steunt op de volgende vergelijkingen:
+        \begin{equation*}
+            \begin{array}{rcl}
+                \displaystyle ln \left[ \tan \left( \frac{\varphi}{2} + \frac{\pi}{4} \right) \right] &=& \frac{\lambda}{\tan A} + \mbox{C} \\
+                \displaystyle s_{MN} &=& \frac{R_\oplus}{\cos A} \left| \varphi_N - \varphi_M \right|
+            \end{array}
+        \end{equation*}
+        Leg uit hoe deze vergelijkingen u toelaten de rechtstreekse loxodroom tussen de punten $M$ en $N$ op de hemelsfeer te bekomen.
+
+        \item Bespreek het geval waar het azimut \hdegprint{W}{90} bedraagt.
+    \end{enumerate}
+}
+
+\end{enumerate}
+
+
+\newpage{}
+
+\section*{\taal{Exercice}{Oefening}}
+
+% \taal{Dans le cadre de la gestion de la crise dans la Mer de Chine du Sud, un navire de réapprovisionnement quitte le territoire américain de}{In het kader van de crisis in de Zuidchinese Zee, vertrekt er een bevoorradingsschip van het Amerikaanse territorium} \textsc{Guam} (\hdmsprint{N}{13}{27}{40.0}, \hdmsprint{\textbf{E}}{144}{46}{29.5}) \taal{le long d'un grand cercle vers le port canadien de}{langsheen een grootcirkel naar de Canadese haven van} \textsc{Vancouver} (\hdmsprint{N}{49}{17}{08.9}, \hdmsprint{\textbf{W}}{123}{09}{07.8}).
+
+% \begin{enumerate}
+% \item \taal{Avec quelle précision (en mètres) les positions vous sont-elles approximativement données}{Met welke precisie (in meter) zijn de posities u benaderd gegeven}~?
+% \item \taal{Calculez la distance (en km) le long de la navigation en grand cercle plannifiée (entière)}{Bereken de afstand (in km) langsheen de geplande (volledige) grootcirkelnavigatie}.
+% \item \taal{Calculez l'azimut de départ de la navigation}{Bereken het vertrekazimut van de navigatie}.
+% \item \taal{Calculez (à la minute près) le temps théorique local à}{Bereken (op de minuut na) de theoretische lokale tijd in} \textsc{Vancouver} \taal{si il est exactement midi à}{als het exact middag is in} \textsc{Guam}.
+% \item \taal{Quelquepart pendant la navigation vous atteignez déjà une première fois la latitude exacte de}{Ergens tijdens de navigatie bereikt u reeds een eerste keer de exacte breedtegraad van} \textsc{Vancouver}. \taal{A ce moment-là, le commandant de bord reçoit la directive d'immédiatement interrompre sa navigation en grand cercle initiale et de passer vers une navigation le long du cercle parallèle pour rejoindre}{Op dat ogenblik krijgt de boordcommandant de richtlijn om onmiddellijk de initiële grootcirkel navigatie te onderbreken en over te gaan tot een navigatie langsheen de parallelcirkel om} \textsc{Vancouver} \taal{de cette façon alternative. Calculez la distance totale (en km) de cette navigation alternative, ainsi que l'azimut juste avant de passer à la navigation en cercle parallèle}{op deze alternatieve wijze te bereiken. Bereken de totale afstand (in km) van deze alternatieve navigatie, alsook de azimut net voor er wordt overgegaan tot de parallelcirkel navigatie}.
+% \end{enumerate}
+
+
+\profsign{}
+
+\newpage
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.95\textwidth]{./nav-triangle.eps}
+    \caption{NAME:}
+    \label{fig:navtriangle}
+\end{figure}
+
+\end{document}
