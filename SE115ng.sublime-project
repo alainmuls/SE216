@@ -35,7 +35,7 @@
 				"auto",
 				".svn"
 			],
-			"path": "$project_path",
+			"path": ".",
 		}
 	],
    "build_systems":
