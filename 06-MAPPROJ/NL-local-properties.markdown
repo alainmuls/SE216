@@ -15,9 +15,9 @@
 - __Kwaliteit van kaartprojecties__
     + corresponderende elementen
 
-        \centering ![](./06-MAPPROJ/FIGS/correspondentie.eps ""){width=60%}
+    \centering ![](./06-MAPPROJ/FIGS/correspondentie.eps ""){width=40%}
 
-        . . .
+    . . .
 
     * Definitie van vervormingen
         * \alert{lineaire modulus} $m = \lim_{s \rightarrow 0} \frac{s_p}{s}$ &rarr; \alert{$m = \frac{ds_P}{ds}$}
@@ -31,7 +31,7 @@
     + Lemma van Tissot
         * in \alert{twee corresponderende punten} bestaat tenminste \alert{een paar corresponderende raaklijnen} aan \alert{corresponderende krommen} die \alert{loodrecht} zijn en blijven
 
-            \centering ![](./06-MAPPROJ/FIGS/lemmatissot.eps "")
+        \centering ![](./06-MAPPROJ/FIGS/lemmatissot.eps ""){width=60%}
 
         * raaklijnen aan deze krommen &rarr; \alert{hoofdrichtingen}
         * lineaire modulus langs hoofdrichtingen &rarr; \alert{hoofdmoduli $m_1$}, \alert{$m_2$}
@@ -42,13 +42,13 @@
 - __Kwaliteit van kaartprojecties__
     + verband tussen \alert{lineaire modulus $m$} langs willekeurige richting en \alert{hoofdmoduli}
 
-        \centering ![](./06-MAPPROJ/FIGS/lineairevergroting.eps ""){width=60%}
+    \centering ![](./06-MAPPROJ/FIGS/lineairevergroting.eps ""){width=40%}
 
-        . . .
+    . . .
 
-        + analyse van lokale vervormingen rond $M$
-            $$m^2 = {m_1}^2 \cos^2 \alpha + {m_2}^2 \sin^2 \alpha$$
-            $$\frac{1}{m^2} = \frac{1}{{m_1}^2} \cos^2 \alpha_P + \frac{1}{{m_2}^2} \sin^2 \alpha_P$$
+    - analyse van lokale vervormingen rond $M$
+        $$m^2 = {m_1}^2 \cos^2 \alpha + {m_2}^2 \sin^2 \alpha$$
+        $$\frac{1}{m^2} = \frac{1}{{m_1}^2} \cos^2 \alpha_P + \frac{1}{{m_2}^2} \sin^2 \alpha_P$$
 
 
 ## Lokale eigenschappen van kaartprojecties
@@ -57,7 +57,7 @@
     + Indicatrix van Tissot is een \alert{tool om de vervorming te karakteriseren} door het projecteren van een bolvormige / ellipsoïdale weergave van de aarde op een plat oppervlak
         * tweede vergelijking vertegenwoordigt \alert{een ellips na projectie} wat de projectie is van de \alert{eerste vergelijking} die een \alert{eenheidscirkel op de aarde} voorstelt
 
-            \centering ![](./06-MAPPROJ/FIGS/tissot2.eps ""){width=50%}
+            \centering ![](./06-MAPPROJ/FIGS/tissot2.eps ""){width=45%}
 
 
 ## Lokale eigenschappen van kaartprojecties

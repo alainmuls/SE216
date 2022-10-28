@@ -50,7 +50,7 @@
 - Exemple 4: Cylindrical - direct - equal-area
 - Exemple 5: Conic - direct - equidistant (along meridian)
 - Exemple 6: Cylindrical - direct - equal-area
-- Exemple 7: Azimuthal - direct - equidistant (along meridian)
+- Exemple 7: Azimuthal - transverse - equidistant (along meridian)
 - Exemple 8: Azimuthal - direct - equal-area
 - Exemple 9: Universal Transverse Mercator (UTM) &rarr; \alert{NATO standard}
 

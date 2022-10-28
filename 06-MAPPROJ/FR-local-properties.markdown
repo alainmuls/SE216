@@ -15,9 +15,9 @@
 - __Qualité des projections cartographiques__
     + éléments correspondants
 
-        \centering ![](./06-MAPPROJ/FIGS/correspondentie.eps ""){width=60%}
+    \centering ![](./06-MAPPROJ/FIGS/correspondentie.eps ""){width=40%}
 
-        . . .
+    . . .
 
     * Definition des déformations
         * \alert{module linéaire} $m = \lim_{s \rightarrow 0} \frac{s_p}{s}$ &rarr; \alert{$m = \frac{ds_P}{ds}$}
@@ -31,7 +31,7 @@
     + Lemme de Tissot
         * dans \alert{deux points correspondants} existe au moins \alert{une paire de tangentes correspondantes} à \alert{courbes correspondantes} qui sont et restent \alert{perpendiculaires}
 
-            \centering ![](./06-MAPPROJ/FIGS/lemmatissot.eps "")
+        \centering ![](./06-MAPPROJ/FIGS/lemmatissot.eps ""){width=60%}
 
         * tangentes à ces courbes &rarr; \alert{directions principales}
         * module linéaire le long des directions principales &rarr; \alert{modules principaux $m_1$}, \alert{$m_2$}
@@ -42,13 +42,13 @@
 - __Qualité des projections cartographiques__
     + relation entre \alert{module linéaire $m$} le long d'une direction arbitraire et \alert{modules principaux}
 
-        \centering ![](./06-MAPPROJ/FIGS/lineairevergroting.eps ""){width=60%}
+    \centering ![](./06-MAPPROJ/FIGS/lineairevergroting.eps ""){width=40%}
 
-        . . .
+    . . .
 
-        + analyse des déformations locales en $M$
-            $$m^2 = {m_1}^2 \cos^2 \alpha + {m_2}^2 \sin^2 \alpha$$
-            $$\frac{1}{m^2} = \frac{1}{{m_1}^2} \cos^2 \alpha_P + \frac{1}{{m_2}^2} \sin^2 \alpha_P$$
+    - analyse des déformations locales en $M$
+        $$m^2 = {m_1}^2 \cos^2 \alpha + {m_2}^2 \sin^2 \alpha$$
+        $$\frac{1}{m^2} = \frac{1}{{m_1}^2} \cos^2 \alpha_P + \frac{1}{{m_2}^2} \sin^2 \alpha_P$$
 
 
 ## Propriétés locales des projections cartographiques
@@ -57,7 +57,7 @@
     + L'Indicatrix de Tissot est un \alert{outil pour caractériser la déformation} en projetant une représentation sphérique/ellipsoïdale de la Terre sur une surface plane
         * la deuxième équation représente \alert{une ellipse après projection} qui est la projection de la \alert{première équation} représentant un \alert{cercle unitaire sur la terre}
 
-            \centering ![](./06-MAPPROJ/FIGS/tissot2.eps ""){width=60%}
+            \centering ![](./06-MAPPROJ/FIGS/tissot2.eps ""){width=45%}
 
 
 ## Propriétés locales des projections cartographiques

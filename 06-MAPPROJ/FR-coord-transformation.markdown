@@ -19,7 +19,7 @@
 
 - __Transformation de Helmert entre les datums (géodésiques)__
 
-    \centering ![](./06-MAPPROJ/FIGS/datum-diff.png ""){width=80%}
+  \centering ![](./06-MAPPROJ/FIGS/datum-diff.png ""){width=80%}
 
 
 ## Transformation entre datums géodésiques
@@ -33,7 +33,7 @@
 - __Transformation de Helmert entre les datums (géodésiques)__
 
     \centering ![](./06-MAPPROJ/FIGS/coordshift.gif ""){width=60%}
-{width=80%}
+
 ## Transformation entre datums géodésiques
 
 - __Transformation de Helmert entre les datums (géodésiques)__
