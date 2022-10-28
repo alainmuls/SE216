@@ -4,12 +4,14 @@
 PANDOC=/usr/bin/pandoc
 PDFLATEX=/usr/bin/pdflatex
 PDFNUP=~/bin/pdfnup
+PDFJAM=/usr/bin/pdfjam
 PDF-PRESENTER-CONSOLE=/usr/bin/pdf-presenter-console
 TABLENOS=~/.local/bin/pandoc-tablenos
 FIGNOS=~/.local/bin/pandoc-fignos
 COLFILTER=~/.local/bin/columnfilter.py
 THEOREMFILTER=~/.local/bin/pandoc-theorem-exe
 CP=/bin/cp
+MV=/bin/mv
 
 HANDOUT=90-HANDOUTS
 
@@ -33,7 +35,7 @@ all: $(PDFSLIDE)
 $(PDFSLIDE): $(MD_FILES) $(DEP) $(ROOTDIR)/$(PAPER).mdfiles
 	$(PANDOC) -st beamer -V theme:$(THEME) -V lang:en-EN --filter $(COLFILTER) $(MD_FILES) -o $(PDFSLIDE)
 	mkdir -p $(HANDOUT)
-	$(CP) $(PDFSLIDE) $(HANDOUT)/$(PDFSLIDE)
+	$(MV) $(PDFSLIDE) $(HANDOUT)/$(PDFSLIDE)
 
 run: $(PDFSLIDE)
 	$(PDF-PRESENTER-CONSOLE) $(PDFSLIDE)
@@ -44,7 +46,7 @@ handout: $(PDFHANDOUT)
 $(PDFHANDOUT): $(PAPER).pdf
 	echo $(PDFHANDOUT)
 	mkdir -p $(HANDOUT)
-	$(PDFNUP) --nup 1x2 --no-landscape --pdfauthor $(AUTHOR) --pdftitle $(TITLE) --pdfsubject $(PAPER) --outfile $(HANDOUT) --suffix 2x1 $(PAPER).pdf
+	$(PDFJAM) --nup 1x2 --no-landscape --pdfauthor $(AUTHOR) --pdftitle $(TITLE) --pdfsubject $(PAPER) --outfile $(HANDOUT) --suffix 2x1 $(PAPER).pdf
 
 clean:
 	rm -f $(PDFSLIDE)
