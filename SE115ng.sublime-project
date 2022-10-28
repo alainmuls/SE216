@@ -35,50 +35,50 @@
 				"auto",
 				".svn"
 			],
-			"path": "~/Documents/CURSUSSEN/SE115ng",
+			"path": "$project_path",
 		}
 	],
    "build_systems":
     [
         {
                 "name": "NL: create course PDF",
-                "shell_cmd": "make -C ~/Documents/CURSUSSEN/SE115ng -f Makefile.NLtex2pdf",
+                "shell_cmd": "make -C $project_path -f Makefile.NLtex2pdf",
         },
         {
                 "name": "NL: clean course PDF",
-                "shell_cmd": "make -C ~/Documents/CURSUSSEN/SE115ng -f Makefile.NLtex2pdf cleanall",
+                "shell_cmd": "make -C $project_path -f Makefile.NLtex2pdf cleanall",
         },
         {
                 "name": "FR: create course PDF",
-                "shell_cmd": "make -C ~/Documents/CURSUSSEN/SE115ng -f Makefile.FRtex2pdf",
+                "shell_cmd": "make -C $project_path -f Makefile.FRtex2pdf",
         },
         {
                 "name": "FR: clean course PDF",
-                "shell_cmd": "make -C ~/Documents/CURSUSSEN/SE115ng -f Makefile.FRtex2pdf cleanall",
+                "shell_cmd": "make -C $project_path -f Makefile.FRtex2pdf cleanall",
         },
         {
                 "name": "SE115ng: create NL slides",
-                "shell_cmd": "cd ~/Documents/CURSUSSEN/SE115ng; make -f Makefile NLslides",
+                "shell_cmd": "cd $project_path; make -f Makefile NLslides",
         },
         {
                 "name": "SE115ng: clean NL slides",
-                "shell_cmd": "cd ~/Documents/CURSUSSEN/SE115ng; make -f Makefile NLslidesclean",
+                "shell_cmd": "cd $project_path; make -f Makefile NLslidesclean",
         },
         {
                 "name": "SE115ng: create NL handouts",
-                "shell_cmd": "cd ~/Documents/CURSUSSEN/SE115ng; make -f Makefile NLhandout",
+                "shell_cmd": "cd $project_path; make -f Makefile NLhandout",
         },
         {
                 "name": "SE115ng: create FR slides",
-                "shell_cmd": "cd ~/Documents/CURSUSSEN/SE115ng; make -f Makefile FRslides",
+                "shell_cmd": "cd $project_path; make -f Makefile FRslides",
         },
         {
                 "name": "SE115ng: clean FR slides",
-                "shell_cmd": "cd ~/Documents/CURSUSSEN/SE115ng; make -f Makefile FRslidesclean",
+                "shell_cmd": "cd $project_path; make -f Makefile FRslidesclean",
         },
         {
                 "name": "SE115ng: create FR handouts",
-                "shell_cmd": "cd ~/Documents/CURSUSSEN/SE115ng; make -f Makefile FRhandout",
+                "shell_cmd": "cd $project_path; make -f Makefile FRhandout",
         },
 	{
 		"file_regex": "^[ ]*File \"(...*?)\", line ([0-9]*)",
