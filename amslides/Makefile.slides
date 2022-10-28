@@ -30,12 +30,11 @@ TITLE="SE115 - Military Geodesy"
 # PDFBASENAME := $(basename $(PAPER))
 
 
-all: $(PDFSLIDE)
+all: $(HANDOUT)/$(PDFSLIDE)
 
-$(PDFSLIDE): $(MD_FILES) $(DEP) $(ROOTDIR)/$(PAPER).mdfiles
-	$(PANDOC) -st beamer -V theme:$(THEME) -V lang:en-EN --filter $(COLFILTER) $(MD_FILES) -o $(PDFSLIDE)
+$(HANDOUT)/$(PDFSLIDE): $(MD_FILES) $(DEP) $(ROOTDIR)/$(PAPER).mdfiles
 	mkdir -p $(HANDOUT)
-	$(MV) $(PDFSLIDE) $(HANDOUT)/$(PDFSLIDE)
+	$(PANDOC) -st beamer -V theme:$(THEME) -V lang:en-EN --filter $(COLFILTER) $(MD_FILES) -o $(HANDOUT)/$(PDFSLIDE)
 
 run: $(PDFSLIDE)
 	$(PDF-PRESENTER-CONSOLE) $(PDFSLIDE)
@@ -43,13 +42,12 @@ run: $(PDFSLIDE)
 # rule for creating handout
 handout: $(PDFHANDOUT)
 
-$(PDFHANDOUT): $(PAPER).pdf
-	echo $(PDFHANDOUT)
-	mkdir -p $(HANDOUT)
-	$(PDFJAM) --nup 1x2 --no-landscape --pdfauthor $(AUTHOR) --pdftitle $(TITLE) --pdfsubject $(PAPER) --outfile $(HANDOUT) --suffix 2x1 $(PAPER).pdf
+$(PDFHANDOUT): $(HANDOUT)/$(PAPER).pdf
+	$(PDFJAM) --nup 1x2 --no-landscape --pdfauthor $(AUTHOR) --pdftitle $(TITLE) --pdfsubject $(PAPER) --outfile $(HANDOUT) --suffix 2x1 $(HANDOUT)/$(PAPER).pdf
 
 clean:
-	rm -f $(PDFSLIDE)
+	rm -f $(HANDOUT)/$(PAPER).pdf
+	rm -f $(HANDOUT)/$(PAPER)-2x1.pdf
 
 files:
 	@echo "----------------"

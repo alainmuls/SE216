@@ -57,19 +57,35 @@
                 "shell_cmd": "make -C ~/Documents/CURSUSSEN/SE115ng -f Makefile.FRtex2pdf cleanall",
         },
         {
-                "name": "SE115ng: create all slides",
-                "shell_cmd": "cd ~/Documents/CURSUSSEN/SE115ng; make -f Makefile slides",
+                "name": "SE115ng: create NL slides",
+                "shell_cmd": "cd ~/Documents/CURSUSSEN/SE115ng; make -f Makefile NLslides",
         },
         {
-                "name": "SE115ng: create all handouts",
-                "shell_cmd": "cd ~/Documents/CURSUSSEN/SE115ng; make -f Makefile handout",
+                "name": "SE115ng: clean NL slides",
+                "shell_cmd": "cd ~/Documents/CURSUSSEN/SE115ng; make -f Makefile NLslidesclean",
         },
-		{
-			"file_regex": "^[ ]*File \"(...*?)\", line ([0-9]*)",
-			"name": "Anaconda Python Builder",
-			"selector": "source.python",
-			"shell_cmd": "\"python\" -u \"$file\"",
-		},
+        {
+                "name": "SE115ng: create NL handouts",
+                "shell_cmd": "cd ~/Documents/CURSUSSEN/SE115ng; make -f Makefile NLhandout",
+        },
+        {
+                "name": "SE115ng: create FR slides",
+                "shell_cmd": "cd ~/Documents/CURSUSSEN/SE115ng; make -f Makefile FRslides",
+        },
+        {
+                "name": "SE115ng: clean FR slides",
+                "shell_cmd": "cd ~/Documents/CURSUSSEN/SE115ng; make -f Makefile FRslidesclean",
+        },
+        {
+                "name": "SE115ng: create FR handouts",
+                "shell_cmd": "cd ~/Documents/CURSUSSEN/SE115ng; make -f Makefile FRhandout",
+        },
+	{
+		"file_regex": "^[ ]*File \"(...*?)\", line ([0-9]*)",
+		"name": "Anaconda Python Builder",
+		"selector": "source.python",
+		"shell_cmd": "\"python\" -u \"$file\"",
+	},
 	],
     "settings": {
 		"buildview.enabled": true,
