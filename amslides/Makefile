@@ -21,6 +21,10 @@ NLclean:
 	@echo "\nCleaning NL course\n"
 	$(MAKE) -f Makefile.NLtex2pdf cleanall
 
+FRclean:
+	@echo "\nCleaning FR course\n"
+	$(MAKE) -f Makefile.FRtex2pdf cleanall
+
 slides:
 	@echo "Processing markdown files:"
 		for file in $(MDBASENAMES); \
