@@ -292,3 +292,7 @@ SE115ng-NL-*.pdf
 SE115ng-FR-*.pdf
 SE115ng-EN-*.pdf
 Output/*
+
+
+ltxout/SE115ng.NL.pdf
+ltxout/SE115ng.FR.pdf
