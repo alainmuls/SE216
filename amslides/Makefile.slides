@@ -18,8 +18,8 @@ HANDOUT=90-HANDOUTS
 # PAPER=$(PAPER).pdf
 MD_FILES=$(shell cat $(ROOTDIR)/$(PAPER).mdfiles)
 
-DEP=$(shell find ./$(ROOTDIR) -name "*.sty" -o -name "*.jpg" -o -name "*.png" -o -name "*.eps")
-PDFSLIDE=$(PAPER).pdf
+DEP=$(shell find $(ROOTDIR) -name "*.sty" -o -name "*.jpg" -o -name "*.png" -o -name "*.eps")
+PDFSLIDE=./$(HANDOUT)/$(PAPER).pdf
 PDFHANDOUT=./$(HANDOUT)/$(PAPER)-2x1.pdf
 
 THEME=RMA
@@ -29,25 +29,21 @@ TITLE="SE115 - Military Geodesy"
 # ROOTDIR := $(dir $(PAPER))
 # PDFBASENAME := $(basename $(PAPER))
 
+all: $(PDFSLIDE)
 
-all: $(HANDOUT)/$(PDFSLIDE)
-
-$(HANDOUT)/$(PDFSLIDE): $(MD_FILES) $(DEP) $(ROOTDIR)/$(PAPER).mdfiles
+$(PDFSLIDE): $(MD_FILES) $(DEP) $(ROOTDIR)/$(PAPER).mdfiles
 	mkdir -p $(HANDOUT)
-	$(PANDOC) -st beamer -V theme:$(THEME) -V lang:en-EN --filter $(COLFILTER) $(MD_FILES) -o $(HANDOUT)/$(PDFSLIDE)
-
-run: $(PDFSLIDE)
-	$(PDF-PRESENTER-CONSOLE) $(PDFSLIDE)
+	$(PANDOC) -st beamer -V theme:$(THEME) -V lang:en-EN --filter $(COLFILTER) $(MD_FILES) -o $(PDFSLIDE)
 
 # rule for creating handout
 handout: $(PDFHANDOUT)
 
-$(PDFHANDOUT): $(HANDOUT)/$(PAPER).pdf
-	$(PDFJAM) --nup 1x2 --no-landscape --pdfauthor $(AUTHOR) --pdftitle $(TITLE) --pdfsubject $(PAPER) --outfile $(HANDOUT) --suffix 2x1 $(HANDOUT)/$(PAPER).pdf
+$(PDFHANDOUT): $(PDFSLIDE)
+	$(PDFJAM) --nup 1x2 --no-landscape --pdfauthor $(AUTHOR) --pdftitle $(TITLE) --pdfsubject $(PAPER) --outfile $(HANDOUT) --suffix 2x1 $(PDFSLIDE)
 
 clean:
-	rm -f $(HANDOUT)/$(PAPER).pdf
-	rm -f $(HANDOUT)/$(PAPER)-2x1.pdf
+	rm -f $(PDFSLIDE)
+	rm -f $(PDFHANDOUT)
 
 files:
 	@echo "----------------"
