@@ -5,8 +5,8 @@
 \usepackage[french,dutch]{babel}
 %\usepackage[dutch]{linguabe}
 % \usepackage[dutch]{linguabe}
-% \usepackage[french]{taal}
-\usepackage[dutch]{taal}
+\usepackage[french]{taal}
+%\usepackage[dutch]{taal}
 
 \usepackage{kmssoinc}
 \usepackage{rotating}
@@ -91,18 +91,32 @@
 
 \section*{\taal{Exercice}{Oefening}}
 
-% \taal{Dans le cadre de la gestion de la crise dans la Mer de Chine du Sud, un navire de réapprovisionnement quitte le territoire américain de}{In het kader van de crisis in de Zuidchinese Zee, vertrekt er een bevoorradingsschip van het Amerikaanse territorium} \textsc{Guam} (\hdmsprint{N}{13}{27}{40.0}, \hdmsprint{\textbf{E}}{144}{46}{29.5}) \taal{le long d'un grand cercle vers le port canadien de}{langsheen een grootcirkel naar de Canadese haven van} \textsc{Vancouver} (\hdmsprint{N}{49}{17}{08.9}, \hdmsprint{\textbf{W}}{123}{09}{07.8}).
-
-% \begin{enumerate}
-% \item \taal{Avec quelle précision (en mètres) les positions vous sont-elles approximativement données}{Met welke precisie (in meter) zijn de posities u benaderd gegeven}~?
-% \item \taal{Calculez la distance (en km) le long de la navigation en grand cercle plannifiée (entière)}{Bereken de afstand (in km) langsheen de geplande (volledige) grootcirkelnavigatie}.
-% \item \taal{Calculez l'azimut de départ de la navigation}{Bereken het vertrekazimut van de navigatie}.
-% \item \taal{Calculez (à la minute près) le temps théorique local à}{Bereken (op de minuut na) de theoretische lokale tijd in} \textsc{Vancouver} \taal{si il est exactement midi à}{als het exact middag is in} \textsc{Guam}.
-% \item \taal{Quelquepart pendant la navigation vous atteignez déjà une première fois la latitude exacte de}{Ergens tijdens de navigatie bereikt u reeds een eerste keer de exacte breedtegraad van} \textsc{Vancouver}. \taal{A ce moment-là, le commandant de bord reçoit la directive d'immédiatement interrompre sa navigation en grand cercle initiale et de passer vers une navigation le long du cercle parallèle pour rejoindre}{Op dat ogenblik krijgt de boordcommandant de richtlijn om onmiddellijk de initiële grootcirkel navigatie te onderbreken en over te gaan tot een navigatie langsheen de parallelcirkel om} \textsc{Vancouver} \taal{de cette façon alternative. Calculez la distance totale (en km) de cette navigation alternative, ainsi que l'azimut juste avant de passer à la navigation en cercle parallèle}{op deze alternatieve wijze te bereiken. Bereken de totale afstand (in km) van deze alternatieve navigatie, alsook de azimut net voor er wordt overgegaan tot de parallelcirkel navigatie}.
-% \end{enumerate}
+\taal{Un avion de ligne décolle depuis \textsc{San Francisco} en direction de l'aéroport international de \textsc{Sydney}. Après quelques heures de vol, plusieurs problèmes techniques surviennent et forcent les pilotes à atterir sur une île au milieu de l'océan pacifique.} {NL}
+\begin{itemize}
+    \item \textsc{San Francisco} International Airport: \hdmsprint{\textbf{N}}{37}{37}{13.7}, \hdmsprint{\textbf{W}}{151}{10}{32.7}
+    \item \textsc{Sydney} International Airport: \hdmsprint{\textbf{S}}{33}{56}{43.3}, \hdmsprint{\textbf{E}}{151}{10}{32.7}
+\end{itemize}
 
 
-\profsign{}
+\begin{enumerate}
+ \item \taal{Avec quelle précision (en mètres) les positions des aéroports vous sont-elles approximativement données}{Met welke precisie (in meter) zijn de posities van de luchthaven u benaderd gegeven}~?
+\item \taal{Calculez la distance (en km) entre les deux aéroports suivant la navigation la plus courte}{Bereken de afstand (in km) tussent de twee luchthaven langsheen de korste navigatie}.
+\item \taal{Calculez l'azimut de départ de la navigation}{Bereken het vertrekazimut van de navigatie}.
+\item \taal{Calculez (à la minute près) le temps théorique local à}{Bereken (op de minuut na) de theoretische lokale tijd in} \textsc{Sydney} \taal{si il est exactement midi à}{als het exact middag is in} \textsc{San Fransisco}.
+\item \taal{Les pilotes utilisent le lever du soleil pour déterminer la latitude de l'île. Ils observent le soleil se lever à un azimut de $A_{obs}=xxx^\circ$.\\ Déterminez la latitude de l'île sachant que la déclinaison du soleil est $\delta_\odot=-15^\circ17'31''$ }{NL}
+\item \taal{Etant donné qu'au moment de l'observation, on a $GST=$ et $\alpa_\odot=$.\\ Déterminez la longitude de l'île.}{NL}
+\end{enumerate}
+
+\section*{\taal{Hypothèses et données supplémentaires}{Hypotheses en aanvullende gegevens}}
+\begin{compactenum}
+
+\item \taal{La Terre est supposée être une sphère parfaite, avec une circonférence d'exactement}{De Aarde wordt verondersteld een volmaakte bol te zijn, met een omtrek van exact} \numprint[\kilo\meter]{40000}.
+
+\item \taal{Le vol se déroule au \textit{niveau moyen des mers}, ce qui correspond à la surface de la sphère parfaite sur laquelle la circonférence mentionnée ci-dessus est mesurée.}{De vlucht speelt zich af op het \textit{gemiddelde zeeniveau}, hetgeen overeenkomt met het oppervlak van de volmaakte bol waarop de hierboven vermelde omtrek wordt gemeten.}
+
+\end{compactenum}
+
+\profrepsign{}
 
 \newpage
 
