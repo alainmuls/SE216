@@ -80,12 +80,6 @@
                 "name": "SE115ng: create FR handouts",
                 "shell_cmd": "cd $project_path; make -f Makefile FRhandout",
         },
-	{
-		"file_regex": "^[ ]*File \"(...*?)\", line ([0-9]*)",
-		"name": "Anaconda Python Builder",
-		"selector": "source.python",
-		"shell_cmd": "\"python\" -u \"$file\"",
-	},
 	],
     "settings": {
 		"buildview.enabled": true,
