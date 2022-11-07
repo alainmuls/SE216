@@ -58,7 +58,7 @@
         },
         {
                 "name": "SE115ng: create NL slides",
-                "shell_cmd": "cd $project_path; make -f Makefile NLslides",
+                "shell_cmd": "cd $project_path; make -f Makefile.xfig2eps; make -f Makefile NLslides",
         },
         {
                 "name": "SE115ng: clean NL slides",
@@ -70,7 +70,7 @@
         },
         {
                 "name": "SE115ng: create FR slides",
-                "shell_cmd": "cd $project_path; make -f Makefile FRslides",
+                "shell_cmd": "cd $project_path; make -f Makefile.xfig2eps; make -f Makefile FRslides",
         },
         {
                 "name": "SE115ng: clean FR slides",
@@ -80,7 +80,11 @@
                 "name": "SE115ng: create FR handouts",
                 "shell_cmd": "cd $project_path; make -f Makefile FRhandout",
         },
-	],
+       	{
+                "name": "SE115ng: make all figures",
+                "shell_cmd": "cd $project_path; make -f Makefile.xfig2eps",
+        },
+     ],
     "settings": {
 		"buildview.enabled": true,
 		"buildview.scroll": "bottom",
