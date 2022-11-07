@@ -1,20 +1,19 @@
 
-# Ruimtegeodesie \newline Kepler beweging van satellieten
+# Géodésie spatiale \newline Mouvement des satellites de Kepler
+## Principes de la géodésie spatiale
 
-## Principes van de Ruimtegeodesie
-
-- __Probleemstelling__: 2 problemen &rarr; door het oplossen van een \alert{multilateratie} of \alert{multiangulatie} techniek[^1]
-    + $\vec{R}_k = \vec{R}^j - \vec{R}_k^j$ &rarr; positie waarnemer, of het \alert{navigatieprobleem}
-    + $\vec{R}^j = \vec{R}_k + \vec{R}_k^j$ &rarr; positie hemellichaam, of  \alert{efemeriden probleem}
+- __Problématique__: 2 problèmes &rarr; en résolvant une technique de \alert{multilatération} ou de \alert{mutli-angulation}[^1]
+    + $\vec{R}_k = \vec{R}^j - \vec{R}_k^j$ &rarr; position de l'observateur, ou le \alert{problème de navigation}
+    + $\vec{R}^j = \vec{R}_k + \vec{R}_k^j$ &rarr; position du corps céleste, of  \alert{problème des éphémérides}
 
         ![](./07-KEPLER/FIGS/ruimtegeodprinc.eps ""){width=40%}
 
 
-## Principes van de Ruimtegeodesie
+## Principes de la géodésie spatiale
 
-- __Probleemstelling__: 2 problemen &rarr; door het oplossen van een \alert{multilateratie} of \alert{multiangulatie} techniek[^1]
-    + $\vec{R}_k = \vec{R}^j - \vec{R}_k^j$ &rarr; positie waarnemer, of het \alert{navigatieprobleem}
-    + $\vec{R}^j = \vec{R}_k + \vec{R}_k^j$ &rarr; positie hemellichaam, of  \alert{efemeriden probleem}
+- __Problématique__: 2 problèmes &rarr; en résolvant une technique de \alert{multilatération} ou de \alert{mutli-angulation}[^1]
+    + $\vec{R}_k = \vec{R}^j - \vec{R}_k^j$ &rarr; position de l'observateur, ou \alert{problème de navigation}
+    + $\vec{R}^j = \vec{R}_k + \vec{R}_k^j$ &rarr; position du corps céleste, ou \alert{problème des éphémérides}
     
     [columns]
 
@@ -24,47 +23,47 @@
     
     [column=0.75]
 
-    + __\alert{Probleem: hoe meten van $\vec{R}_k^j$} ?__ 
+    + __\alert{Problème: comment mesurer $\vec{R}_k^j$} ?__ 
 
         . . .
 
-        * geen \alert{vector}-metingen &rarr; enkel scalaire afstandsmetingen
-        *  navigatieprobleem &rarr; metingen naar meerdere satellieten (4 voor GNSS want 3D+T)
-        *  efemeriden probleem &rarr; metingen vanuit meerdere meetstations
-
+        * pas de mesure \alert{vectorielle} &rarr; uniquement des mesures de distances scalaires
+        *  problème de navigation &rarr; mesures vers plusieurs satellites (4 pour GNSS car 3D+T)
+        *  problèmes des éphémérides &rarr; mesures depuis plusieurs stations de mesures
+        
     [/columns]
 
 
-[^1]: Snijding van positielijnen bepaald door afstandsmetingen / hoekmetingen
+[^1]: Intersection des lignes de positions déterminée par des mesures de distances / d'angles
 
-## Het twee lichamen probleem (of Kepler probleem)
+## Le problème des deux corps (ou le problème de Kepler)
 
-- __Vertrekbasis (hypothesen)__
-    + bepaling van het orbiet van een \alert{puntmassa $m$}
-    + onder invloed van de \alert{gravitationele aantrekking} van een \alert{puntmassa $M$}
-    + rationele mechanica toepassen in een \alert{inertiële ruimte}
-- __Bewegingsvergelijking__
+- __Base de départ (hypothèses)__
+    + détermination de l'obite d'une \alert{masse ponctuelle $m$}
+    + sous l'influence du \alert{travail gravitationnelle} d'une \alert{masse ponctuelle $M$} 
+    + mécanique rationelle appliquée dans un \alert{espace inertiel}
+- __Équations du mouvement__
 
     \hspace*{30mm}\alert{$\ddot{\vec{x}} = \nabla V$}
-    + met:  
-        * $\ddot{\vec{x}}$ ... de versnellingsvector van $m$ in  inertieel stelsel $(O,x,y,z)$
-        * $V$ ... gravitatiepotentiaal van $M$  \newline
-            &rarr; gradiënt $\nabla V$ is gericht volgens lijn $m$ -- $M$ \newline
-            &rarr; voor de ideale aarde $M$: \alert{$V = \frac{GM}{r} = \frac{\mu}{r}$}, met $r$ afstand $m$-$M$
+    + avec:  
+        * $\ddot{\vec{x}}$ ... le vecteur vitesse de $m$ dans le système inertiel $(O,x,y,z)$
+        * $V$ ... le potentiel gravitationnel de $M$  \newline
+            &rarr; le gradient $\nabla V$ est dirigé suivant la ligne $m$ -- $M$ \newline
+            &rarr; pour la terre idéale $M$: \alert{$V = \frac{GM}{r} = \frac{\mu}{r}$}, avec $r$ la distance $m$-$M$
 
         . . .
         
-    + Soort vergelijking ? 
+    + Type d'équation? 
 
         . . .
 
-    + Hoeveel integratieconstanten ?
+    + Combien de constante d'intégration ?
 
  
-## Het twee lichamen probleem (of Kepler probleem)
+## Le problème des deux corps (ou le problème de Kepler)
 
-- __Bewegingsvergelijkingen__
-    + Omvorming van vectoriële differentiaalvergelijking van orde 2 &rarr; stelsel van 6 scalaire differentiaalvergelijking van orde 1
+- __Équations du mouvement__
+    + Transformation d'une équation différentielle vectorielle d'ordre 2 &rarr; système de 6 équations différentielles scalaires d'ordre 1
         
         . . .
 
@@ -87,13 +86,14 @@
             \right. $$}
 
 
-## Het twee lichamen probleem (of Kepler probleem)
+## Le problème des deux corps (ou le problème de Kepler)
 
-- __Oplossing van het Kepler probleem__ \alert{$\ddot{\vec{x}} = \nabla V = \nabla \left( \frac{GM}{r} \right)$}
-    + Aanvullende hypothese
-        * $(O,x,y,z)$ ... inertieel systeem met \alert{$z = 0$} &rarr; aanname beweging verloopt in het \alert{orbitale vlak}
-            ![](./07-KEPLER/FIGS/poolcoord.eps "")
-    + transformatie naar poolcoördinaten \darkgreen{$(\rho, \theta)$}
+- __Solution du problème de Kepler__ \alert{$\ddot{\vec{x}} = \nabla V = \nabla \left( \frac{GM}{r} \right)$}
+    + Hypothèse supplémentaire:
+        * $(O,x,y,z)$ ... système inertiel avec \alert{$z = 0$} &rarr; supposition que le mouvement se fait dans \alert{plan orbital}
+        
+            ![](./07-KEPLER/FIGS/poolcoord.eps ""){width=50%}
+    + transformation en cöordonnées polaires \darkgreen{$(\rho, \theta)$}
 
         . . .
 
@@ -105,10 +105,10 @@
             \right. $$
 
 
-## Het twee lichamen probleem (of Kepler probleem)
+## Le problème des deux corps (ou le problème de Kepler)
 
-- __Oplossing van het Kepler probleem__ \alert{$\ddot{\vec{x}} = \nabla V = \nabla \left( \frac{GM}{r} \right)$}
-    + snelheid in polaire coördinaten
+- __Solution du problème de Kepler__ \alert{$\ddot{\vec{x}} = \nabla V = \nabla \left( \frac{GM}{r} \right)$}
+    + vitesse en cöordonnées polaires
 
         . . .
 
@@ -118,7 +118,7 @@
                 \dot{y} = \dot{r} \sin \theta + r \dot{\theta} \cos\theta 
             \end{array}
             \right. $$
-    + versnelling in polaire coördinaten
+    + accélération en cöordonnées polaires
 
         . . .
         
@@ -128,7 +128,7 @@
                 \ddot{y} = \ddot{r} \sin\theta + 2 \dot{r} \dot{\theta} \cos\theta + r \ddot{\theta} \cos\theta -r \dot{\theta}^2 \sin\theta 
             \end{array}
             \right. $$
-        equivalent met
+        de manière équivalente
         \darkgreen{$$ \left[
                     \begin{array} [h]{l}
                         \ddot x \\
@@ -146,10 +146,10 @@
                     \end{array}
                     \right]$$}
 
-## Het twee lichamen probleem (of Kepler probleem)
+## Le problème des deux corps (ou le problème de Kepler)
 
-- __Oplossing van het Kepler probleem__ \alert{$\ddot{\vec{x}} = \nabla V = \nabla \left( \frac{GM}{r} \right)$}
-    + Omvorming van gradiënt van de potentiaalfunctie $\nabla V$
+- __Solution du problème de Kepler__ \alert{$\ddot{\vec{x}} = \nabla V = \nabla \left( \frac{GM}{r} \right)$}
+    + Transformation du gradient de la fonction potentiel $\nabla V$ 
 
         . . .
 
@@ -170,7 +170,7 @@
             \end{array}
             \right]$$
 
-        met: $r = \sqrt{x^2 + y^2}$, $\theta = \displaystyle\arctan \frac{y}{x}$ en $\displaystyle \frac{\text{d} (\arctan{x})}{\text{d}x} = \frac{1}{1 + x^2}$
+        avec: $r = \sqrt{x^2 + y^2}$, $\theta = \displaystyle\arctan \frac{y}{x}$ et $\displaystyle \frac{\text{d} (\arctan{x})}{\text{d}x} = \frac{1}{1 + x^2}$
 
         . . .
 
@@ -191,7 +191,7 @@
             \end{array}
             \right] $$
 
-    + te vergelijken met
+    + à comparer à
         \darkgreen{$$ \left[
                     \begin{array} [h]{l}
                         \ddot x \\
@@ -211,8 +211,7 @@
 
         . . .
 
-    + leidt tot 2 vergelijkingen
-
+    + mène à deux équations
         \alert{$$ \left\{ \begin{array}[h]{rll}
                     \ddot r - r \dot\theta^2 &=& \frac{-\mu}{r^2} \\[2mm]
                     2 \dot r \dot\theta + r \ddot\theta &=& 0 
