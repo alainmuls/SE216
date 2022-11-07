@@ -66,5 +66,76 @@
             &rarr; $O$ ... niet samenvallend met $M$\newline
             &rarr; $X$-as ... gericht volgens $M \rightarrow P$ (volgens $\theta = \degprint{0})$\newline
             &rarr; $Y$-as ... $\perp$ op $X$-as en evenwijdig aan richting $\theta = \degprint{90}$
-                ![](./07-KEPLER/FIGS/baankonieken.eps "")
-        * bekomen de cartesische vergelijking van de \alert{konieken}
+
+
+            ![](./07-KEPLER/FIGS/baankonieken.eps "")
+
+        * bekomen de cartesische vergelijking van de \alert{konieken} $(x-\epsilon)^2(1-e^2) + y^2 + 2eq(x-\epsilon) = q^2$
+
+## Het twee lichamen probleem (of Kepler probleem) \darkblue{\dotfill{Ter info}}
+
+::: columns
+:::: {.column width=50%}
+
+![](./07-KEPLER/FIGS/koniek2.png ""){width=48%}
+![](./07-KEPLER/FIGS/koniek1.png ""){width=48%}
+
+\scriptsize
+\centering Eigenschap: $d_{MF} = e \times d{MM'}$
+\normalsize
+::::
+:::: {.column width=50%}
+
+![](./07-KEPLER/FIGS/koniekparameter.eps "")
+
+\scriptsize
+\centering $Ax^2 + Bxy + C y^2 + Dx + Ey + F = 0$ \newline
+\centering $\rho = \displaystyle \frac{l}{1 + e \cos\theta}$
+\normalsize
+::::
+:::
+
+
+## Het twee lichamen probleem (of Kepler probleem) \darkblue{\dotfill{Ter info}}
+
+\scriptsize
+
+\centering
+\begin{tabular}{|c|c|c|c|c|c|}\hline
+& \textbf{\darkblue{Vergelijking}} &
+\textbf{\darkblue{Excentriciteit}} &
+\textbf{\darkblue{Lineaire}} & \textbf{\darkblue{Halve lood-}} &
+\textbf{\darkblue{Brandpunts-}} \\
+& & & \textbf{\darkblue{excentriciteit}} &
+\textbf{\darkblue{rechte} koorde} &
+\textbf{\darkblue{parameter}} \\
+& & \textbf{\darkblue{$e$}} &
+\textbf{\darkblue{$\epsilon=ae$}} & \textbf{\darkblue{$l$}} &
+\textbf{\darkblue{$q$}} \\
+\hline\hline
+
+cirkel & $x^2+y^2 = r^2$ & 0 & 0 & $r$ & $\infty$ \\\hline
+
+{ellips} & $\displaystyle\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1$ &
+{$\displaystyle\frac{\sqrt{a^2-b^2}}{a}$} &
+{$\displaystyle\sqrt{a^2-b^2}$} &
+{$\displaystyle\frac{b^2}{a}$} &
+{$\displaystyle\frac{b^2}{\sqrt{a^2-b^2}}$} \\
+
+& $\displaystyle\frac{x^2}{b^2} + \frac{y^2}{a^2} = 1$ & & & & \\\hline
+
+{parabool} & $y^2 = 4ax$ & {1} &
+{$a$} & {$2a$} & {$2a$} \\
+& $x^2 = 4ay$ & & & & \\\hline
+
+{hyperbool} & $\displaystyle\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1$ &
+{$\displaystyle\frac{\sqrt{a^2+b^2}}{a}$} &
+{$\displaystyle\sqrt{a^2+b^2}$} &
+{$\displaystyle\frac{b^2}{a}$} &
+{$\displaystyle\frac{b^2}{\sqrt{a^2+b^2}}$} \\
+
+& $\displaystyle\frac{x^2}{b^2} - \frac{y^2}{a^2} = 1$ & & & & \\\hline
+
+\end{tabular}
+
+\normalsize

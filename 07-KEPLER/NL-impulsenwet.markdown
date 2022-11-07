@@ -19,20 +19,20 @@
                     \dot y \\
                     0
                 \end{array}
-                \right] = \vec{H} = \left[
+                \right] = \burntorange{\vec{H} = \left[
                 \begin{array}[h]{c} 
                     0 \\
                     0 \\
                     x \dot y - y \dot x
                 \end{array}
-                \right]$$
-        * Tijdsafhankelijkheid van $\vec{H}$
+                \right]}$$
+        * Tijdsafhankelijkheid van $\frac{\text{d}\vec{H}}{dt} = \frac{\text{d}}{\text{d} t} \left( \dot {\vec x} \times \vec x \right) = \ddot {\vec x} \times \vec x + \dot {\vec x} \times \dot{\vec x}$
 
             . . .
 
-            $$\ddot{\vec x} = \frac{-GM}{r^3} \vec x 
+            $$\text{Aangezien} \quad \ddot{\vec x} = \frac{-GM}{r^3} \vec x
                 \quad\Rightarrow\quad \ddot {\vec x} \times \vec x = \vec 0 
-                \quad\Rightarrow\quad \frac{\text{d}}{\text{d} t} \left( \dot {\vec x} \times \vec x \right) = \vec 0 = \frac{\text{d} \vec{H}}{\text{d} t}$$
+                \quad\Rightarrow\quad \frac{\text{d}}{\text{d} t} \left( \dot {\vec x} \times \vec x \right) = \burntorange{\frac{\text{d} \vec{H}}{\text{d} t} = \vec 0}$$
 
 ## Het twee lichamen probleem (of Kepler probleem)
 
@@ -68,7 +68,7 @@
 
             . . .
 
-        * De fysische interpretatie van $\frac{\partial \vec H}{\partial t}=\vec 0$ is dat de oppervlaktesnelheid van de beweging van een puntmassa $m$ onder invloed van de gravitationele werking van een puntmassa $M$ constant is.  \newline
+        * De fysische interpretatie van $\frac{\partial \vec H}{\partial t}=\vec 0$ is dat \alert{de oppervlaktesnelheid van de beweging van een puntmassa $m$ onder invloed van de gravitationele werking van een puntmassa $M$ constant is}.  \newline
             &rarr; dit houdt in dat de beweging van de satelliet $m$ gebeurt in een \alert{ruimtevast vlak} (het baanvlak of orbitale vlak $(Mxy)$) dat haar oriëntatie niet verandert.  \newline
             &rarr; de aanname $z=0$ is hierdoor \alert{gerechtvaardigd}.  \newline
             &rarr; de vector $\vec H$ definieert eveneens de \alert{draaizin} van de satelliet $m$ op haar baan.

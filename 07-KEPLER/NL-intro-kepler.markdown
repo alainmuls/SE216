@@ -3,7 +3,7 @@
 
 ## Principes van de Ruimtegeodesie
 
-- __Probleemstelling__: 2 problemen &rarr; door het oplossen van een \alert{multilateratie} of \alert{multiangulatie} techniek[^1]
+- __Probleemstelling__: 2 problemen &rarr; door het oplossen van een \alert{multilateratie} of \alert{multiangulatie} techniek (_Snijding van positielijnen bepaald door afstandsmetingen / hoekmetingen_)
     + $\vec{R}_k = \vec{R}^j - \vec{R}_k^j$ &rarr; positie waarnemer, of het \alert{navigatieprobleem}
     + $\vec{R}^j = \vec{R}_k + \vec{R}_k^j$ &rarr; positie hemellichaam, of  \alert{efemeriden probleem}
 
@@ -12,7 +12,7 @@
 
 ## Principes van de Ruimtegeodesie
 
-- __Probleemstelling__: 2 problemen &rarr; door het oplossen van een \alert{multilateratie} of \alert{multiangulatie} techniek[^1]
+- __Probleemstelling__: 2 problemen &rarr; door het oplossen van een \alert{multilateratie} of \alert{multiangulatie} techniek (_Snijding van positielijnen bepaald door afstandsmetingen / hoekmetingen_)
     + $\vec{R}_k = \vec{R}^j - \vec{R}_k^j$ &rarr; positie waarnemer, of het \alert{navigatieprobleem}
     + $\vec{R}^j = \vec{R}_k + \vec{R}_k^j$ &rarr; positie hemellichaam, of  \alert{efemeriden probleem}
     
@@ -34,8 +34,6 @@
 
     [/columns]
 
-
-[^1]: Snijding van positielijnen bepaald door afstandsmetingen / hoekmetingen
 
 ## Het twee lichamen probleem (of Kepler probleem)
 
@@ -64,19 +62,19 @@
 ## Het twee lichamen probleem (of Kepler probleem)
 
 - __Bewegingsvergelijkingen__
-    + Omvorming van vectoriële differentiaalvergelijking van orde 2 &rarr; stelsel van 6 scalaire differentiaalvergelijking van orde 1
+    + Omvorming van vectoriële differentiaalvergelijking van orde 2 &rarr; stelsel van 6 scalaire differentiaalvergelijkingen van orde 1
         
         . . .
 
     $$\left\{ 
         \begin{array}
             [h]{rcl} \ddot x &=& \frac{\partial V}{\partial x}  \\
-            \ddot y &=& \frac{\partial V}{\partial y}  \\
+            \ddot y &=& \frac{\partial V}{\partial y} \qquad\qquad \text{met:} \qquad  V = \frac{GM}{r}\\
             \ddot z &=& \frac{\partial V}{\partial z}
         \end{array}
         \right. $$
 
-    $$r = \sqrt{x^2 + y^2 + z^2} \rightarrow \frac{\partial \frac{1}{r}}{\partial x} = \frac{-x}{r^3}$$
+    $$r = \sqrt{x^2 + y^2 + z^2} \quad \Rightarrow \quad \frac{\partial \left( \frac{1}{r} \right)}{\partial x} = \frac{-x}{r^3}$$
 
     \alert{$$ \left\{
             \begin{array}[h]{rclrcl}
@@ -92,7 +90,9 @@
 - __Oplossing van het Kepler probleem__ \alert{$\ddot{\vec{x}} = \nabla V = \nabla \left( \frac{GM}{r} \right)$}
     + Aanvullende hypothese
         * $(O,x,y,z)$ ... inertieel systeem met \alert{$z = 0$} &rarr; aanname beweging verloopt in het \alert{orbitale vlak}
-            ![](./07-KEPLER/FIGS/poolcoord.eps "")
+
+            \centering ![](./07-KEPLER/FIGS/poolcoord.eps ""){width=50%}
+
     + transformatie naar poolcoördinaten \darkgreen{$(\rho, \theta)$}
 
         . . .
@@ -168,13 +168,19 @@
                 \frac{\partial V}{\partial r} \\
                 \frac{\partial V}{\partial \theta}
             \end{array}
-            \right]$$
-
-        met: $r = \sqrt{x^2 + y^2}$, $\theta = \displaystyle\arctan \frac{y}{x}$ en $\displaystyle \frac{\text{d} (\arctan{x})}{\text{d}x} = \frac{1}{1 + x^2}$
+            \right]
+            \quad \text{met} \quad
+            \left\{
+            \begin{array}{rcl}
+                r &=& \sqrt{x^2 + y^2} \\
+                \theta &=& \displaystyle\arctan \frac{y}{x} \\
+                \frac{\text{d} (\arctan{x})}{\text{d}x} &=& \frac{1}{1 + x^2}
+            \end{array} \right.
+            $$
 
         . . .
 
-        $$\left[ 
+        $$\Rightarrow \quad \left[
             \begin{array}[h]{l} 
                 \frac{\partial V}{\partial x} \\
                 \frac{\partial V}{\partial y}
@@ -191,8 +197,7 @@
             \end{array}
             \right] $$
 
-    + te vergelijken met
-        \darkgreen{$$ \left[
+    + te vergelijken met \darkgreen{$\left[
                     \begin{array} [h]{l}
                         \ddot x \\
                         \ddot y 
@@ -207,7 +212,7 @@
                         \ddot r - r \dot\theta^2 \\
                         2 \dot r \dot\theta + r \ddot \theta 
                     \end{array}
-                    \right]$$}
+                    \right]$}
 
         . . .
 

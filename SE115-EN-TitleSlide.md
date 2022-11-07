@@ -11,6 +11,7 @@ header-includes:
     \usepackage[squaren]{SIunits}
     \usepackage{setspace} 
     \usepackage{texcmds}
+    \usepackage[table]{xcolor}
     \providecommand{\bit}{bit}
     \providecommand{\chip}{chip}
     \definecolor{darkgreen}{rgb}{0.049, 0.414, 0.141}
