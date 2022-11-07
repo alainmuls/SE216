@@ -51,8 +51,8 @@
 
 	+ Derde wet \burntorange{Wet van actie en reactie}:
 		* _\darkgreen{Voor elke uitgeoefende  kracht  bestaat er een reactie die gelijk is in grootte maar tegengesteld gericht}_
-		+ klassieke formulering: \uncover<4->{$\vec{F}_1 = - \vec{F}_2$}
-		+ Moderne formulering: \uncover<4->{$\vec{p}_{tot}=\vec{p}_1 + \vec{p}_2 = \text{C$^{\text{te}}$}$}
+		+ klassieke formulering: \uncover<3->{$\vec{F}_1 = - \vec{F}_2$}
+		+ Moderne formulering: \uncover<3->{$\vec{p}_{tot}=\vec{p}_1 + \vec{p}_2 = \text{C$^{\text{te}}$}$}
 
 ## Behoud van energie
 
@@ -60,14 +60,14 @@
 	+ De wet van behoud van energie is een behoudswet die stelt dat \burntorange{de totale hoeveelheid energie in een geïsoleerd systeem te allen tijde constant blijft}
 	+ Definitie \darkgreen{arbeid} (kracht $\times$ afstand): \darkgreen{$W_{12} = \int_1^2 \; \vec{F} \centerdot d\vec{r}$}
 		$$\begin{array}{rcl}
-			W_{12} = \int_1^2 \; \vec{F} \centerdot d\vec{r} &=& m \int_1^2 \; \frac{d\vec{v}}{dt} \centerdot \vec{v} dt
+			W_{12} = \displaystyle \int_1^2 \; \vec{F} \centerdot d\vec{r} &=& \displaystyle m \int_1^2 \; \frac{d\vec{v}}{dt} \centerdot \vec{v} dt
 				= \frac{m}{2} \int_1^2 \; \frac{d}{dt} \left( \vec{v}^2 \right) dt \\[6pt]
           	 &=& \frac{m}{2} \left( {v_2}^2 - {v_1}^2 \right) = E_{c,2} - E_{c,1}
         \end{array}$$
 
         . . .
 
-    * In een conservatief krachtenveld
+    * In een conservatief krachtenveld is de arbeid:
 
 ::: columns
 :::: {.column width=33%}
@@ -101,13 +101,16 @@ $$\nabla \times \vec{F} = \vec{0} =\tabularnewline
 	  $$W_{12} = \int_1^2 \; \nabla V \centerdot d\vec{r} = \int_1^2 \; dV = V_2 - V_1$$
 
 	  	. . .
-
+evince
 	* 2 uitdrukkingen voor de arbeid $W_{12}$ bepaalt de \darkgreen{Wet van behoud van energie}
-	   $E_{c,2} - E_{c,1} = V_2 - V_1$ zodat $E_{c,2} - V_2 = E_{c,1} - V_1$ \quad &rarr; \quad \darkgreen{$E_c - V = E = \text{C}^{\text{te}}$}
+	   $W_{12} = E_{c,2} - E_{c,1} = V_2 - V_1$ zodat $E_{c,2} - V_2 = E_{c,1} - V_1$ \quad &rarr; \quad \darkgreen{$E_c - V = E = \text{C}^{\text{te}}$}
 
 	  	. . .
 
 	* Verschil in conventie Fysica:  \burntorange{$E_c + E_p = E$}, met $\vec{F}=-\nabla E_p$
+
+		. . .
+
 		- Fysica $E_p (r \rightarrow \infty) = \infty$
            \uncover<4->{\dotfill{\alert{enorm potentieel om energie op te bouwen}}}
         - Geodesie $V (r \rightarrow \infty) = 0$
@@ -133,11 +136,11 @@ $$\nabla \times \vec{F} = \vec{0} =\tabularnewline
 ::::
 :::: {.column width=70%}
 \scriptsize
-+ $\Delta\theta = \displaystyle \frac{s}{l} = \frac{v \Delta t}{l}$ en $\displaystyle \Delta\theta = \displaystyle \frac{\Delta v}{v}$ &rarr; \burntorange{$\displaystyle \frac{\Delta v}{\Delta t} = \frac{v^2}{l}$}
-- $\displaystyle a = \lim_{\Delta t \rightarrow 0} \displaystyle\frac{\Delta v}{\Delta t} = \frac{v^2}{l}$ &rarr; \burntorange{$\displaystyle F_{\text{cent}} = ma = \frac{mv^2}{l}$}
++ $d\theta = \displaystyle \frac{ds}{l} = \frac{v dt}{l}$ en $\displaystyle d\theta = \displaystyle \frac{dv}{v}$ \dotfill{\burntorange{$\displaystyle \frac{dv}{dt} = \frac{v^2}{l}$}}
+- $\displaystyle a =  \displaystyle\frac{dv}{dt} = \frac{v^2}{l}$ \dotfill{\burntorange{$\displaystyle F_{\text{cent}} = ma = \frac{mv^2}{l}$}}
 - uniforme cirkelvormige beweging  $\displaystyle v = \frac{2\pi l}{T}$ met \burntorange{$T$ \ldots siderale periode}
-- \visible<2->{toepassing derde wet van Kepler  $T^2=kl^3$  $\rightarrow$  $F_{\text{cent}} = \frac{4\pi^2 m}{kl^2}$}
-- \visible<3->{Conclusie 1: \darkgreen{$F_{\text{cent}} \propto \displaystyle \frac{1}{l^2}$} en \darkgreen{$F_{\text{cent}} \propto \displaystyle m$}}
+- \visible<2->{toepassing derde wet van Kepler  $T^2=kl^3$  \dotfill{\burntorange{$\displaystyle F_{\text{cent}} = \frac{4\pi^2 m}{kl^2}$}}}
+- \visible<3->{Conclusie 1: \dotfill{\darkgreen{$F_{\text{cent}} \propto \displaystyle \frac{1}{l^2}$} en \darkgreen{$F_{\text{cent}} \propto \displaystyle m$}}}
 - \visible<3->{toepassing derde wet mechanica (actie - reactie)} \newline
   	 \visible<4->{$\rightarrow$ bestaan van \darkgreen{even grote en tegengestelde kracht} op puntmassa $M$}
 \normalsize
