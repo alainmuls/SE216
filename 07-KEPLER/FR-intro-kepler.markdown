@@ -93,7 +93,7 @@
         * $(O,x,y,z)$ ... système inertiel avec \alert{$z = 0$} &rarr; supposition que le mouvement se fait dans \alert{plan orbital}
         
             ![](./07-KEPLER/FIGS/poolcoord.eps ""){width=50%}
-    + transformation en cöordonnées polaires \darkgreen{$(\rho, \theta)$}
+    + transformation en coordonnées polaires \darkgreen{$(\rho, \theta)$}
 
         . . .
 
@@ -108,7 +108,7 @@
 ## Le problème des deux corps (ou le problème de Kepler)
 
 - __Solution du problème de Kepler__ \alert{$\ddot{\vec{x}} = \nabla V = \nabla \left( \frac{GM}{r} \right)$}
-    + vitesse en cöordonnées polaires
+    + vitesse en coordonnées polaires
 
         . . .
 
@@ -118,7 +118,7 @@
                 \dot{y} = \dot{r} \sin \theta + r \dot{\theta} \cos\theta 
             \end{array}
             \right. $$
-    + accélération en cöordonnées polaires
+    + accélération en coordonnées polaires
 
         . . .
         

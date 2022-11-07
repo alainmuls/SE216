@@ -1,9 +1,8 @@
-## Het twee lichamen probleem (of Kepler probleem)
-
-- __De impulsenwet__
-    + Definitie: de vector $\vec{H}$ is het vectoriële product van de positievector $\vec{r} = \vec{x}$ met de snelheidsvector $\vec{v} = \vec{\dot{x}}$
+## Le problème des deux corps (ou le problème de Kepler)
+- __La loi d'impulsion__
+    + Définition: le vecteur $\vec{H}$ est le produit vectoriel du vecteur de position $\vec{r} = \vec{x}$ avec le vecteur de vitesse $\vec{v} = \vec{\dot{x}}$
         \alert{$$\vec{H} = \vec{r} \times \vec{x} = \vec{x} \times \vec{\dot{x}}$$}
-        - Componenten van $\vec{H}$
+        - Composants de $\vec{H}$
 
             . . . 
 
@@ -26,7 +25,7 @@
                     x \dot y - y \dot x
                 \end{array}
                 \right]$$
-        * Tijdsafhankelijkheid van $\vec{H}$
+        *  Indépendance par rapport au temps de $\vec{H}$
 
             . . .
 
@@ -34,10 +33,10 @@
                 \quad\Rightarrow\quad \ddot {\vec x} \times \vec x = \vec 0 
                 \quad\Rightarrow\quad \frac{\text{d}}{\text{d} t} \left( \dot {\vec x} \times \vec x \right) = \vec 0 = \frac{\text{d} \vec{H}}{\text{d} t}$$
 
-## Het twee lichamen probleem (of Kepler probleem)
+## Le problème des deux corps (ou le problème de Kepler)
 
-- __De impulsenwet__
-    + Grootte $h = \left| \vec{H} \right |$ van de impulsenwet
+- __La loi d'impulsion__
+    + grandeur $h = \left| \vec{H} \right |$ de la loi d'impulsion
 
         . . .
 
@@ -45,38 +44,38 @@
             \vec H &=& (r {\vec u}_r) \times (V {\vec u}_t)  = rV ({\vec u}_r \times {\vec u}_t)  = rV \sin\alpha {\vec u}_\perp \\
             \darkgreen{h} & \darkgreen{=} & \darkgreen{rV \sin \alpha}
         \end{array}$$
-    + Berekening van elementaire oppervlakte $dS$ beschreven
-        * door de liggingsvector $\vec r$ van de massa $m$ 
-        * tussen het actuele tijdstip $t$ en het tijdstip $t+dt$
+    + Calcul de la surface élémentaire $dS$ décrite par
+        * le vecteur de position $\vec r$ de la masse $m$ 
+        * entre le temps présent $t$ et le temps $t+dt$
 
             . . .
 
             $$dS = \frac{1}{2} (V dt).r.\sin\alpha \quad \Rightarrow \quad \frac{dS}{dt} = \frac{1}{2} V r \sin\alpha$$
 
 
-## Het twee lichamen probleem (of Kepler probleem)
+## Le problème des deux corps (ou le problème de Kepler)
 
-- __De impulsenwet__
-    + Interpretaties
+- __La loi d'impulsion__
+    + Interprétations
 
         . . .
 
-        * De impulsvector $\vec{H} = \vec{r} \times \vec{x}$ is \newline
-            &rarr; constant in \alert{grootte} en \alert{richting} \newline
-            &rarr; staat \alert{loodrecht} op het baanvlak $(Mxy)$ \newline
-            &rarr; is het dubbel van de \alert{oppervlaktesnelheid} of \alert{aerolaire snelheid} van de massa $m$
+        * Le vecteur d'impulsion $\vec{H} = \vec{r} \times \vec{x}$ est \newline
+            &rarr; constant au niveau de sa \alert{grandeur} et sa \alert{direction} \newline
+            &rarr; est \alert{perpendiculaire} au plan orbitale $(Mxy)$ \newline
+            &rarr; est le double de la \alert{vitesse surfacique} ou \alert{vitesse aréolaire} d'une masse $m$
 
             . . .
 
-        * De fysische interpretatie van $\frac{\partial \vec H}{\partial t}=\vec 0$ is dat de oppervlaktesnelheid van de beweging van een puntmassa $m$ onder invloed van de gravitationele werking van een puntmassa $M$ constant is.  \newline
-            &rarr; dit houdt in dat de beweging van de satelliet $m$ gebeurt in een \alert{ruimtevast vlak} (het baanvlak of orbitale vlak $(Mxy)$) dat haar oriëntatie niet verandert.  \newline
-            &rarr; de aanname $z=0$ is hierdoor \alert{gerechtvaardigd}.  \newline
-            &rarr; de vector $\vec H$ definieert eveneens de \alert{draaizin} van de satelliet $m$ op haar baan.
+        * L'interprétation physique de $\frac{\partial \vec H}{\partial t}=\vec 0$ est que la vitesse surfacique du mouvement d'une masse ponctuelle $m$ sous l'influence du travail gravitationnel d'une masse ponctuelle $M$ est constante. \newline
+            &rarr; cela signifie que le mouvement d'un satellite $m$ a lieu dans un plan \alert{ plan fixe dans l'espace} (le plan orbital $(Mxy)$) qui ne change pas d'orientation.  \newline
+            &rarr; l'hypothèse $z=0$ est donc \alert{fondée}.  \newline
+            &rarr; le vecteur $\vec H$ définit également le sens de rotation du satellite $m$ sur sa trajectoire. 
 
-## Het twee lichamen probleem (of Kepler probleem)
+## Le problème des deux corps (ou le problème de Kepler)
 
-- __Verklaring invoering Impulsenwet__
-    + Uitdrukking van $h = \left| \vec{H} \right|$ in poolcoördinaten $(r, \theta)$
+- __Explication de l'introduction de la Loi de l'Impulsion__
+    + L'expression de $h = \left| \vec{H} \right|$ en coordonnées polaires $(r, \theta)$
 
         . . .
 
@@ -86,10 +85,10 @@
             \darkgreen{h} & \darkgreen{=} & \darkgreen{r^2 \dot\theta}
         \end{eqnarray*}
 
-        * $\vec{H}$ is constant in grootte
+        * la norme de $\vec{H}$ est constante
 
             . . .
 
             $$\dot h = 0 = 2 r \dot r \dot\theta + r^2 \ddot\theta \quad\wedge\quad r \neq 0 \quad\Rightarrow\quad \darkgreen{2 \dot r \dot\theta + r \ddot\theta = 0}$$
-    + Conclusie
-        * vinden formule (rood nr.2) terug, zodat we besluiten dat de impulsenwet voortvloeit uit de bovenstaande vergelijking bekomen door de bewegingsvergelijkingen te herschrijven
+    + Conclusion
+        * on retrouve la formule (rouge nr.2) , ce qui permet de conclure que la loi d'impulsion découle des équations ci-dessus en réécrivant les équations du mouvement.
