@@ -12,6 +12,7 @@ header-includes:
     \usepackage[squaren]{SIunits}
     \usepackage{setspace} 
     \usepackage{texcmds}
+    \usepackage[dutch]{taal}
     \providecommand{\bit}{bit}
     \providecommand{\chip}{chip}
     \definecolor{darkgreen}{rgb}{0.049, 0.414, 0.141}
@@ -29,8 +30,3 @@ header-includes:
     \newcommand{\HRule}{\rule{\linewidth}{0.5mm}}
 ---
 
-<!-- 
-aspectratio: 169
-
-By default, the size of the beamer slides is 126 mm by 96 mm, which corresponds to a 4:3 aspect ratio. However, the document option aspectratio lets us change this ratio. The values that it accepts are: 1610, 169, 149, 54, 43 and 32, which stand for the ratios 16:10, 16:9, 14:9, 5:4, 4:3 and 3:2, respectively. 
--->
