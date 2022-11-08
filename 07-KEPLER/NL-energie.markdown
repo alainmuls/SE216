@@ -14,10 +14,10 @@
 :::: {.column width=60%}
 
 zodat geldt: \newline
-&rarr; $\dot{\vec{x}} .\vec{x} = \dot{x} r \cos(180^\circ - \alpha)$ \newline
-&rarr; $\dot{\vec{V}} .\vec{V} = (-\dot{V}) V \cos \alpha$ \newline
-&rarr; \uncover<2->{$V \dot{V} +  \frac{GM}{r^3} \dot{r} r = 0$}  \newline
-&rarr; \uncover<3->{\burntorange{$\frac{d}{dt} \left( \frac{V^2}{2} - \frac{GM}{r} \right) = 0$}}
+$\Rightarrow \dot{\vec{x}} .\vec{x} = \dot{x} r \cos(180^\circ - \alpha)$ \newline
+$\Rightarrow \dot{\vec{V}} .\vec{V} = (-\dot{V}) V \cos \alpha$ \newline
+\uncover<2->{$\Rightarrow V \dot{V} +  \frac{GM}{r^3} \dot{r} r = 0$}  \newline
+\uncover<3->{$\Rightarrow \burntorange{\frac{d}{dt} \left( \frac{V^2}{2} - \frac{GM}{r} \right) = 0}$}
 \normalsize
 ::::
 :::
