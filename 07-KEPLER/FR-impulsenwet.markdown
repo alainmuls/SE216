@@ -18,20 +18,20 @@
                     \dot y \\
                     0
                 \end{array}
-                \right] = \vec{H} = \left[
+                \right] = \burntorange{\vec{H} = \left[
                 \begin{array}[h]{c} 
                     0 \\
                     0 \\
                     x \dot y - y \dot x
                 \end{array}
-                \right]$$
-        *  Indépendance par rapport au temps de $\vec{H}$
+                \right]}$$
+        *  Indépendance par rapport au temps de $\frac{\text{d}\vec{H}}{dt} = \frac{\text{d}}{\text{d} t} \left( \dot {\vec x} \times \vec x \right) = \ddot {\vec x} \times \vec x + \dot {\vec x} \times \dot{\vec x}$
 
             . . .
 
-            $$\ddot{\vec x} = \frac{-GM}{r^3} \vec x 
+            $$\text{Puisque} \quad \ddot{\vec x} = \frac{-GM}{r^3} \vec x
                 \quad\Rightarrow\quad \ddot {\vec x} \times \vec x = \vec 0 
-                \quad\Rightarrow\quad \frac{\text{d}}{\text{d} t} \left( \dot {\vec x} \times \vec x \right) = \vec 0 = \frac{\text{d} \vec{H}}{\text{d} t}$$
+                \quad\Rightarrow\quad \frac{\text{d}}{\text{d} t} \left( \dot {\vec x} \times \vec x \right) = \burntorange{\frac{\text{d} \vec{H}}{\text{d} t} = \vec 0}$$
 
 ## Le problème des deux corps (ou le problème de Kepler)
 
@@ -67,7 +67,7 @@
 
             . . .
 
-        * L'interprétation physique de $\frac{\partial \vec H}{\partial t}=\vec 0$ est que la vitesse surfacique du mouvement d'une masse ponctuelle $m$ sous l'influence du travail gravitationnel d'une masse ponctuelle $M$ est constante. \newline
+        * L'interprétation physique de $\frac{\partial \vec H}{\partial t}=\vec 0$ est que \alert{la vitesse surfacique du mouvement d'une masse ponctuelle $m$ sous l'influence du travail gravitationnel d'une masse ponctuelle $M$ est constante}. \newline
             &rarr; cela signifie que le mouvement d'un satellite $m$ a lieu dans un plan \alert{ plan fixe dans l'espace} (le plan orbital $(Mxy)$) qui ne change pas d'orientation.  \newline
             &rarr; l'hypothèse $z=0$ est donc \alert{fondée}.  \newline
             &rarr; le vecteur $\vec H$ définit également le sens de rotation du satellite $m$ sur sa trajectoire. 

@@ -2,18 +2,18 @@
 # Géodésie spatiale \newline Mouvement des satellites de Kepler
 ## Principes de la géodésie spatiale
 
-- __Problématique__: 2 problèmes &rarr; en résolvant une technique de \alert{multilatération} ou de \alert{mutli-angulation}[^1]
+- __Problématique__: 2 problèmes &rarr; en résolvant une technique de \alert{multilatération} ou de \alert{mutli-angulation} (_Intersection des lignes de positions déterminée par des mesures de distances / d'angles_)
     + $\vec{R}_k = \vec{R}^j - \vec{R}_k^j$ &rarr; position de l'observateur, ou le \alert{problème de navigation}
-    + $\vec{R}^j = \vec{R}_k + \vec{R}_k^j$ &rarr; position du corps céleste, of  \alert{problème des éphémérides}
+    + $\vec{R}^j = \vec{R}_k + \vec{R}_k^j$ &rarr; position du corps céleste, ou le \alert{problème des éphémérides}
 
         ![](./07-KEPLER/FIGS/ruimtegeodprinc.eps ""){width=40%}
 
 
 ## Principes de la géodésie spatiale
 
-- __Problématique__: 2 problèmes &rarr; en résolvant une technique de \alert{multilatération} ou de \alert{mutli-angulation}[^1]
-    + $\vec{R}_k = \vec{R}^j - \vec{R}_k^j$ &rarr; position de l'observateur, ou \alert{problème de navigation}
-    + $\vec{R}^j = \vec{R}_k + \vec{R}_k^j$ &rarr; position du corps céleste, ou \alert{problème des éphémérides}
+- __Problématique__: 2 problèmes &rarr; en résolvant une technique de \alert{multilatération} ou de \alert{mutli-angulation} (_Intersection des lignes de positions déterminée par des mesures de distances / d'angles_)
+    + $\vec{R}_k = \vec{R}^j - \vec{R}_k^j$ &rarr; position de l'observateur, ou le \alert{problème de navigation}
+    + $\vec{R}^j = \vec{R}_k + \vec{R}_k^j$ &rarr; position du corps céleste, ou le \alert{problème des éphémérides}
     
     [columns]
 
@@ -29,12 +29,9 @@
 
         * pas de mesure \alert{vectorielle} &rarr; uniquement des mesures de distances scalaires
         *  problème de navigation &rarr; mesures vers plusieurs satellites (4 pour GNSS car 3D+T)
-        *  problèmes des éphémérides &rarr; mesures depuis plusieurs stations de mesures
+        *  problèmes des éphémérides &rarr; mesures depuis plusieurs stations de mesure
         
     [/columns]
-
-
-[^1]: Intersection des lignes de positions déterminée par des mesures de distances / d'angles
 
 ## Le problème des deux corps (ou le problème de Kepler)
 
@@ -57,7 +54,7 @@
 
         . . .
 
-    + Combien de constante d'intégration ?
+    + Combien de constantes d'intégration ?
 
  
 ## Le problème des deux corps (ou le problème de Kepler)
@@ -128,7 +125,7 @@
                 \ddot{y} = \ddot{r} \sin\theta + 2 \dot{r} \dot{\theta} \cos\theta + r \ddot{\theta} \cos\theta -r \dot{\theta}^2 \sin\theta 
             \end{array}
             \right. $$
-        de manière équivalente
+        ce qui équivaut à
         \darkgreen{$$ \left[
                     \begin{array} [h]{l}
                         \ddot x \\
@@ -150,7 +147,7 @@
 
 - __Solution du problème de Kepler__ \alert{$\ddot{\vec{x}} = \nabla V = \nabla \left( \frac{GM}{r} \right)$}
     + Transformation du gradient de la fonction potentiel $\nabla V$ 
-
+    + 
         . . .
 
         $$\left[ 
@@ -168,13 +165,19 @@
                 \frac{\partial V}{\partial r} \\
                 \frac{\partial V}{\partial \theta}
             \end{array}
-            \right]$$
-
-        avec: $r = \sqrt{x^2 + y^2}$, $\theta = \displaystyle\arctan \frac{y}{x}$ et $\displaystyle \frac{\text{d} (\arctan{x})}{\text{d}x} = \frac{1}{1 + x^2}$
+            \right]
+            \quad \text{avec} \quad
+            \left\{
+            \begin{array}{rcl}
+                r &=& \sqrt{x^2 + y^2} \\
+                \theta &=& \displaystyle\arctan \frac{y}{x} \\
+                \frac{\text{d} (\arctan{x})}{\text{d}x} &=& \frac{1}{1 + x^2}
+            \end{array} \right.
+            $$
 
         . . .
 
-        $$\left[ 
+        $$\Rightarrow \quad \left[
             \begin{array}[h]{l} 
                 \frac{\partial V}{\partial x} \\
                 \frac{\partial V}{\partial y}
@@ -191,8 +194,7 @@
             \end{array}
             \right] $$
 
-    + à comparer à
-        \darkgreen{$$ \left[
+    + à comparer avec \darkgreen{$\left[
                     \begin{array} [h]{l}
                         \ddot x \\
                         \ddot y 
@@ -207,13 +209,13 @@
                         \ddot r - r \dot\theta^2 \\
                         2 \dot r \dot\theta + r \ddot \theta 
                     \end{array}
-                    \right]$$}
+                    \right]$}
 
         . . .
 
     + mène à deux équations
+
         \alert{$$ \left\{ \begin{array}[h]{rll}
                     \ddot r - r \dot\theta^2 &=& \frac{-\mu}{r^2} \\[2mm]
                     2 \dot r \dot\theta + r \ddot\theta &=& 0 
                 \end{array} \right. $$}
-
