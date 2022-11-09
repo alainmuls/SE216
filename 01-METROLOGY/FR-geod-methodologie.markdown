@@ -93,11 +93,11 @@
 
 - __La Métrologie (géodésique)__
     + Les concepts \alert{précision} et \alert{exactitude}
-        * si l'histogramme (nombre de mesures $n \rightarrow \infty$) est une \alert{distribution normale} $f(x) = \frac{1}{\sigma \sqrt{2 \pi}} \exp{\left[ \frac{-1}{2} \left( \frac{x - \mu}{\sigma} \right)^2 \right] }$ on a  \newline
+        * si l'histogramme (nombre de mesures $n \rightarrow \infty$) est une \alert{distribution normale} $f(x) = \frac{1}{\sigma \sqrt{2 \pi}} \exp{\left[ \frac{-1}{2} \left( \frac{x - {\text{GM}}}{\sigma} \right)^2 \right] }$ on a  \newline
              &rarr; la \alert{précision} correspond au paramètre \alert{$\sigma$} \newline
-             &rarr; l'espérance mathématique \alert{$\mu$} correspond au \alert{résultat de mesure le plus probable}
+             &rarr; l'espérance mathématique \alert{${\text{GM}}$} correspond au \alert{résultat de mesure le plus probable}
          * en pratique, nombre de mesures  limité $(x)_i \quad i = 1 \ldots n \ll 30$ \newline
-             &rarr; \alert{moyenne arithmétique $\bar x$} est le meilleur estimateur de l'espérance mathématique $\mu$
+             &rarr; \alert{moyenne arithmétique $\bar x$} est le meilleur estimateur de l'espérance mathématique ${\text{GM}}$
                  $$\bar x \doteq \frac{1}{n} \sum_{i=1}^n (x)_i$$ \newline
              &rarr; \alert{la quantité $s^2$} est le \alert{meilleur estimateur de la variance} $\sigma^2$
                  $$s^2 \doteq \frac{\sum_{i=1}^n \left[ (x)_i - \bar x \right] ^2 }{n-1}$$

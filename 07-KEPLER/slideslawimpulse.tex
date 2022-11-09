@@ -33,7 +33,7 @@
       \end{displaymath}
     \item <3->Demonstration
       \begin{displaymath}
-        \ddot {\vec x} = \frac{-\mu}{r^3} \vec x \quad \pointer \quad
+        \ddot {\vec x} = \frac{-{\text{GM}}}{r^3} \vec x \quad \pointer \quad
         \ddot {\vec x} \times \vec x = \vec 0 \quad \pointer \quad
         \frac{\partial}{\partial t} \left( \dot {\vec x} \times
           \vec x \right) = \vec 0
@@ -42,7 +42,7 @@
       \begin{displaymath}
         \vec H = (r {\vec u}_r) \times (V {\vec u}_T) \quad \pointer \quad
         \vec H = rV ({\vec u}_r \times {\vec u}_T) \quad \pointer \quad
-        \vec H = rV \sin\alpha {\vec u}_\perp 
+        \vec H = rV \sin\alpha {\vec u}_\perp
       \end{displaymath}
       \begin{displaymath}
         \cgr{h = rV \sin \alpha}
@@ -121,7 +121,7 @@
       }
     \item <4-> Two body problem reduced to~:
       \begin{displaymath}
-        \cgr{\ddot r - r \dot\theta^2 = \frac{-\mu}{r^2}} \qquad \text{(cfr
+        \cgr{\ddot r - r \dot\theta^2 = \frac{-{\text{GM}}}{r^2}} \qquad \text{(cfr
           Equation~\ref{eq-rmtg:36})}
       \end{displaymath}
     \end{itemize}
@@ -156,9 +156,9 @@
   \item <3->Substitution in Equation~\ref{eq-rmtg:36}
     \begin{eqnarray}
       \nonumber  -u^2 h^2 \frac{\partial^2 u}{\partial\theta^2} -
-      \frac{h^2}{r^3} &=& -\mu u^2 \\
+      \frac{h^2}{r^3} &=& -{\text{GM}} u^2 \\
       \label{eq-rmtg:41}  \cgr{\frac{\partial^2 u}{\partial\theta^2} + u
-      }&\cgr{=}& \cgr{\frac{\mu}{h^2}} 
+      }&\cgr{=}& \cgr{\frac{{\text{GM}}}{h^2}}
     \end{eqnarray}
     Equation~\ref{eq-rmtg:41} is \cbl{Binet's formula}
   \end{itemize}
@@ -174,7 +174,7 @@
     \begin{itemize}
     \item linear, non homogeneous, differential equation, order 2
     \item <2->Particular solution~: \uncover<3->{\cbl{$u =
-          \displaystyle\frac{\mu}{h^2} = \frac{GM}{h^2}$}}
+          \displaystyle\frac{{\text{GM}}}{h^2} = \frac{GM}{h^2}$}}
     \item <3-> Homogeneous solution~:
       \uncover<4->{$\displaystyle\frac{\partial^2
           u}{\partial\theta^2} + u = 0$} \\
@@ -193,12 +193,12 @@
       } \uncover<6->{\cgr{real} problem~: $B = C$ \pointer{} \cbl{$u =
           2B\cos\theta = A\cos\theta$}}
     \item <7->Result~: $\displaystyle u = \frac{1}{r} = A\cos\theta +
-      \frac{\mu}{h^2} \pointer r = \frac{h^2}{h^2 A \cos\theta + \mu}$\\
+      \frac{{\text{GM}}}{h^2} \pointer r = \frac{h^2}{h^2 A \cos\theta + {\text{GM}}}$\\
       \uncover<8->{\cgr{
           \begin{equation}
             \label{eq:3}
             \text{Equation of the orbits~:} \qquad
-            \displaystyle r = \frac{\frac{h^2}{\mu}}{\frac{h^2}{\mu}A
+            \displaystyle r = \frac{\frac{h^2}{{\text{GM}}}}{\frac{h^2}{{\text{GM}}}A
               \cos\theta + 1}
           \end{equation}}}
     \end{itemize}
@@ -226,7 +226,7 @@
       \begin{displaymath}
         (x-\epsilon)^2(1-e) + y^2 + 2eq(x-\epsilon) = q^2
       \end{displaymath}
-      with $q=h^2/\mu$ and $e=Ah/\mu$
+      with $q=h^2/{\text{GM}}$ and $e=Ah/{\text{GM}}$
     \end{itemize}
   \end{itemize}
 \end{frame}
@@ -247,10 +247,10 @@
     \visible<2->{\scalebox{0.85}{\input{./RUIMTEGEODESIE/FIGS/koniekparameter.pdf_t}}
     \\
     \begin{tabbing}
-      Eq~: \= \footnotesize{$A x^2 + B xy + C y^2 + D x + E y + F = 0$} \\  
-      \> $\rho = \displaystyle\frac{l}{1 + e \cos \theta}$    
+      Eq~: \= \footnotesize{$A x^2 + B xy + C y^2 + D x + E y + F = 0$} \\
+      \> $\rho = \displaystyle\frac{l}{1 + e \cos \theta}$
     \end{tabbing}}
-  \end{minipage}        
+  \end{minipage}
 \end{frame}
 
 
@@ -262,7 +262,7 @@
       \centering
       \begin{tabular}{|c|c|c|c|c|c|}\hline
         \rowcolor{black} & \textbf{\color{white}Vergelijking} &
-        \textbf{\color{white}Excentriciteit} & 
+        \textbf{\color{white}Excentriciteit} &
         \textbf{\color{white}Lineaire} & \textbf{\color{white}Halve lood-} &
         \textbf{\color{white}Brandpunts-} \\
         \rowcolor{black} & & & \textbf{\color{white}excentriciteit} &
@@ -272,24 +272,24 @@
         \textbf{\color{white}$\epsilon=ae$} & \textbf{\color{white}$l$} &
         \textbf{\color{white}$q$} \\
         \hline\hline
-      
+
         cirkel & $x^2+y^2 = r^2$ & 0 & 0 & $r$ & $\infty$ \\\hline
 
         {ellips} & $\displaystyle\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1$ &
         {$\displaystyle\frac{\sqrt{a^2-b^2}}{a}$} &
         {$\displaystyle\sqrt{a^2-b^2}$} &
-        {$\displaystyle\frac{b^2}{a}$} & 
+        {$\displaystyle\frac{b^2}{a}$} &
         {$\displaystyle\frac{b^2}{\sqrt{a^2-b^2}}$} \\
         & $\displaystyle\frac{x^2}{b^2} + \frac{y^2}{a^2} = 1$ & & & & \\\hline
 
         {parabool} & $y^2 = 4ax$ & {1} &
-        {$a$} & {$2a$} & {$2a$} \\ 
+        {$a$} & {$2a$} & {$2a$} \\
         & $x^2 = 4ay$ & & & & \\\hline
 
         {hyperbool} & $\displaystyle\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1$ &
         {$\displaystyle\frac{\sqrt{a^2+b^2}}{a}$} &
         {$\displaystyle\sqrt{a^2+b^2}$} &
-        {$\displaystyle\frac{b^2}{a}$} &  
+        {$\displaystyle\frac{b^2}{a}$} &
         {$\displaystyle\frac{b^2}{\sqrt{a^2+b^2}}$} \\
         & $\displaystyle\frac{x^2}{b^2} - \frac{y^2}{a^2} = 1$ & & & & \\\hline
 
@@ -311,7 +311,7 @@
     \begin{itemize}
     \item Scalar product of fundamental equation with velocity vector~:
       \begin{displaymath}
-        \dot{\vec{x}} . \ddot{\vec{x}} + \frac{GM}{r^3} \dot{\vec{x}} . \vec{x} = 0 
+        \dot{\vec{x}} . \ddot{\vec{x}} + \frac{GM}{r^3} \dot{\vec{x}} . \vec{x} = 0
       \end{displaymath}
     \item Orientation of $\vec{x}$, $\dot{\vec{x}}$ and $\ddot{\vec{x}}$
       \setlength{\MiniPageLeft}{0.50\linewidth}
@@ -348,19 +348,19 @@
 
 
 
-%% 
+%%
 %% slideslawimpulse.tex
-%% 
+%%
 %% Made by Alain Muls
 %% Login   <amuls@geod02>
-%% 
+%%
 %% Started on  Thu Feb 26 15:19:28 2009 Alain Muls
 %% Last update Thu Feb 26 15:19:28 2009 Alain Muls
 %%
 
-%%% Local Variables: 
+%%% Local Variables:
 %%% mode: latex
 %%% TeX-master: "../as003slidesmaster"
 %%% eval: (ispell-change-dictionary "british")
 %%% eval: (flyspell-mode 1)
-%%% End: 
+%%% End:

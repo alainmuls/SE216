@@ -33,7 +33,7 @@ $\Rightarrow \dot{\vec{V}} .\vec{V} = (-\dot{V}) V \cos \alpha$ \newline
 	$$\begin{array}{rl}
 		\text{\darkgreen{(Totale) specifieke energie}} & \displaystyle E_M = \frac{V^2}{2} - \frac{GM}{r}  = \text{C}^{\text{te}}  \\
 		\text{\darkgreen{Momentum integraal}} & \displaystyle\vec{H} = \vec{r} \times \vec{V}  = \text{C}^{\text{te}} \\
-		\text{\darkgreen{Vergelijking orbieten}} & \displaystyle r = \frac{\frac{h^2}{\mu}}{\frac{h^2}{\mu}A \cos\theta + 1}
+		\text{\darkgreen{Vergelijking orbieten}} & \displaystyle r = \frac{\frac{h^2}{{\text{GM}}}}{\frac{h^2}{{\text{GM}}}A \cos\theta + 1}
 	\end{array}$$
 
 		. . .

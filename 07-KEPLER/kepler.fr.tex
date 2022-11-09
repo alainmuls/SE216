@@ -44,8 +44,8 @@ Les équations~\ref{eq:rmtg32} sont générales et peuvent être utilisées pour
 chaque fonction de potentiel $V$.
 
 Pour le problème de Kepler (ou le problème des deux corps) nous limitons la
-fonction de potentiel au terme central $V=\frac{GM}{r} = \frac{\mu}{r}$ du
-potentiel gravitationnel terrestre.  $GM=\mu$ est donc la constante
+fonction de potentiel au terme central $V=\frac{GM}{r} = \frac{{\text{GM}}}{r}$ du
+potentiel gravitationnel terrestre.  $GM={\text{GM}}$ est donc la constante
 gravitationnelle de la terre et $r$ est la distance entre le centre de masse
 de la terre et la localisation $(x,y,z)$. Le système de trois équations
 différentielles de deuxième ordre~\ref{eq:rmtg32} peut se ramener à un
@@ -54,9 +54,9 @@ système de six équations différentielles de premier ordre~:
   \label{eq:rmtg33}
   \left\{
     \begin{array}[h]{rclrcl}
-      \frac{\partial x}{\partial t} &=& \dot x \qquad \qquad \qquad & \frac{\partial \dot x}{\partial t} &=& \frac{-\mu x}{r^3} \\
-      \frac{\partial y}{\partial t} &=& \dot y \qquad \qquad \qquad & \frac{\partial \dot y}{\partial t} &=& \frac{-\mu y}{r^3} \\
-      \frac{\partial z}{\partial t} &=& \dot z \qquad \qquad \qquad & \frac{\partial \dot z}{\partial t} &=& \frac{-\mu z}{r^3}
+      \frac{\partial x}{\partial t} &=& \dot x \qquad \qquad \qquad & \frac{\partial \dot x}{\partial t} &=& \frac{-{\text{GM}} x}{r^3} \\
+      \frac{\partial y}{\partial t} &=& \dot y \qquad \qquad \qquad & \frac{\partial \dot y}{\partial t} &=& \frac{-{\text{GM}} y}{r^3} \\
+      \frac{\partial z}{\partial t} &=& \dot z \qquad \qquad \qquad & \frac{\partial \dot z}{\partial t} &=& \frac{-{\text{GM}} z}{r^3}
     \end{array}
   \right.
 \end{equation}
@@ -170,7 +170,7 @@ corps que~:
   \right]
   \left[
     \begin{array}[h]{l}
-      \frac{-\mu}{r^2} \\
+      \frac{-{\text{GM}}}{r^2} \\
       0
     \end{array}
   \right]
@@ -180,7 +180,7 @@ formule~\ref{eq:rmtg33}, on trouve le système de deux équations
 différentielles qui décrit le mouvement de la masse ponctuelle $m$ autour de
 la masse ponctuelle $M$~:
 \begin{eqnarray}
-  \label{eq:rmtg36} \ddot r - r \dot\theta^2 &=& \frac{-\mu}{r^2} \\
+  \label{eq:rmtg36} \ddot r - r \dot\theta^2 &=& \frac{-{\text{GM}}}{r^2} \\
   \label{eq:rmtg37} 2 \dot r \dot\theta + r \ddot\theta &=& 0
 \end{eqnarray}
 
@@ -215,7 +215,7 @@ v=\dot {\vec x}$ est un vecteur constant en \textbf{grandeur} et en
 \end{equation}
 Il est facile de démontrer que le produit vectoriel est constant~:
 \begin{eqnarray*}
-  \ddot {\vec x} &=& \frac{-\mu}{r^3} \vec x \\
+  \ddot {\vec x} &=& \frac{-{\text{GM}}}{r^3} \vec x \\
   \Rightarrow \ddot {\vec x} \times \vec x &=& \vec 0 \\
   \Rightarrow \frac{\partial}{\partial t} \left( \dot {\vec x} \times
     \vec x \right) &=& \vec 0
@@ -306,8 +306,8 @@ La substitution des dérivées partielles dans l'équation~\ref{eq:rmtg36}
 donne~:
 \begin{eqnarray}
   \nonumber  -u^2 h^2 \frac{\partial^2 u}{\partial\theta^2} -
-  \frac{h^2}{r^3} &=& -\mu u^2 \\
-  \label{eq:rmtg41} \frac{\partial^2 u}{\partial\theta^2} + u &=& \frac{\mu}{h^2}
+  \frac{h^2}{r^3} &=& -{\text{GM}} u^2 \\
+  \label{eq:rmtg41} \frac{\partial^2 u}{\partial\theta^2} + u &=& \frac{{\text{GM}}}{h^2}
 \end{eqnarray}
 L'équation~\ref{eq:rmtg41} est appelée la \textbf{formule de
   \textsc{Binet}} et établit l'équation différentielle des trajectoires pour
@@ -324,7 +324,7 @@ solution de l'équation homogène.
 \begin{compactenum}
 \item \textbf{Solution Particulière}
   \begin{displaymath}
-    u = \frac{\mu}{h^2} = \frac{GM}{h^2}
+    u = \frac{{\text{GM}}}{h^2} = \frac{GM}{h^2}
   \end{displaymath}
 \item \textbf{Solution Homogène}
   \begin{displaymath}
@@ -345,9 +345,9 @@ solution de l'équation homogène.
 \end{compactenum}
 La solution complète de la formule de \textsc{Binet} est donnée par~:
 \begin{eqnarray}
-  \nonumber u = \frac{1}{r} &=& A\cos\theta + \frac{\mu}{h^2} \\
-  \nonumber     r &=& \frac{h^2}{h^2 A \cos\theta + \mu} \\
-  \label{eq:rmtg42} r &=& \frac{\frac{h^2}{\mu}}{\frac{h^2}{\mu}A \cos\theta + 1}
+  \nonumber u = \frac{1}{r} &=& A\cos\theta + \frac{{\text{GM}}}{h^2} \\
+  \nonumber     r &=& \frac{h^2}{h^2 A \cos\theta + {\text{GM}}} \\
+  \label{eq:rmtg42} r &=& \frac{\frac{h^2}{{\text{GM}}}}{\frac{h^2}{{\text{GM}}}A \cos\theta + 1}
 \end{eqnarray}
 L'équation~\ref{eq:rmtg42} représente l'\textbf{équation des orbites} ou
 \textbf{l'équation des trajectoires}.
@@ -391,7 +391,7 @@ obtenons~:
 \begin{displaymath}
   (x-\epsilon)^2(1-e^2) + y^2 + 2eQ(x-\epsilon) = Q^2
 \end{displaymath}
-avec $Q=h^2/\mu$ et $e=Aq=Ah^2/\mu$. La forme générale de cette équation
+avec $Q=h^2/{\text{GM}}$ et $e=Aq=Ah^2/{\text{GM}}$. La forme générale de cette équation
 correspond à celle des coniques (Section~\ref{sec:conische-secties}) dans un
 système d'axes cartésiens.  Le paramètre $q$ est appelé \textbf{paramètre de
   point focal} et est la distance entre le point focal et la directrice de la

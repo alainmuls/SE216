@@ -32,7 +32,7 @@
 
         . . . 
 
-        * Particuliere oplossing: $u = \frac{\mu}{h^2} = \frac{GM}{h^2}$
+        * Particuliere oplossing: $u = \frac{{\text{GM}}}{h^2} = \frac{GM}{h^2}$
         * Homogene oplossing: $\frac{\partial^2 u}{\partial\theta^2} + u = 0$ \newline
             &rarr; karakteristieke vergelijking
             $$\begin{array}[h]{rcl}
@@ -48,8 +48,8 @@
 - __Vergelijking der orbieten__
     + Oplossing formule van Binet is de \alert{vergelijking der orbieten}
         $$\begin{array}[h]{rcl}
-            u = \frac{1}{r} &=& A\cos\theta + \frac{\mu}{h^2} \\
-            r &=& \frac{h^2}{h^2 A \cos\theta + \mu} 
+            u = \frac{1}{r} &=& A\cos\theta + \frac{{\text{GM}}}{h^2} \\
+            r &=& \frac{h^2}{h^2 A \cos\theta + {\text{GM}}} 
         \end{array}$$
         \alert{$$\displaystyle r = \frac{\frac{h^2}{GM}}{\frac{h^2}{GM}A \cos\theta + 1}$$}
     + Oriëntatie van orbitale referentie $(Mxy)$

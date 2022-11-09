@@ -46,7 +46,7 @@ iedere potentiaalfunctie $V$ gebruikt worden.
 
 Voor het Kepler probleem of het probleem der twee lichamen beperken we
 de potentiaalfunctie tot de centrale term $V=\frac{GM}{r} =
-\frac{\mu}{r}$ van de aardse graviteitspotentiaal. Hierbij is $GM=\mu$
+\frac{{\text{GM}}}{r}$ van de aardse graviteitspotentiaal. Hierbij is $GM={\text{GM}}$
 de gravitationele constante van de aarde en is $r$ de afstand tussen
 het massamiddelpunt van de aarde en de locatie $(x,y,z)$. Het stelsel
 van drie tweede graad differentiaalvergelijkingen~\ref{eq-rmtg:32}
@@ -57,11 +57,11 @@ van de eerste graad~:
   \left\{
     \begin{array}[h]{rclrcl}
       \frac{\partial x}{\partial t} &=& \dot x \qquad \qquad \qquad &
-      \frac{\partial \dot x}{\partial t} &=& \frac{-\mu x}{r^3} \\
+      \frac{\partial \dot x}{\partial t} &=& \frac{-{\text{GM}} x}{r^3} \\
       \frac{\partial y}{\partial t} &=& \dot y \qquad \qquad \qquad &
-      \frac{\partial \dot y}{\partial t} &=& \frac{-\mu y}{r^3} \\
+      \frac{\partial \dot y}{\partial t} &=& \frac{-{\text{GM}} y}{r^3} \\
       \frac{\partial z}{\partial t} &=& \dot z \qquad \qquad \qquad &
-      \frac{\partial \dot z}{\partial t} &=& \frac{-\mu z}{r^3}
+      \frac{\partial \dot z}{\partial t} &=& \frac{-{\text{GM}} z}{r^3}
     \end{array}
   \right.
 \end{equation}
@@ -176,7 +176,7 @@ kunnen schrijven dat~:
   \right]
   \left[
     \begin{array}[h]{l}
-      \frac{-\mu}{r^2} \\
+      \frac{-{\text{GM}}}{r^2} \\
       0
     \end{array}
   \right]
@@ -186,7 +186,7 @@ vullen in formule~\ref{eq-rmtg:33} vindt men het stelsel van twee
 differentiaalvergelijkingen die de beweging van de puntmassa $m$ rond
 de puntmassa $M$ beschrijft~:
 \begin{eqnarray}
-  \label{eq-rmtg:36} \ddot r - r \dot\theta^2 &=& \frac{-\mu}{r^2} \\
+  \label{eq-rmtg:36} \ddot r - r \dot\theta^2 &=& \frac{-{\text{GM}}}{r^2} \\
   \label{eq-rmtg:37} 2 \dot r \dot\theta + r \ddot\theta &=& 0
 \end{eqnarray}
 
@@ -222,7 +222,7 @@ uitwendig product geeft~:
 \end{equation}
 Het is eenvoudig aan te tonen dat het uitwendig product constant is~:
 \begin{eqnarray*}
-  \ddot {\vec x} &=& \frac{-\mu}{r^3} \vec x \\
+  \ddot {\vec x} &=& \frac{-{\text{GM}}}{r^3} \vec x \\
   \Rightarrow \ddot {\vec x} \times \vec x &=& \vec 0 \\
   \Rightarrow \frac{\partial}{\partial t} \left( \dot {\vec x} \times
     \vec x \right) &=& \vec 0
@@ -314,8 +314,8 @@ Substitutie van de partiële afgeleiden in
 vergelijking~\ref{eq-rmtg:36} resulteert in~:
 \begin{eqnarray}
   \nonumber  -u^2 h^2 \frac{\partial^2 u}{\partial\theta^2} -
-  \frac{h^2}{r^3} &=& -\mu u^2 \\
-  \label{eq-rmtg:41} \frac{\partial^2 u}{\partial\theta^2} + u &=& \frac{\mu}{h^2}
+  \frac{h^2}{r^3} &=& -{\text{GM}} u^2 \\
+  \label{eq-rmtg:41} \frac{\partial^2 u}{\partial\theta^2} + u &=& \frac{{\text{GM}}}{h^2}
 \end{eqnarray}
 De vergelijking~\ref{eq-rmtg:41} wordt de \textbf{formule van
   \textsc{Binet}} genoemd en stelt de differentiaalvergelijking van de
@@ -333,7 +333,7 @@ particuliere oplossing en de oplossing van de homogene vergelijking.
 \begin{compactenum}
 \item \textbf{Particuliere oplossing}
   \begin{displaymath}
-    u = \frac{\mu}{h^2} = \frac{GM}{h^2}
+    u = \frac{{\text{GM}}}{h^2} = \frac{GM}{h^2}
   \end{displaymath}
 \item \textbf{Homogene oplossing}
   \begin{displaymath}
@@ -355,9 +355,9 @@ particuliere oplossing en de oplossing van de homogene vergelijking.
 De volledige oplossing van de formule van \textsc{Binet} wordt gegeven
 door~:
 \begin{eqnarray}
-  \nonumber u = \frac{1}{r} &=& A\cos\theta + \frac{\mu}{h^2} \\
-  \nonumber     r &=& \frac{h^2}{h^2 A \cos\theta + \mu} \\
-  \label{eq-rmtg:42} r &=& \frac{\frac{h^2}{\mu}}{\frac{h^2}{\mu}A \cos\theta + 1}
+  \nonumber u = \frac{1}{r} &=& A\cos\theta + \frac{{\text{GM}}}{h^2} \\
+  \nonumber     r &=& \frac{h^2}{h^2 A \cos\theta + {\text{GM}}} \\
+  \label{eq-rmtg:42} r &=& \frac{\frac{h^2}{{\text{GM}}}}{\frac{h^2}{{\text{GM}}}A \cos\theta + 1}
 \end{eqnarray}
 De vergelijking~\ref{eq-rmtg:42} stelt de \textbf{vergelijking der
   orbieten} of \textbf{vergelijking der banen} voor.
@@ -401,7 +401,7 @@ bekomen we~:
 \begin{displaymath}
   (x-\epsilon)^2(1-e^2) + y^2 + 2eq(x-\epsilon) = q^2
 \end{displaymath}
-met $q=h^2/\mu$ en $e=Aq=Ah^2/\mu$. De algemene vorm van deze vergelijking stemt
+met $q=h^2/{\text{GM}}$ en $e=Aq=Ah^2/{\text{GM}}$. De algemene vorm van deze vergelijking stemt
 overeen met deze van de konieken (Sectie~\ref{sec:conische-secties}) in een
 cartesisch assenstelsel.
   De parameter $q$ wordt de \textbf{brandspuntparameter} genoemd en is de
@@ -474,6 +474,3 @@ krachten op het systeem worden toegepast.
 %%% eval: (ispell-change-dictionary "nederlands")
 %%% eval: (flyspell-mode 1)
 %%% End:
-
-
-

@@ -48,7 +48,7 @@
         * $\ddot{\vec{x}}$ ... de versnellingsvector van $m$ in  inertieel stelsel $(O,x,y,z)$
         * $V$ ... gravitatiepotentiaal van $M$  \newline
             &rarr; gradiënt $\nabla V$ is gericht volgens lijn $m$ -- $M$ \newline
-            &rarr; voor de ideale aarde $M$: \alert{$V = \frac{GM}{r} = \frac{\mu}{r}$}, met $r$ afstand $m$-$M$
+            &rarr; voor de ideale aarde $M$: \alert{$V = \frac{GM}{r} = \frac{{\text{GM}}}{r}$}, met $r$ afstand $m$-$M$
 
         . . .
         
@@ -219,7 +219,6 @@
     + leidt tot 2 vergelijkingen
 
         \alert{$$ \left\{ \begin{array}[h]{rll}
-                    \ddot r - r \dot\theta^2 &=& \frac{-\mu}{r^2} \\[2mm]
+                    \ddot r - r \dot\theta^2 &=& \frac{-{\text{GM}}}{r^2} \\[2mm]
                     2 \dot r \dot\theta + r \ddot\theta &=& 0 
                 \end{array} \right. $$}
-
