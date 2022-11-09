@@ -31,9 +31,9 @@
     \item <3->\crd{Problem~: no vector measurements} \\
       scalar distance measurements\\
       \pointer{} multiple satellites for observer position
-      \uncover<4->{\hfill{}\cgr{GNSS}} \\ 
+      \uncover<4->{\hfill{}\cgr{GNSS}} \\
       \pointer{} multiple observers/observations for position celestial body
-      \uncover<4->{\hfill{}\cgr{Ephemeris}} \\ 
+      \uncover<4->{\hfill{}\cgr{Ephemeris}} \\
     \end{itemize}
   \end{minipage}%
 \end{frame}
@@ -53,10 +53,10 @@
     \item<2-> Linearised observation equations
       \begin{displaymath}
         \cgr{\vec{z} = F(x_{0}^0, x_{1}^0,\ldots, x_{n}^0) + \Delta \vec{z} +
-          \epsilon} 
+          \epsilon}
       \end{displaymath}
       \begin{tabularx}{\linewidth}{lX}
-        $\vec{x}_0 = (x_{0}^0, \ldots, x_{n}^0)^T$ & \ldots{} 
+        $\vec{x}_0 = (x_{0}^0, \ldots, x_{n}^0)^T$ & \ldots{}
         \uncover<3->{approximation of parameters} \\
         $\Delta \vec{z}$ & \ldots{} \uncover<4->{mismatch between \crd{model --
           observations}, usual linear terms of Taylor development}
@@ -110,7 +110,7 @@
     \item \textsc{Kepler}~: limit potential function \pointer{} \cgr{central
         term} of gravitational pull \\
       \begin{displaymath}
-        \cgr{V=\frac{GM}{r} = \frac{\mu}{r}} \qquad \ldots \qquad GM=\mu
+        \cgr{V=\frac{GM}{r} = \frac{{\text{GM}}}{r}} \qquad \ldots \qquad GM={\text{GM}}
       \end{displaymath}
       \crd{Remark~:} convention potential energy Geodesy $\leftrightarrow$
       Physics
@@ -119,11 +119,11 @@
         \left\{
           \begin{array}[h]{rclrcl}
             \frac{\partial x}{\partial t} &=& \dot x \qquad \qquad \qquad &
-            \frac{\partial \dot x}{\partial t} &=& \frac{-\mu x}{r^3} \\ 
+            \frac{\partial \dot x}{\partial t} &=& \frac{-{\text{GM}} x}{r^3} \\
             \frac{\partial y}{\partial t} &=& \dot y \qquad \qquad \qquad &
-            \frac{\partial \dot y}{\partial t} &=& \frac{-\mu y}{r^3} \\ 
+            \frac{\partial \dot y}{\partial t} &=& \frac{-{\text{GM}} y}{r^3} \\
             \frac{\partial z}{\partial t} &=& \dot z \qquad \qquad \qquad &
-            \frac{\partial \dot z}{\partial t} &=& \frac{-\mu z}{r^3} 
+            \frac{\partial \dot z}{\partial t} &=& \frac{-{\text{GM}} z}{r^3}
           \end{array}
         \right.
       \end{displaymath}
@@ -154,7 +154,7 @@
           \item Position \uncover<3->{\begin{displaymath} \left\{
                   \begin{array}[h]{l}
                     x = r \cos \theta \\
-                    y = r \sin \theta    
+                    y = r \sin \theta
                   \end{array}
                 \right.
               \end{displaymath}}
@@ -216,7 +216,7 @@
                 \right]
                 \left[
                   \begin{array}[h]{l}
-                    \frac{-\mu}{r^2} \\
+                    \frac{-{\text{GM}}}{r^2} \\
                     0
                   \end{array}
                 \right]
@@ -237,7 +237,7 @@
   \begin{itemize}
   \item \cbl{Differential equations describing Keplerian orbital motion}
     \begin{eqnarray}
-      \label{eq-rmtg:36} \ddot r - r \dot\theta^2 &=& \frac{-\mu}{r^2} \\
+      \label{eq-rmtg:36} \ddot r - r \dot\theta^2 &=& \frac{-{\text{GM}}}{r^2} \\
       \label{eq-rmtg:37} 2 \dot r \dot\theta + r \ddot\theta &=& 0
     \end{eqnarray}
   \end{itemize}
@@ -247,17 +247,17 @@
 
 %%
 %% slideskepler.tex
-%% 
+%%
 %% Made by Alain Muls
 %% Login   <amuls@geod02>
-%% 
+%%
 %% Started on  Thu Feb 26 10:41:25 2009 Alain Muls
 %% Last update Thu Feb 26 10:41:25 2009 Alain Muls
 %%
 
-%%% Local Variables: 
+%%% Local Variables:
 %%% mode: latex
 %%% TeX-master: "../as003slidesmaster"
 %%% eval: (ispell-change-dictionary "british")
 %%% eval: (flyspell-mode 1)
-%%% End: 
+%%% End:

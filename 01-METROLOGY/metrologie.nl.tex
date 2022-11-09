@@ -186,9 +186,9 @@ De geodesie maakt gebruik van de wetten en mathematische modellen uit de \emph{k
 
 In de geodesie wordt een serie metingen meestal beschreven door de \emph{normale wet}. Het resultaat van een meting kan theoretisch iedere waarde aannemen en is een continue stochastische veranderlijke. De \emph{verdelingsfunctie} bepaalt de waarschijnlijkheid dat een meetresultaat een bepaalde waarde $x$ zal aannemen. Voor de normale verdeling geldt~:
 \begin{displaymath}
-	f(x) = \frac{1}{\sigma \sqrt{2 \pi}} e^{- \frac{1}{2} \left( \frac{x-\mu}{\sigma} \right)^2}
+	f(x) = \frac{1}{\sigma \sqrt{2 \pi}} e^{- \frac{1}{2} \left( \frac{x-{\text{GM}}}{\sigma} \right)^2}
 \end{displaymath}
-waarbij $\mu$ en $\sigma$ respectievelijk de \emph{wiskundige verwachting} of de \emph{meest waarschijnlijke waarde} en de \emph{standaardafwijking} voorstellen. De grafische voorstelling van de waarschijnlijkheidsfunctie stemt overeen met de resultaten bekomen door een oneindig aantal herhaalde metingen.
+waarbij ${\text{GM}}$ en $\sigma$ respectievelijk de \emph{wiskundige verwachting} of de \emph{meest waarschijnlijke waarde} en de \emph{standaardafwijking} voorstellen. De grafische voorstelling van de waarschijnlijkheidsfunctie stemt overeen met de resultaten bekomen door een oneindig aantal herhaalde metingen.
 
 Onder \emph{precisie} van een meettechniek verstaat men \emph{de mate van overeenstemming van een reeks meetresultaten bekomen door deze techniek}. Om de precisie van een meettechniek te bepalen kan men eenzelfde grootheid een groot aantal keren ($n$) meten en het histogram (Figuur~\ref{fig:histogram}) bepalen van deze metingen~: een hoog en nauw histogram duidt op een grote precisie van de meetresultaten, terwijl een breed en afgeplat histogram overeenstemt met een lage precisie en een grote spreiding van de meetresultaten.
 % \begin{figure}
@@ -219,10 +219,10 @@ Veelal worden de begrippen \textbf{nauwkeurigheid} en \textbf{precisie} door elk
 	\label{fig:schietschijf}
 \end{figure}
 
-Wanneer men aanneemt dat de vorm van een histogram in de limiet voor $n \rightarrow \infty$ overeenstemt met een normale verdeling dan stemt de precisie overeen met de parameter $\sigma$. De standaardafwijking $\sigma$ is een maat voor de afwijking van de meetresultaten ten overstaan van de wiskundige verwachting. De wiskundige verwachting $\mu$ stemt overeen met het meest waarschijnlijke meetresultaat. In de praktijk beschikt men slechts over een beperkt aantal $n$ metingen $\left\{ (x)_1,\ldots,(x)_n \right\}$ met, bijvoorbeeld $n=4$. Men definieert dan~:
+Wanneer men aanneemt dat de vorm van een histogram in de limiet voor $n \rightarrow \infty$ overeenstemt met een normale verdeling dan stemt de precisie overeen met de parameter $\sigma$. De standaardafwijking $\sigma$ is een maat voor de afwijking van de meetresultaten ten overstaan van de wiskundige verwachting. De wiskundige verwachting ${\text{GM}}$ stemt overeen met het meest waarschijnlijke meetresultaat. In de praktijk beschikt men slechts over een beperkt aantal $n$ metingen $\left\{ (x)_1,\ldots,(x)_n \right\}$ met, bijvoorbeeld $n=4$. Men definieert dan~:
 
 {
-\defnl{Het \textbf{rekenkundige gemiddelde} $\bar x$ is de beste schatter van de wiskundige verwachting $\mu$ van de verdelingswet die overeenstemt met de uitgevoerde metingen~:
+\defnl{Het \textbf{rekenkundige gemiddelde} $\bar x$ is de beste schatter van de wiskundige verwachting ${\text{GM}}$ van de verdelingswet die overeenstemt met de uitgevoerde metingen~:
 \begin{equation}
 	\label{eq:intro1} \bar x \doteq \frac{1}{n} \sum_{i=1}^n (x)_i
 \end{equation}

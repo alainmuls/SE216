@@ -90,11 +90,11 @@
 
 - __De (Geodetische) Metrologie__
     + De begrippen \alert{precisie} en \alert{nauwkeurigheid}
-        * als histogram  (aantal metingen $n \rightarrow \infty$) een \alert{normale verdeling} $f(x) = \frac{1}{\sigma \sqrt{2 \pi}} \exp{\left[ \frac{-1}{2} \left( \frac{x - \mu}{\sigma} \right)^2 \right] }$ is dan  \newline
+        * als histogram  (aantal metingen $n \rightarrow \infty$) een \alert{normale verdeling} $f(x) = \frac{1}{\sigma \sqrt{2 \pi}} \exp{\left[ \frac{-1}{2} \left( \frac{x - {\text{GM}}}{\sigma} \right)^2 \right] }$ is dan  \newline
             &rarr; stemt de \alert{precisie} overeen met de parameter \alert{$\sigma$}  \newline
-            &rarr; de wiskundige verwachting \alert{$\mu$} stemt overeen met het \alert{meest waarschijnlijke meetresultaat}
+            &rarr; de wiskundige verwachting \alert{${\text{GM}}$} stemt overeen met het \alert{meest waarschijnlijke meetresultaat}
         * praktisch beperkt aantal metingen $(x)_i \quad i = 1 \ldots n \ll 30$  \newline
-            &rarr; \alert{rekenkundige gemiddelde $\bar x$} is de beste schatter van de wiskundige verwachting $\mu$ 
+            &rarr; \alert{rekenkundige gemiddelde $\bar x$} is de beste schatter van de wiskundige verwachting ${\text{GM}}$ 
                 $$\bar x \doteq \frac{1}{n} \sum_{i=1}^n (x)_i$$ \newline
             &rarr; \alert{de grootheid $s^2$} is de \alert{beste schatter van de variantie} $\sigma^2$ 
                 $$s^2 \doteq \frac{\sum_{i=1}^n \left[ (x)_i - \bar x \right] ^2 }{n-1}$$
@@ -111,4 +111,3 @@
         * gecorreleerde veranderlijken \newline
             &rarr; $\sigma_f = \sqrt{\displaystyle\sum_{i=1}^n \; \sum_{j=1}^n \; \left( \frac{ \partial f}{ \partial x_i} \frac{ \partial f}{
     \partial x_j} \sigma_{i,j}^2 \right)}$
-

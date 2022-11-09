@@ -32,7 +32,7 @@
 
         . . . 
 
-        * Solution particulière: $u = \frac{\mu}{h^2} = \frac{GM}{h^2}$
+        * Solution particulière: $u = \frac{{\text{GM}}}{h^2} = \frac{GM}{h^2}$
         * Solution homogène: $\frac{\partial^2 u}{\partial\theta^2} + u = 0$ \newline
             &rarr; Équation caractéristique
             $$\begin{array}[h]{rcl}
@@ -48,8 +48,8 @@
 - __Équation des orbites__
     + la solution de la formule de Binet est  \alert{équation des orbites}
         $$\begin{array}[h]{rcl}
-            u = \frac{1}{r} &=& A\cos\theta + \frac{\mu}{h^2} \\
-            r &=& \frac{h^2}{h^2 A \cos\theta + \mu} 
+            u = \frac{1}{r} &=& A\cos\theta + \frac{{\text{GM}}}{h^2} \\
+            r &=& \frac{h^2}{h^2 A \cos\theta + {\text{GM}}} 
         \end{array}$$
         \alert{$$\displaystyle r = \frac{\frac{h^2}{GM}}{\frac{h^2}{GM}A \cos\theta + 1}$$}
     + Orientation de la référence orbitale $(Mxy)$

@@ -86,3 +86,23 @@ __\darkgreen{de gemiddelde hoeksnelheid $m$ van een puntmassa $m$ onder invloed 
 	   	Kepler 1: $\displaystyle r = \frac{r_P (1+e)}{1+e \cos \theta}$ \uncover<2->{$\displaystyle\quad \rightarrow \frac{d(1/r)}{d\theta} = \frac{-e \sin \theta}{r_P (1+e)} \quad \rightarrow \frac{d^2(1/r)}{d\theta^2} = \frac{-e \cos \theta}{r_P (1+e)}$} \newline
 	   	\uncover<3->{daaruit volgt: $\displaystyle \frac{GM}{h^2} = \frac{1+e \cos \theta}{r_P (1+e)} - \frac{e \cos \theta}{r_P (1+e)} = \frac{1}{r_P (1+e)}$}
 		\uncover<3->{$$\displaystyle \darkgreen{h^2} = GM r_P (1+e) \darkgreen{= GM a_s (1-e^2)}$$}
+
+## Orbitale mechanica volgens Kepler
+
+- __Gegeneraliseerde derde wet van Kepler__
+
+::: definition
+### \color{yellow}{Gegeneraliseerde derde wet van Kepler}
+
+__\darkgreen{het kwadraat van de siderale periode $T$ is proportioneel met de derde macht van de halve grote as $a_s$ van het orbiet}__
+:::
+
+. . .
+
+$$\displaystyle h = n {a_s}^{2} \sqrt{1-e^2} \quad \text{en} \quad    h^2 = GM a_s (1-e^2) \quad \rightarrow \quad GM  = \frac{4 \pi^2}{T^2} {a_s}^3$$
+
+\darkgreen{$$\frac{{a_s}^3}{T^2} = \frac{GM}{4 \pi^2}$$}
+
+\scriptsize
+Opmerking: als niet $m \ll M$ dan geldt $\displaystyle\frac{{a_s}^3}{T^2} = \frac{G(M+m)}{4 \pi^2}$
+\normalsize

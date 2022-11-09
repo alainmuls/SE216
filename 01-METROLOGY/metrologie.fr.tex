@@ -190,9 +190,9 @@ La variabilité des résultats de mesure est décrite par la notion de \emph{var
 
 En géodésie, une série de mesure est généralement décrite par la \emph{loi normale}. Le résultat d'une mesure peut prendre (en théorie) n'importe quelle valeur et est une variable stochastique continue. La \emph{fonction de distribution} détermine la probabilité que le résultat de la mesure corresponde à la valeur $x$. Pour une distribution normale, on a~:
 \begin{displaymath}
-	f(x) = \frac{1}{\sigma \sqrt{2 \pi}} e^{- \frac{1}{2} \left( \frac{x-\mu}{\sigma} \right)^2}
+	f(x) = \frac{1}{\sigma \sqrt{2 \pi}} e^{- \frac{1}{2} \left( \frac{x-{\text{GM}}}{\sigma} \right)^2}
 \end{displaymath}
-où $\mu$ et $\sigma$ représentent respectivement la \emph{valeur la plus probable} et l'\emph{écart-type}. La représentation graphique de la fonction de probabilité correspond aux résultats obtenus par un nombre infini de mesures répétées.
+où ${\text{GM}}$ et $\sigma$ représentent respectivement la \emph{valeur la plus probable} et l'\emph{écart-type}. La représentation graphique de la fonction de probabilité correspond aux résultats obtenus par un nombre infini de mesures répétées.
 
 Par \textbf{précision} d'une technique de mesure on entend \emph{la mesure dans laquelle une série de résultats obtenus par cette technique de mesure s'accordent}. Pour déterminer la précision d'une technique de mesure on peut mesurer une même grandeur un grand nombre de fois ($n$) et créer l'histogramme (Figure~\ref{fig:histogram}) des résultats de mesure obtenus~: un histogramme haut et étroit indique une grande précision %et donc une forte concentration
 des résultats de mesure, tandis qu'un histogramme large et aplati correspond à une faible précision et un plus grand échelonnement des résultats de mesure.
@@ -224,10 +224,10 @@ Les notions d'exactitude et de précision sont très souvent confondues et consi
 	\label{fig:schietschijf}
 \end{figure}
 
-Si on admet que la forme des histogrammes peut être approchée dans la limite ($n \rightarrow \infty$) par une distribution normale, la mesure de la précision correspond avec la valeur du paramètre $\sigma$. $\sigma$ est appelé l'écart-type et est la mesure de la déviation par rapport au centre. Le paramètre $\mu$ est indiqué par l'espérance mathématique et correspond à la valeur la plus probable du résultat de la mesure. Dans la pratique, on ne dispose que d'un nombre $n$ limité de mesures $\left\{ (x)_1,\ldots,(x)_n \right\}$ avec, par exemple, $n=4$. On définit alors~:
+Si on admet que la forme des histogrammes peut être approchée dans la limite ($n \rightarrow \infty$) par une distribution normale, la mesure de la précision correspond avec la valeur du paramètre $\sigma$. $\sigma$ est appelé l'écart-type et est la mesure de la déviation par rapport au centre. Le paramètre ${\text{GM}}$ est indiqué par l'espérance mathématique et correspond à la valeur la plus probable du résultat de la mesure. Dans la pratique, on ne dispose que d'un nombre $n$ limité de mesures $\left\{ (x)_1,\ldots,(x)_n \right\}$ avec, par exemple, $n=4$. On définit alors~:
 
 {
-\deffr{La \textbf{moyenne arithmétique} $\bar{x}$ est la meilleure estimation de l'espérance mathématique $\mu$ de la distribution qu'on croit correspondre aux mesures réalisées~:
+\deffr{La \textbf{moyenne arithmétique} $\bar{x}$ est la meilleure estimation de l'espérance mathématique ${\text{GM}}$ de la distribution qu'on croit correspondre aux mesures réalisées~:
 	\begin{equation}
 		\label{eq-intro:1} \bar{x} \doteq \frac{1}{n} \sum_{i=1}^n (x)_i
 	\end{equation}
