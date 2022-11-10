@@ -1,7 +1,7 @@
 ## Le problème des deux corps (ou le problème de Kepler)
 - __La loi d'impulsion__
     + Définition: le vecteur $\vec{H}$ est le produit vectoriel du vecteur de position $\vec{r} = \vec{x}$ avec le vecteur de vitesse $\vec{v} = \vec{\dot{x}}$
-        \alert{$$\vec{H} = \vec{r} \times \vec{x} = \vec{x} \times \vec{\dot{x}}$$}
+        \alert{$$\vec{H} = \vec{r} \times \vec{v} = \vec{x} \times \vec{\dot{x}}$$}
         - Composants de $\vec{H}$
 
             . . . 

@@ -53,8 +53,8 @@
         \end{array}$$
         \alert{$$\displaystyle r = \frac{\frac{h^2}{GM}}{\frac{h^2}{GM}A \cos\theta + 1}$$}
     + Orientation de la référence orbitale $(Mxy)$
-        + l'axe $x$ du point $M$ vers le pericentre $P$ ($M \equiv \odot$: périhélie, $M \equiv \oplus$: périgée)
-        + l'axe $y$ $\perp$ à l'axe $x$ dans le sens du mouvement de $m$ \newline
+        + l'axe $x$ à partir point $M$ vers le pericentre $P$ ($M \equiv \odot$: périhélie, $M \equiv \oplus$: périgée)
+        + l'axe $y$ est $\perp$ à l'axe $x$ dans le sens du mouvement de $m$ \newline
             &rarr; $\theta$ ... l'anomalie vraie \newline
             &rarr; $r$ ... la distance (orbitale)
 
@@ -64,8 +64,8 @@
     + Interprétation de l'équation des orbites 
         * introduction d'un système d'axes excentrique$(OXY)$\newline
             &rarr; $O$ ... ne coïncide pas avec $M$\newline
-            &rarr; $X$-as ... dirigé suivant $M \rightarrow P$ (suivant $\theta = \degprint{0})$\newline
-            &rarr; $Y$-as ... $\perp$ sur l'axe $X$ et parallèle à la direction $\theta = \degprint{90}$
+            &rarr; axe $X$ ... dirigé suivant $M \rightarrow P$ (suivant $\theta = \degprint{0})$\newline
+            &rarr; axe $Y$ ... $\perp$ sur l'axe $X$ et parallèle à la direction $\theta = \degprint{90}$
                 ![](./07-KEPLER/FIGS/baankonieken.eps "")
         * On obtient l'équation cartésienne des \alert{coniques}
     

@@ -36,14 +36,14 @@
 ## Le problème des deux corps (ou le problème de Kepler)
 
 - __Base de départ (hypothèses)__
-    + détermination de l'obite d'une \alert{masse ponctuelle $m$}
+    + détermination de l'orbite d'une \alert{masse ponctuelle $m$}
     + sous l'influence du \alert{travail gravitationnelle} d'une \alert{masse ponctuelle $M$} 
     + mécanique rationelle appliquée dans un \alert{espace inertiel}
 - __Équations du mouvement__
 
     \hspace*{30mm}\alert{$\ddot{\vec{x}} = \nabla V$}
     + avec:  
-        * $\ddot{\vec{x}}$ ... le vecteur vitesse de $m$ dans le système inertiel $(O,x,y,z)$
+        * $\ddot{\vec{x}}$ ... le vecteur accélération de $m$ dans le système inertiel $(O,x,y,z)$
         * $V$ ... le potentiel gravitationnel de $M$  \newline
             &rarr; le gradient $\nabla V$ est dirigé suivant la ligne $m$ -- $M$ \newline
             &rarr; pour la terre idéale $M$: \alert{$V = \frac{GM}{r} = \frac{{\text{GM}}}{r}$}, avec $r$ la distance $m$-$M$

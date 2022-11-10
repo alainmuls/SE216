@@ -15,7 +15,7 @@
 - __Qualité des projections cartographiques__
     + éléments correspondants
 
-    \centering ![](./06-MAPPROJ/FIGS/correspondentie.eps ""){width=40%}
+    \centering ![](./06-MAPPROJ/FIGS/correspondentie.eps ""){width=35%}
 
     . . .
 

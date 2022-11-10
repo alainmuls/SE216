@@ -125,7 +125,7 @@
   - avec:
     + $T_X, T_Y, T_Z$ ... translation de l'origine
     + $\epsilon_X, \epsilon_Y, \epsilon_Z$ ... rotations élémentaires autour des axes
-    + $m$ ... facteyr d'échelle (à multiplier par \numprint{E6})
+    + $m$ ... facteur d'échelle (à multiplier par \numprint{E6})
     - $[X_G, Y_G, Z_G]_S$ ... centre de gravité local (en Source Datum)
     + résout l'instabilité numérique
 

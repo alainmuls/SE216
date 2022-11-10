@@ -2,7 +2,7 @@
 
 - __De impulsenwet__
     + Definitie: de vector $\vec{H}$ is het vectoriële product van de positievector $\vec{r} = \vec{x}$ met de snelheidsvector $\vec{v} = \vec{\dot{x}}$
-        \alert{$$\vec{H} = \vec{r} \times \vec{x} = \vec{x} \times \vec{\dot{x}}$$}
+        \alert{$$\vec{H} = \vec{r} \times \vec{v} = \vec{x} \times \vec{\dot{x}}$$}
         - Componenten van $\vec{H}$
 
             . . . 
