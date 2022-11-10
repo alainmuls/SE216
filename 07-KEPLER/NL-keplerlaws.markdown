@@ -92,7 +92,7 @@ __\darkgreen{de gemiddelde hoeksnelheid $m$ van een puntmassa $m$ onder invloed 
 - __Gegeneraliseerde derde wet van Kepler__
 
 ::: definition
-### \color{yellow}{Gegeneraliseerde derde wet van Kepler}
+### \color{yellow}{Gegeneraliseerde derde wet van Kepler (of perkenwet)}
 
 __\darkgreen{het kwadraat van de siderale periode $T$ is proportioneel met de derde macht van de halve grote as $a_s$ van het orbiet}__
 :::
