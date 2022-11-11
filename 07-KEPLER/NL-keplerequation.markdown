@@ -82,6 +82,7 @@
 			\darkgreen{Vergelijking van Kepler: $\qquad E-e \sin E = n (t-t_P) = \overline{M}$} \newline
 			\begin{tabularx}{\linewidth}{lllX}
   				met~: & $n = \frac{2\pi}{T} = \sqrt{\frac{GM}{{a_s}^3}}$ & $\ldots$ &  gemiddelde hoeksnelheid van $m$ \\
-  				& $\overline{M} = n(t-t_P)$ & $\ldots$ &  gemiddelde anomalie
+  				& $\overline{M} = n(t-t_P) = n(t-t_0) - n(t_0-t_P)$ & $\ldots$ &  gemiddelde anomalie \\
+  				& $\overline{M}_0 = n(t_0-t_P)$ & $\ldots$ & $\left\{\overline{M}_0, t_0 \right\} \equiv \overline{M}$
 			\end{tabularx}
 		}
