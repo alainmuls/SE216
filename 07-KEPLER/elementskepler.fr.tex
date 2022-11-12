@@ -129,7 +129,7 @@ dans la référence $(Oxyz)$ liée au plan orbital
   (Figure~\ref{fig:anomalieE})
 \end{compactitem}
 
-\begin{longtable}{|l|l|p{.45\linewidth}|}
+\begin{longtable}{|l|l|l|}   %% p{.45\linewidth}|}
   \rowcolor{black}\textbf{\color{white}Grandeur} &
   \textbf{\color{white}Formule} & \textbf{\color{white}Remarque}
   \\\hline\hline
@@ -157,22 +157,22 @@ dans la référence $(Oxyz)$ liée au plan orbital
 
 %   {\text{GM}}lticolumn{3}{l}{\rowcolor{grijs}Coordonnées polaires $\left( r, \theta
 %     \right)$ dans le plan orbital} \\
+  \multicolumn{3}{l}{\cellcolor{grijs}{Coordonnées polaires $\left( r, \theta \right)$ dans le plan orbital}} \\
   Distance au péricentre & $r = a_s (1-e \cos E)$ &
   Section~\ref{sec:afst-funct-excentr} et Equ~\ref{eq:42} \\
   Anomalie vraie & $\tan\frac{\theta}{2} = \sqrt{\frac{1+e}{1-e}}
   \tan\frac{E}{2}$ & Section~\ref{sec:ware-anom-funct} et Equ~\ref{eq:43}
   \\\hline\hline
 
-  \rowcolor{grijs}
-  Coordonnées d'orbite $\left( xyz \right)$ & ~ & \\
+  \multicolumn{3}{l}{\cellcolor{grijs}{Coordonnées orbitales $\left( xyz \right)$}} \\
   & $x = a_s ( \cos E - e )$ &
   Section~\ref{sec:afst-funct-excentr} et Equ~\ref{eq:42} \\
   & $y = a_s \sqrt{1-e^2} \sin E$ & Section~\ref{sec:afst-funct-excentr}
   et Equ~\ref{eq:41} \\
   & $z = 0$ & Section~\ref{sec:besprvergbanen} \\\hline\hline
 
-  % {\text{GM}}lticolumn{3}{l}{\rowcolor{grijs}Vitesse en coordonnées orbitales $(\dot x,\dot y,\dot z)$} \\
-  & {\text{GM}}lticolumn{2}{|l|}{$\left[
+  \multicolumn{3}{l}{\cellcolor{grijs}{Vitesse en coordonnées orbitales $(\dot x,\dot y,\dot z)$}} \\
+  & $\left[
       \begin{array}[h]{c}
         \dot x \\ \dot y \\ \dot z
       \end{array}
@@ -180,7 +180,8 @@ dans la référence $(Oxyz)$ liée au plan orbital
       \begin{array}[h]{c}
         -\sin E \\ \sqrt{1-e^2} \cos E \\ 0
       \end{array}
-    \right] \frac{n a_s}{1 - e \cos E} $  \quad{Equ~\ref{eq:15}}} \\\hline
+    \right] \frac{n a_s}{1 - e \cos E}$ & Vgl~\ref{eq:15} \\\hline
+
 \end{longtable}
 
 

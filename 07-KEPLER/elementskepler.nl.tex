@@ -133,13 +133,13 @@ bepaald in de referentie $(Oxyz)$ gebonden aan het orbietvlak
 
 
 
-\begin{longtable}{|l|l|p{.45\linewidth}|}
+\begin{longtable}{|l|l|l|}  %% p{.5\linewidth}|p{.25\linewidth}|}
   \rowcolor{black}\textbf{\color{white}Grootheid} &
   \textbf{\color{white}Formule} & \textbf{\color{white}Opmerking}
   \\\hline\hline
   \endhead
 
-  \hline {\text{GM}}lticolumn{3}{r}{{\scriptsize{Vervolg op volgende bladzijde}}} \\
+  \hline \multicolumn{3}{r}{\scriptsize{Vervolg op volgende bladzijde}} \\
   \endfoot
 
   \hline
@@ -158,24 +158,22 @@ bepaald in de referentie $(Oxyz)$ gebonden aan het orbietvlak
   Excentrische anomalie & $E-e \sin E = \overline{M}$ &
   Sectie~\ref{sec:excenanom-tijd} en Vgl~\ref{eq:45} \\\hline\hline
 
-%  {\text{GM}}lticolumn{3}{l}{\rowcolor{grijs}Poolcoördinaten $\left( r, \theta
-%    \right)$ in orbietvlak} \\
+  \multicolumn{3}{l}{\cellcolor{grijs}{Poolcoördinaten $\left( r, \theta \right)$ in orbietvlak}} \\
   Afstand tot pericentrum & $r = a_s (1-e \cos E)$ &
   Sectie~\ref{sec:afst-funct-excentr} en Vgl~\ref{eq:42} \\
   Ware anomalie & $\tan\frac{\theta}{2} = \sqrt{\frac{1+e}{1-e}}
   \tan\frac{E}{2}$ & Sectie~\ref{sec:ware-anom-funct} en Vgl~\ref{eq:43}
   \\\hline\hline
 
-  \rowcolor{grijs}
-  Baancoördinaten $\left( xyz \right)$ & ~ & \\
+  \multicolumn{3}{l}{\cellcolor{grijs}{Baancoördinaten $\left( xyz \right)$}} \\
   & $x = a_s ( \cos E - e )$ &
   Sectie~\ref{sec:afst-funct-excentr} en Vgl~\ref{eq:42} \\
   & $y = a_s \sqrt{1-e^2} \sin E$ & Sectie~\ref{sec:afst-funct-excentr}
   en Vgl~\ref{eq:41} \\
   & $z = 0$ & Sectie~\ref{sec:besprvergbanen} \\\hline\hline
 
-%  {\text{GM}}lticolumn{3}{l}{\rowcolor{grijs}Snelheid in orbitale coördinaten $(\dot x,\dot y,\dot z)$} \\
-  & {\text{GM}}lticolumn{2}{|l|}{$\left[
+ \multicolumn{3}{l}{\cellcolor{grijs}{Snelheid in orbitale coördinaten $(\dot x,\dot y,\dot z)$}} \\
+  & $\left[
       \begin{array}[h]{c}
         \dot x \\ \dot y \\ \dot z
       \end{array}
@@ -183,17 +181,6 @@ bepaald in de referentie $(Oxyz)$ gebonden aan het orbietvlak
       \begin{array}[h]{c}
         -\sin E \\ \sqrt{1-e^2} \cos E \\ 0
       \end{array}
-    \right] \frac{n a_s}{1 - e \cos E} $ \quad{Vgl~\ref{eq:15}}} \\\hline
-\end{longtable}
+    \right] \frac{n a_s}{1 - e \cos E}$ & Vgl~\ref{eq:15} \\\hline
 
-
-
-
-
-
-%%% Local Variables:
-%%% mode: latex
-%%% TeX-master: "../as003master.nl"
-%%% eval: (ispell-change-dictionary "nederlands")
-%%% eval: (flyspell-mode 1)
-%%% End:
+  \end{longtable}
