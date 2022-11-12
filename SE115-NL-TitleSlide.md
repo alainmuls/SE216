@@ -10,7 +10,7 @@ header-includes:
     \usepackage{numprint}
     \usepackage{tabularx}
     \usepackage[squaren]{SIunits}
-    \usepackage{setspace} 
+    \usepackage{setspace}
     \usepackage{texcmds}
     \usepackage[dutch]{taal}
     \providecommand{\bit}{bit}
@@ -29,4 +29,3 @@ header-includes:
     \providecommand{\question}{\color{orange}{\textbf{?}}}
     \newcommand{\HRule}{\rule{\linewidth}{0.5mm}}
 ---
-
