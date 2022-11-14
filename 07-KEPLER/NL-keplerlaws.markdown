@@ -34,7 +34,7 @@ __\darkgreen{een hemellichaam beschrijft een kegelsnede (cirkel, ellips, paraboo
 :::: {.column width=67%}
 \small
 $|F_2m|^2 = |F_1m|^2 + |F_1F_2|^2 - 2|F_1m||F_1F_2| \cos (\degprint{180}-\theta)$ \newline\newline
-$(2a_s-r)^2 = r^2 + 4a_s^2e^2 + 2 r a_s e \cos \theta$ \newline
+$(2a_s-r)^2 = r^2 + 4a_s^2e^2 + 4 r a_s e \cos \theta$ \newline
 \darkgreen{$$\boldmath r = \frac{a_s(1-e^2)}{1+e \cos \theta} = \frac{r_P (1+e)}{1+e \cos \theta}$$} \newline
 Definitie: de afstand tot het pericentrum $r_P = a_s (1-e)$ \newline
 \phantom{Definitie: de afstand tot het }apocentrum $r_A = a_s ( 1 + e )$
