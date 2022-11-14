@@ -69,7 +69,7 @@ ce qui mène à: \newline
 	+ le paramètre $q= \frac{h^2}{GM}$ dépend uniquement de $h = \left| H \right|$
 	+ énergie spécifique constante : permet une évaluation en un point spécifique, par exemple dans le périgée $P$ \newline
 		$E_{M_{|P}} = \frac{{V_P}^2}{2} - \frac{GM}{r_P}$ \newline
-		où on sait que $r_P$ est minimal, donc $\frac{dr}{dt}_{|P} = 0$ par conséquent \darkgreen{$\vec{r}_P \perp \dot{\vec{x}}_P$}
+		et on sait que $r_P$ est minimal, donc $\frac{dr}{dt}_{|P} = 0$ par conséquent \darkgreen{$\vec{r}_P \perp \dot{\vec{x}}_P$}
 		+ Application à une orbite elliptique \newline
 			&rarr; $q= \frac{h^2}{GM} = a_s(1-e^2)$ zodat $h^2 = GM a_s (1-e^2)$ \newline
 			&rarr; $E_M = \frac{GM a_s (1-e^2)}{2a_s^2 (1-e)^2} - \frac{GM}{a_s (1-e)}$ \newline

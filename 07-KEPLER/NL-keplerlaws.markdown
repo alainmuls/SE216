@@ -75,7 +75,7 @@ __\darkgreen{de positievector van een hemellichaam $m$, onderworpen aan de gravi
 ::: definition
 ### \color{yellow}{Gemiddelde hoeksnelheid $n$}
 
-__\darkgreen{de gemiddelde hoeksnelheid $m$ van een puntmassa $m$ onder invloed van de gravitationele werking van een puntmassa $M$ is gelijk aan: $$n = \frac{2\pi}{T}$$}__
+__\darkgreen{de gemiddelde hoeksnelheid $n$ van een puntmassa $m$ onder invloed van de gravitationele werking van een puntmassa $M$ is gelijk aan: $$n = \frac{2\pi}{T}$$}__
 :::
 
 
