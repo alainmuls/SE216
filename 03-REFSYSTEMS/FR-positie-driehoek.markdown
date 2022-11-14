@@ -2,7 +2,7 @@
 
 ## Navigation sur le grand cercle
 
-\centering ![](./03-REFSYSTEMS/FIGS/airline-passenger-map.png "")
+\centering ![](./03-REFSYSTEMS/FIGS/airline-passenger-map.png ""){width=90%}
 
 
 ## Navigation sur le grand cercle
@@ -28,7 +28,7 @@
 
 - __Définition__
 
-     \centering ![](./03-REFSYSTEMS/FIGS/navtriangle.eps "")
+     \centering ![](./03-REFSYSTEMS/FIGS/navtriangle.eps ""){width=80%}
  
 ## Le triangle de position
 
@@ -44,7 +44,7 @@
 
 - __relation dans le plan équatorial__
      + introduit le Greenwich (Apparent) Sidereal Time __\alert{$\GST$}__ ou __\alert{$\GAST$}__
-         * est l'angle horaire local mesuré \darkgreen{sur l'équateur} entre le \darkgreen{méridien supérieur de GR} et le \darkgreen{(demi-)cercle horaire du corps céleste $\star$} suivant \darkgreen{sens indirect}
+         * est l'angle horaire local mesuré \darkgreen{sur l'équateur} entre le \darkgreen{méridien supérieur de GR} et le \darkgreen{équinoxe de printemps $\gamma$ } suivant \darkgreen{sens indirect}
 
          . . .
 
@@ -69,7 +69,7 @@
 
 - __(courte) introduction modèle mathématique de la terre__
 
-\centering ![](./03-REFSYSTEMS/FIGS/earth-centroid.jpg "")
+\centering ![](./03-REFSYSTEMS/FIGS/earth-centroid.jpg ""){width=85%}
 
 ## Navigation sur le grand cercle
 
@@ -98,7 +98,7 @@
 - __Distance euclidienne entre $M$ et $N$__
    + \darkgreen{La distance euclidienne entre $M$ et $N$ est définie par un segment ou une corde rectiligne $MN$}
    + cette mesure est uniquement fonction de la différence des longitudes et des latitudes
-       ![](./03-REFSYSTEMS/FIGS/euclidAB.eps ""){width=60%}
+       ![](./03-REFSYSTEMS/FIGS/euclidAB.eps ""){width=45%}
 
 
 ## Navigation sur le grand cercle
@@ -158,7 +158,7 @@
 
 - __L'\darkgreen{orthodromie} ou distance la plus courte entre deux points__
 
-     \centering ![](./03-REFSYSTEMS/FIGS/orthoAB.eps ""){width=70%}
+     \centering ![](./03-REFSYSTEMS/FIGS/orthoAB.eps ""){width=52%}
 
 ## Navigation sur le grand cercle
 
@@ -169,7 +169,7 @@
 
                . . .
 
-          \centering ![](./03-REFSYSTEMS/FIGS/positiedriehoek2.eps "")
+          \centering ![](./03-REFSYSTEMS/FIGS/positiedriehoek2.eps ""){width=68%}
 
 ## Navigation sur le grand cercle
 
@@ -217,7 +217,7 @@
      + \darkgreen{\alert{loxodromie (loxodromy)} est une courbe à la surface d'une sphère qui coupe tous les méridiens sous le même angle}
      + la trajectoire d'un navire ou d'un aéronef selon une loxodromie suit un azimut constant
 
-          \centering ![](./03-REFSYSTEMS/FIGS/lox292d5.png ""){width=50%}
+          \centering ![](./03-REFSYSTEMS/FIGS/lox292d5.png ""){width=40%}
 
 
 
@@ -241,7 +241,7 @@
      + réduction de la distance selon la latitude
           * terre sphérique &rarr; longueur d'un parallèle $\varphi$ \alert{rétrécit} par rapport à l'équateur selon le facteur \alert{$\cos\varphi$}
 
-\centering ![](./03-REFSYSTEMS/FIGS/breedteschrink.eps "")
+\centering ![](./03-REFSYSTEMS/FIGS/breedteschrink.eps ""){width=50%}
 
 ## Navigation sur le grand cercle
 
@@ -268,7 +268,7 @@
           * loxodromie d'un \darkgreen{point de départ $M$} vers \darkgreen{point d'arrivée $N$} selon l'azimut \darkgreen{$A$}
           * segment infinitésimal $PQ$ de la loxodromie
 
-               ![](./03-REFSYSTEMS/FIGS/loxodroom.eps ""){width=70%}
+               ![](./03-REFSYSTEMS/FIGS/loxodroom.eps ""){width=50%}
 
 ## Navigation sur le grand cercle
 

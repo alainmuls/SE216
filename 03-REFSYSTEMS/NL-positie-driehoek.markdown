@@ -44,7 +44,7 @@
 
 - __verband in het evenaarsvlak__
     + introduceert de sterrenhoek van Greenwich __\alert{$\GST$}__ of __\alert{$\GAST$}__
-        * is de lokale uurhoek gemeten \darkgreen{op de evenaar} tussen de \darkgreen{bovenmeridiaan van GR} en de \darkgreen{halfuurcirkel van het hemellichaam $\star$} in \darkgreen{indirecte zin}
+        * is de lokale uurhoek gemeten \darkgreen{op de evenaar} tussen de \darkgreen{bovenmeridiaan van GR} en de \darkgreen{lenteequinox $\gamma$} in \darkgreen{indirecte zin}
 
         . . .
 
