@@ -29,7 +29,7 @@
 - __Definitie__
 
      \centering ![](./03-REFSYSTEMS/FIGS/navtriangle.eps "")
- 
+
 ## De positiedriehoek
 
 - __elementen van de positiedriehoek__
@@ -44,7 +44,7 @@
 
 - __verband in het evenaarsvlak__
     + introduceert de sterrenhoek van Greenwich __\alert{$\GST$}__ of __\alert{$\GAST$}__
-        * is de lokale uurhoek gemeten \darkgreen{op de evenaar} tussen de \darkgreen{bovenmeridiaan van GR} en de \darkgreen{lenteequinox $\gamma$} in \darkgreen{indirecte zin}
+        * is de lokale uurhoek gemeten \darkgreen{op de evenaar} tussen de \darkgreen{bovenmeridiaan van GR} en de (half-)uurcirkel van \darkgreen{lenteequinox $\gamma$} in \darkgreen{indirecte zin}
 
         . . .
 
@@ -52,14 +52,14 @@
 
 ## Grootcirkel navigatie
 
-> Het gezegde "de rechte lijn is de kortste afstand tussen twee punten" is enkel geldig in een 2D ruimte en niet van toepassing voor het uitvoeren van navigatie op of boven het oppervlak van de aarde. 
+> Het gezegde "de rechte lijn is de kortste afstand tussen twee punten" is enkel geldig in een 2D ruimte en niet van toepassing voor het uitvoeren van navigatie op of boven het oppervlak van de aarde.
 
 - __(korte) inleiding mathematisch model van de aarde__
-     + beste mathematische voorstelling van de aarde is 
+     + beste mathematische voorstelling van de aarde is
           * \darkgreen{omwentelingsellipsoïde} \dotfill{complexe berekeningen}
           * \darkgreen{geocentrische hemelsfeer} \dotfill{minder nauwkeurig}
-     + \alert{omwentelingsellipsoïde} wordt bekomen door 
-          * ellips met halve grote as $a$ en halve kleine as $b$ 
+     + \alert{omwentelingsellipsoïde} wordt bekomen door
+          * ellips met halve grote as $a$ en halve kleine as $b$
           * kleine as $b$ wordt georiënteerd volgens  rotatieas $PP'$ \newline
                &rarr; halve grote as $a$ in het evenaarsvlak
           * draaien ellips rond haar kleine as $b \equiv PP'$ \newline
@@ -86,11 +86,11 @@
 
 - __Definitie \darkgreen{(zee)mijl} (\darkgreen{nautical mile})__
 
-     > De zeemijl of nautische mijl is de afstand gemeten volgens een boogsegment van een meridiaan die overeenstemt met een booglengte van één minuut (\mindegprint{1}). 
-     
+     > De zeemijl of nautische mijl is de afstand gemeten volgens een boogsegment van een meridiaan die overeenstemt met een booglengte van één minuut (\mindegprint{1}).
+
      + Internationaal is men overeengekomen dat de nautische mijl gelijk is aan \darkgreen{\numprint[m]{1852}}
      + wordt veelal aangeduid door de afkorting \texttt{nmi} (of \texttt{NM})
-     + de \burntorange{geografische mijl} 
+     + de \burntorange{geografische mijl}
           * lengte van boogsegment van \mindegprint{1} gemeten volgens de evenaar
           * \darkgreen{\numprint[m]{1855.4}}
           * verschil &rarr; afplatting  aarde aan de polen $P$ en $P'$
@@ -107,7 +107,7 @@
 ## Grootcirkel navigatie
 
 - __Euclidische afstand tussen $M$ en $N$__
-     + coördinaten van $M$ en $N$ 
+     + coördinaten van $M$ en $N$
 
           . . .
 
@@ -154,7 +154,7 @@
 
 - __De \darkgreen{orthodroom} of kortste afstand tussen twee punten__
      + \darkgreen{de orthodroom tussen  $M$ en $N$ wordt gevormd door het boogsegment van de grootcirkel die beide punten met elkaar verbindt}
-     + De lengte van deze boog, uitgedrukt in nautische mijl, stemt overeen met de grootte van de hoek $\widehat{MON}$ gemeten in het centrum $O$ van de aarde en uitgedrukt in eenheden van boogminuten. 
+     + De lengte van deze boog, uitgedrukt in nautische mijl, stemt overeen met de grootte van de hoek $\widehat{MON}$ gemeten in het centrum $O$ van de aarde en uitgedrukt in eenheden van boogminuten.
      + aangeduid door $D_{MN}^{\text{ortho}}$
 
 ## Grootcirkel navigatie
@@ -208,9 +208,9 @@
           * $\cos a =  \sin\varphi_M \sin\varphi_N + \cos\varphi_M \cos\varphi_N \cos \left( \lambda_N - \lambda_M \right)$
      + orthodromische afstand uitgedrukt \alert{in radialen}
           * $a = \arccos \left[ \sin\varphi_M \sin\varphi_N + \cos\varphi_M \cos\varphi_N \cos \left( \lambda_N - \lambda_M \right) \right]$
-     + omvorming tot eenheden van boogminuut, en bijgevolg tot zeemijlen, gebeurt door \alert{te delen door $\sin\numprint[']{1}$}  
-\scriptsize 
-\burntorange{$$D_{MN}^{\text{ortho}} = \frac{1}{\sin\numprint[']{1}} \times \arccos \left[ \cos \left( \lambda_M - \lambda_N \right) \cos\varphi_M \cos\varphi_N + \sin\varphi_M \sin\varphi_N \right]$$} 
+     + omvorming tot eenheden van boogminuut, en bijgevolg tot zeemijlen, gebeurt door \alert{te delen door $\sin\numprint[']{1}$}
+\scriptsize
+\burntorange{$$D_{MN}^{\text{ortho}} = \frac{1}{\sin\numprint[']{1}} \times \arccos \left[ \cos \left( \lambda_M - \lambda_N \right) \cos\varphi_M \cos\varphi_N + \sin\varphi_M \sin\varphi_N \right]$$}
 \normalsize
 
 ## Grootcirkel navigatie
@@ -240,10 +240,10 @@
 - __Loxodromie of loxodroom__
      + enkele opmerkingen
           * lijn van \alert{dubbel kromming} &rarr; niet in 1 enkel vlak
-          * tussen twee punten $M$ en $N$ &rarr; verschillende loxodromen als functie gekozen (constante) aanvangsazimut 
+          * tussen twee punten $M$ en $N$ &rarr; verschillende loxodromen als functie gekozen (constante) aanvangsazimut
           * slechts \alert{1 enkele loxodroom} die rechtstreeks de 2 punten verbindt zonder minstens 1 wenteling rond de aarde te beschrijven
      + twee bijzondere gevallen van loxodromen waarbij alle punten van  loxodroom in één enkel vlak liggen
-     
+
           . . .
 
           * het vertrek- en eindpunt liggen op een zelfde parallel of op de evenaar en het ingestelde azimut $A = \pm\degprint{90}$
@@ -292,12 +292,12 @@
           * coördinaten van  $P$ en $Q$
           * afstand \burntorange{$ds$} tussen $P$ en $Q$ \newline
                &rarr; volgens de \burntorange{meridiaan} \newline
-               &rarr; volgens de \burntorange{parallel} 
-          * parallel $\perp$ meridiaan 
-          * combinatie 
-          * integratie 
-          * elementaire afstand 
-          * integratie 
+               &rarr; volgens de \burntorange{parallel}
+          * parallel $\perp$ meridiaan
+          * combinatie
+          * integratie
+          * elementaire afstand
+          * integratie
 
 
 ## Grootcirkel navigatie
@@ -316,7 +316,7 @@
 
           \darkgreen{$$s_{MN}^{\text{loxo}} = \frac{R_\oplus}{\cos A} \left| \varphi_N - \varphi_M \right|$$}\newline
                &rarr; \scriptsize  Opmerking: _absolute waarde van  breedteverschil !!_ \normalsize
-          
+
 
 ## Grootcirkel navigatie
 
@@ -327,12 +327,12 @@
           toe te passen in het vertrek- en eindpunt $M$ en $N$ waardoor de constante $\text{C}$ weggewerkt wordt
           * vervolgens berekent men de \darkgreen{loxodromische afstand $D^{\text{loxo}}_{MN}$}
      + Opmerking
-          * deling door $tan A$ en $cos A$ 
+          * deling door $tan A$ en $cos A$
 
                . . .
-               
+
                &rarr; \burntorange{loxodroom $\equiv$ parallel}: $A = \pm\degprint{90}$ \newline
                \darkgreen{$$ds_{MN}^{\text{loxo}} = R_\oplus \cos\varphi \left| \lambda_M - \lambda_N \right|$$ }
-               
+
                &rarr; \burntorange{loxodroom $\equiv$ meridiaan}: $A = \degprint{0}$ of $A = \degprint{180}$
                \darkgreen{$$ds_{MN}^{\text{loxo}} = R_\oplus \left| \varphi_M - \varphi_N \right|$$}

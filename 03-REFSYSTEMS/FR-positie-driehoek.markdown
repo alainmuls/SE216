@@ -29,7 +29,7 @@
 - __Définition__
 
      \centering ![](./03-REFSYSTEMS/FIGS/navtriangle.eps ""){width=80%}
- 
+
 ## Le triangle de position
 
 - __éléments du triangle de position__
@@ -44,7 +44,7 @@
 
 - __relation dans le plan équatorial__
      + introduit le Greenwich (Apparent) Sidereal Time __\alert{$\GST$}__ ou __\alert{$\GAST$}__
-         * est l'angle horaire local mesuré \darkgreen{sur l'équateur} entre le \darkgreen{méridien supérieur de GR} et le \darkgreen{équinoxe de printemps $\gamma$ } suivant \darkgreen{sens indirect}
+         * est l'angle horaire local mesuré \darkgreen{sur l'équateur} entre le \darkgreen{méridien supérieur de GR} et le (demi-)cercle horaire de l'\darkgreen{équinoxe de printemps $\gamma$ } suivant \darkgreen{sens indirect}
 
          . . .
 
@@ -79,13 +79,13 @@
         * comment naviguer selon l'\alert{itinéraire le plus court} de $M$ à $N$,
         * comment \alert{garde-t-on cette route}, et
         * \alert{quelle distance} parcourue selon l'itinéraire choisi
-    
+
             . . .
 
 - __Définition \darkgreen{mille nautique} (\darkgreen{nautical mile})__
 
-    > Le mille nautique ou nautique mile est la distance mesurée le long d'un segment d'arc de méridien correspondant à une longueur d'arc d'une minute (\mindegprint{1}). 
-    
+    > Le mille nautique ou nautique mile est la distance mesurée le long d'un segment d'arc de méridien correspondant à une longueur d'arc d'une minute (\mindegprint{1}).
+
     + par convention le mille nautique est égal à \darkgreen{\numprint[m]{1852}}
     + souvent désignée par l'abréviation \texttt{nmi} (ou \texttt{NM})
     + le \burntorange{mile géographique}
@@ -104,7 +104,7 @@
 ## Navigation sur le grand cercle
 
 - __Distance euclidienne entre $M$ et $N$__
-     + coordonnées de $M$ et $N$ 
+     + coordonnées de $M$ et $N$
 
           . . .
 
@@ -182,15 +182,15 @@
                &rarr; \alert{$\boldmath{D_{MN}}$} \dotfill{distance mesurée sur la sphère céleste entre $M$ et $N$} \newline
                &rarr; \alert{$\boldmath{A_{M \rightarrow N}}$} \dotfill{azimut de départ de $M$ vers $N$} te navigeren \newline
                &rarr; \alert{$\boldmath{A_{N \rightarrow}}$} \dotfill{azimut d'arrivée lors de la navigation de  $M$ vers $N$}
- 
+
                . . .
 
-     + problèmes résolus par le triangle de navigation $M$ &rarr; $N$ 
-          * comment puis-je atteindre ma destination via l'\alert{orthodromie}? 
-          * suivant quel \alert{azimut} commence le trajet le plus court ? 
-          * comment garder la navigation  \alert{le long de l'orthodromie}? 
+     + problèmes résolus par le triangle de navigation $M$ &rarr; $N$
+          * comment puis-je atteindre ma destination via l'\alert{orthodromie}?
+          * suivant quel \alert{azimut} commence le trajet le plus court ?
+          * comment garder la navigation  \alert{le long de l'orthodromie}?
           * quelle est la \alert{distance} jusqu'à ma destination?
-     + Remarque 
+     + Remarque
           * le rayon de la sphère céleste est $R_\oplus$
 
 
@@ -206,9 +206,9 @@
           * $\cos a =  \sin\varphi_M \sin\varphi_N + \cos\varphi_M \cos\varphi_N \cos \left( \lambda_N - \lambda_M \right)$
      + distance orthodromique exprimée \alert{en radian}
           * $a = \arccos \left[ \sin\varphi_M \sin\varphi_N + \cos\varphi_M \cos\varphi_N \cos \left( \lambda_N - \lambda_M \right) \right]$
-     + la conversion en unités de minute d'arc, et donc en milles nautiques, se fait \alert{en divisant par $\sin\numprint[']{1}$}  
-\scriptsize 
-\burntorange{$$D_{MN}^{\text{ortho}} = \frac{1}{\sin\numprint[']{1}} \times \arccos \left[ \cos \left( \lambda_M - \lambda_N \right) \cos\varphi_M \cos\varphi_N + \sin\varphi_M \sin\varphi_N \right]$$} 
+     + la conversion en unités de minute d'arc, et donc en milles nautiques, se fait \alert{en divisant par $\sin\numprint[']{1}$}
+\scriptsize
+\burntorange{$$D_{MN}^{\text{ortho}} = \frac{1}{\sin\numprint[']{1}} \times \arccos \left[ \cos \left( \lambda_M - \lambda_N \right) \cos\varphi_M \cos\varphi_N + \sin\varphi_M \sin\varphi_N \right]$$}
 \normalsize
 
 ## Navigation sur le grand cercle
@@ -226,10 +226,10 @@
 - __Loxodromie__
      + quelques commentaires
           * ligne de \alert{double courbure} &rarr; pas dans un seul plan
-          * entre deux points $M$ et $N$ &rarr; différentes loxodromies choisies en fonction de l'azimut initial (constant) 
+          * entre deux points $M$ et $N$ &rarr; différentes loxodromies choisies en fonction de l'azimut initial (constant)
           * \alert{1 seule loxodromie} reliant directement les 2 points sans décrire au moins 1 orbite autour de la terre
      + deux cas particuliers de loxodromie où tous les points de la loxodromie se situent dans un même plan
-     
+
           . . .
 
           * les points de départ et d'arrivée sont sur le même parallèle ou sur l'équateur et l'azimut $A = \pm\degprint{90}$
@@ -282,7 +282,7 @@
           * combinaison
           * l'intégration
           * distance élémentaire
-          * l'intégration 
+          * l'intégration
 
 
 ## Navigation sur le grand cercle
@@ -301,7 +301,7 @@
 
           \darkgreen{$$s_{MN}^{\text{loxo}} = \frac{R_\oplus}{\cos A} \left| \varphi_N - \varphi_M \right|$$} \newline
                &rarr; \scriptsize Remarque : _valeur absolue de la différence des latitudes, puisqu'une distance est toujours positive et on ne sait pas à priori si la latitude du point de départ $M$ est supérieure ou inférieure à la latitude du point d'arrivée $N$_ \normalsize
-          
+
 
 ## Navigation sur le grand cercle
 
@@ -312,12 +312,12 @@
           à appliquer aux points de départ et d'arrivée $M$ et $N$, en éliminant la constante $\text{C}$
           * puis on calcule la \darkgreen{distance loxodromique $D^{\text{loxo}}_{MN}$}
      + Remarque
-          * division par $tan A$ et $cos A$ 
+          * division par $tan A$ et $cos A$
 
                . . .
-               
+
                &rarr; \burntorange{loxodromie $\equiv$ parallèle}: $A = \pm\degprint{90}$ \newline
                \darkgreen{$$ds_{MN}^{\text{loxo}} = R_\oplus \cos\varphi \left| \lambda_M - \lambda_N \right|$$ }
-               
+
                &rarr; \burntorange{loxodromie $\equiv$ méridien}: $A = \degprint{0}$ of $A = \degprint{180}$
                \darkgreen{$$ds_{MN}^{\text{loxo}} = R_\oplus \left| \varphi_M - \varphi_N \right|$$}

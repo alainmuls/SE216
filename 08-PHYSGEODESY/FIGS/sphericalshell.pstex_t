@@ -30,4 +30,6 @@
 }}}}
 \put(186,-1763){\makebox(0,0)[rb]{\smash{{\SetFigFont{10}{12.0}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}$x$}%
 }}}}
+\put(1486,-421){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{.69,0,.69}$\theta$}%
+}}}}
 \end{picture}%

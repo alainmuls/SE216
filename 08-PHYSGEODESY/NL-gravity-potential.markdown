@@ -40,7 +40,7 @@ l_{PQ} &=& \sqrt{\vec{l}_{PQ} . \vec{l}_{PQ}} = \sqrt{(\vec{r}_P-\vec{r}_Q) (\ve
 
 $$
 \frac{ \partial \left( \frac{1}{l_{PQ}} \right) }{\partial x_P} =
-\frac{-1}{2} \left[ \left( x_P - x_Q \right)^2 + \ldots{} \right]^{\frac{-3}{2}} . 2 \left( x_P - x_Q \right) \left( +1 \right) 
+\frac{-1}{2} \left[ \left( x_P - x_Q \right)^2 + \ldots{} \right]^{\frac{-3}{2}} . 2 \left( x_P - x_Q \right) \left( +1 \right)
 = - \frac{x_P - x_Q}{{l_{PQ}}^3} \qquad \ldots{} \qquad \text{analoog $\frac{\partial}{\partial y_P}$ en $\frac{\partial}{\partial z_P}$}$$
 $$\Rightarrow \darkgreen{\nabla \left( \frac{1}{l_{PQ}} \right) = - \frac{ \left( x_P - x_Q \right) \vec{u}_x + \left( y_P - y_Q \right) \vec{u}_y + \left( z_P - z_Q \right) \vec{u}_z}{{l_{PQ}}^3}}$$
 
@@ -65,10 +65,10 @@ $$\text{zodat} \qquad \darkgreen{\nabla^2 \left( \frac{1}{l_{PQ}} \right)} =  - 
 		. . .
 
 	+ Stellen we als potentiaal voor
-		* \darkblue{$\boldmath \displaystyle V = G \frac{m_Q}{l_{PQ}} + \text{C}^{\text{te}}$} 
+		* \darkblue{$\boldmath \displaystyle V = G \frac{m_Q}{l_{PQ}} + \text{C}^{\text{te}}$}
 		* in combinatie met $\nabla \left( \frac{1}{l_{PQ}} \right) = - \frac{ \left( x_P - x_Q \right) \vec{u}_x + \left( y_P - y_Q \right) \vec{u}_y + \left( z_P - z_Q \right) \vec{u}_z}{{l_{PQ}}^3}$
 		* dan geldt \darkgreen{$\boldmath \displaystyle \vec{a}_P = \nabla V$}
-		
+
 		. . .
 
 	+ De potentiaal \darkgreen{$\boldmath V$} is de __\darkgreen{gravitatiepotentiaal}__ uitgeoefend door de puntmassa in $Q$ op $P$
@@ -90,11 +90,11 @@ $$\text{zodat} \qquad \darkgreen{\nabla^2 \left( \frac{1}{l_{PQ}} \right)} =  - 
 \centering ![](./08-PHYSGEODESY/FIGS/potentielshape.eps "")
 ::::
 :::: {.column width=70%}
-- massa densiteit $\displaystyle \rho_Q \equiv \lim_{\Delta {\mathcal V} \rightarrow 0} \; \frac{\Delta m}{\Delta {\mathcal V}} = \frac{dm}{d{\mathcal V}}$ 
-- met $dm = \rho_Q d{\mathcal V}$ en $d{\mathcal V}_Q = dx_Q dy_Q dz_Q$ 
-- graviteitspotentiaal in $P$ 
+- massa densiteit $\displaystyle \rho_Q \equiv \lim_{\Delta {\mathcal V} \rightarrow 0} \; \frac{\Delta m}{\Delta {\mathcal V}} = \frac{dm}{d{\mathcal V}}$
+- met $dm = \rho_Q d{\mathcal V}$ en $d{\mathcal V}_Q = dx_Q dy_Q dz_Q$
+- graviteitspotentiaal in $P$
   \burntorange{$$\displaystyle V_P = G \int_{\mathcal V} \; \frac{\rho_Q}{l_{PQ}} d{\mathcal V}_Q$$}
-- gravitationele versnelling van $P$ 
+- gravitationele versnelling van $P$
   \burntorange{$$\vec{a}_P = -G \int_{\mathcal V} \; \frac{\rho_Q}{{l_{PQ}}^3} \vec{l}_{PQ} d{\mathcal V}_Q$$}
 ::::
 :::
@@ -105,3 +105,97 @@ $$\text{zodat} \qquad \darkgreen{\nabla^2 \left( \frac{1}{l_{PQ}} \right)} =  - 
 - __Graviteitspotentiaal van een sferische schil__
 
 \centering ![](./08-PHYSGEODESY/FIGS/sphericalshell.eps "")
+
+
+## Graviteitspotentiaal
+
+- __Graviteitspotentiaal van een sferische schil__
+
+
+::: columns
+:::: {.column width=30%}
+\centering ![](./08-PHYSGEODESY/FIGS/sphericalshell.eps "")
+::::
+:::: {.column width=70%}
+- constante (of uniforme) massadichtheid $\rho_Q = \rho = \text{C}^{\text{te}}$
+- coördinaten:
+  \uncover<2->{\footnotesize{
+  	$\vec{r}_P = \left[
+            \begin{array}[h]{l}
+              0 \\ 0 \\ r_P
+            \end{array}
+          \right] \quad \text{\&} \quad \vec{r}_Q = r_Q \left[
+            \begin{array}[h]{c}
+              \sin\theta \cos\lambda \\
+              \sin\theta \sin\lambda \\
+              \cos\theta
+            \end{array}
+          \right] $} }
+- vector $\vec{l}_{PQ}$:
+  \uncover<3->{$\vec{l}_{PQ} = \vec{r}_P - \vec{r}_Q = \left[
+          \begin{array}[h]{l}
+            -r_Q \sin\theta \cos\lambda \\
+            -r_Q \sin\theta \sin\lambda \\
+            r_P - r_Q \cos\theta
+          \end{array}
+        \right]$}
+- afstand $l_{PQ}$:
+  \uncover<4->{$l_{PQ} = \sqrt{{r_P}^2 + {r_Q}^2 - 2 r_P r_Q \cos\theta}$}
+- volume $d \mathcal{V}$:
+	\uncover<5->{$d{\mathcal V} = r_Q \sin\theta d\lambda \;\; r_Q d\theta \;\; dr = {r_Q}^2 \sin\theta d\theta d\lambda dr$}
+- stel $r_Q = r$ en grenzen voor $(r, \lambda, \varphi)$ ?
+::::
+:::
+
+\uncover<6->{\darkgreen{\scriptsize{\begin{eqnarray*} V_P &=& G \rho
+            \int_{r=R_i}^{R_o} \int_{\lambda=0}^{2\pi} \int_{\theta=0}^{\pi}
+            \frac{r^2 \sin\theta}{\sqrt{{r_P}^2 + r^2 - 2 r_P r \cos\theta}}
+            dr d\lambda d\theta  \\
+            \vec{a}_P &=& - G \rho \int_{r=R_i}^{R_o} \int_{\lambda=0}^{2\pi}
+            \int_{\theta=0}^{\pi} \frac{r^2 \sin\theta}{ \left( {r_P}^2 + r^2
+                - 2 r_P r \cos\theta \right)^{3/2}} \left[
+              \begin{array}[h]{l}
+                -r \sin\theta \cos\lambda \\
+                -r \sin\theta \sin\lambda \\
+                r_P - r \cos\theta
+              \end{array}
+            \right] dr d\lambda d\theta
+          \end{eqnarray*}}}
+    }
+
+
+## Graviteitspotentiaal
+
+- __Graviteitspotentiaal van een sferische schil__
+	+ Integratie van de graviteitspotentiaal $V_P$
+	  	+ onafhankelijk $\lambda$ &rarr; \uncover<2->{\burntorange{$V_P = 2 \pi G \rho \int_{r=R_i}^{R_o} \int_{\theta=0}^\pi \frac{r^2 \sin\theta}{\sqrt{{r_P}^2 + r^2 - 2 r_P r \cos\theta}} dr d\theta$}}
+	  	+ \uncover<2->{Stel $a={r_P}^2+r^2$, $b=2 r_P r$ en $x=\cos\theta \quad (dx=-\sin\theta d\theta)$ \newline
+	  		$\Rightarrow \burntorange{V_P = 2 \pi G \rho \int_{R_i}^{R_o} r^2 dr \int_{-1}^{+1} \frac{dx}{\sqrt{a-bx}}}$}
+
+	  	+ \uncover<3->{Oplossen van $\int_{-1}^{+1} \frac{dx}{\sqrt{a-bx}}$ ?} \newline
+	  	\uncover<4->{$\displaystyle
+	  			\begin{array}{rcl}
+  \int_{-1}^{+1} \frac{dx}{\sqrt{a-bx}} &=&
+  \frac{-1}{b} \int_{-1}^{+1} \frac{d(a-bx)}{\sqrt{a-bx}} =
+  \frac{-2}{b} \int_{-1}^{+1} {d(\sqrt{a-bx})} \\
+  &=& \frac{-2}{b}
+  \left(
+    \sqrt{a-b} - \sqrt{a+b}
+  \right)
+  =  \frac{+2}{b}
+  \left(
+    \sqrt{a+b} - \sqrt{a-b}
+  \right)\\
+  &=& \frac{2}{2 r_P r}
+  \left(
+    \sqrt{{r_P}^2+r^2 + 2 r_P r} - \sqrt{{r_P}^2+r^2 - 2 r_P r}
+  \right) \\
+  &=& \frac{1}{r_P r}
+  \left(
+    (r_P+r)-
+    \left|
+      r_P-r
+    \right|
+  \right) \\
+\end{array}$
+	  		}
