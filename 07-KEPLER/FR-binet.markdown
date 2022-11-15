@@ -46,7 +46,7 @@
 ## Le problème des deux corps (ou le problème de Kepler)
 
 - __Équation des orbites__
-    + la solution de la formule de Binet est  \alert{équation des orbites}
+    + la solution de la formule de Binet est  l'\alert{équation des orbites}
         $$\begin{array}[h]{rcl}
             u = \frac{1}{r} &=& A\cos\theta + \frac{{\text{GM}}}{h^2} \\
             r &=& \frac{h^2}{h^2 A \cos\theta + {\text{GM}}} 
@@ -68,7 +68,8 @@
             &rarr; axe $Y$ ... $\perp$ sur l'axe $X$ et parallèle à la direction $\theta = \degprint{90}$
                 ![](./07-KEPLER/FIGS/baankonieken.eps "")
         * On obtient l'équation cartésienne des \alert{coniques}
-    
+        \alert{konieken} $(x-\epsilon)^2(1-e^2) + y^2 + 2eq(x-\epsilon) = q^2$
+        
 ## Le problème des deux corps (ou le problème de Kepler)\darkblue{\dotfill{Pour info}}
 
 ::: columns

@@ -64,16 +64,14 @@
         
         . . .
 
-    $$\left\{ 
+$$\left\{ 
         \begin{array}
             [h]{rcl} \ddot x &=& \frac{\partial V}{\partial x}  \\
-            \ddot y &=& \frac{\partial V}{\partial y}  \\
+            \ddot y &=& \frac{\partial V}{\partial y} \qquad\qquad \text{avec:} \qquad  V = \frac{GM}{r}\\
             \ddot z &=& \frac{\partial V}{\partial z}
         \end{array}
         \right. $$
-
-    $$r = \sqrt{x^2 + y^2 + z^2} \rightarrow \frac{\partial \frac{1}{r}}{\partial x} = \frac{-x}{r^3}$$
-
+    $$r = \sqrt{x^2 + y^2 + z^2} \quad \Rightarrow \quad \frac{\partial \left( \frac{1}{r} \right)}{\partial x} = \frac{-x}{r^3}$$
     \alert{$$ \left\{
             \begin{array}[h]{rclrcl}
                 \frac{\partial x}{\partial t} &=& \dot x  \qquad \qquad & \frac{\partial \dot x}{\partial t} &=& -GM \frac{x}{r^3} \\[2mm]

@@ -31,7 +31,7 @@
 
 - __Un indicateur de direction sphérique est composé de__
 
-     \centering ![](./03-REFSYSTEMS/FIGS/sferischsysteem.eps ""){width=90%}
+     \centering ![](./03-REFSYSTEMS/FIGS/sferischsysteem.eps ""){width=60%}
 
 ## Aperçu des indicateurs de direction sphériques
 
@@ -85,7 +85,7 @@
 
 ## indicateur de direction des __coordonnées géographiques__
 
-\centering ![](./03-REFSYSTEMS/FIGS/geodgeografischecoord.eps ""){breedte=80%}
+\centering ![](./03-REFSYSTEMS/FIGS/geodgeografischecoord.eps ""){width=75%}
 
 
 ## indicateur de direction des __coordonnées uranographiques__
@@ -123,7 +123,7 @@
 
 ## indicateur de direction des __coordonnées uranographiques__
 
-\centering ![](./03-REFSYSTEMS/FIGS/uranografischecoord.eps ""){breedte=80%}
+\centering ![](./03-REFSYSTEMS/FIGS/uranografischecoord.eps ""){width=75%}
 
 ## Indicateur de direction des __coordonnées horaires__
 
@@ -159,7 +159,7 @@
 
 ## Indicateur de direction des __coordonnées horaires__
 
-\centering ![](./03-REFSYSTEMS/FIGS/uurcoord.eps "")
+\centering ![](./03-REFSYSTEMS/FIGS/uurcoord.eps ""){width=85%}
 
 
 ## indicateur de direction des __coordonnées horizontales__
@@ -195,7 +195,7 @@
 
 ## indicateur de direction des __coordonnées horizontales__
 
-\centering ![](./03-REFSYSTEMS/FIGS/horizontalecoord.eps "")
+\centering ![](./03-REFSYSTEMS/FIGS/horizontalecoord.eps ""){width=85%}
  
 ## indicateur de direction des __coordonnées écliptiques__ \darkblue{(INFO)}
 

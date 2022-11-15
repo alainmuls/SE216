@@ -73,9 +73,7 @@
             \ddot z &=& \frac{\partial V}{\partial z}
         \end{array}
         \right. $$
-
     $$r = \sqrt{x^2 + y^2 + z^2} \quad \Rightarrow \quad \frac{\partial \left( \frac{1}{r} \right)}{\partial x} = \frac{-x}{r^3}$$
-
     \alert{$$ \left\{
             \begin{array}[h]{rclrcl}
                 \frac{\partial x}{\partial t} &=& \dot x  \qquad \qquad & \frac{\partial \dot x}{\partial t} &=& -GM \frac{x}{r^3} \\[2mm]

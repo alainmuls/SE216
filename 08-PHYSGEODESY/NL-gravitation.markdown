@@ -37,7 +37,7 @@
 	+ Eerste wet \burntorange{Inertiewet}:
 		*  _\darkgreen{Elke lichaam behoudt zijn staat van  rust of uniforme rechtlijnige beweging, behalve wanneer het wordt gedwongen om van staat te veranderen onder invloed van een kracht}_
 		+ klassieke formulering: \uncover<3->{$\vec{v} = \text{C$^{\text{te}}$}$}
-		+ Moderne formulering: \uncover<3->{$\frac{d\vec{p}}{dt} = \vec{0}$}
+		+ Moderne formulering: \uncover<3->{\burntorange{$\frac{d\vec{p}}{dt} = \vec{0}$}}
 
 ## De Newtoniaanse Mechanica
 
@@ -45,14 +45,14 @@
 	+ Tweede wet \burntorange{Verandering van momentum (hoeveelheid beweging)}:
 		*  _\darkgreen{De verandering van momentum van een lichaam is evenredig met de impuls uitgeoefend op het lichaam, en gebeurt langs de rechte lijn waaronder de impuls actief is}_
 		+ klassieke formulering: \uncover<2->{$\vec{F} = m \vec{a}$}
-		+ Moderne formulering: \uncover<2->{$\vec{F} = \frac{d\vec{p}}{dt}$}
+		+ Moderne formulering: \uncover<2->{\burntorange{$\vec{F} = \frac{d\vec{p}}{dt}$}}
 
 		. . .
 
 	+ Derde wet \burntorange{Wet van actie en reactie}:
 		* _\darkgreen{Voor elke uitgeoefende  kracht  bestaat er een reactie die gelijk is in grootte maar tegengesteld gericht}_
 		+ klassieke formulering: \uncover<3->{$\vec{F}_1 = - \vec{F}_2$}
-		+ Moderne formulering: \uncover<3->{$\vec{p}_{tot}=\vec{p}_1 + \vec{p}_2 = \text{C$^{\text{te}}$}$}
+		+ Moderne formulering: \uncover<3->{\burntorange{$\vec{p}_{tot}=\vec{p}_1 + \vec{p}_2 = \text{C}^{\text{te}}$}}
 
 ## Behoud van energie
 
@@ -101,7 +101,7 @@ $$\nabla \times \vec{F} = \vec{0} =\tabularnewline
 	  $$W_{12} = \int_1^2 \; \nabla V \centerdot d\vec{r} = \int_1^2 \; dV = V_2 - V_1$$
 
 	  	. . .
-evince
+
 	* 2 uitdrukkingen voor de arbeid $W_{12}$ bepaalt de \darkgreen{Wet van behoud van energie}
 	   $W_{12} = E_{c,2} - E_{c,1} = V_2 - V_1$ zodat $E_{c,2} - V_2 = E_{c,1} - V_1$ \quad &rarr; \quad \darkgreen{$E_c - V = E = \text{C}^{\text{te}}$}
 

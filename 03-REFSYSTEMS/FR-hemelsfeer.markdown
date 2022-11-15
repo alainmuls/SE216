@@ -30,7 +30,7 @@
 
      . . .
 
-     \centering ![](./03-REFSYSTEMS/FIGS/hemelsfeerrotatieas.eps ""){width=90%}
+     \centering ![](./03-REFSYSTEMS/FIGS/hemelsfeerrotatieas.eps ""){width=75%}
 
 ## La sphère céleste géocentrique
 
@@ -103,13 +103,13 @@
 
 - __Le corps céleste principal est le soleil $\odot$__
 
-    \centering ![](./03-REFSYSTEMS/FIGS/SunOnCelestialSphere.png ""){width=70%}
+    \centering ![](./03-REFSYSTEMS/FIGS/SunOnCelestialSphere.png ""){width=50%}
 
 ## Le mouvement annuel du soleil \darkblue{(INFO)}
 
 - __Les saisons__
 
-\centering ![](./03-REFSYSTEMS/FIGS/seasons-tr.png "")
+\centering ![](./03-REFSYSTEMS/FIGS/seasons-tr.png ""){width=65%}
 
 
 ## Le mouvement annuel du soleil \darkblue{(INFO)}
@@ -123,7 +123,7 @@
 
 - __Les saisons__
 
-\centering ![](./03-REFSYSTEMS/FIGS/seasons2-tr.png "")
+\centering ![](./03-REFSYSTEMS/FIGS/seasons2-tr.png ""){width=70%}
 
 ## Le mouvement annuel du soleil \darkblue{(INFO)}
 
@@ -136,4 +136,4 @@
 
 - __Les saisons__
 
-\centering ![](./03-REFSYSTEMS/FIGS/seasons5-tr.png ""){width=50%}
+\centering ![](./03-REFSYSTEMS/FIGS/seasons5-tr.png ""){width=40%}
