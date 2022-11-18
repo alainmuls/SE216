@@ -3,9 +3,9 @@
 - __Les éléments de Kepler__
 	+ Position d'un satellite $m$ au temps $t$
 		* déplacement de $m$ dans un un plan orbital inertiel &rarr; $\vec{H}$ détermine l'orientation du plan orbital $Mxy(z=0)$
-		* la masse d'attraction $M$ es \newline
-			&rarr; la terre $\oplus$ pour des satellites &rarr; espace inertiel $R = \text{ECI}$\newline
-			&rarr; zon $\odot$ voor planeten &rarr; referentievlak inertiële ruimte $R$ is eclipticavlak
+		* la masse d'attraction $M$ est \newline
+			&rarr; la Terre $\oplus$ pour des satellites &rarr; espace inertiel $R = \text{ECI}$\newline
+			&rarr; le Soleil $\odot$ pour les planètes &rarr; plan de référence dans l'espace inertiel $R$ est le plan ecliptique
 	+ éléments inconnus pour la transition du \burntorange{plan orbital $Mxy(z=0)$} &rarr; \darkgreen{$R$}
 
 		. . .
@@ -83,34 +83,34 @@
 
 ## Mécanique orbitale de Kepler
 
-- __Oplossing van het efemeridenprobleem__
-	+ Definitie: \darkgreen{Efemeriden} zijn tabellen of functies die toelaten de positie van een planeet of (natuurlijke of kunstmatige) satelliet te bepalen op haar orbiet in functie van de tijd
-	+ Berekeningen:
-		* wetten van Kepler &rarr; polaire coördinaten $(r, \theta)$ van $m$
-		* transformatie $\left( r, \theta \right)$ &rarr; cartesische baancoördinaten $\left( xy(z=0) \right)$
-		* transformatie van $\left( xy(z=0) \right)$ &rarr; $\left( XYZ \right)_{\text{ECI}}$
-		* transformatie van $\left( XYZ \right)_{\text{ECI}}$ &rarr; $\left( XYZ \right)_{\text{ECEF}}$
-		* conversie van $\left( XYZ \right)_{\text{ECI}}$ &rarr; $(\lambda, \varphi, H)_{\text{ECI}}$
+- __Solution du problème des éphémérides__
+	+ Définition:  Les \darkgreen{éphémérides} sont des tableaux qui permettent de localiser une planète ou un satellite (naturel ou artificiel) sur son orbite en fonction du temps. 
+	+ Calculs:
+		* lois de Kepler&rarr; coordonnées polaires $(r, \theta)$ de $m$
+		* transformation $\left( r, \theta \right)$ &rarr; coordonnées orbitales cartésiennes $\left( xy(z=0) \right)$
+		* transformation de $\left( xy(z=0) \right)$ &rarr; $\left( XYZ \right)_{\text{ECI}}$
+		* transformation de $\left( XYZ \right)_{\text{ECI}}$ &rarr; $\left( XYZ \right)_{\text{ECEF}}$
+		* conversion de $\left( XYZ \right)_{\text{ECI}}$ &rarr; $(\lambda, \varphi, H)_{\text{ECI}}$
 
 ## Mécanique orbitale de Kepler
 
-- __Oplossing van het efemeridenprobleem__
+- __Solution du problème des éphémérides__
 
 \centering
 \begin{tabular}{ll}\hline
 
-\darkblue{\textbf{Grootheid}} & \darkblue{\textbf{Formule}} \\\hline
+\darkblue{\textbf{Grandeur}} & \darkblue{\textbf{Formule}} \\\hline
 
-\burntorange{\textbf{Voorbereidende berekeningen}} & \\
-Derde wet van Kepler & $\displaystyle\frac{{a_s}^3}{T^2} = \frac{GM}{4 \pi^2}$  \\
-Gemiddelde hoeksnelheid & $n = \displaystyle\frac{2 \pi}{T}$  \\
-Gemiddelde anomalie & $\overline{M} = n (t-t_P)$  \\
-Excentrische anomalie & $E-e \sin E = \overline{M}$  \\\hline
+\burntorange{\textbf{Calculs préalables}} & \\
+Troisième loi de Kepler & $\displaystyle\frac{{a_s}^3}{T^2} = \frac{GM}{4 \pi^2}$  \\
+Vitesse angulaire moyenne & $n = \displaystyle\frac{2 \pi}{T}$  \\
+Anomalie moyenne & $\overline{M} = n (t-t_P)$  \\
+Anomalie excentrique & $E-e \sin E = \overline{M}$  \\\hline
 
 
-\burntorange{\textbf{Poolcoördinaten $\left( r, \theta \right)$}} & \\
-Afstand tot pericentrum & $r = a_s (1-e \cos E)$ \\
-Ware anomalie & $\displaystyle\tan\frac{\theta}{2} = \sqrt{\frac{1+e}{1-e}} \tan\frac{E}{2}$ \\\hline
+\burntorange{\textbf{Coordonnées polaires $\left( r, \theta \right)$}} & \\
+Distance au péricentre & $r = a_s (1-e \cos E)$ \\
+Anomalie vraie & $\displaystyle\tan\frac{\theta}{2} = \sqrt{\frac{1+e}{1-e}} \tan\frac{E}{2}$ \\\hline
 
 \end{tabular}
 
@@ -118,19 +118,19 @@ Ware anomalie & $\displaystyle\tan\frac{\theta}{2} = \sqrt{\frac{1+e}{1-e}} \tan
 
 ## Mécanique orbitale de Kepler
 
-- __Oplossing van het efemeridenprobleem__
+- __Solution du problème des éphémérides__
 
 \centering
 \begin{tabular}{ll}\hline
 
-\darkblue{\textbf{Grootheid}} & \darkblue{\textbf{Formule}} \\\hline
+\darkblue{\textbf{Grandeur}} & \darkblue{\textbf{Formule}} \\\hline
 
-\burntorange{\textbf{Baancoördinaten $\left( xyz \right)$}} & \\
+\burntorange{\textbf{Coordonnées d'orbite $\left( xyz \right)$}} & \\
   & $x = a_s ( \cos E - e )$ \\
   & $y = a_s \sqrt{1-e^2} \sin E$  \\
   & $z = 0$  \\\hline
 
-\burntorange{\textbf{Snelheid  $(\dot x,\dot y,\dot z)$}} & \\
+\burntorange{\textbf{Vitesse  $(\dot x,\dot y,\dot z)$}} & \\
   & $\left[
       \begin{array}[h]{c}
         \dot x \\ \dot y \\ \dot z
@@ -144,29 +144,29 @@ Ware anomalie & $\displaystyle\tan\frac{\theta}{2} = \sqrt{\frac{1+e}{1-e}} \tan
 
 
 
-## Transformatiematrix van en naar het orbitale assenstelsel
+## Matrice de transformation à partir de et vers le système d’axes orbital
 
-- __De hoeken van Euler__
+- __Les angles d'Euler__
 
 \centering ![](./07-KEPLER/FIGS/eulerangles.eps "")
 
 
-## Transformatiematrix van en naar het orbitale assenstelsel
+## Matrice de transformation à partir de et vers le système d’axes orbital
 
 ::: columns
 :::: {.column width=35%}
 \centering ![](./07-KEPLER/FIGS/eulerangles.eps "")
 ::::
 :::: {.column width=65%}
-- __De hoeken van Euler__
-	+ laten toe de ruimtelijke oriëntatie van een referentiestelsel ($s$ of _source_) ten opzichte van een ander referentiestelsel ($t$ of _target_) uit te drukken aan de hand van \burntorange{maximaal drie opeenvolgende elementaire rotaties} $\left( x_s, y_s, z_s \right)$ &rarr; $\left( x_t, y_t, z_t \right)$
-	+ definities
-		* $NN'$ ... de knopenlijn
-		* $\alpha$ ... hoek tussen  $x_t$-as en  knopenlijn $NN'$
-		* $\beta$ ... hoek tussen  $z_t$-as en  $z_s$-as
-		* $\gamma$ ... hoek tussen  knopenlijn $NN'$ en  $x_s$-as
-	+ voorgesteld is \burntorange{$z-x-z$-conventie}
-		* $\alpha, \gamma \; \text{modulo} \; 2 \pi$ gedefinieerd \newline
+- __Les angles d'Euler__
+	+ permettent d’exprimer l’orientation dans l’espace d’un système référentiel ($s$ of _source_) vis-à-vis d’un autre système référentiel ($t$ of _target_) au moyen de \burntorange{maximum trois rotations élémentaires successives} $\left( x_s, y_s, z_s \right)$ &rarr; $\left( x_t, y_t, z_t \right)$
+	+ définitions
+		* $NN'$ ... la ligne des noeudss
+		* $\alpha$ ... angle entre l'axe  $x_t$ et la ligne des noeuds $NN'$
+		* $\beta$ ... angles entre l'axe $z_t$ et l'axe $z_s$
+		* $\gamma$ ... angle entre la ligne des noeuds $NN'$ et l'axe  $x_s$
+	+ est représenté la \burntorange{ convention $z-x-z$}
+		* $\alpha, \gamma \; définis \text{modulo} \; 2 \pi$ \newline
 			&rarr; $\in \left[ -\pi \ldots +\pi \right]$ of $\in \left[ 0 \ldots 2\pi \right]$
 		* $\beta \; \text{modulo} \; \pi$  \newline
 			&rarr; $\in \left[ 0 \ldots \pi \right]$ of $\in \left[ -\pi/2 \ldots +\pi/2 \right]$
@@ -174,18 +174,18 @@ Ware anomalie & $\displaystyle\tan\frac{\theta}{2} = \sqrt{\frac{1+e}{1-e}} \tan
 :::
 
 
-## Transformatiematrix van en naar het orbitale assenstelsel
+## Matrice de transformation à partir de et vers le système d’axes orbital
 
-- __Toepassing op de beweging van een hemellichaam__
-	+ orbitale referentie $Mxy(z=0)$ &rarr; $0XYZ_{\text{ECI}}$
+- __Application au mouvement d'un corps céleste__
+	+ référence orbitale $Mxy(z=0)$ &rarr; $0XYZ_{\text{ECI}}$
 
 \centering ![](./07-KEPLER/FIGS/orbit2inertial.eps ""){width=50%}
 
 
-## Transformatiematrix van en naar het orbitale assenstelsel
+## Matrice de transformation à partir de et vers le système d’axes orbital
 
-- __Toepassing op de beweging van een hemellichaam__
-	+ orbitale referentie $Mxy(z=0)$ &rarr; $0XYZ_{\text{ECI}}$
+- __Application au mouvement d'un corps céleste__
+	+ référence orbitale  $Mxy(z=0)$ &rarr; $0XYZ_{\text{ECI}}$
 
 ::: columns
 :::: {.column width=40%}

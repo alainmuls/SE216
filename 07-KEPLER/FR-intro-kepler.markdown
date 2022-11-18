@@ -46,7 +46,7 @@
         * $\ddot{\vec{x}}$ ... le vecteur accélération de $m$ dans le système inertiel $(O,x,y,z)$
         * $V$ ... le potentiel gravitationnel de $M$  \newline
             &rarr; le gradient $\nabla V$ est dirigé suivant la ligne $m$ -- $M$ \newline
-            &rarr; pour la terre idéale $M$: \alert{$V = \frac{GM}{r} = \frac{{\text{GM}}}{r}$}, avec $r$ la distance $m$-$M$
+            &rarr; pour la Terre idéale $M$: \alert{$V = \frac{GM}{r} = \frac{{\text{GM}}}{r}$}, avec $r$ la distance $m$-$M$
 
         . . .
         

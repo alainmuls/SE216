@@ -21,7 +21,7 @@ ce qui mène à: \newline
 ::::
 :::
 
-\centering \darkgreen{\pointer{} Énergie totale spécifique (constante sans forces extérieures)} \newline
+\centering \darkgreen{\pointer{} Énergie totale spécifique (constante sans force extérieure)} \newline
 \centering \darkgreen{$\displaystyle E_M = \frac{V^2}{2} - \frac{GM}{r} = \text{C}^{\text{te}}$}
 
 
@@ -32,7 +32,7 @@ ce qui mène à: \newline
 	$$\begin{array}{rl}
 		\text{\darkgreen{Énergie (totale) spécifique}} & \displaystyle E_M = \frac{V^2}{2} - \frac{GM}{r}  = \text{C}^{\text{te}}  \\
 		\text{\darkgreen{Intégrale du mouvement}} & \displaystyle\vec{H} = \vec{r} \times \vec{V}  = \text{C}^{\text{te}} \\
-		\text{\darkgreen{Équation des orbitales }} & \displaystyle r = \frac{\frac{h^2}{{\text{GM}}}}{\frac{h^2}{{\text{GM}}}A \cos\theta + 1}
+		\text{\darkgreen{Équation des orbites }} & \displaystyle r = \frac{\frac{h^2}{{\text{GM}}}}{\frac{h^2}{{\text{GM}}}A \cos\theta + 1}
 	\end{array}$$
 
 		. . .
