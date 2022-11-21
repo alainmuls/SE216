@@ -143,11 +143,11 @@ $$\text{zodat} \qquad \darkgreen{\nabla^2 \left( \frac{1}{l_{PQ}} \right)} =  - 
   \uncover<4->{$l_{PQ} = \sqrt{{r_P}^2 + {r_Q}^2 - 2 r_P r_Q \cos\theta}$}
 - volume $d \mathcal{V}$:
 	\uncover<5->{$d{\mathcal V} = r_Q \sin\theta d\lambda \;\; r_Q d\theta \;\; dr = {r_Q}^2 \sin\theta d\theta d\lambda dr$}
-- stel $r_Q = r$ en grenzen voor $(r, \lambda, \varphi)$ ?
+- stel \uncover<6->{$r_Q = r$ en grenzen voor $(r, \lambda, \varphi)$ ?}
 ::::
 :::
 
-\uncover<6->{\darkgreen{\scriptsize{\begin{eqnarray*} V_P &=& G \rho
+\uncover<7->{\darkgreen{\scriptsize{\begin{eqnarray*} V_P &=& G \rho
             \int_{r=R_i}^{R_o} \int_{\lambda=0}^{2\pi} \int_{\theta=0}^{\pi}
             \frac{r^2 \sin\theta}{\sqrt{{r_P}^2 + r^2 - 2 r_P r \cos\theta}}
             dr d\lambda d\theta  \\
@@ -199,3 +199,112 @@ $$\text{zodat} \qquad \darkgreen{\nabla^2 \left( \frac{1}{l_{PQ}} \right)} =  - 
   \right) \\
 \end{array}$
 	  		}
+
+
+## Graviteitspotentiaal
+
+- __Graviteitspotentiaal van een sferische schil__
+    - Integratie van de graviteitspotentiaal $V_P$
+        + 3 mogelijkheden \newline
+            &rarr; $P$ uitwendig  aan  schil ($r_P > R_o$) \dotfill{\burntorange{$r_P > r_Q = r\quad \forall Q$}} \newline
+            &rarr; $P$ inwendig  aan  schil ($r_P < R_i$) \dotfill{\burntorange{$r_P < r_Q = r\quad \forall Q$}} \newline
+            &rarr; $P$ behoort tot de schil ($R_i \le r_P \le R_o$) \dotfill{\burntorange{combinatie van beide gevallen}}
+
+## Graviteitspotentiaal
+
+- __Graviteitspotentiaal van een sferische schil__
+    - Integratie van de graviteitspotentiaal $V_P$
+        + $P$ uitwendig  aan  schil ($r_P > R_o$) \dotfill{\burntorange{$r_P > r_Q = r\quad \forall Q$}}
+
+            \uncover<2->{$$\begin{array}{rcl}
+                \displaystyle V_p &=& \displaystyle 2 \pi G \rho \int_{R_i}^{R_o} r^2 dr . \frac{1}{r_P r} 2r \\
+                \displaystyle &=& \displaystyle 4 \pi G \rho \int_{R_i}^{R_o} \frac{r^2}{r_P} dr \\
+                \displaystyle &=& \displaystyle \frac{4}{3} \pi G \rho \frac{1}{r_P} \int_{R_i}^{R_o} d(r^3) \\ \\
+                \displaystyle \darkgreen{V_p} & \displaystyle \darkgreen{=} & \displaystyle \darkgreen{\frac{4}{3} \pi G \rho \frac{{R_o}^3-{R_i}^3}{r_P} = \frac{G M_{\text{shell}}}{r_P}}
+            \end{array}$$}
+
+## Graviteitspotentiaal
+
+- __Graviteitspotentiaal van een sferische schil__
+    - Integratie van de graviteitspotentiaal
+        + $P$ inwendig  aan  schil ($r_P < R_i$) \dotfill{\burntorange{$r_P < r_Q = r\quad \forall Q$}}
+
+            \uncover<2->{$$\begin{array}{rcl}
+                    \displaystyle V_p &=& \displaystyle 2 \pi G \rho \int_{R_i}^{R_o} r^2 dr . \frac{1}{r_P r} 2r_P \\
+                    \displaystyle &=& \displaystyle 4 \pi G \rho \int_{R_i}^{R_o} r dr \\
+                    \displaystyle &=& \displaystyle 2 \pi G \rho \int_{R_i}^{R_o} d(r^2) \\ \\
+                    \displaystyle \darkgreen{V_p} & \displaystyle \darkgreen{=} & \displaystyle \darkgreen{2 \pi G \rho ({R_o}^2-{R_i}^2)}
+                \end{array}$$
+            }
+
+
+## Graviteitspotentiaal
+
+- __Graviteitspotentiaal van een sferische schil__
+    - Integratie van de graviteitspotentiaal $V_P$
+        + $P$ behoort tot de schil ($R_i \le r_P \le R_o$) \dotfill{\burntorange{combinatie van beide gevallen}}
+
+         \uncover<2->{
+            $$\displaystyle \darkgreen{V_p = \frac{4}{3} \pi G \rho \frac{{r_P}^3-{R_i}^3}{r_P} + 2 \pi G \rho ({R_o}^2-{r_P}^2)}$$
+         }
+
+
+## Graviteitspotentiaal
+
+- __Graviteitspotentiaal van een sferische schil__
+    + Integratie van de gravitationele versnelling $a_P$
+
+        $\vec{a}_P = - G \rho \int_{r=R_i}^{R_o} \int_{\lambda=0}^{2\pi}
+                    \int_{\theta=0}^{\pi} \frac{r^2 \sin\theta}{ \left( {r_P}^2 + r^2
+                        * 2 r_P r \cos\theta \right)^{3/2}} \left[
+                      \begin{array}[h]{l}
+                        -r \sin\theta \cos\lambda \\
+                        -r \sin\theta \sin\lambda \\
+                        r_P - r \cos\theta
+                      \end{array}
+                    \right] dr d\lambda d\theta$
+
+        + \uncover<2->{
+            sferische symmetrie $\rightarrow$ $a_x = a_y = 0 \quad$ zodat \burntorange{$\quad a_z = \frac{\partial V}{\partial z} = \frac{dV_P}{dr_P}$}
+        }
+        + \uncover<3->{Mogelijkheid 1: $r_P > R_o \quad \rightarrow \quad V_P = \frac{4}{3} \pi G \rho \frac{{R_o}^3-{R_i}^3}{r_P} = \frac{G M_{\text{shell}}}{r_P}$}
+                \uncover<4->{\darkgreen{$$a_z = -\frac{4}{3} \pi G \rho \frac{{R_o}^3-{R_i}^3}{{r_P}^2} = - \frac{G M_{\text{shell}}}{{r_P}^2}$$}}
+        + \uncover<5->{Mogelijkheid 2: $r_P < R_i \quad \rightarrow \quad V_P = 2 \pi G \rho ({R_o}^2-{R_i}^2)$}
+                \uncover<6->{\darkgreen{$$a_z = 0$$}}
+        + \uncover<7->{Mogelijkheid 3: $R_i < r_P < R_o \quad \rightarrow \quad V_p = \frac{4}{3} \pi G \rho \frac{{r_P}^3-{R_i}^3}{r_P} + 2 \pi G \rho ({R_o}^2-{r_P}^2)$}
+                \uncover<8->{\darkgreen{$$a_z = -\frac{4}{3} \pi G \rho \frac{{r_P}^3-{R_i}^3}{{r_P}^2}$$}}
+
+
+## Graviteitspotentiaal
+
+- __Graviteitspotentiaal en versnelling van een sferische schil__
+    + samenvatting
+
+        \begin{tabular}{|c|c|c|} \hline
+          &
+          \textbf{$\mathbf{V =}$} &
+          \textbf{$\mathbf{a_x=a_y=0 \quad a_z=}$} \\\hline\hline
+
+          $r_P<R_i$ & $2 \pi G \rho ({R_o}^2-{R_i}^2)$ & $0$ \\ \hline
+
+          $R_i<r_P<R_o$ & $\frac{4}{3} \pi G \rho \frac{{r_P}^3-{R_i}^3}{r_P} + 2 \pi
+          G \rho ({R_o}^2-{r_P}^2)$ &
+          $-\frac{4}{3} \pi G \rho \frac{{r_P}^3-{R_i}^3}{{r_P}^2}$ \\
+
+          \hline $R_o<r_P$ & $\frac{4}{3} \pi G \rho \frac{{R_o}^3-{R_i}^3}{r_P} =
+          \frac{G M_{\text{shell}}}{r_P}$ & $ -\frac{4}{3} \pi G \rho
+          \frac{{R_o}^3-{R_i}^3}{{r_P}^2} = - \frac{G M_{\text{shell}}}{{r_P}^2}$ \\
+          \hline
+        \end{tabular}
+    + Wanneer $R_i \rightarrow 0$ en $R_o<r_P$ dan bekomt men voor de bol
+        \uncover<2->{$$\displaystyle \cgr{V =} \frac{G
+          \left(
+            \frac{4}{3} \pi \rho R^3
+          \right)}{r} = \cgr{\frac{GM}{r}} \quad\&\quad
+        \cgr{a_z} = - \frac{G
+          \left(
+            \frac{4}{3} \pi \rho R^3
+          \right)}{r^2} = \cgr{- \frac{GM}{r^2}}$$}
+    - \uncover<2->{Vergelijking met $V_P$ en $\vec{a}_P$ uitgeoefend tussen puntmassa's $M$ en $m$}
+        + \uncover<3->{\burntorange{de meting van de graviteitspotentiaal of de valversnelling in een uitwendig punt niet toelaat een onderscheid te maken naar de oorsprong van deze potentiaal toe}}
+    - \uncover<3->{Interpretatie van $\vec{a}_P = 0$ voor $r_P < R_i$ ?}
