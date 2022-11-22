@@ -36,17 +36,17 @@ uitgedrukt door vergelijking~\ref{eq:p-17}
     z^2} = 0
 \end{displaymath}
 Het omwerken van deze uitdrukking naar het systeem van de sferische
-geografische coördinaten geeft~:
+coördinaten geeft~:
 \begin{equation}
   \label{eq:p-19}
   r^2 \frac{\partial^2 V}{\partial r^2} + 2 r \frac{\partial
-    V}{\partial r} + \frac{\partial^2 V}{\partial \theta^2} + 
-  \cot\theta \frac{\partial V}{\partial \theta} + 
+    V}{\partial r} + \frac{\partial^2 V}{\partial \theta^2} +
+  \cot\theta \frac{\partial V}{\partial \theta} +
   \frac{1}{\sin^2 \theta} \frac{\partial^2 V}{\partial \lambda^2} = 0
 \end{equation}
 \begin{tabular}[h]{llcl}
-  met~: & $\theta$ & $\ldots$ & de co-breedte \\
-  & $\lambda$ & $\ldots$ & de lengteligging \\
+  met~: & $\theta = \degprint{90} - \varphi$ & $\ldots$ & $\in \left[\degprint{0} \ldots{} \degprint{180} \right]$ \\
+  & $\lambda$ & $\ldots$ & $\in \left[ \degprint{0} \ldots{} \degprint{360} \right]$ \\
   & $r$ & $\ldots$ & de geocentrische afstand \\
 \end{tabular}
 
@@ -123,9 +123,9 @@ positieve getallen zijn waarvoor geldt dat $0 \leq n < \infty$ en $0 \leq m
 Het linkerlid leidt tot de differentiaalvergelijking~:
 \begin{equation}
   \label{eq:p-24}
-  \sin\theta g'' + \cos\theta g' + 
+  \sin\theta g'' + \cos\theta g' +
   \left(
-    n(n+1)\sin\theta - m^2 \sin^{-1}\theta 
+    n(n+1)\sin\theta - m^2 \sin^{-1}\theta
   \right) g = 0
 \end{equation}
 De oplossing van deze differentiaalvergelijking bepaalt de zo genoemde
@@ -142,7 +142,7 @@ De oplossing van deze differentiaalvergelijking bepaalt de zo genoemde
   \left\{
     \begin{array}[h]{l}
       P_\nm(\cos\theta) \; \sin m\lambda \\
-      P_\nm(\cos\theta) \; \cos m\lambda 
+      P_\nm(\cos\theta) \; \cos m\lambda
     \end{array}
   \right.
 \end{equation}
@@ -236,15 +236,15 @@ ortho\underline{normaal}) basis voor\-ge\-steld door de functies $\cos
 \frac{n2\pi}{T} x$ en $\sin \frac{n2\pi}{T} x$. De veralgemening van de notie
 ``\emph{inwendige produkt}'' leidt tot de formules~:
 \begin{eqnarray*}
-  \int_{-T/2}^{T/2} \; \cos\frac{n2\pi}{T}x \; \cos\frac{m2\pi}{T}x \; 
+  \int_{-T/2}^{T/2} \; \cos\frac{n2\pi}{T}x \; \cos\frac{m2\pi}{T}x \;
   dx &=&
   <\cos\frac{n2\pi}{T}x \; , \; \cos\frac{m2\pi}{T}x> \; = \; \frac{T}{2}
   \delta_\nm \\
-  \int_{-T/2}^{T/2} \; \sin\frac{n2\pi}{T}x \; \sin\frac{m2\pi}{T}x \; 
+  \int_{-T/2}^{T/2} \; \sin\frac{n2\pi}{T}x \; \sin\frac{m2\pi}{T}x \;
   dx &=&
   <\sin\frac{n2\pi}{T}x \; , \; \sin\frac{m2\pi}{T}x> \; = \; \frac{T}{2}
   \delta_\nm \\
-  \int_{-T/2}^{T/2} \; \cos\frac{n2\pi}{T}x \; \sin\frac{m2\pi}{T}x \; 
+  \int_{-T/2}^{T/2} \; \cos\frac{n2\pi}{T}x \; \sin\frac{m2\pi}{T}x \;
   dx &=&
   <\cos\frac{n2\pi}{T}x \; , \; \sin\frac{m2\pi}{T}x> \; = \; 0
 \end{eqnarray*}
@@ -302,7 +302,7 @@ die in dit geval gevormd wordt door de sferische harmonische functies~:
       \cos m\lambda \cos l\lambda \\
       \sin m\lambda \sin l\lambda \\
       \cos m\lambda \sin l\lambda \\
-      \sin m\lambda \cos l\lambda 
+      \sin m\lambda \cos l\lambda
     \end{array}
   \right. d\sigma =
   \left\{
@@ -350,7 +350,7 @@ onafhankelijke basisvectoren van de reeksontwikkeling.
   van de meetfout.
 \end{vbnl}
 
-  
+
 
 De duale voorstelling van de sferische functie $f(\theta,\lambda)$ biedt een
 aantal voordelen. Zo laat ze op een eenvoudige wijze toe de afgeleiden te
@@ -434,7 +434,7 @@ De orthogonaliteitsvoorwaarde voor de genormaliseerde basisvectoren is~:
       \cos m\lambda \cos l\lambda \\
       \sin m\lambda \sin l\lambda \\
       \cos m\lambda \sin l\lambda \\
-      \sin m\lambda \cos l\lambda 
+      \sin m\lambda \cos l\lambda
     \end{array}
   \right. d\sigma =
   \left\{
@@ -458,9 +458,9 @@ met het theorema van \textsc{Stokes}.
 
 
 
-%%% Local Variables: 
+%%% Local Variables:
 %%% mode: latex
 %%% TeX-master: "../as003master.nl"
 %%% eval: (ispell-change-dictionary "nederlands")
 %%% eval: (flyspell-mode 1)
-%%% End: 
+%%% End:
