@@ -86,7 +86,7 @@
 	  		\begin{array}{rcl}
 				a_{nm} &=& C_{nm} \times \frac{GM}{R} \times R^{n+1} \\
 				b_{nm} &=& S_{nm} \times \frac{GM}{R} \times R^{n+1} \\
-  				\darkgreen{V(\theta,\lambda,r)} &\darkgreen{=}& \darkgreen{\frac{GM}{R} \sum_{n=0}^\infty \;
+  				\darkgreen{V(\theta,\lambda,r)} &\darkgreen{=}& \darkgreen{\displaystyle \frac{GM}{R} \sum_{n=0}^\infty \;
   					\left(
     					\frac{R}{r}
   					\right)^{n+1} \; \sum_{m=0}^n \;
