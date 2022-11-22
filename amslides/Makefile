@@ -1,3 +1,5 @@
+SHELL := /bin/bash
+
 # main Makefile calling other Makefiles
 AUTHOR="Alain Muls"
 TITLE="SE115 - Military Geodesy"
