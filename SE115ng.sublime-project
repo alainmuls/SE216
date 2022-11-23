@@ -85,8 +85,4 @@
                 "shell_cmd": "cd $project_path; make -f Makefile.xfig2eps",
         },
      ],
-    "settings": {
-		"buildview.enabled": true,
-		"buildview.scroll": "bottom",
-	},
 }
