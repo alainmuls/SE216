@@ -3,7 +3,7 @@
 \label{sec:Fysische-interpr-serie}
 
 De reeksontwikkeling van de potentiaalfunctie van de aarde in functie van de
-sferische coördinaten $(r,\lambda,\theta=90^{\circ}-\varphi)$ werd in de
+sferische coördinaten $(r,\lambda,\theta=\degprint{90}-\varphi)$ werd in de
 vorige paragraaf besproken. Er werd aangetoond dat deze reeksontwikkeling
 leidt tot de vergelijking~(\ref{eq:p-36}) of~\ref{eq:p-37}. Voor de
 interpretatie van deze reeksontwikkeling zullen we verder steunen op de
@@ -132,62 +132,6 @@ van de graad $n$ en de orde $m$.
 \end{compactdesc}
 
 
-\section{Geometrische en fysische interpretatie van de harmonische
-  coëfficiënten}
-\label{sec:Geom-en-fysische}
-
-
-\subsection{Geometrische interpretatie van de sferische functies}
-\label{sec:Geom-interpr-sfer}
-
-De functies $P_{nm}(\cos\theta) \cos (m\lambda)$ en $P_{nm}(\cos\theta) \sin
-(m\lambda)$ zijn enkel functie van $(\lambda,\theta)$ van het punt $Q$ intern
-aan de aarde. Deze functies worden de \textbf{boloppervlakte functies van
-  \textsc{Laplace}} of \textbf{sferische functies} genoemd. Ze karakteriseren
-het gedrag van een functie op een bol met eenheidstraal.
-\begin{compactdesc}
-\item[De zonale bolfuncties] ~\\
-  De zonale bolfuncties worden bekomen in het bijzondere geval dat de orde
-  $m=0$ is~:
-  \begin{displaymath}
-    P_{n0}(\cos\theta) \cos(0 \theta) = P_n (\cos\theta)
-  \end{displaymath}
-  Deze zonale functies zijn onafhankelijk van de lengte $\lambda$. De
-  nullijnen van deze functies voorgesteld op een bol meet eenheidstraal
-  stemmen overeen met parallelcirkels die de bol verdelen in een aantal
-  zones. In het bereik van de co-breedte $0 \leq \theta \leq \pi$ bezit een
-  zonale bolfunctie $n$ reële nulpunten, zodat voor een even waarde van de
-  graad $n$ de bol symmetrisch opgedeeld wordt ten opzichte van de evenaar,
-  terwijl voor een oneven waarde van de graad $n$ de verdeling asymmetrisch
-  is ten opzichte van de evenaar (Figuur~\ref{fig:zonaal}).
-  \begin{figure}[htbp]
-    \centering \scalebox{0.9}{\input{./08-PHYSGEODESY/FIGS/zonaal.pdf_t}}
-    \caption{De zonale sferische functies}
-    \label{fig:zonaal}
-  \end{figure}
-\item[De tesserale bolfuncties] ~\\
-  Wanneer de orde $0 \neq m \neq n$ wordt de afhankelijkheid naar de
-  lengteligging ingevoerd in de sferische functies. De \textsc{legendre}
-  veeltermen $P_{nm}(\cos\theta)$ vertonen in het interval van de co-breedte
-  $0 \leq \theta \leq \pi$ $(n-m)$ nulpunten, terwijl in het interval van de
-  lengte $0 \leq \lambda \leq 2\pi$ er $(2m)$ nulpunten voorkomen
-  (Figuur~\ref{fig:tesseraal}).
-  \begin{figure}[htbp]
-    \centering \scalebox{0.9}{\input{./08-PHYSGEODESY/FIGS/tesseraal.pdf_t}}
-    \caption{De tesserale sferische functies}
-    \label{fig:tesseraal}
-  \end{figure}
-\item[De sectorale bolfuncties] ~\\
-  Voor $m=n$ verdwijnen de nulpunten volgens de breedtecomponent en wordt de
-  aarde verdeeld in sectoren met wisselend teken, deze functies worden de
-  \textbf{sectorale sferische functies} genoemd (Figuur~\ref{fig:sectoraal}).
-  \begin{figure}[htbp]
-    \centering \scalebox{0.9}{\input{./08-PHYSGEODESY/FIGS/sectoraal.pdf_t}}
-    \caption{De sectorale sferische functies}
-    \label{fig:sectoraal}
-  \end{figure}
-\end{compactdesc}
-
 
 \subsection{Fysische interpretatie van de harmonische coëfficiënten}
 \label{sec:Fysische-interpr-har}
@@ -275,6 +219,83 @@ die drie orden groter is dan de waarden van de volgende harmonische
 coëfficiënten.
 
 
+\section{Geometrische en fysische interpretatie van de harmonische
+  coëfficiënten}
+\label{sec:Geom-en-fysische}
+
+
+\subsection{Geometrische interpretatie van de sferische functies}
+\label{sec:Geom-interpr-sfer}
+
+De functies $P_{nm}(\cos\theta) \cos (m\lambda)$ en $P_{nm}(\cos\theta) \sin
+(m\lambda)$ zijn enkel functie van $(\lambda,\theta)$ van het punt $Q$ intern
+aan de aarde. Deze functies worden de \textbf{boloppervlakte functies van
+  \textsc{Laplace}} of \textbf{sferische functies} genoemd. Ze karakteriseren
+het gedrag van een functie op een bol met eenheidstraal.
+\begin{compactdesc}
+\item[De zonale bolfuncties] ~\\
+  De zonale bolfuncties worden bekomen in het bijzondere geval dat de orde
+  $m=0$ is~:
+  \begin{displaymath}
+    P_{n0}(\cos\theta) \cos(0 \theta) = P_n (\cos\theta)
+  \end{displaymath}
+  Deze zonale functies zijn onafhankelijk van de lengte $\lambda$. De
+  nullijnen van deze functies voorgesteld op een bol meet eenheidstraal
+  stemmen overeen met parallelcirkels die de bol verdelen in een aantal
+  zones. In het bereik van de co-breedte $0 \leq \theta \leq \pi$ bezit een
+  zonale bolfunctie $n$ reële nulpunten, zodat voor een even waarde van de
+  graad $n$ de bol symmetrisch opgedeeld wordt ten opzichte van de evenaar,
+  terwijl voor een oneven waarde van de graad $n$ de verdeling asymmetrisch
+  is ten opzichte van de evenaar (Figuren~\ref{fig:zonaal} en \ref{fig:zonaal6}).
+  \begin{figure}[htbp]
+    \centering \scalebox{0.9}{\input{./08-PHYSGEODESY/FIGS/zonaal.pdf_t}}
+    \caption{De zonale sferische functies}
+    \label{fig:zonaal}
+  \end{figure}
+  \begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.95\textwidth]{./08-PHYSGEODESY/FIGS/zonaal-n6.png}
+    \caption{De zonale sferische functies tot $n=6$}
+    \label{fig:zonaal6}
+  \end{figure}
+
+\item[De tesserale bolfuncties] ~\\
+  Wanneer de orde $0 \neq m \neq n$ wordt de afhankelijkheid naar de
+  lengteligging ingevoerd in de sferische functies. De \textsc{legendre}
+  veeltermen $P_{nm}(\cos\theta)$ vertonen in het interval van de co-breedte
+  $0 \leq \theta \leq \pi$ $(n-m)$ nulpunten, terwijl in het interval van de
+  lengte $0 \leq \lambda \leq 2\pi$ er $(2m)$ nulpunten voorkomen
+  (Figuren~\ref{fig:tesseraal} en\ref{fig:tesseraal43}).
+  \begin{figure}[htbp]
+    \centering \scalebox{0.9}{\input{./08-PHYSGEODESY/FIGS/tesseraal.pdf_t}}
+    \caption{De tesserale sferische functies}
+    \label{fig:tesseraal}
+  \end{figure}
+  \begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.95\textwidth]{./08-PHYSGEODESY/FIGS/tesseraal-n4xm3.png}
+    \caption{De tesserale functies tot $n=4, m=3$}
+    \label{fig:tesseraal43}
+  \end{figure}
+
+\item[De sectorale bolfuncties] ~\\
+  Voor $m=n$ verdwijnen de nulpunten volgens de breedtecomponent en wordt de
+  aarde verdeeld in sectoren met wisselend teken, deze functies worden de
+  \textbf{sectorale sferische functies} genoemd (Figuren~\ref{fig:sectoraal} en \ref{fig:sectoraal55}).
+  \begin{figure}[htbp]
+    \centering \scalebox{0.9}{\input{./08-PHYSGEODESY/FIGS/sectoraal.pdf_t}}
+    \caption{De sectorale sferische functies}
+    \label{fig:sectoraal}
+  \end{figure}
+  \begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.95\textwidth]{./08-PHYSGEODESY/FIGS/sectoraal-n5xm5.png}
+    \caption{De sectorale functies tot $n=m=5$}
+    \label{fig:sectoraal55}
+  \end{figure}
+\end{compactdesc}
+
+\clearpage
 
 \section{Een geopotentiaalmodel voor de aarde}
 \label{sec:Een-geop-aarde}
@@ -285,15 +306,15 @@ S$_{nm}$. De sferische functies kunnen geïnterpreteerd worden als functies
 met stijgende frequentie (dus dalende golflengte). De kleinste golflengte van
 het gekozen model wordt bepaald door de graad $n$ van het model~: een
 potentiaalmodel dat volledig genoemd wordt tot graad $n_{\text{max}}$
-modelleert golflengten tot $180^{\circ}/n_{\text{max}}$. Bijvoorbeeld, een
+modelleert golflengten tot $\degprint{180}/n_{\text{max}}$. Bijvoorbeeld, een
 model voor de berekening van satellietorbieten dat volledig is tot graad
 $n_{\text{max}} = 36$ kan geen effecten modelleren waarvan de golflengte
-kleiner is dan $5^{\circ}$ wat overeenstemt met ongeveer 500~km.
+kleiner is dan $\degprint{5}$ wat overeenstemt met ongeveer 500~km.
 
 Tot recentelijk werden de beste potentiaalmodellen opgesteld aan de
 \textsc{Ohio State University}, deze modellen werden de OSUxx (xx duidt de
 jaargang aan) genoemd, bvb. het OSU91 geo-potentiaal model is compleet tot
-graad 360 en kan effecten modelleren tot $0^{\circ},5$ of 50~km en is
+graad 360 en kan effecten modelleren tot $\degprint{0},5$ of 50~km en is
 nauwkeurig voor de bepaling van een globale geoïde tot 1 2~m.
 
 OSU91 is actueel verbeterd door het EGM96 model (\textsc{Earth Geopotential
@@ -301,7 +322,7 @@ OSU91 is actueel verbeterd door het EGM96 model (\textsc{Earth Geopotential
   Agency}) en de NASA). Dit model is eveneens compleet tot graad 360, maar
 maakt gebruik van meer recente data en ontwikkelingen.
 
-Figuur~\ref{fig:geodeEGM96} toont de geoïdehoogte $N$ voor de globale geoïde
+Figuren~\ref{fig:geodeEGM96} en \ref{fig:geode-mercator} tonen de geoïdehoogte $N$ voor de globale geoïde
 berekend aan de hand van het EGM model van de aarde.
 \begin{figure}[!h]
   \centering
@@ -311,6 +332,15 @@ berekend aan de hand van het EGM model van de aarde.
   \caption{De geoïde afgeleid uit het EGM96 geo-potentiaalmodel van de aarde}
   \label{fig:geodeEGM96}
 \end{figure}
+\begin{figure}[!h]
+  \centering
+  \includegraphics[width=\linewidth]{./08-PHYSGEODESY/FIGS/geoid-mercator.png}
+  % geoid.EGM96.050: 72dpi, width=16.97cm, height=13.05cm, bb=0 0 481
+  % 370
+  \caption{Geoïde model op Mercator kaart}
+  \label{fig:geode-mercator}
+\end{figure}
+
 
 
 
