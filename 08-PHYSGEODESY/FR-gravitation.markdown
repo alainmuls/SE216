@@ -162,4 +162,4 @@ $$\nabla \times \vec{F} = \vec{0} =\tabularnewline
 			. . .
 
 		* Constante de gravitation universelle \burntorange{$G = \numprint[\cubic{\meter}\per\kilo\gram\;{\second^2}]{6.672e-11}$}
-		* Peut être étendu aux corps finis, avec une distribution de masse homogène et symétrique
+		* Peut être étendu aux corps finis, avec une distribution de masse homogène et symétrique 

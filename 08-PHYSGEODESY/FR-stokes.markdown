@@ -1,12 +1,12 @@
 
-## Theorema van Stokes
+## Théorème de Stokes
 
-- __Laplaciaan van de gravitatiepotentiaal__
+- __Laplacien du potentiel gravifique__
 	+ $\displaystyle \Delta V = \nabla^2 V = \frac{\partial^2 V}{\partial x^2} + \frac{\partial^2 V}{\partial y^2} + \frac{\partial^2 V}{\partial z^2}$
-	+ uitdrukking gravitatiepotentiaal $V_P = G \int_{\mathcal V} \; \frac{\rho_Q}{l_{PQ}} d{\mathcal V}_Q$
-		* enkel  $l_{PQ} = f(r_P) \quad \rightarrow \quad \Delta V_P = \nabla^2 V_P = G \int_{\mathcal V} \; \nabla^2 \left( \frac{1}{l_{PQ}} \right) \rho_Q d{\mathcal V}_Q$ \newline
-	+ \uncover<2->{$\text{voor} \quad r_P>R_o$: analyse van afstand $\nabla^2 \left( \frac{1}{l_{PQ}} \right) = 0 \rightarrow \darkgreen{\Delta V_P = \nabla^2 V_P = 0}$}
-	+ \uncover<3->{$\text{voor} \quad R_i \le r_P \le R_o$:}
+	+ expression du potentiel gravifique $V_P = G \int_{\mathcal V} \; \frac{\rho_Q}{l_{PQ}} d{\mathcal V}_Q$
+		* uniquement  $l_{PQ} = f(r_P) \quad \rightarrow \quad \Delta V_P = \nabla^2 V_P = G \int_{\mathcal V} \; \nabla^2 \left( \frac{1}{l_{PQ}} \right) \rho_Q d{\mathcal V}_Q$ \newline
+	+ \uncover<2->{$\text{pour} \quad r_P>R_o$: analyse de la distance $\nabla^2 \left( \frac{1}{l_{PQ}} \right) = 0 \rightarrow \darkgreen{\Delta V_P = \nabla^2 V_P = 0}$}
+	+ \uncover<3->{$\text{pour} \quad R_i \le r_P \le R_o$:}
 
 ::: columns
 :::: {.column width=30%}
@@ -19,16 +19,16 @@
 :::
 
 
-## Theorema van Stokes
+## Théorème de Stokes
 
-- __Bespreking__
-	+ Samenvatting
+- __Discussion__
+	+ Synthèse
 		$\begin{array}{lcl}
-  			\displaystyle \darkgreen{\Delta V_P = \nabla^2 V_P = 0} & \qquad \text{vergelijking van \textsc{Laplace} ($P$ uitwendig aan $\mathcal{V}$)} \\
-  			\displaystyle \darkgreen{\Delta V_P = \nabla^2 V_P = \frac{-4}{3} \pi G \rho_\sigma} & \qquad \text{vergelijking van \textsc{Poisson} ($P$ behorende tot $\mathcal{V}$)}
+  			\displaystyle \darkgreen{\Delta V_P = \nabla^2 V_P = 0} & \qquad \text{équation de \textsc{Laplace} ($P$ à l'extérieur de $\mathcal{V}$)} \\
+  			\displaystyle \darkgreen{\Delta V_P = \nabla^2 V_P = \frac{-4}{3} \pi G \rho_\sigma} & \qquad \text{équation de \textsc{Poisson} ($P$ appartient à $\mathcal{V}$)}
 		\end{array}$
-	+ Interpretatie van Laplace vergelijking
-		* \uncover<2->{oplossing van deze vergelijking tezamen met de gepaste randvoorwaarden laten toe de graviteitspotentiaal en haar afgeleiden te berekenen buiten het (aardse) oppervlak door enkel gebruik te maken van metingen bepaald op haar oppervlak. De kennis van de inwendige massaverdeling van de Aarde is niet vereist.}
-		* \uncover<2->{\darkgreen{Een harmonische functie $V$ is volledig bepaald buiten het volume $\cal V$ door zijn grenswaarden. Een oneindig aantal interne massaverdelingen kunnen allemaal V als extern potentieel hebben}}
-	+ \uncover<3->{Interpretatie van Poisson vergelijking}
-		* \uncover<3->{\alert{de berekening van de potentiaal $V$ in een intern punt van $\cal V$ vereist dat de massaverdeling $\rho$ van het volume $\cal V$  gekend moet zijn}}
+	+ Interprétation de l'équation de Laplace
+		* \uncover<2->{la solution de cette équation  avec les conditions appropriées permet de calculer le potentiel gravifique et ses dérivées à l'extérieur de la surface (terrestre) en se basant uniquement sur les valeurs déterminées sur cette surface. La connaissance de la distribution de masse à l'intérieur de la Terre n'est pas requise.}
+		* \uncover<2->{\darkgreen{Une fonction harmonique $V$ est totalement déterminée par ses valeurs aux frontières en dehors du volume $\cal V$. Il existe également une infinité de distribution de masse qui ont la fontion $V$ comme potentiel extérieur}}
+	+ \uncover<3->{Interprétation de l'équation de Poisson}
+		* \uncover<3->{\alert{le calcul du potentiel $V$ au niveau d'un point à l'intérieur de $\cal V$ nécéssite de connaître la distribution de masse $\rho$ du volume $\cal V$}}
