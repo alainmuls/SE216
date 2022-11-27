@@ -76,9 +76,9 @@
 :::: {.column width=66%}
 \small
 
-&rarr; onafhankelijk van de \burntorange{afgelegde weg} \newline
-&rarr; $= 0$ voor een \burntorange{gesloten curve} \newline
-&rarr; toepassing Stokes in conservatief krachtenveld
+&rarr; indépendant du \burntorange{chemin parcouru} \newline
+&rarr; $= 0$ pour une \burntorange{courbe fermée} \newline
+&rarr; application de Stokes dans un champ de force conservatif
 
 $$\nabla \times \vec{F} = \vec{0} =\tabularnewline
 	\begin{array}[h]{|ccc|}
@@ -102,32 +102,32 @@ $$\nabla \times \vec{F} = \vec{0} =\tabularnewline
 
 	  	. . .
 
-	* 2 uitdrukkingen voor de arbeid $W_{12}$ bepaalt de \darkgreen{Wet van behoud van energie}
-	   $W_{12} = E_{c,2} - E_{c,1} = V_2 - V_1$ zodat $E_{c,2} - V_2 = E_{c,1} - V_1$ \quad &rarr; \quad \darkgreen{$E_c - V = E = \text{C}^{\text{te}}$}
+	* ces 2 expressions du travail $W_{12}$ détermine la \darkgreen{Loi de la conservation de l'énergie}
+	   $W_{12} = E_{c,2} - E_{c,1} = V_2 - V_1$ de telle manière que $E_{c,2} - V_2 = E_{c,1} - V_1$ \quad &rarr; \quad \darkgreen{$E_c - V = E = \text{C}^{\text{te}}$}
 
 	  	. . .
 
-	* Verschil in conventie Fysica:  \burntorange{$E_c + E_p = E$}, met $\vec{F}=-\nabla E_p$
+	* Convention différente en Physique:  \burntorange{$E_c + E_p = E$}, avec $\vec{F}=-\nabla E_p$
 
 		. . .
 
-		- Fysica $E_p (r \rightarrow \infty) = \infty$
-           \uncover<4->{\dotfill{\alert{enorm potentieel om energie op te bouwen}}}
+		- Physique $E_p (r \rightarrow \infty) = \infty$
+           \uncover<4->{\dotfill{\alert{potentiel énorme pour accumuler de l'énergie}}}
         - Geodesie $V (r \rightarrow \infty) = 0$
-           \uncover<4->{\dotfill{\alert{vrij van gravitatiekracht}}}
+           \uncover<4->{\dotfill{\alert{libre de la force de gravité}}}
 
-## Universele gravitatiewet
+## Loi de la gravitation universelle
 
-- __Gravitatie volgens Newton__
-	+ beschouw $m$ in cirkelvormige beweging rond $M$ op afstand $l$ onder invloed van \burntorange{nog niet bepaalde centrale kracht $\vec{F}$}
+- __Gravitation selon Newton__
+	+ Considérons $m$ dans un mouvement circulaire autour de $M$ à une distance $l$ sous l'influence d'une \burntorange{force centrale encore indéterminée $\vec{F}$}
 
 	  \centering ![](./08-PHYSGEODESY/FIGS/gravitatienewton.eps "")
 
 
 ## Universele gravitatiewet
 
-- __Gravitatie volgens Newton__
-	+ beschouw $m$ in cirkelvormige beweging rond $M$ op afstand $l$ onder invloed van \burntorange{nog niet bepaalde centrale kracht $\vec{F}$}
+- __Gravitation selon Newton__
+	+ Considérons $m$ dans un mouvement circulaire autour de $M$ à une distance $l$ sous l'influence d'une \burntorange{force centrale encore indéterminée $\vec{F}$}
 
 
 ::: columns
@@ -136,30 +136,30 @@ $$\nabla \times \vec{F} = \vec{0} =\tabularnewline
 ::::
 :::: {.column width=70%}
 \scriptsize
-+ $d\theta = \displaystyle \frac{ds}{l} = \frac{v dt}{l}$ en $\displaystyle d\theta = \displaystyle \frac{dv}{v}$ \dotfill{\burntorange{$\displaystyle \frac{dv}{dt} = \frac{v^2}{l}$}}
++ $d\theta = \displaystyle \frac{ds}{l} = \frac{v dt}{l}$ et $\displaystyle d\theta = \displaystyle \frac{dv}{v}$ \dotfill{\burntorange{$\displaystyle \frac{dv}{dt} = \frac{v^2}{l}$}}
 - $\displaystyle a =  \displaystyle\frac{dv}{dt} = \frac{v^2}{l}$ \dotfill{\burntorange{$\displaystyle F_{\text{cent}} = ma = \frac{mv^2}{l}$}}
-- uniforme cirkelvormige beweging  $\displaystyle v = \frac{2\pi l}{T}$ met \burntorange{$T$ \ldots siderale periode}
-- \visible<2->{toepassing derde wet van Kepler  $T^2=kl^3$  \dotfill{\burntorange{$\displaystyle F_{\text{cent}} = \frac{4\pi^2 m}{kl^2}$}}}
-- \visible<3->{Conclusie 1: \dotfill{\darkgreen{$F_{\text{cent}} \propto \displaystyle \frac{1}{l^2}$} en \darkgreen{$F_{\text{cent}} \propto \displaystyle m$}}}
-- \visible<3->{toepassing derde wet mechanica (actie - reactie)} \newline
-  	 \visible<4->{$\rightarrow$ bestaan van \darkgreen{even grote en tegengestelde kracht} op puntmassa $M$}
+- mouvement circulaire uniforme  $\displaystyle v = \frac{2\pi l}{T}$ avec \burntorange{$T$ \ldots période sidérale}
+- \visible<2->{application de la troisième loi de Kepler  $T^2=kl^3$  \dotfill{\burntorange{$\displaystyle F_{\text{cent}} = \frac{4\pi^2 m}{kl^2}$}}}
+- \visible<3->{Conclusion 1: \dotfill{\darkgreen{$F_{\text{cent}} \propto \displaystyle \frac{1}{l^2}$} et \darkgreen{$F_{\text{cent}} \propto \displaystyle m$}}}
+- \visible<3->{application de la troisième loi de la mécanique (action - reaction)} \newline
+  	 \visible<4->{$\rightarrow$ existance d'une \darkgreen{force de grandeur équivalente en sens opposé} sur la masse ponctuelle $M$}
 \normalsize
 ::::
 :::
 \small
-\centering \visible<5->{Conclusie 2: \darkgreen{$\displaystyle F_{\text{g}} \propto \frac{Mm}{l^2}$} is basis voor de universele gravitatiewet}
+\centering \visible<5->{Conclusion 2: \darkgreen{$\displaystyle F_{\text{g}} \propto \frac{Mm}{l^2}$} est la base pour la force de gravitation universelle}
 \normalsize
 
 
 
-## Universele gravitatiewet
+## Loi de la gravitation universelle
 
-- __Universele gravitatiewet__
-	+ Definitie
-		* \darkblue{Elke puntmassa trekt elke andere puntmassa aan door een kracht die langs de lijn wijst die beide puntmassa's verbindt. De kracht is \darkgreen{evenredig met het product van de twee massa's} en \darkgreen{omgekeerd evenredig met het kwadraat van de afstand} tussen de puntmassa's}
+- __Loi de la gravitation universelle__
+	+ Définition
+		* \darkblue{Chaque masse ponctuelle exerce une force d'attraction sur chaque autre masse ponctuelle, dirigée suivant la ligne reliant les deux masses ponctuelles. Cette force est \darkgreen{proportionnel au produit des deux masses} et est \darkgreen{inversément proportionnelle au carré de la distance entre les deux masses ponctuelles}
 		\darkgreen{$$\boldmath \displaystyle F_{\text{g}} = \frac{GMm}{l^2}$$}
 
 			. . .
 
-		* Universal gravitatieconstante \burntorange{$G = \numprint[\cubic{\meter}\per\kilo\gram\;{\second^2}]{6.672e-11}$}
-		* uitbreidbaar tot eindige lichamen met homogene of symmetrische massaverdeling
+		* Constante de gravitation universelle \burntorange{$G = \numprint[\cubic{\meter}\per\kilo\gram\;{\second^2}]{6.672e-11}$}
+		* Peut être étendu aux corps finis, avec une distribution de masse homogène et symétrique
