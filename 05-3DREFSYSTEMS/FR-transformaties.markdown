@@ -39,7 +39,7 @@
 
 ## Transformations entre les systèmes de référence 3D
 
-- __Transformatie tussen ENU $\leftrightarrow$ ECEF systeem__
+- __Transformation entre les systèmes ENU $\leftrightarrow$ ECEF__
 	1. conversion coordonées géodésiques $(\lambda, \varphi, h)$ vers cartésiennes $(X, Y, Z)$
 		+ observateur $M$:  $(X_{M}, Y_{M}, Z_{M}) \leftrightarrow (\lambda_{M}, \varphi_{M}, h_{M})$
 	2. $(E, N, U)_{\star} \rightarrow (X, Y, Z)_{\star}$

@@ -71,6 +71,6 @@
         . . .
 
     + Interprétation de l'indicatrix de Tissot
-        * projection \alert{conforme}  &rarr; \alert{Indicatrix $\doteq$ cercle}
-        * projection \alert{équivalente}  &rarr; \alert{Indicatrix a une surface constante}
-        * projection \alert{équidistante}  &rarr; \alert{Indicatrix a la même longueur} le long de la direction privilégie
+        * projection \alert{conforme}  &rarr; \alert{Indicatrice $\doteq$ cercle}
+        * projection \alert{équivalente}  &rarr; \alert{Indicatrice a une surface constante}
+        * projection \alert{équidistante}  &rarr; \alert{Indicatrice a la même longueur} le long de la direction privilégie

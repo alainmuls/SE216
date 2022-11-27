@@ -150,14 +150,14 @@
 ## Propriétés globales d'une projection cartographique
 
 - __Plusieurs parallèles standard ou méridiens centraux__
-    + Voorbeeld voor een kegelvormige projectie
+    + Exemple d'une projection conique
 
         \centering ![](./06-MAPPROJ/FIGS/standard-parallels-cone.jpg ""){width=50%}
 
 ## Propriétés globales d'une projection cartographique
 
 - __Plusieurs parallèles standard ou méridiens centraux__
-    + Voorbeeld voor een kegelvormige projectie
+    + Exemple d'une projection conique
 
         \centering ![](./06-MAPPROJ/FIGS/australia-standard-parallel.png "")
 
