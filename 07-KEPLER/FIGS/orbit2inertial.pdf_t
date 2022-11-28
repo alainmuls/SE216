@@ -9,7 +9,7 @@
   \fontfamily{#3}\fontseries{#4}\fontshape{#5}%
   \selectfont}%
 \fi\endgroup%
-\begin{picture}(3582,4225)(439,-3689)
+\begin{picture}(3603,4221)(418,-3685)
 \put(2386,-3038){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}\taal{plan \'equatorial}{evenaarsvlak}}%
 }}}}
 \put(3106,-833){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,1}\taal{orbite}{orbiet}}%
@@ -34,7 +34,7 @@
 }}}}
 \put(1531,-1231){\makebox(0,0)[rb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,.56,.56}${\cal R}_3(-\Omega)$}%
 }}}}
-\put(1981,-3526){\makebox(0,0)[rb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,.56,.56}${\cal R}_1(i)$}%
+\put(1981,-3526){\makebox(0,0)[rb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,.56,.56}${\cal R}_1(-i)$}%
 }}}}
 \put(1726,-2325){\makebox(0,0)[rb]{\smash{{\SetFigFont{10}{12.0}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}$O \equiv F_1 \equiv M$}%
 }}}}
