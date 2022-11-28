@@ -91,7 +91,7 @@ $$\text{et donc} \qquad \darkgreen{\nabla^2 \left( \frac{1}{l_{PQ}} \right)} =  
 ::::
 :::: {.column width=70%}
 - densité de masse $\displaystyle \rho_Q \equiv \lim_{\Delta {\mathcal V} \rightarrow 0} \; \frac{\Delta m}{\Delta {\mathcal V}} = \frac{dm}{d{\mathcal V}}$
-- avec $dm = \rho_Q d{\mathcal V}$ en $d{\mathcal V}_Q = dx_Q dy_Q dz_Q$
+- avec $dm = \rho_Q d{\mathcal V}$ et $d{\mathcal V}_Q = dx_Q dy_Q dz_Q$
 - potentiel gravifique en $P$
   \burntorange{$$\displaystyle V_P = G \int_{\mathcal V} \; \frac{\rho_Q}{l_{PQ}} d{\mathcal V}_Q$$}
 - accéllération gravifique en $P$
@@ -305,6 +305,6 @@ $$\text{et donc} \qquad \darkgreen{\nabla^2 \left( \frac{1}{l_{PQ}} \right)} =  
           \left(
             \frac{4}{3} \pi \rho R^3
           \right)}{r^2} = \cgr{- \frac{GM}{r^2}}$$}
-    - \uncover<2->{Si l'on compare avec $V_P$ et $\vec{a}_P$ exercé entre deux masses ponctuelles $M$ et $m$}
+    - \uncover<2->{Si l'on compare avec $V_P$ et $\vec{a}_P$ exercés entre deux masses ponctuelles $M$ et $m$}
         + \uncover<3->{\burntorange{la mesure d'un potentiel gravifique ou de l'accélération gravifique dans un point extérieur ne permet pas de différencier l'origine de ce potentiel}}
     - \uncover<3->{Interprétation de $\vec{a}_P = 0$ voor $r_P < R_i$ ?}

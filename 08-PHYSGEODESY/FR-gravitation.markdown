@@ -14,14 +14,14 @@
 			&rarr; l'\darkgreen{origine} peut subir un mouvement uniforme non accéléré \newline
 			&rarr; le temps est \darkgreen{absolu} 			
 		
-		* l'espace \burntorange{relativiste}  \newline
+		* l'espace \burntorange{Relativiste}  \newline
 			&rarr; le temps est \alert{relatif} \newline
 			&rarr; l'espace et le temps sont influencé par la \alert{vitesse} & et \alert{gravité}
 			 $$dl^2 = dx^2+dy^2+dz^2-(c.dt)^2 = (dx^2+dy^2+dz^2) + i^{2} (c.dt)^2$$
 
 	 + \darkgreen{Masse ponctuelle} \newline
 			&rarr; a une masse $m$ mais est \alert{sans dimension}  \newline
-			&rarr; \burntorange{Peut être étendu} au corps avec des dimensions finies, ayant une \burntorange{symétrie parfaite} et une \burntorange{répartition uniforme de masse}
+			&rarr; \burntorange{peut être étendu} au corps avec des dimensions finies, ayant une \burntorange{symétrie parfaite} et une \burntorange{répartition uniforme de masse}
 
 ## Mécanique newtonienne
 
@@ -43,21 +43,21 @@
 
 - __Les lois de la mécanique__
 	+ Deuxième loi \burntorange{Variation de la quantité de mouvement}:
-		*  _\darkgreen{La variation de la quantité de mouvement d'un corps est proportionnelle à la force appliquée, est dans sa direction et est inversement proportionelle à sa masse}_
+		*  _\darkgreen{La variation de la quantité de mouvement d'un corps est proportionnelle à la force appliquée et dans la direction d'application de cette force}_
 		+ formulation classique: \uncover<2->{$\vec{F} = m \vec{a}$}
 		+ formulation moderne: \uncover<2->{\burntorange{$\vec{F} = \frac{d\vec{p}}{dt}$}}
 
 		. . .
 
 	+ Troisième loi \burntorange{Loi de l'action  - réaction}:
-		* _\darkgreen{Pour chaque force qui est exercée sur une masse ponctuelle, il existe une force égale en grandeur et opposée de signe à cette force}_
+		* _\darkgreen{Pour chaque force qui est exercée sur une masse ponctuelle, il existe une force égale en grandeur et opposée en signe à cette force}_
 		+ formulation classique: \uncover<3->{$\vec{F}_1 = - \vec{F}_2$}
 		+ formulation moderne: \uncover<3->{\burntorange{$\vec{p}_{tot}=\vec{p}_1 + \vec{p}_2 = \text{C}^{\text{te}}$}}
 
 ## Conservation de l'énergie
 
 - __Milieu conservatif__
-	+ La loi de conservation de l'énergie est une loi de conservation qui établit que \burntorange{La quantité d'énergie totale d'un système isolé reste toujours constante}
+	+ La loi de conservation de l'énergie est une loi de conservation qui établit que \burntorange{la quantité d'énergie totale d'un système isolé reste toujours constante}
 	+ Définition du \darkgreen{travail} (force $\times$ distance): \darkgreen{$W_{12} = \int_1^2 \; \vec{F} \centerdot d\vec{r}$}
 		$$\begin{array}{rcl}
 			W_{12} = \displaystyle \int_1^2 \; \vec{F} \centerdot d\vec{r} &=& \displaystyle m \int_1^2 \; \frac{d\vec{v}}{dt} \centerdot \vec{v} dt
@@ -96,14 +96,15 @@ $$\nabla \times \vec{F} = \vec{0} =\tabularnewline
 ## Milieu conservatif
 
 - __Milieu conservatif__
-	+ Théorème de Stokes satisfait si \darkgreen{$\vec{F} = \nabla V$} avec $V$ est le \darkgreen{potentiel} de la force $\vec{F}$
+	+ Théorème de Stokes satisfait si \darkgreen{$\vec{F} = \nabla V$} avec $V$ qui est le \darkgreen{potentiel} de la force $\vec{F}$
 	+ le \burntorange{travail $W_{12}$} est obtenu par:
 	  $$W_{12} = \int_1^2 \; \nabla V \centerdot d\vec{r} = \int_1^2 \; dV = V_2 - V_1$$
 
 	  	. . .
 
-	* ces 2 expressions du travail $W_{12}$ détermine la \darkgreen{Loi de la conservation de l'énergie}
-	   $W_{12} = E_{c,2} - E_{c,1} = V_2 - V_1$ de telle manière que $E_{c,2} - V_2 = E_{c,1} - V_1$ \quad &rarr; \quad \darkgreen{$E_c - V = E = \text{C}^{\text{te}}$}
+	* ces 2 expressions du travail $W_{12}$ déterminent la \darkgreen{Loi de la conservation de l'énergie}
+	   $W_{12} = E_{c,2} - E_{c,1} = V_2 - V_1$ de telle manière que 
+	   $E_{c,2} - V_2 = E_{c,1} - V_1$ \quad &rarr; \quad \darkgreen{$E_c - V = E = \text{C}^{\text{te}}$}
 
 	  	. . .
 
@@ -156,10 +157,10 @@ $$\nabla \times \vec{F} = \vec{0} =\tabularnewline
 
 - __Loi de la gravitation universelle__
 	+ Définition
-		* \darkblue{Chaque masse ponctuelle exerce une force d'attraction sur chaque autre masse ponctuelle, dirigée suivant la ligne reliant les deux masses ponctuelles. Cette force est \darkgreen{proportionnel au produit des deux masses} et est \darkgreen{inversément proportionnelle au carré de la distance entre les deux masses ponctuelles}
+		* \darkblue{Chaque masse ponctuelle exerce une force d'attraction sur chaque autre masse ponctuelle, dirigée suivant la ligne reliant les deux masses ponctuelles. Cette force est }\darkgreen{proportionnel au produit des deux masses} et est \darkgreen{inversément proportionnelle au carré de la distance} entre les deux masses ponctuelles
 		\darkgreen{$$\boldmath \displaystyle F_{\text{g}} = \frac{GMm}{l^2}$$}
 
 			. . .
 
 		* Constante de gravitation universelle \burntorange{$G = \numprint[\cubic{\meter}\per\kilo\gram\;{\second^2}]{6.672e-11}$}
-		* Peut être étendu aux corps finis, avec une distribution de masse homogène et symétrique 
+		* Peut être étendu aux corps finis, avec une distribution de masse homogène et symétriques 
