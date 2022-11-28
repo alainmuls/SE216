@@ -90,7 +90,7 @@
 		* transformation $\left( r, \theta \right)$ &rarr; coordonnées orbitales cartésiennes $\left( xy(z=0) \right)$
 		* transformation de $\left( xy(z=0) \right)$ &rarr; $\left( XYZ \right)_{\text{ECI}}$
 		* transformation de $\left( XYZ \right)_{\text{ECI}}$ &rarr; $\left( XYZ \right)_{\text{ECEF}}$
-		* conversion de $\left( XYZ \right)_{\text{ECI}}$ &rarr; $(\lambda, \varphi, H)_{\text{ECI}}$
+		* conversion de $\left( XYZ \right)_{\text{ECEF}}$ &rarr; $(\lambda, \varphi, H)_{\text{ECEF}}$
 
 ## Mécanique orbitale de Kepler
 

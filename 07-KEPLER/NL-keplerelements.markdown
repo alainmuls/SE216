@@ -91,7 +91,7 @@
 		* transformatie $\left( r, \theta \right)$ &rarr; cartesische baancoördinaten $\left( xy(z=0) \right)$
 		* transformatie van $\left( xy(z=0) \right)$ &rarr; $\left( XYZ \right)_{\text{ECI}}$
 		* transformatie van $\left( XYZ \right)_{\text{ECI}}$ &rarr; $\left( XYZ \right)_{\text{ECEF}}$
-		* conversie van $\left( XYZ \right)_{\text{ECI}}$ &rarr; $(\lambda, \varphi, H)_{\text{ECI}}$
+		* conversie van $\left( XYZ \right)_{\text{ECEF}}$ &rarr; $(\lambda, \varphi, H)_{\text{ECEF}}$
 
 ## Orbitale mechanica volgens Kepler
 
