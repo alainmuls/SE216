@@ -52,11 +52,8 @@ handout: $(PDFHANDOUT)
 $(PDFHANDOUT): $(MD_FILES) $(DEP) $(ROOTDIR)/$(PAPER).mdfiles
 	mkdir -p $(HANDOUT)
 	$(PANDOC) -st beamer -V theme:$(THEME) -V lang:en-EN --filter $(COLFILTER) $(YAMLHANDOUT) $(MD_HANDOUTS) -o $(TMPSLIDE)
-# 	$(SED) -i.bak '4i handout: true' $(YAMLFILE)
-# 	$(PANDOC) -st beamer -V theme:$(THEME) -V lang:en-EN --filter $(COLFILTER) $(MD_FILES) -o $(TMPSLIDE)
 	$(PDFJAM) --nup 1x2 --no-landscape --pdfauthor $(AUTHOR) --pdftitle $(TITLE) --pdfsubject $(PAPER) --outfile $(HANDOUT) --suffix 2x1 $(TMPSLIDE)
 	$(RM) $(TMPSLIDE)
-# 	$(SED) -i.bak '/^handout: true/d' $(YAMLFILE)
 
 clean:
 	rm -f $(PDFSLIDE)

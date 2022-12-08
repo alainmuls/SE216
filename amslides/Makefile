@@ -11,8 +11,15 @@ NLMDBASENAMES := $(basename $(NLMDFILES))
 FRMDFILES := $(sort $(wildcard ./*/SE115-FR-*.mdfiles))
 FRMDBASENAMES := $(basename $(FRMDFILES))
 
-all: NLcourse FRcourse
-clean: NLclean FRclean
+NLHANDOUTS := $(sort $(wildcard ./90-HANDOUTS/SE115-NL-*-2x1.pdf))
+FRHANDOUTS := $(sort $(wildcard ./90-HANDOUTS/SE115-FR-*-2x1.pdf))
+
+HANDOUT=90-HANDOUTS
+
+PDFJAM=/usr/bin/pdfjam
+
+all: NLcourse FRcourse NLslides FRslides NLhandout FRhandout
+clean: NLclean FRclean NLslidesclean FRslidesclean
 
 NLcourse:
 	@echo "\nCompiling NL course\n"
@@ -66,6 +73,9 @@ NLhandout:
 			$(MAKE) -f Makefile.slides PAPER=`basename $$file`  ROOTDIR=`dirname $$file` handout ; \
 		done
 
+NLhandoutbook: $(NLHANDOUTS)
+	$(PDFJAM) $(NLHANDOUTS) -o $(HANDOUT)/SE115-NL-ALL-2x1.pdf
+
 FRslides:
 	@echo "Processing markdown files:"
 		for file in $(FRMDBASENAMES); \
@@ -102,6 +112,9 @@ FRhandout:
 			$(MAKE) -f Makefile.slides PAPER=`basename $$file`  ROOTDIR=`dirname $$file` handout ; \
 		done
 
+FRhandoutbook: $(FRHANDOUTS)
+	$(PDFJAM) $(FRHANDOUTS) -o $(HANDOUT)/SE115-FR-ALL-2x1.pdf
+
 files:
 	@echo "NLMDFILES = "$(NLMDFILES)
 	@echo "NLMDBASENAMES = "$(NLMDBASENAMES)
@@ -109,3 +122,5 @@ files:
 	@echo "FRMDFILES = "$(FRMDFILES)
 	@echo "FRMDBASENAMES = "$(FRMDBASENAMES)
 	@echo "----"
+	@echo "NLHANDOUTS = "$(NLHANDOUTS)
+	@echo "FRHANDOUTS = "$(FRHANDOUTS)
