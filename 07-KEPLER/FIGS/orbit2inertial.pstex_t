@@ -9,20 +9,18 @@
   \fontfamily{#3}\fontseries{#4}\fontshape{#5}%
   \selectfont}%
 \fi\endgroup%
-\begin{picture}(3603,4221)(418,-3685)
-\put(2386,-3038){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}\taal{plan \'equatorial}{evenaarsvlak}}%
-}}}}
-\put(3106,-833){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,1}\taal{orbite}{orbiet}}%
+\begin{picture}(3789,4225)(439,-3689)
+\put(2386,-3038){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}equatorial plane}%
 }}}}
 \put(3796,-1372){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,.56,0}$x$}%
 }}}}
 \put(1153,-1468){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,.56,0}$z \equiv z'$}%
 }}}}
-\put(2021,-3249){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,1}$N$, \taal{noeud ascendant}{stijgende knoop}}%
+\put(2021,-3249){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,1}ascending node}%
 }}}}
 \put(3024,-32){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,.56,0}$y$}%
 }}}}
-\put(3124,-1874){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,.56,0}\taal{p\'ericentre}{pericentrum}}%
+\put(3124,-1874){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,.56,0}Perigee}%
 }}}}
 \put(3646,-556){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}$y'$}%
 }}}}
@@ -34,7 +32,9 @@
 }}}}
 \put(1531,-1231){\makebox(0,0)[rb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,.56,.56}${\cal R}_3(-\Omega)$}%
 }}}}
-\put(1981,-3526){\makebox(0,0)[rb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,.56,.56}${\cal R}_1(-i)$}%
+\put(1981,-3526){\makebox(0,0)[rb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,.56,.56}${\cal R}_1(i)$}%
+}}}}
+\put(3106,-833){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,1}satellite orbit}%
 }}}}
 \put(1726,-2325){\makebox(0,0)[rb]{\smash{{\SetFigFont{10}{12.0}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}$O \equiv F_1 \equiv M$}%
 }}}}

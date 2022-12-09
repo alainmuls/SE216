@@ -64,7 +64,7 @@
   			$\Omega+\omega+\theta$ & ...&  la \burntorange{longitude orbitale} du satellite~; \\
   			$\Omega+\omega+\overline{M}$ & ...&  la \burntorange{longitude moyenne} du satellite. \\
 		\end{tabularx}
-	* Calcul de la vitesse: 
+	* Calcul de la vitesse:
 		$$\left[
     \begin{array}[h]{c}
       \dot x \\ \dot y \\ \dot z
@@ -84,7 +84,7 @@
 ## Mécanique orbitale de Kepler
 
 - __Solution du problème des éphémérides__
-	+ Définition:  Les \darkgreen{éphémérides} sont des tableaux qui permettent de localiser une planète ou un satellite (naturel ou artificiel) sur son orbite en fonction du temps. 
+	+ Définition:  Les \darkgreen{éphémérides} sont des tableaux qui permettent de localiser une planète ou un satellite (naturel ou artificiel) sur son orbite en fonction du temps.
 	+ Calculs:
 		* lois de Kepler&rarr; coordonnées polaires $(r, \theta)$ de $m$
 		* transformation $\left( r, \theta \right)$ &rarr; coordonnées orbitales cartésiennes $\left( xy(z=0) \right)$
@@ -179,7 +179,105 @@ Anomalie vraie & $\displaystyle\tan\frac{\theta}{2} = \sqrt{\frac{1+e}{1-e}} \ta
 - __Application au mouvement d'un corps céleste__
 	+ référence orbitale $Mxy(z=0)$ &rarr; $0XYZ_{\text{ECI}}$
 
-\centering ![](./07-KEPLER/FIGS/orbit2inertial.eps ""){width=50%}
+\centering ![](./07-KEPLER/FIGS/orbit2inertial.eps ""){width=40%}
+
+
+## Transformation matrix: orbital to inertial system
+
+
+::: columns
+:::: {.column width=50%}
+$\bullet$ \textbf{Euler angles}
+
+\tiny
+
+\hspace*{6mm} $\bullet$ \burntorange{Rotation 1}: rotate orbital $x$-axis to line of nodes $NN'$ \newline
+    \hspace*{12mm} $\rightarrow$ rotation around $z$-axis \newline
+    \hspace*{12mm} $\rightarrow$ amplitude is argument of perigee $\omega_P$ \newline
+    \hspace*{12mm} $\rightarrow$ counter clockwise
+$$\burntorange{{\cal R}_3(-\omega_P)} \; \text{yields} \; (x', y', z')$$
+
+\normalsize
+
+::::
+:::: {.column width=50%}
+
+\centering ![](./07-KEPLER/FIGS/orbit2inertial-argper.eps "Orbital & inertial reference frame"){width=95%}
+
+::::
+:::
+
+
+## Transformation matrix: orbital to inertial system
+
+
+::: columns
+:::: {.column width=50%}
+$\bullet$ \textbf{Euler angles}
+
+\tiny
+
+\hspace*{6mm} $\bullet$ \burntorange{Rotation 1}: rotate orbital $x$-axis to line of nodes $NN'$ \newline
+    \hspace*{12mm} $\rightarrow$ rotation around $z$-axis \newline
+    \hspace*{12mm} $\rightarrow$ amplitude is argument of perigee $\omega_P$ \newline
+    \hspace*{12mm} $\rightarrow$ counter clockwise
+$$\burntorange{{\cal R}_3(-\omega_P)} \; \text{yields} \; (x', y', z')$$
+
+\hspace*{6mm} $\bullet$  \burntorange{Rotation 2}: rotate orbital $z$-axis onto inertial $Z$-axis \newline
+    \hspace*{12mm} $\rightarrow$  rotation around $x'$-axis \newline
+    \hspace*{12mm} $\rightarrow$  amplitude is inclination $i$ \newline
+    \hspace*{12mm} $\rightarrow$  counter clockwise
+$$\burntorange{{\cal R}_1(-i)} \; \text{yields} \; (x", y", z")$$
+
+\normalsize
+
+::::
+:::: {.column width=50%}
+
+\centering ![](./07-KEPLER/FIGS/orbit2inertial-incl.eps "Orbital & inertial reference frame"){width=95%}
+
+::::
+:::
+
+
+
+## Transformation matrix: orbital to inertial system
+
+
+::: columns
+:::: {.column width=50%}
+$\bullet$ \textbf{Euler angles}
+
+\tiny
+
+\hspace*{6mm} $\bullet$ \burntorange{Rotation 1}: rotate orbital $x$-axis to line of nodes $NN'$ \newline
+    \hspace*{12mm} $\rightarrow$ rotation around $z$-axis \newline
+    \hspace*{12mm} $\rightarrow$ amplitude is argument of perigee $\omega_P$ \newline
+    \hspace*{12mm} $\rightarrow$ counter clockwise
+$$\burntorange{{\cal R}_3(-\omega_P)} \; \text{yields} \; (x', y', z')$$
+
+\hspace*{6mm} $\bullet$  \burntorange{Rotation 2}: rotate orbital $z$-axis onto inertial $Z$-axis \newline
+    \hspace*{12mm} $\rightarrow$  rotation around $x'$-axis \newline
+    \hspace*{12mm} $\rightarrow$  amplitude is inclination $i$ \newline
+    \hspace*{12mm} $\rightarrow$  counter clockwise
+$$\burntorange{{\cal R}_1(-i)} \; \text{yields} \; (x", y", z")$$
+
+\hspace*{6mm} $\bullet$  \burntorange{Rotation 3}: rotate  $x' \equiv x"$-axis onto inertial $X$-axis \newline
+    \hspace*{12mm} $\rightarrow$  rotation around $z" \equiv Z$-axis \newline
+    \hspace*{12mm} $\rightarrow$  amplitude is inclination $\Omega$ \newline
+    \hspace*{12mm} $\rightarrow$  counter clockwise
+$$\burntorange{{\cal R}_3(-\Omega)} \; \text{yields inertial system} \; (X, Y, Z)_{\text{ECI}}$$
+
+\normalsize
+
+::::
+:::: {.column width=50%}
+
+\centering ![](./07-KEPLER/FIGS/orbit2inertial.eps "Orbital & inertial reference frame"){width=95%}
+
+::::
+:::
+
 
 
 ## Matrice de transformation à partir de et vers le système d’axes orbital
