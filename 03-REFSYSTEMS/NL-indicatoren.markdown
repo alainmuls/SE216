@@ -8,11 +8,11 @@
 
      + \alert{oorsprong $A$} valt samen met de oorsprong van de geocentrische hemelsfeer
      + \alert{as $a$} is een georiënteerde rechte  die het middelpunt $A$ bevat
-     + \alert{referentievlak $\beta$} is het vlak loodrecht op de as $a$ dat het middelpunt $A$ bevat 
+     + \alert{referentievlak $\beta$} is het vlak loodrecht op de as $a$ dat het middelpunt $A$ bevat
         * snijding tussen referentievlak - geocentrische hemelsfeer is \darkgreen{primaire cirkel}
-     + \alert{oorsprong halfvlak $\alpha$} is het halve vlak dat wordt begrensd door de as $a$. 
+     + \alert{oorsprong halfvlak $\alpha$} is het halve vlak dat wordt begrensd door de as $a$.
         * snijding tussen oorsprong halfvlak - geocentrische hemelsfeer is \darkgreen{secundaire (halve) cirkel}
-     + \alert{rotatiezin $\circlearrowleft$} rond de as $a$. 
+     + \alert{rotatiezin $\circlearrowleft$} rond de as $a$.
         * rotatiezin is \alert{direct} of \alert{indirect} in relatie tot de positieve oriëntatie van de as $a$
 
 ## Onderdelen van een sferische richtingsindicator
@@ -20,7 +20,7 @@
 - __Coördinaten van punt $M$__
      + punt $M$ &rarr; radiaal geprojecteerd op de geocentrische hemelsfeer op $M_P$
      + definieer via $M_P$ een half-vlak, vergelijkbaar met het oorsprong (half-)vlak
-         * snijdt met de geocentrische hemelsfeer een \darkgreen{halfcirkel} analoog aan de \alert{secundaire (halve) cirkel} 
+         * snijdt met de geocentrische hemelsfeer een \darkgreen{halfcirkel} analoog aan de \alert{secundaire (halve) cirkel}
          * richting van punt $M$ wordt bepaald door 2 coördinaten \newline
              &rarr; \darkgreen{coördinaat $u$} gemeten op de primaire cirkel vanaf het oorsprong (half-)vlak $\alpha$ tot het halve vlak dat door $M_P$ gaat volgens de gekozen rotatiezin \newline
              &rarr; \darkgreen{coördinaat $v$} gemeten op de (halve) cirkel van $M_P$ vanaf het referentievlak $\beta$ tot het projectiepunt $M_P$ volgens de kortste boog.
@@ -31,7 +31,7 @@
 
 - __Een sferische richtingsindicator is samengesteld uit__
 
-     \centering ![](./03-REFSYSTEMS/FIGS/sferischsysteem.eps ""){width=90%}
+     \centering ![](./03-REFSYSTEMS/FIGS/sferischsysteem.eps ""){width=75%}
 
 ## Overzicht van sferische richtingsindicatoren
 
@@ -99,7 +99,7 @@
         &rarr; \darkgreen{primaire cirkel} $\doteq$ evenaar
     + \alert{oorsprong (half-)vlak $\alpha$} $\doteq$ half uurvlak van het lente-equinox $\gamma$ \newline
         &rarr; \darkgreen{secundaire (halve) cirkel} $\doteq$ halve uurcirkel van het lente-equinox $\gamma$
-    + \alert{rotatiezin $\circlearrowleft$} $\doteq$ direct (van lente-equinox $\gamma$ richting Oost $E$) 
+    + \alert{rotatiezin $\circlearrowleft$} $\doteq$ direct (van lente-equinox $\gamma$ richting Oost $E$)
 
 ## Richtingsindicator van __uranografische coördinaten__
 
@@ -172,7 +172,7 @@
      + \alert{oorsprong (half-)vlak $\alpha$} $\doteq$ noordelijk meridiaanvlak van waarnemer $M$ \newline
          &rarr; \darkgreen{secundaire (halve) cirkel} $\doteq$ noordelijke meridiaan van $M$
      + \alert{rotatiezin $\circlearrowleft$} $\doteq$ indirect (van noordelijke meridiaan $M$ richting oosten $E$)
-     
+
 
 ## Richtingsindicator van __horizontale coördinaten__
 
@@ -193,7 +193,7 @@
 ## Richtingsindicator van __horizontale coördinaten__
 
 \centering ![](./03-REFSYSTEMS/FIGS/horizontalecoord.eps "")
- 
+
 ## Richtingsindicator van __ecliptische coördinaten__ \darkblue{(INFO)}
 
 - __Componenten__
@@ -242,4 +242,3 @@
         * lokale verticaal en horizon als referentie
         * rechtstreeks toegankelijk voor de waarnemer
         * "in station brengen" van waarnemingsinstrumenten door primaire as op te lijnen met $ZZ'$
-

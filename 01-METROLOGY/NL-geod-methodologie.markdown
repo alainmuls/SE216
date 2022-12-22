@@ -11,7 +11,7 @@
     + De \alert{geodetische methodologie} wordt gekenmerkt door de interacties tussen 3 begrippen in een geïntegreerd geheel:
         1. de \alert{meting}
         2. de \alert{modellering}
-        3. de \alert{kwaliteit}  
+        3. de \alert{kwaliteit}
     + en stelt zich tot doel de \alert{Geo-Informatie} te bepalen:
         1. de \alert{thematische informatie}: over welke installatie gaat het ?
         2. de \alert{geometrische informatie}: waar bevindt deze installatie zich ?
@@ -32,7 +32,7 @@
             . . .
 
     + Toegelaten operaties per meetschaal
-        ![](./01-METROLOGY/FIGS/measurement-scales.png "")
+        ![](./01-METROLOGY/FIGS/measurement-scales.png ""){width=60%}
 
 ## Inleiding tot de Geodesie
 
@@ -54,13 +54,13 @@
     + De \alert{fouten} in de metrologie:
         * de \alert{grove} fouten \dotfill{\darkgreen{te elimineren}} \newline
             &rarr; noteren $\alpha = \dmsprint{212}{45}{39.0}$ \newline
-            &rarr; maar gemeten waarde $\alpha = \dmsprint{212}{04}{53.9}$ 
+            &rarr; maar gemeten waarde $\alpha = \dmsprint{212}{04}{53.9}$
         * de \alert{systematische} fouten \dotfill{\darkgreen{functie van de kwaliteit}} \newline
             &rarr; te karakteriseren door \alert{mathematisch model}, door \alert{andere meettechniek}, ... \newline
             &rarr; "opbrengst" te vergelijken met de te behalen nauwkeurigheid
         * de \alert{accidentele} of \alert{residuele} fouten \dotfill{\darkgreen{mathematisch model}} \newline
             &rarr; stemmen overeen met de \alert{variabiliteit} die men vaststelt in een reeks metingen
-            
+
 
 ## Inleiding tot de Geodesie
 
@@ -78,7 +78,7 @@
 
 - __De (Geodetische) Metrologie__
     + De begrippen \alert{precisie} en \alert{nauwkeurigheid}
-        ![](./01-METROLOGY/FIGS/accuracy-precision.png ""){width=80%}
+        ![](./01-METROLOGY/FIGS/accuracy-precision.png ""){width=65%}
 
 ## Inleiding tot de Geodesie
 
@@ -94,9 +94,9 @@
             &rarr; stemt de \alert{precisie} overeen met de parameter \alert{$\sigma$}  \newline
             &rarr; de wiskundige verwachting \alert{${\text{GM}}$} stemt overeen met het \alert{meest waarschijnlijke meetresultaat}
         * praktisch beperkt aantal metingen $(x)_i \quad i = 1 \ldots n \ll 30$  \newline
-            &rarr; \alert{rekenkundige gemiddelde $\bar x$} is de beste schatter van de wiskundige verwachting ${\text{GM}}$ 
+            &rarr; \alert{rekenkundige gemiddelde $\bar x$} is de beste schatter van de wiskundige verwachting ${\text{GM}}$
                 $$\bar x \doteq \frac{1}{n} \sum_{i=1}^n (x)_i$$ \newline
-            &rarr; \alert{de grootheid $s^2$} is de \alert{beste schatter van de variantie} $\sigma^2$ 
+            &rarr; \alert{de grootheid $s^2$} is de \alert{beste schatter van de variantie} $\sigma^2$
                 $$s^2 \doteq \frac{\sum_{i=1}^n \left[ (x)_i - \bar x \right] ^2 }{n-1}$$
 
 

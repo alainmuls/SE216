@@ -30,7 +30,7 @@
 
      . . .
 
-     \centering ![](./03-REFSYSTEMS/FIGS/hemelsfeerrotatieas.eps ""){width=90%}
+     \centering ![](./03-REFSYSTEMS/FIGS/hemelsfeerrotatieas.eps ""){width=80%}
 
 ## De geocentrische hemelsfeer
 
@@ -38,7 +38,7 @@
 
      . . .
 
-     \centering ![](./03-REFSYSTEMS/FIGS/hemelsfeervertikale.eps ""){width=90%}
+     \centering ![](./03-REFSYSTEMS/FIGS/hemelsfeervertikale.eps ""){width=80%}
 
 ## De geocentrische hemelsfeer
 
@@ -103,13 +103,13 @@
 
 - __Het belangrijkste hemellichaam is de zon $\odot$__
 
-    \centering ![](./03-REFSYSTEMS/FIGS/SunOnCelestialSphere.png ""){width=70%}
+    \centering ![](./03-REFSYSTEMS/FIGS/SunOnCelestialSphere.png ""){width=55%}
 
 ## De jaarlijkse beweging van de zon \darkblue{(INFO)}
 
 - __De seizoenen__
 
-\centering ![](./03-REFSYSTEMS/FIGS/seasons-tr.png "")
+\centering ![](./03-REFSYSTEMS/FIGS/seasons-tr.png ""){width=75%}
 
 
 ## De jaarlijkse beweging van de zon \darkblue{(INFO)}
@@ -123,7 +123,7 @@
 
 - __De seizoenen__
 
-\centering ![](./03-REFSYSTEMS/FIGS/seasons2-tr.png "")
+\centering ![](./03-REFSYSTEMS/FIGS/seasons2-tr.png ""){width=75%}
 
 ## De jaarlijkse beweging van de zon \darkblue{(INFO)}
 
@@ -136,4 +136,4 @@
 
 - __De seizoenen__
 
-\centering ![](./03-REFSYSTEMS/FIGS/seasons5-tr.png ""){width=50%}
+\centering ![](./03-REFSYSTEMS/FIGS/seasons5-tr.png ""){width=40%}

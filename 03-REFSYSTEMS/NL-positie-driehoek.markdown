@@ -101,7 +101,7 @@
      + \darkgreen{De euclidische afstand tussen  $M$ en $N$  wordt gedefinieerd door rechtlijnige segment of koorde $MN$}
      + deze meting is enkel functie van het lengte- en breedteverschil
 
-          ![](./03-REFSYSTEMS/FIGS/euclidAB.eps ""){width=60%}
+          ![](./03-REFSYSTEMS/FIGS/euclidAB.eps ""){width=55%}
 
 
 ## Grootcirkel navigatie
@@ -283,7 +283,7 @@
           * loxodroom vanaf een \darkgreen{vertrekpunt $M$} tot het \darkgreen{eindpunt $N$} volgens het azimut \darkgreen{$A$}
           * oneindig klein segment $PQ$ van de loxodroom
 
-               ![](./03-REFSYSTEMS/FIGS/loxodroom.eps ""){width=70%}
+               ![](./03-REFSYSTEMS/FIGS/loxodroom.eps ""){width=60%}
 
 ## Grootcirkel navigatie
 
