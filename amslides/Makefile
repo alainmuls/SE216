@@ -11,8 +11,8 @@ NLMDBASENAMES := $(basename $(NLMDFILES))
 FRMDFILES := $(sort $(wildcard ./*/SE115-FR-*.mdfiles))
 FRMDBASENAMES := $(basename $(FRMDFILES))
 
-NLHANDOUTS := $(sort $(wildcard ./90-HANDOUTS/SE115-NL-*-2x1.pdf))
-FRHANDOUTS := $(sort $(wildcard ./90-HANDOUTS/SE115-FR-*-2x1.pdf))
+NLHANDOUTS := $(sort $(wildcard ./90-HANDOUTS/SE115-NL-0*-2x1.pdf))
+FRHANDOUTS := $(sort $(wildcard ./90-HANDOUTS/SE115-FR-0*-2x1.pdf))
 
 HANDOUT=90-HANDOUTS
 
