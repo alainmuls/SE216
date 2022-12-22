@@ -59,7 +59,7 @@ $$\text{et donc} \qquad \darkgreen{\nabla^2 \left( \frac{1}{l_{PQ}} \right)} =  
 - __Potentiel gravifique entre deux masses ponctuelles__
 	+ L'accélération gravifique de $P$ sous l'influence de la masse au point $Q$
 		* accélération gravifique en $P$ exercée par $Q$ \ldots{} \burntorange{$\vec{a}_P = -G \frac{m_Q}{{l_{PQ}}^2} \vec{e}_{PQ}$}
-		* vecteur unitaire de $Q$ vers $P$ \ldots{} $\vec{e}_{PQ} = \frac{\vec{x}_P - \vec{e}_Q}{l_{PQ}}$
+		* vecteur unitaire de $Q$ vers $P$ \ldots{} $\vec{e}_{PQ} = \frac{\vec{x}_P - \vec{x}_Q}{l_{PQ}}$
 		* de telle manière que \ldots{} \burntorange{$\vec{a}_P = -G \displaystyle \frac{m_Q}{{l_{PQ}}^3} \left[ \begin{array}{c} x_P - x_Q \\ y_P - y_Q \\ z_P - z_Q  \end{array}  \right]$}
 
 		. . .
@@ -143,7 +143,7 @@ $$\text{et donc} \qquad \darkgreen{\nabla^2 \left( \frac{1}{l_{PQ}} \right)} =  
   \uncover<4->{$l_{PQ} = \sqrt{{r_P}^2 + {r_Q}^2 - 2 r_P r_Q \cos\theta}$}
 - volume $d \mathcal{V}$:
 	\uncover<5->{$d{\mathcal V} = r_Q \sin\theta d\lambda \;\; r_Q d\theta \;\; dr = {r_Q}^2 \sin\theta d\theta d\lambda dr$}
-- on pose \uncover<6->{$r_Q = r$ , limites pour $(r, \lambda, \varphi)$ ?}
+- on pose \uncover<6->{$r_Q = r$ , limites pour $(r, \lambda, \theta = \degprint{90} - \varphi)$ ?}
 ::::
 :::
 

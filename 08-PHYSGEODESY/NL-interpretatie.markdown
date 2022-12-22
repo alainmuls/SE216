@@ -22,7 +22,7 @@
   	  		&=&  \frac{1}{4\pi}  \int_{\theta=0}^\pi \;  \sin\theta \;\; d\theta \int_{\lambda=0}^{2\pi} \; d\lambda = \frac{1}{4\pi} \times 2 \times 2\pi = 1 \\[6px]
   	  		\darkgreen{V_0} &\darkgreen{=}& \darkgreen{\displaystyle \frac{GM}{r}}
   	  	\end{array}$
-  	
+
   		. . .
 
   		&rarr; is potentiaal van \darkgreen{puntmassa $M$}, \darkgreen{sferische schil} of \darkgreen{bol} (met massa $M$) met homogene of constante massadichtheid $\rho$
@@ -31,23 +31,23 @@
 
 - __Analyse van deelpotentialen__
   	+ \darkgreen{Deelpotentiaal $V_{(n=1)(m=0,1)} = V_1$}: graad $n=1$ &rarr; $m=0, 1$
-  	  $V_1 = \frac{G}{r} \int_{\mathcal{V}} \; \frac{r_Q}{r} P_1(\cos\alpha)\;\; \rho d\mathcal{V} = \frac{G}{r^2} \int_{\mathcal{V}} \; r_Q \cos\alpha \;\; \rho \; d\mathcal{V}  = \frac{G}{r^{\burntorange{3}}} \int_{\mathcal{V}} \; \burntorange{r} \; r_Q \cos\alpha \;\; \rho \; d\mathcal{V}$ \newline
-  	  met: $\alpha$ de hoek ingesloten tussen $\vec{r} = \vec{r}_P$ ($P$ uitwendig aan $\mathcal{V}$) en $\vec{r}_Q$ ($Q \in \mathcal{V}$)
+  	  $V_1 = \frac{G}{r_P} \int_{\mathcal{V}} \; \frac{r}{r_P} P_1(\cos\alpha)\;\; \rho d\mathcal{V} = \frac{G}{{r_P}^2} \int_{\mathcal{V}} \; r \cos\alpha \;\; \rho \; d\mathcal{V}  = \frac{G}{{r_P}^{\burntorange{3}}} \int_{\mathcal{V}} \; \burntorange{r_P} \; r \cos\alpha \;\; \rho \; d\mathcal{V}$ \newline
+  	  met: $\alpha$ de hoek ingesloten tussen  $\vec{r_P}$ ($P$ uitwendig aan $\mathcal{V}$) en $\vec{r} = \vec{r}_Q$ ($Q \in \mathcal{V}$)
 
 ::: columns
 :::: {.column width=35%}
 \centering ![](./08-PHYSGEODESY/FIGS/partialpot1.eps ""){width=85%}
 ::::
 :::: {.column width=65%}
-$\bullet$ scalair product van $\vec{r} = \vec{r}_P$ en $\vec{r}_Q$
+$\bullet$ scalair product van $\vec{r} = \vec{r}_A$ en $\vec{r}_P$
 \visible<2->{
-	$\rightarrow \vec{r} . \vec{r}_Q = r \; r_Q \cos\alpha = x x_Q + y y_Q + z z_Q$} \newline
+	$\rightarrow \vec{r}_P . \vec{r} = r_P \; r \cos\alpha = x_P x + y_P y + z_P z$} \newline
 \visible<3->{
 	$\rightarrow V_1 = \frac{G}{r^3}
     \left[
-      x \burntorange{\int_{\mathcal{V}}  x_Q  \rho d \mathcal{V}} +
-      y \burntorange{\int_{\mathcal{V}}  y_Q  \rho d \mathcal{V}} +
-      z \burntorange{\int_{\mathcal{V}}  z_Q  \rho d \mathcal{V}}
+      x_P \burntorange{\int_{\mathcal{V}}  x  \rho d \mathcal{V}} +
+      y_P \burntorange{\int_{\mathcal{V}}  y  \rho d \mathcal{V}} +
+      z_P \burntorange{\int_{\mathcal{V}}  z  \rho d \mathcal{V}}
     \right]$ \newline
 }
 \visible<3->{$\bullet$ Interpretatie integralen ?} \newline
@@ -81,10 +81,10 @@ $\bullet$ scalair product van $\vec{r} = \vec{r}_P$ en $\vec{r}_Q$
 - __Onderzoek van $C_{nm}$ en $S_{nm}$__
     + $n=1, m=0,1$ &rarr; $V_1 = 0$ als oorsprong in massacentrum aarde
         * $C_{10} = C_{11} = S_{11} = 0$
-    + $n=2, m=0,1,2$ &rarr; bekomen 
-   
+    + $n=2, m=0,1,2$ &rarr; bekomen
 
-\scriptsize 
+
+\scriptsize
 ::: columns
 :::: {.column width=50%}
 $\bullet$ \burntorange{sferische coëfficiënten}
@@ -130,13 +130,13 @@ $$\begin{array}{l}
 :::
 \normalsize
 
-    
+
 ## Fysische interpretatie van de harmonische coëfficiënten
 
 - __Onderzoek van $C_{nm}$ en $S_{nm}$__
     + $n=1, m=0,1$ &rarr; $V_1 = 0$ als oorsprong in massacentrum aarde
         * $C_{10} = C_{11} = S_{11} = 0$
-    + $n=2, m=0,1,2$ &rarr; 
+    + $n=2, m=0,1,2$ &rarr;
         * Bespreking van de vergelijking \
             &rarr; \visible<2->{gemiddelde rotatieas $PP'$ $\equiv$ \darkgreen{hoofdtraagheidsas} van de aarde \newline
                 \hspace*{8px} $\hookrightarrow$ kiezen \darkgreen{$PP' \equiv Z$-as} \newline
@@ -156,10 +156,10 @@ $$\begin{array}{l}
 ## Geometrische interpretatie van de sferische harmonische functies
 
 - __Sferische harmonische functies__
-    * functies $P_{nm}(\cos\theta) \cos (m\lambda)$ en $P_{nm}(\cos\theta) \sin (m\lambda)$ 
+    * functies $P_{nm}(\cos\theta) \cos (m\lambda)$ en $P_{nm}(\cos\theta) \sin (m\lambda)$
         - enkel functie van $(\lambda,\theta)$ van het punt $Q \in \mathcal{V}$
         - \burntorange{boloppervlakte functies van Laplace} of \burntorange{sferische functies} genoemd
-     
+
 
 ::: columns
 :::: {.column width=60%}
@@ -167,7 +167,7 @@ $$\begin{array}{l}
 - Onderverdeling volgens \newline
 &rarr; (a): $m=0$ ... \darkgreen{zonale} (bol)functies  \newline
 &rarr; (b): $0 \neq m \neq n$ ... \darkgreen{tesserale} (bol)functies   \newline
-&rarr; (c): $m=n$ ... \darkgreen{sectorale} (bol)functies 
+&rarr; (c): $m=n$ ... \darkgreen{sectorale} (bol)functies
 \normalsize
 ::::
 :::: {.column width=40%}
@@ -199,7 +199,7 @@ $$\begin{array}{l}
 
 - __Sferische harmonische functies__
     + $0 \neq m \neq n$ ... \darkgreen{tesserale} (bol)functies
-        * $P_{nm}(\cos\theta)$ \
+        * $P_{nm}(\cos\theta) \cos(m \lambda)$ of $P_{nm}(\cos\theta) \sin(m \lambda)$  \
             &rarr; in interval co-breedte $0 \leq \theta \leq \pi$: $n-m$ nulpunten \
             &rarr; in  interval lengte $0 \leq \lambda \leq 2\pi$: $2m$ nulpunten \
             &rarr; verdeling bol volgens \darkgreen{parallelcirkels} en \darkgreen{meridianen}
@@ -248,7 +248,7 @@ $$\begin{array}{l}
 ## Een geopotentiaalmodel voor de aarde
 
 - __Geoïde-hoogte $N$ voor de globale geoïde__
-    
+
 ::: columns
 :::: {.column width=50%}
 \centering ![](./08-PHYSGEODESY/FIGS/geoidEGM96.jpg ""){width=99%}

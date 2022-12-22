@@ -59,7 +59,7 @@ $$\text{zodat} \qquad \darkgreen{\nabla^2 \left( \frac{1}{l_{PQ}} \right)} =  - 
 - __Graviteitspotentiaal tussen 2 puntmassa's__
 	+ De gravitationele versnelling van $P$ onder invloed van massa in $Q$
 		* gravitationele versnelling in $P$ uitgeoefend door $Q$ \ldots{} \burntorange{$\vec{a}_P = -G \frac{m_Q}{{l_{PQ}}^2} \vec{e}_{PQ}$}
-		* eenheidsvector van $Q$ naar $P$ \ldots{} $\vec{e}_{PQ} = \frac{\vec{x}_P - \vec{e}_Q}{l_{PQ}}$
+		* eenheidsvector van $Q$ naar $P$ \ldots{} $\vec{e}_{PQ} = \frac{\vec{x}_P - \vec{x}_Q}{l_{PQ}}$
 		* zodat \ldots{} \burntorange{$\vec{a}_P = -G \displaystyle \frac{m_Q}{{l_{PQ}}^3} \left[ \begin{array}{c} x_P - x_Q \\ y_P - y_Q \\ z_P - z_Q  \end{array}  \right]$}
 
 		. . .
@@ -143,7 +143,7 @@ $$\text{zodat} \qquad \darkgreen{\nabla^2 \left( \frac{1}{l_{PQ}} \right)} =  - 
   \uncover<4->{$l_{PQ} = \sqrt{{r_P}^2 + {r_Q}^2 - 2 r_P r_Q \cos\theta}$}
 - volume $d \mathcal{V}$:
 	\uncover<5->{$d{\mathcal V} = r_Q \sin\theta d\lambda \;\; r_Q d\theta \;\; dr = {r_Q}^2 \sin\theta d\theta d\lambda dr$}
-- stel \uncover<6->{$r_Q = r$ en grenzen voor $(r, \lambda, \varphi)$ ?}
+- stel \uncover<6->{$r_Q = r$ en grenzen voor $(r, \lambda, \theta = \degprint{90} - \varphi)$ ?}
 ::::
 :::
 
