@@ -1,0 +1,80 @@
+\documentclass[12pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+
+\usepackage[french,dutch]{babel}
+%\usepackage[french]{linguabe}
+\usepackage[dutch]{taal}
+% \usepackage[dutch]{taal}
+\usepackage{kmssoinc}
+\usepackage{rotating}
+\usepackage{enumerate}
+\usepackage[shortlabels]{enumitem}
+\usepackage{paralist}
+\usepackage{array}
+
+\newcommand{\datum}{18 \taal{Janvier}{Januari} 2023}
+\newcommand{\prom}{176 POL}
+\newcommand{\cursus}{SE115}
+\newcommand{\typetest}{\se}
+\newcommand{\nummer}{1}
+
+\newcounter{saveenumi}
+%\newcounter{saveenumi}
+
+\usepackage{array,booktabs,makecell}
+\renewcommand\theadfont{\bfseries}% bold tabular headers
+\renewcommand\theadalign{cc}% centred tabular headers
+\renewcommand\theadgape{}% booktabs rules already add vertical spacing
+
+\begin{document}
+
+% \header{} \ondervraging{\cursus}{\typetest}
+
+\header{} \ondervraging{\cursus}{\typetest}{\nummer}
+
+
+\DeclareGraphicsExtensions{.pdf,.png,.eps,.jpg,.gif}
+
+
+% \cbl{ \taal{La cote pour la théorie sera réduite à 12, la cote pour l'exercice à 8 points. \\ Les résultats des calculs seront formatés suivant l'énoncé.}{De kwotering voor de theorie wordt gereduceerd tot 12, de kwotering voor de oefening tot 8 punten. \\ De resultaten van de berekeningen worden geformatteerd volgens de opgave.}}
+
+\textbf{\taal{Important~: Veuillez répondre sur des feuilles séparées pour la partie \emph{Théorie} et \emph{Exercices}}{Belangrijk~: Gelieve op gescheiden bladen te antwoorden voor de onderdelen \emph{Theorie} en \emph{Oefeningen}}}
+
+\section*{ \taal{Théorie}{Theorie}}
+
+\begin{enumerate}
+	\item \taal{}{Geef alle definities van de meridiaan en som haar onderverdelingen op. Gebruik de juiste termen en verduidelijk aan de hand van een duidelijke tekening.}
+
+	\item \taal{}{Definieer de sferische richtingsindicator van de horizontale coördinaten, benoem de coördinaten, geef de symbolen en hun bereik en verduidelijk aan de hand van een duidelijke tekening.}
+
+	\item \taal{}{Welke uitspraken zijn correct (antwoord met \emph{correct} of \emph{fout}). Een loxodroom valt samen met een orthodroom wanneer: \begin{enumerate}
+		\item het azimut $A = \hdegprint{W}{090}$ en mijn breedte $\varphi = \hdegprint{S}{12.5}$ bedragen.
+		\item het azimut $A = \hdegprint{E}{000}$ en ik bevind me op de evenaar.
+		\item het azimut $A = \hdegprint{S}{000}$ en mijn breedte $\varphi = \hdegprint{S}{50}$ bedragen.
+		\item het azimut $A = \hdegprint{N}{000}$ en mijn breedte $\varphi = \hdegprint{N}{00}$ bedragen.
+	\end{enumerate}}
+
+	\item \taal{}{Definieer de geoïde en  haar overeenstemmende voorkeursrichting.}
+
+	\item \taal{}{Definieer de gepotentiaalhoogte en de orthometrische hoogte. Gebruik de correcte symbolen en geef de formules waarmee beiden berekend worden.}
+
+	\item \taal{}{Definieer de 3D referentie die overeenstemt met de 2D richtingsindicator van de geodetische coördinaten. Verduidelijk welke coördinaten en hoogten gebruikt worden. Verduidelijk aan de hand van een figuur.}
+
+	\item \taal{}{Stel de differentiaalvergelijkingen op voor de directe conforme Mercator projectie. Hoe weerspiegelt de indicatrix van Tissot de eigenschappen van deze projectie?}
+
+	\item \taal{}{Voor een elliptisch orbiet van een satelliet $m$ geldt dat $\vec{H} = \text{C}^{\text{te}}$ en $E_M = \text{C}^{\text{te}} < 0$. Benoem deze wetten en geef hun interpretatie voor dit type orbiet.}
+
+	\item \taal{}{\begin{enumerate}
+		\item \taal{}{Geef de elementen van Kepler, benoem ze en geef de interpretatie van deze elementen. Verduidelijk aan de hand van een tekening.}
+		\item \taal{}{Geef de opeenvolgende elementaire rotaties voor de transformatie van de baancoördinaten naar de geografische coördinaten.}
+	\end{enumerate}}
+\end{enumerate}
+
+\section*{ \taal{Exercices}{Oefeningen}}
+
+
+\profsign
+
+
+\end{document}
