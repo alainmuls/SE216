@@ -1,1 +1,82 @@
-amslides/Makefile.slides
+.PHONY: clean run
+
+SHELL := /bin/bash
+
+# check on what system we are compiling and set vars accordingly
+PANDOC=/usr/bin/pandoc
+PDFLATEX=/usr/bin/pdflatex
+PDFNUP=$(HOME)/bin/pdfnup
+PDFJAM=/usr/bin/pdfjam
+PDF-PRESENTER-CONSOLE=/usr/bin/pdf-presenter-console
+TABLENOS=$(HOME)/.local/bin/pandoc-tablenos
+FIGNOS=$(HOME)/.local/bin/pandoc-fignos
+COLFILTER=$(HOME)/.local/bin/columnfilter.py
+THEOREMFILTER=$(HOME)/.local/bin/pandoc-theorem-exe
+CP=/bin/cp
+MV=/bin/mv
+RM=/bin/rm
+SED=/bin/sed
+
+HANDOUT=90-HANDOUTS
+
+# for creation of PDF slides
+MD_FILES=$(shell cat $(ROOTDIR)/$(PAPER).mdfiles)
+YAMLFILE=$(shell head -n 1 $(ROOTDIR)/$(PAPER).mdfiles)
+
+# for creation of handouts
+YAMLHANDOUT=$(basename $(YAMLFILE))-handout.md
+MD_HANDOUTS=$(shell tail +2 $(ROOTDIR)/$(PAPER).mdfiles)
+
+DEP=$(shell find $(ROOTDIR) -name "*.sty" -o -name "*.jpg" -o -name "*.png" -o -name "*.eps")
+PDFSLIDE=./$(HANDOUT)/$(PAPER).pdf
+TMPSLIDE=$(PAPER).pdf
+PDFHANDOUT=./$(HANDOUT)/$(PAPER)-2x1.pdf
+
+THEME=RMA
+AUTHOR="Alain Muls"
+TITLE="SE115 - Military Geodesy"
+
+# ROOTDIR := $(dir $(PAPER))
+# PDFBASENAME := $(basename $(PAPER))
+
+# all: $(PDFSLIDE)
+all: $(PDFSLIDE)
+
+$(PDFSLIDE): $(MD_FILES) $(DEP) $(ROOTDIR)/$(PAPER).mdfiles
+	mkdir -p $(HANDOUT)
+	$(PANDOC) -st beamer -V theme:$(THEME) -V lang:en-EN --filter $(COLFILTER) $(MD_FILES) -o $(PDFSLIDE)
+
+# rule for creating handout
+handout: $(PDFHANDOUT)
+
+$(PDFHANDOUT): $(MD_FILES) $(DEP) $(ROOTDIR)/$(PAPER).mdfiles
+	mkdir -p $(HANDOUT)
+	$(PANDOC) -st beamer -V theme:$(THEME) -V lang:en-EN --filter $(COLFILTER) $(YAMLHANDOUT) $(MD_HANDOUTS) -o $(TMPSLIDE)
+	$(PDFJAM) --nup 1x2 --no-landscape --pdfauthor $(AUTHOR) --pdftitle $(TITLE) --pdfsubject $(PAPER) --outfile $(HANDOUT) --suffix 2x1 $(TMPSLIDE)
+	$(RM) $(TMPSLIDE)
+
+clean:
+	rm -f $(PDFSLIDE)
+	rm -f $(PDFHANDOUT)
+
+files:
+	@echo "----------------"
+	@echo "DEP = "$(DEP)
+	@echo "----------------"
+	@echo "THEME = "$(THEME)
+	@echo "----------------"
+	@echo "MD_FILES = "$(MD_FILES)
+	@echo "----------------"
+	@echo "PAPER = "$(PAPER)
+	@echo "----------------"
+	@echo "PDFSLIDE = "$(PDFSLIDE)
+	@echo "----------------"
+	@echo "PDFHANDOUT = "$(PDFHANDOUT)
+	@echo "----------------"
+	@echo "YAMLFILE = "$(YAMLFILE)
+	@echo "YAMLHANDOUT = "$(YAMLHANDOUT)
+	@echo "MD_HANDOUTS = "$(MD_HANDOUTS)
+	@echo "----------------"
+	@echo "ROOTDIR = "$(ROOTDIR)
+	@echo "----------------"
+	@echo "ROOTDIR/PAPER.mdfiles = "$(ROOTDIR)/$(PAPER).mdfiles
