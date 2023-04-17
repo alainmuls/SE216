@@ -1,126 +1,40 @@
-SHELL := /bin/bash
-
 # main Makefile calling other Makefiles
-AUTHOR="Alain Muls"
-TITLE="SE115 - Military Geodesy"
 
 # dependencies for a chapter
-NLMDFILES := $(sort $(wildcard ./*/SE115-NL-*.mdfiles))
-NLMDBASENAMES := $(basename $(NLMDFILES))
+MDFILES := $(wildcard ./*.mdfiles)
+MDBASENAMES := $(basename $(MDFILES))
 
-FRMDFILES := $(sort $(wildcard ./*/SE115-FR-*.mdfiles))
-FRMDBASENAMES := $(basename $(FRMDFILES))
-
-NLHANDOUTS := $(sort $(wildcard ./90-HANDOUTS/SE115-NL-0*-2x1.pdf))
-FRHANDOUTS := $(sort $(wildcard ./90-HANDOUTS/SE115-FR-0*-2x1.pdf))
-
-HANDOUT=90-HANDOUTS
-
-PDFJAM=/usr/bin/pdfjam
-
-all: NLcourse FRcourse NLslides FRslides NLhandout FRhandout
-clean: NLclean FRclean NLslidesclean FRslidesclean
-
-NLcourse:
-	@echo "\nCompiling NL course\n"
-	$(MAKE) -f Makefile.NLtex2pdf
-
-FRcourse:
-	@echo "\nCompiling FR course\n"
-	$(MAKE) -f Makefile.FRtex2pdf
-
-NLclean:
-	@echo "\nCleaning NL course\n"
-	$(MAKE) -f Makefile.NLtex2pdf cleanall
-
-FRclean:
-	@echo "\nCleaning FR course\n"
-	$(MAKE) -f Makefile.FRtex2pdf cleanall
-
-NLslides:
+slides:
 	@echo "Processing markdown files:"
-		for file in $(NLMDBASENAMES); \
+		for file in $(MDBASENAMES); \
 		do \
-			echo "------------" ; \
-			echo `tput setaf 2` ; \
+			echo "------------" \
 			echo $$file ; \
-			echo `tput sgr0` ; \
-			echo $(MAKE) -f Makefile.slides PAPER=`basename $$file` ROOTDIR=`dirname $$file` ; \
-			$(MAKE) -f Makefile.slides PAPER=`basename $$file`  ROOTDIR=`dirname $$file`  ; \
+			echo $(MAKE) -f Makefile.slides PRESENTATION=`basename $$file`  ; \
+			$(MAKE) -f Makefile.slides PRESENTATION=`basename $$file`  ; \
 		done
 
-NLslidesclean:
+slidesclean:
 	@echo "Cleaning up markdown files:"
-		for file in $(NLMDBASENAMES); \
+		for file in $(MDBASENAMES); \
 		do \
-			echo "------------" ; \
-			echo `tput setaf 2` ; \
+			echo "------------" \
 			echo $$file ; \
-			echo `tput sgr0` ; \
-			echo $(MAKE) -f Makefile.slides PAPER=`basename $$file`  ROOTDIR=`dirname $$file` clean ; \
-			$(MAKE) -f Makefile.slides PAPER=`basename $$file`  ROOTDIR=`dirname $$file` clean ; \
+			echo $(MAKE) -f Makefile.slides PRESENTATION=`basename $$file` clean ; \
+			$(MAKE) -f Makefile.slides PRESENTATION=`basename $$file` clean ; \
 		done
 
-NLhandout:
+handout:
 	@echo "Processing markdown files:"
-		for file in $(NLMDBASENAMES); \
+		for file in $(MDBASENAMES); \
 		do \
-			echo "------------" ; \
-			echo `tput setaf 2` ; \
+			echo "------------" \
 			echo $$file ; \
-			echo `tput sgr0` ; \
-			echo $(MAKE) -f Makefile.slides PAPER=`basename $$file`  ROOTDIR=`dirname $$file` handout ; \
-			$(MAKE) -f Makefile.slides PAPER=`basename $$file`  ROOTDIR=`dirname $$file` handout ; \
+			echo $(MAKE) -f Makefile.slides PRESENTATION=`basename $$file` handout ; \
+			$(MAKE) -f Makefile.slides PRESENTATION=`basename $$file` handout ; \
 		done
-
-NLhandoutbook: $(NLHANDOUTS)
-	$(PDFJAM) $(NLHANDOUTS) -o $(HANDOUT)/SE115-NL-ALL-2x1.pdf
-
-FRslides:
-	@echo "Processing markdown files:"
-		for file in $(FRMDBASENAMES); \
-		do \
-			echo "------------" ; \
-			echo `tput setaf 2` ; \
-			echo $$file ; \
-			echo `tput sgr0` ; \
-			echo $(MAKE) -f Makefile.slides PAPER=`basename $$file` ROOTDIR=`dirname $$file` ; \
-			$(MAKE) -f Makefile.slides PAPER=`basename $$file`  ROOTDIR=`dirname $$file`  ; \
-		done
-
-FRslidesclean:
-	@echo "Cleaning up markdown files:"
-		for file in $(FRMDBASENAMES); \
-		do \
-			echo "------------" ; \
-			echo `tput setaf 2` ; \
-			echo $$file ; \
-			echo `tput sgr0` ; \
-			echo $(MAKE) -f Makefile.slides PAPER=`basename $$file`  ROOTDIR=`dirname $$file` clean ; \
-			$(MAKE) -f Makefile.slides PAPER=`basename $$file`  ROOTDIR=`dirname $$file` clean ; \
-		done
-
-FRhandout:
-	@echo "Processing markdown files:"
-		for file in $(FRMDBASENAMES); \
-		do \
-			echo "------------" ; \
-			echo `tput setaf 2` ; \
-			echo $$file ; \
-			echo `tput sgr0` ; \
-			echo $(MAKE) -f Makefile.slides PAPER=`basename $$file`  ROOTDIR=`dirname $$file` handout ; \
-			$(MAKE) -f Makefile.slides PAPER=`basename $$file`  ROOTDIR=`dirname $$file` handout ; \
-		done
-
-FRhandoutbook: $(FRHANDOUTS)
-	$(PDFJAM) $(FRHANDOUTS) -o $(HANDOUT)/SE115-FR-ALL-2x1.pdf
 
 files:
-	@echo "NLMDFILES = "$(NLMDFILES)
-	@echo "NLMDBASENAMES = "$(NLMDBASENAMES)
+	@echo "MDFILES = "$(MDFILES)
 	@echo "----"
-	@echo "FRMDFILES = "$(FRMDFILES)
-	@echo "FRMDBASENAMES = "$(FRMDBASENAMES)
-	@echo "----"
-	@echo "NLHANDOUTS = "$(NLHANDOUTS)
-	@echo "FRHANDOUTS = "$(FRHANDOUTS)
+	@echo "MDBASENAMES = "$(MDBASENAMES)

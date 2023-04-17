@@ -1,8 +1,6 @@
-SHELL := /bin/bash
-
 FIG2EPS=$(HOME)/scripts/fig2eps.py
 FIG2PSTEX=$(HOME)/scripts/fig2pstex.py
-FIG2PDFTEX=$(HOME)/scripts/fig2pdftex.py
+
 
 # Process the xfig => pdf_t & pdf using FIG2EPS
 XFIGS=$(shell find . -name "*.fig")
@@ -12,7 +10,6 @@ XFIGEPS=$(XFIGS:.fig=.eps)
 	@echo
 	@echo Generating figure $@ ...
 	$(FIG2PSTEX) $(notdir $<) $(dir $<)
-	$(FIG2PDFTEX) $(notdir $<) $(dir $<)
 	$(FIG2EPS) $(notdir $<) $(dir $<)
 
 
