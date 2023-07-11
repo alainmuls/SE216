@@ -16,7 +16,7 @@ FRHANDOUTS := $(sort $(wildcard ./90-HANDOUTS/SE115-FR-0*-2x1.pdf))
 
 HANDOUT=90-HANDOUTS
 
-PDFJAM=/usr/bin/pdfjam
+PDFJAM=/usr/bin/pdfjam --twoside --frame true --scale 0.8 --delta '1cm 2.5cm' # --trim '1cm 2cm 1cm 2cm'
 
 all: NLcourse FRcourse NLslides FRslides NLhandout FRhandout
 clean: NLclean FRclean NLslidesclean FRslidesclean
