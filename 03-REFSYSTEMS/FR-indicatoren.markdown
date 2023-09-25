@@ -175,7 +175,7 @@
     + \alert{(demi-)plan origine $\alpha$} $\doteq$ plan méridien nord de l'observateur $M$ \newline
         &rarr; \darkgreen{(demi-)cercle secondaire} $\doteq$ méridien nord de $M$
     + \alert{sens de rotation $\circlearrowleft$} $\doteq$ indirect (du méridien nord $M$ vers l'est $E$)
-     
+
 
 ## indicateur de direction des __coordonnées horizontales__
 
@@ -188,7 +188,7 @@
 
             . . .
 
-    + __\darkgreen{hauteur (ou angle de hauteur, height(angle)) $\boldmath{h}$}__ mesuré sur le (demi-)cercle horizon du corps céleste $\star$ à partir de l'horizon jusqu'au point de projection $\star_P$ du corps céleste suivant l'arc le plus court
+    + __\darkgreen{hauteur (ou angle de hauteur, height(angle)) $\boldmath{h}$}__ mesuré sur le (demi-)cercle vertical du corps céleste $\star$ à partir de l'horizon jusqu'au point de projection $\star_P$ du corps céleste suivant l'arc le plus court
         * $h \in \left[ -\degprint{90} \ldots +\degprint{90} \right]$ \dotfill{$Z' \rightarrow Z$}
         * $h$ peut  être remplacé par son complément, la __\darkgreen{distance zénitale (zenithal distance) $\boldmath{z} = \degprint{90} - h$}__ \newline
             &rarr; $z \in \left[ \degprint{0} \ldots \degprint{180} \right]$ \dotfill{$Z \rightarrow Z'$}
@@ -196,7 +196,7 @@
 ## indicateur de direction des __coordonnées horizontales__
 
 \centering ![](./03-REFSYSTEMS/FIGS/horizontalecoord.eps ""){width=85%}
- 
+
 ## indicateur de direction des __coordonnées écliptiques__ \darkblue{(INFO)}
 
 - __Composants__
