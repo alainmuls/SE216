@@ -84,5 +84,11 @@
                 "name": "SE115ng: make all figures",
                 "shell_cmd": "cd $project_path; make -f Makefile.xfig2eps",
         },
-     ],
+		{
+			"file_regex": "^[ ]*File \"(...*?)\", line ([0-9]*)",
+			"name": "Anaconda Python Builder",
+			"selector": "source.python",
+			"shell_cmd": "\"python\" -u \"$file\""
+		},
+	],
 }
