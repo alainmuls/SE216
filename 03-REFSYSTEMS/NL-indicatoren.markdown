@@ -185,7 +185,7 @@
 
             . . .
 
-    + __\darkgreen{hoogte (of hoogtehoek, height(angle))  $\boldmath{h}$}__ gemeten op de halve uurcirkel van het hemellichaam $\star$ vanaf de horizon tot het projectiepunt $\star_P$ van het volgende hemellichaam de kortste boog
+    + __\darkgreen{hoogte (of hoogtehoek, height(angle))  $\boldmath{h}$}__ gemeten op de halve vertikaalcirkel van het hemellichaam $\star$ vanaf de horizon tot het projectiepunt $\star_P$ van het volgende hemellichaam de kortste boog
         * $h \in \left[ -\degprint{90} \ldots +\degprint{90} \right]$ \dotfill{$Z' \rightarrow Z$}
         * $h$ kan worden vervangen door zijn complement, de __\darkgreen{zenitale afstand (zenithal distance) $\boldmath{z} = \degprint{90} - h$}__ \newline
             &rarr; $z \in \left[ \degprint{0} \ldots \degprint{180} \right]$ \dotfill{$Z \rightarrow Z'$}
