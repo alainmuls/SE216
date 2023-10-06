@@ -2,6 +2,9 @@
 	"folders": [
 		{
 			"path": "../../../../../amPython/jupyter"
+		},
+		{
+			"path": "."
 		}
 	],
 	"settings": {}

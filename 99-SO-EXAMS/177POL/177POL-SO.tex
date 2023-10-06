@@ -1,0 +1,134 @@
+\documentclass[12pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+
+\usepackage[french,dutch]{babel}
+%\usepackage[dutch]{linguabe}
+% \usepackage[dutch]{linguabe}
+%\usepackage[french]{taal}
+\usepackage[french]{taal}
+
+\usepackage{kmssoinc}
+\usepackage{rotating}
+\usepackage{enumerate}
+\usepackage{enumitem}
+\usepackage{paralist}
+\usepackage{array}
+
+\newcommand{\datum}{3 \taal{Octobre}{Oktober} 2023}
+\newcommand{\prom}{177 POL}
+\newcommand{\cursus}{SE115}
+\newcommand{\typetest}{\so}
+\newcommand{\nummer}{1}
+
+\newcounter{saveenumi}
+%\newcounter{saveenumi}
+
+\usepackage{array,booktabs,makecell}
+\renewcommand\theadfont{\bfseries}% bold tabular headers
+\renewcommand\theadalign{cc}% centred tabular headers
+\renewcommand\theadgape{}% booktabs rules already add vertical spacing
+
+\begin{document}
+
+% \header{} \ondervraging{\cursus}{\typetest}
+
+\header{} \ondervraging{\cursus}{\typetest}{\nummer}
+
+
+\DeclareGraphicsExtensions{.pdf,.png,.eps,.jpg,.gif}
+
+
+% \cbl{ \taal{La cote pour la théorie sera réduite à 12, la cote pour l'exercice à 8 points. \\ Les résultats des calculs seront formatés suivant l'énoncé.}{De kwotering voor de theorie wordt gereduceerd tot 12, de kwotering voor de oefening tot 8 punten. \\ De resultaten van de berekeningen worden geformatteerd volgens de opgave.}}
+
+
+\section*{ \taal{Théorie}{Theorie}}
+
+
+\begin{enumerate}
+
+
+\item \taal{Enumérez les indicateurs de direction principaux, donnez le nom correct pour chacun, donnez les symbôles utilisés et leur portée, et clarifiez à quelle fin ces indicateurs de direction sont utilisés.}{Som de belangrijkste richtingsindicatoren op, geef voor ieder de correcte benaming, de gebruikte symbolen en hun bereik en verduidelijk waartoe deze richtingsindicatoren gebruikt worden.}
+
+\item \taal{Un observateur se trouve à la position (\hdegprint{N}{50}, \hdegprint{E}{004}). Sur quel(s) demi-méridien(s) se situe la position  (\hdegprint{N}{00}, \hdegprint{W}{176})?}{Een waarnemer bevindt zich op positie (\hdegprint{N}{50}, \hdegprint{E}{004}). Op welke half-meridia(a)n(en) bevindt zich de positie   (\hdegprint{N}{00}, \hdegprint{W}{176})?}
+
+\item \taal{Enumérez tous les cas où la navigation orthodrome et loxodrome sont exactement les mêmes, et mentionnez brièvement pourquoi ceci est le cas}{Som alle gevallen  op waarbij de orthodrome en loxodrome navigatie exact hetzelfde zijn, en vermeld kort waarom dit zo is}.
+
+\item \taal{
+    \begin{enumerate}[label=\alph*.]
+        \item Complétez la figure~\ref{fig:navtriangle} en annexe, au niveau de la sphère céleste, ainsi que dans le plan de l'équateur (ne pas oublier d'inscire votre nom sur la figure).
+        \item Déterminez la relation entre les éléments dans le plan équatorial.
+    \end{enumerate}
+}{
+    \begin{enumerate}[label=\alph*.]
+        \item Vervolledig de figuur~\ref{fig:navtriangle} in bijlage, zowel op de hemelsfeer als in het evenaarsvlak (vergeet niet uw naam te vermelden op de figuur).
+        \item Bepaal het verband tussen de elementen in het evenaarsvlak.
+    \end{enumerate}
+}
+
+\item \taal{Quels plans interviennent dans le détermination des points cardinaux? Comment détermine-t-on les points cardinaux?}{Welke vlakken komen tussen bij de bepaling van de windrichtingen? Hoe worden de windrichtingen bepaald?}
+
+
+\end{enumerate}
+\profsign{}
+
+\newpage{}
+
+\section*{\taal{Exercice}{Oefening}}
+
+
+\taal{
+    La Russie lance un missile de croisière depuis ROSTOV visant les greniers d'ODESSA. Ce missile de croisière suit une navigation orthodromique à une altitude de \numprint[\kilo\meter]{2.0} à une vitesse de \numprint[\kilo\meter\per\hour]{800}. Le lancement est immédiatement remarqué par l'état-major de la défense ukrainienne qui lance une mission d'interception en tirant un missile air-air (A2A) (même hauteur et vitesse) depuis un F16. Le missile A2A vole avec un azimut constant. Pour s'assurer que les débris  tombent dans la Mer Noire, l'état-major de la défense ukrainienne a décidé d'intercepter le missile de croisière russe 10 minutes avant qu'il n'atteigne sa cible. Le F16 ukrainien survole ZAPORISZSZIA lorsqu'il tire le missile A2A. \\[6 mm]
+
+
+     Calculez le temps de réaction pour rendre cette interception possible.
+}{
+    Rusland lanceert een cruise-missile vanuit ROSTOV met als doel de graanschuren in ODESSA. Deze cruis-missile volgt op een hoogte van \numprint[\kilo\meter]{2.0} een orthodrome navigatie aan een snelheid van \numprint[\kilo\meter\per\hour]{800}. De lancering wordt onmiddellijk opgemerkt door de Oekraïense defensiestaf die een interceptiemissie start met een Air-to-Air (A2A) raket (zelfde hoogte en snelheid) af te vuren vanaf een F16. De raket vliegt met een constant azimuth. Opdat de brokstukken in de Zwarte Zee zouden vallen beslist de Oekraïense defensiestaf de Russische cruise-missile te onderscheppen 10 minuten voor ze doel zou treffen. De Oekraïense F16 bevindt zich boven ZAPORISZSZIA wanneer hij de A2A raket afvuurt. \\[6mm]
+
+
+    Bereken de reactietijd om deze interceptie mogelijk te maken.
+}
+
+\taal{Données}{Gegevens}
+
+    \vspace*{3MM}
+    \begin{tabular}{lr}
+        ROSTOV       & (\hdmprint{N}{47}{52.020}, \hdmprint{E}{039}{23.040}) \\
+        ODESSA       & (\hdmprint{N}{46}{30.840}, \hdmprint{E}{030}{29.820}) \\
+        ZAPORISHSHIA & (\hdmprint{N}{48}{31.200}, \hdmprint{E}{035}{57.900})
+    \end{tabular}
+    \vspace*{3MM}
+
+
+\taal{
+    La détermination d'un loxodrome repose sur les deux équations suivantes:
+        \begin{equation*}
+            \begin{array}{rcl}
+                \displaystyle ln \left[ \tan \left( \frac{\varphi}{2} + \frac{\pi}{4} \right) \right] &=& \frac{\lambda}{\tan A} + \mbox{C} \\
+                \displaystyle s_{MN} &=& \frac{R_\oplus}{\cos A} \left| \varphi_N - \varphi_M \right|
+            \end{array}
+        \end{equation*}
+}{
+    De bepaling van een loxodroom steunt op de volgende vergelijkingen:
+        \begin{equation*}
+            \begin{array}{rcl}
+                \displaystyle ln \left[ \tan \left( \frac{\varphi}{2} + \frac{\pi}{4} \right) \right] &=& \frac{\lambda}{\tan A} + \mbox{C} \\
+                \displaystyle s_{MN} &=& \frac{R_\oplus}{\left| \cos A \right| } \left| \varphi_N - \varphi_M \right|
+            \end{array}
+        \end{equation*}
+}
+
+
+\vspace*{-0.3cm}
+\profsign{}
+
+\newpage
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.95\textwidth]{./nav-triangle.eps}
+    \caption{NAME:}
+    \label{fig:navtriangle}
+\end{figure}
+
+\end{document}
