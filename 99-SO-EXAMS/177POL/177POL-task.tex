@@ -1,0 +1,85 @@
+\documentclass[12pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+
+\usepackage[french,dutch]{babel}
+%\usepackage[dutch]{linguabe}
+% \usepackage[dutch]{linguabe}
+%\usepackage[french]{taal}
+\usepackage[dutch]{taal}
+
+\usepackage{kmssoinc}
+\usepackage{rotating}
+\usepackage{enumerate}
+\usepackage{enumitem}
+\usepackage{paralist}
+\usepackage{array}
+
+\newcommand{\datum}{18 \taal{Octobre}{Oktober} 2023}
+\newcommand{\prom}{177 POL}
+\newcommand{\cursus}{SE216}
+\newcommand{\typetest}{\taal{Devoir}{Taak}}
+\newcommand{\nummer}{1}
+
+\newcounter{saveenumi}
+%\newcounter{saveenumi}
+
+\usepackage{array,booktabs,makecell}
+\renewcommand\theadfont{\bfseries}% bold tabular headers
+\renewcommand\theadalign{cc}% centred tabular headers
+\renewcommand\theadgape{}% booktabs rules already add vertical spacing
+
+\begin{document}
+
+% \header{} \ondervraging{\cursus}{\typetest}
+
+\header{} \ondervraging{\cursus}{\typetest}{\nummer}
+
+
+\DeclareGraphicsExtensions{.pdf,.png,.eps,.jpg,.gif}
+
+\section*{\taal{Combinaison GeographicLib -- calculs manuels}{Combinatie GeographicLib -- manuele berekeningen}}
+
+\subsection*{\taal{Installation de GeographicLib}{Installatie van GeographicLib}}
+
+\taal{L'installation de GeographicLib peut se faire suivant différentes méthodes et sur plusieurs OS (Windows, Linux \& MacOS):}{De installatie van GeographicLib kan op verschillende manieren en op verschillende platformen (Windows, Linux \& MacOS) gebeuren:}
+\begin{compactitem}
+	\item \taal{installation du code source nécessitant une compilation}{Installatie van de source code gevolgd door een compilatie};
+	\item \taal{Il existe des implémentations en C, Matlab ou Python}{Er bestaan implementaties in C, Matlab of Python}.
+\end{compactitem}
+\taal{Choisissez la méthode et l`OS qui vous convient le mieux}{Kies de implementatie en platform dat u het best past}.
+
+\subsection*{\taal{Enoncé}{Opgave}}
+
+\begin{itemize}
+	\item \taal{Données}{Gegevens}:
+
+	\begin{tabular}{lcc}
+	 & $\varphi$	  & $\lambda$   \\
+	 Mumbai (I) &  \hdmsprint{N}{18}{58}{44.5} & \hdmsprint{E}{72}{51}{40.8}  \\
+	 Brasilia (B) & \hdmsprint{S}{15}{52}{36.5} & \hdmsprint{W}{47}{48}{45.1}
+	\end{tabular}
+
+	\item $N$ = \taal{Nombre d'équipes: nombre d'élèves de votre régime linguistique divisé par 2}{Aantal teams: aantal leerlingen van je taalgroep gedeeld door 2}.
+
+	\item \taal{Questions}{Vragen}
+	\begin{enumerate}
+		\item \taal{En utilisant}{Door gebruik van} GeographicLib (GeodSolve \& RhumbSolve)
+		\begin{compactenum}
+			\item \taal{Route la plus courte de Mumbai vers Brasilia}{Kortste route van Mumbai naar		Brasilia}
+			\item  \taal{Divisez cet orthodrome en $N$ parties égales (1 partie par équipe)}{Verdeel deze ortodroom in $N$ gelijke delen (1 deel per team)}
+			\item \taal{calculer la loxodromie entre les points de départ et d'arrivée de votre sous-orhodrome}{bereken de loxodroom tussen begin- en eindpunt van je deel-orhodroom}
+		\end{compactenum}
+		\item \taal{Avec la calculatrice}{Met het rekentoestel}
+		\begin{compactenum}
+			\item \taal{calculer la loxodromie entre les points de départ et d'arrivée de votre sous-orhodrome}{bereken de loxodroom tussen begin- en eindpunt van je deel-orhodroom}
+		\end{compactenum}
+	\end{enumerate}
+\end{itemize}
+
+\end{document}
+
+
+
+% \cbl{ \taal{La cote pour la théorie sera réduite à 12, la cote pour l'exercice à 8 points. \\ Les résultats des calculs seront formatés suivant l'énoncé.}{De kwotering voor de theorie wordt gereduceerd tot 12, de kwotering voor de oefening tot 8 punten. \\ De resultaten van de berekeningen worden geformatteerd volgens de opgave.}}
+
