@@ -9,7 +9,7 @@
 
     + Plusieurs systèmes de référence (Reference system - RS) nécéssaires
         - \burntorange{RS inertiel} &rarr; dans lequel les lois de la mécanique sont applicables \only<3>{\dotfill{\darkgreen{uranografisch}}}
-        - \burntorange{RS terrestre ou fixe par rapport à la terre} &rarr; utilisé pour représenter des observations par rapport à la terre \only<3>{\dotfill{\darkgreen{geografisch}}}
+        - \burntorange{RS terrestre ou fixe par rapport à la terre} &rarr; utilisé pour représenter des positions terrestres \only<3>{\dotfill{\darkgreen{geografisch}}}
         - \burntorange{RS local} &rarr; dans lequel les observations sont faites directement\only<3>{\dotfill{\darkgreen{horizontaal}}}
         
             . . .
@@ -27,11 +27,11 @@
             . . .
         
     + Définiton
-        -l'\burntorange{origine} coïncide avec le centre de masse $\oplus$ de la terre
-        -l'\burntorange{axe $Z$} coïncide avec l'axe moyen de rotation $PP'$\newline
+        - l'\burntorange{origine} coïncide avec le centre de masse $\oplus$ de la terre
+        - l'\burntorange{axe $Z$} coïncide avec l'axe moyen de rotation $PP'$\newline
             &rarr; Le pôle moyen $P$ est, par convention internationale, noté \burntorange{CIO (Conventional International Origin)}
-        -l'\burntorange{axe $X$} fait référence au méridien moyen de Greenwich, également connu sous le nom de \burntorange{meridian of origin} ou \burntorange{primier méridien}
-        -l'\burntorange{axe $Y$} se trouve dans le plan équatorial moyen et est orienté vers E90
+        - l'\burntorange{axe $X$} fait référence au méridien moyen de Greenwich, également connu sous le nom de \burntorange{meridian of origin} ou \burntorange{primier méridien}
+        - l'\burntorange{axe $Y$} se trouve dans le plan équatorial moyen et est orienté vers E90
 
 ## Systèmes de référence 3D
 
@@ -139,9 +139,9 @@
         * description du mouvement d'un satellite 
         * indiquer la direction d'un corps céleste
     + Définition
-        -l'\burntorange{origine} coïncide avec le centre de masse $\oplus$ de la terre
-        -l'\burntorange{axe $Z$} est le CIO
-        -l'\burntorange{axe $X$} fait référence au méridien moyen de Greenwich, également connu sous le nom de \burntorange{meridian of origin} ou \burntorange{primier méridien}
+        - l'\burntorange{origine} coïncide avec le centre de masse $\oplus$ de la terre
+        - l'\burntorange{axe $Z$} est le CIO
+        - l'\burntorange{axe $X$} fait référence au méridien moyen de Greenwich, également connu sous le nom de \burntorange{meridian of origin} ou \burntorange{primier méridien}
         - l'\burntorange{axe $Y$} est situé dans le plan équatorial et complète le système cartésien directe.
         
     + lié à

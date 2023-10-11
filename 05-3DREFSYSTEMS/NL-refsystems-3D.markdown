@@ -9,7 +9,7 @@
 
     + Verschillende referentiesystemen (RS) nodig
         - \burntorange{inertieel RS} &rarr; waarin de wetten van de mechanica geldig zijn \only<3>{\dotfill{\darkgreen{uranografisch}}}
-        - \burntorange{terrestrisch of aardvast RS} &rarr; gebruikt om de resultaten van de waarnemingen weer te geven \only<3>{\dotfill{\darkgreen{geografisch}}}
+        - \burntorange{terrestrisch of aardvast RS} &rarr; gebruikt om posities op aarde weer te geven \only<3>{\dotfill{\darkgreen{geografisch}}}
         - \burntorange{lokaal RS} &rarr; direct toegankelijk voor de waarnemer \only<3>{\dotfill{\darkgreen{horizontaal}}}
         
             . . .
