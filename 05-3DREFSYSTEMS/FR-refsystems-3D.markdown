@@ -141,7 +141,7 @@
     + Définition
         - l'\burntorange{origine} coïncide avec le centre de masse $\oplus$ de la terre
         - l'\burntorange{axe $Z$} est le CIO
-        - l'\burntorange{axe $X$} fait référence au méridien moyen de Greenwich, également connu sous le nom de \burntorange{meridian of origin} ou \burntorange{primier méridien}
+        - l'\burntorange{axe $X$} est orienté vers le point équinoxe du printemps $\gamma$ de J2000.0
         - l'\burntorange{axe $Y$} est situé dans le plan équatorial et complète le système cartésien directe.
         
     + lié à
