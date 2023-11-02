@@ -1,0 +1,51 @@
+Known data
+----------
+
+ROSTOV      : (47.86700, 39.38400) or (N47°52'01.200", E039°23'02.400") or (N47°52.020", E039°23.040")
+ODESSA      : (46.51400, 30.49700) or (N46°30'50.400", E030°29'49.200") or (N46°30.840", E030°29.820")
+ZAPORISHSHIA: (48.52000, 35.96500) or (N48°31'12.000", E035°57'54.000") or (N48°31.200", E035°57.900")
+
+Earth model at flight height:
+   - semi-major axis = 6368707 m
+   - flattening = 0.0
+calculation on spherical earth (radius is R_2k 6368707 m)
+
+Orthodromic flight of Russian cruise missile
+--------------------------------------------
+
+rumissile_flight: {'lat1': 47.867, 'lon1': 39.384, 'lat2': 46.514, 'lon2': 30.497, 'a12': 6.185180962843634, 's12': 687513.2121364512, 'azi1': -99.33978844000649, 'azi2': -105.86593745251636}
+
+Russian missile arthodromic flight:
+  distance = 687513.212 m
+  flight time = 0.8593915 h  or  0:51:33.809455 (hms)
+  start azimuth = -99.3397884° (260.6602116°)
+  end azimuth = 254.1340625°
+
+
+Interception point calculation
+------------------------------
+
+distance ODESSA to Interception Point (IP): 133333 m => 1.1995272°
+
+Solving triangle P-O-IP
+   Known elements: a = 1.1995272° ; c = 43.4860000° : B = 74.1340625°
+   co-latitude IP: 43.1704081°
+   delta longitude: 1.6865859°
+
+Coordinates of Interception point IP:
+   latitude:  46.8295919 or  N46°49'46.531" or  N46°49.776"
+   longitude: 32.1835859 or E032°11'00.909" or E032°11.015"
+
+Loxodrome interception course
+-----------------------------
+calculation on spherical earth (radius is R_2k 6368707 m)
+rhumbsolve: /usr/bin/RhumbSolve
+Interception on a loxodrome from ZAPORISHSHIA to IP:
+   azimuth = -123.58355233° or 236.4164477°
+   distance = 339684.234 m
+
+
+flight time for Ukraine Air-to-Air missile
+------------------------------------------
+AA flight time = 0.5307566 h or 0:31:50.723821 (hms)
+AA launch time = 0.1619682 h or 0:09:43.085633 (hms) after launch of RU missile
