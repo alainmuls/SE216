@@ -79,7 +79,7 @@
 ![](./07-KEPLER/FIGS/koniek1.png ""){width=48%}
 
 \scriptsize
-\centering Propriété: $d_{MF} = e \times d{MM'}$
+\centering Propriété: $d_{MF} = e \times d_{MM'}$
 \normalsize
 ::::
 :::: {.column width=50%}
