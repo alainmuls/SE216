@@ -70,7 +70,9 @@ ce qui mène à: \newline
 	+ énergie spécifique constante : permet une évaluation en un point spécifique, par exemple dans le périgée $P$ \newline
 		$E_{M_{|P}} = \frac{{V_P}^2}{2} - \frac{GM}{r_P}$ \newline
 		et on sait que $r_P$ est minimal, donc $\frac{dr}{dt}_{|P} = 0$ par conséquent \darkgreen{$\vec{r}_P \perp \dot{\vec{x}}_P$}
-		+ Application à une orbite elliptique \newline
+		+ Application à une orbite elliptique  \newline
+			&rarr; $h = r_P V_P \sin\alpha = r_P V_P$  \newline
+			&rarr;  $r_P = a_s (1-e)$ \newline
 			&rarr; $q= \frac{h^2}{GM} = a_s(1-e^2)$ zodat $h^2 = GM a_s (1-e^2)$ \newline
 			&rarr; $E_M = \frac{GM a_s (1-e^2)}{2a_s^2 (1-e)^2} - \frac{GM}{a_s (1-e)}$ \newline
 			&rarr; \darkgreen{$\displaystyle E_M = - \frac{GM}{2a_s}$}

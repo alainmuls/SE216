@@ -72,6 +72,8 @@ $\Rightarrow \dot{\vec{V}} .\vec{V} = (-\dot{V}) V \cos \alpha$ \newline
 		$E_{M_{|P}} = \frac{{V_P}^2}{2} - \frac{GM}{r_P}$ \newline
 		waar geldt dat $r_P$ minimaal is, dus $\frac{dr}{dt}_{|P} = 0$ zodat \darkgreen{$\vec{r}_P \perp \dot{\vec{x}}_P$}
 		+ Toepassing op een ellipsvormig orbiet \newline
+			&rarr; $h = r_P V_P \sin\alpha = r_P V_P$  \newline
+			&rarr;  $r_P = a_s (1-e)$ \newline
 			&rarr; $q= \frac{h^2}{GM} = a_s(1-e^2)$ zodat $h^2 = GM a_s (1-e^2)$ \newline
 			&rarr; $E_M = \frac{GM a_s (1-e^2)}{2a_s^2 (1-e)^2} - \frac{GM}{a_s (1-e)}$ \newline
 			&rarr; \darkgreen{$\displaystyle E_M = - \frac{GM}{2a_s}$}
