@@ -3,7 +3,7 @@
 # Originally from : http://tex.stackexchange.com/a/40759
 #
 # Change only the variable below to the name of the main tex file.
-PROJNAME=177POL-SO
+PROJNAME=177POL-Exam
 OUTDIR=Output
 
 # You want latexmk to *always* run, because make does not have all the info.

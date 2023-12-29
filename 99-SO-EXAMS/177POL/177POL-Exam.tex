@@ -1,0 +1,224 @@
+\documentclass[12pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+
+\usepackage[french,dutch]{babel}
+%\usepackage[french]{linguabe}
+% \usepackage[french]{taal}
+\usepackage[dutch]{taal}
+\usepackage{kmssoinc}
+\usepackage{rotating}
+\usepackage{enumerate}
+\usepackage[shortlabels]{enumitem}
+\usepackage{paralist}
+\usepackage{array}
+
+\newcommand{\datum}{26 \taal{Janvier}{Januari} 2023}
+\newcommand{\prom}{177 POL}
+\newcommand{\cursus}{SE115}
+\newcommand{\typetest}{\se}
+\newcommand{\nummer}{1}
+
+\newcounter{saveenumi}
+%\newcounter{saveenumi}
+
+\usepackage{array,booktabs,makecell}
+\renewcommand\theadfont{\bfseries}% bold tabular headers
+\renewcommand\theadalign{cc}% centred tabular headers
+\renewcommand\theadgape{}% booktabs rules already add vertical spacing
+
+\begin{document}
+
+% \header{} \ondervraging{\cursus}{\typetest}
+
+\header{} \ondervraging{\cursus}{\typetest}{\nummer}
+
+
+\DeclareGraphicsExtensions{.pdf,.png,.eps,.jpg,.gif}
+
+
+% \cbl{ \taal{La cote pour la théorie sera réduite à 12, la cote pour l'exercice à 8 points. \\ Les résultats des calculs seront formatés suivant l'énoncé.}{De kwotering voor de theorie wordt gereduceerd tot 12, de kwotering voor de oefening tot 8 punten. \\ De resultaten van de berekeningen worden geformatteerd volgens de opgave.}}
+
+\textbf{\taal{Important~: Veuillez répondre sur des feuilles séparées pour la partie \emph{Théorie} et \emph{Exercices}}{Belangrijk~: Gelieve op gescheiden bladen te antwoorden voor de onderdelen \emph{Theorie} en \emph{Oefeningen}}}
+
+\section*{ \taal{Théorie}{Theorie}}
+
+\begin{enumerate}
+	\item %
+		\taal{ % FR
+				\begin{enumerate}[a.]
+					\item Dériveze la formule qui exprime la distance la plus courte entre les points $M$ et $N$ sur la sphère céleste géocentrique en unités d'arc ou d'angle, en faisant l'argument depuis le pôle sud $P'$ (Figure \ref{fig:ortodrome }).
+					\item Retravaillez la formule pour que le résultat détermine cette distance en 'miles nautiques'.
+				\end{enumerate}
+			} %
+			{ % NL
+				\begin{enumerate}[a.]
+					\item Stel de formule op die de kortste afstand tussen de punten $M$ en $N$ op de geocentrische hemelsfeer uitdrukt in eenheden van boog of hoek, door de redenering vanuit de zuidpool $P'$ te maken (Figuur \ref{fig:ortodrome}).
+					\item Herwerk de formule zodat de uitkomst deze afstand bepaalt in `nautical miles'.
+				\end{enumerate}
+			}
+
+			\begin{figure}[!h]
+				\centering
+				\includegraphics[width=0.35\textwidth]{./ortodrome.eps}
+				\caption{\taal{Distance}{Afstand} $M-N$}
+				\label{fig:ortodrome}
+			\end{figure}
+
+	\item %
+		\taal{ % FR
+				\begin{enumerate}[a.]
+					\item Énumérez les modèles géodésiques de la Terre. Quel(s) modèle(s) a(ont) une signification physique ? Déterminez les directions préférées sur chaque modèle et comment obtient-on les positions correspondantes sur chaque modèle. Illustrez avec un dessin clair.
+					\item Lorsque $W$ est la fonction potentielle de la gravité, définir les différentes hauteurs et leurs plans de référence utilisés en géodésie. Quelle hauteur correspond à la hauteur utilisée quotidiennement.
+				\end{enumerate}
+			} %
+			{ % NL
+				\begin{enumerate}[a.]
+					\item Som de geodetische modellen van de aarde op. Welk model(len) heeft(hebben) een fysische betekenis? Bepaal de voorkeursrichtingen op ieder model en hoe bekomt men de overeenstemmende posities op ieder model. Illustreer aan de hand van een duidelijke figuur.
+					\item Wanneer $W$ de potentiaalfunctie is van de zwaartekracht, definieer de verschillende hoogtes en hun referentievlakken gebruikt in de geodesie. Welke hoogte stemt overeen met de dagelijks gebruikte hoogte.
+				\end{enumerate}
+			}
+
+	\item %
+		\taal{ % FR
+				\begin{enumerate}
+					\item Énumérez les systèmes de référence 3D et donnez  leur définition (explication concise!).
+					\item Déterminez pour chaque système 3D quel indicateur de direction 2D et quelle hauteur ou distance ce système est combiné.
+					\item Quel indicateur de direction 2D n'a pas immédiatement un système de référence 3D correspondant? Comment cet indicateur manquant de direction 2D est-il traduit en représentation 3D?
+				\end{enumerate}
+			} %
+			{ % NL
+				\begin{enumerate}[a.]
+					\item Som de 3D referentiesystemen op en geef  hun definitie (bondige uitleg!).
+					\item Bepaal voor ieder 3D systeem  welke 2D richtingsindicator en welke hoogte of afstand dit systeem gecombineerd wordt.
+					\item Welke 2D richtingsindicator heeft niet onmiddellijk een overeenstemmend 3D referentiesysteem? Hoe wordt deze ontbrekende 2D richtingsindicator vertaald in de 3D voorstelling?
+				\end{enumerate}
+			}
+
+
+	\item %
+	    \taal{ % FRENCH PF
+	        \begin{enumerate}[a.]
+	            \item Interprétez (seulement) l'énergie totale spécifique $E_M = \frac{V^2}{2} - \frac{GM}{r}$ en fonction du type d'orbite.
+	            \item Quelle différence y a-t-il avec l'expression correspondante en physique et interprétez cette différence.
+	            \item Donnez les lois généralisées de Kepler (sans démonstration)
+	            \item L'équation de mouvement d'un satellite est obtenue par la résolution de la formule $\displaystyle \ddot{\vec{x}} = \nabla V$. Combien de constantes d'intégration doivent être déterminées, nommez chacune de ces constantes d'intégration ainsi que leur interprétation. Faites un schema clair.
+			\end{enumerate}
+	    } %
+	    { % DUTCH AM
+	        \begin{enumerate}[a.]
+	            \item Interpreteer (enkel) de totale specifieke energie $E_M = \frac{V^2}{2} - \frac{GM}{r}$ in functie van het type orbiet.
+	            \item Welk verschil is er met de overeenstemmende uitdrukking in de fysica en interpreteer dit verschil.
+	            \item Geef de veralgemeende wetten van Kepler (zonder bewijs)
+	            \item De bewegingsvergelijking van een satelliet wordt bekomen door de formule $\displaystyle \ddot{\vec{x}} = \nabla V$ op te lossen. Hoeveel integratieconstanten dienen te worden bepaald, benoem iedere integratieconstante alsook haar interpretatie. Maak een duidelijk schema.
+	        \end{enumerate}
+	    }
+
+	\item %
+		\taal{ % FR
+				Énumérez les normes géodésiques de l'OTAN.
+			} %
+			{ % NL
+				Som de NATO geodetische standaarden op.
+			}
+
+\end{enumerate}
+
+
+\newpage{}
+
+\section*{\taal{Exercices}{Oefeningen}}
+
+\begin{enumerate}
+	\item %
+		\taal{
+				L'orbite Molniya est une orbite très elliptique et fortement inclinée permettant de couvrir des latitudes très élevées, contrairement à l'orbite géostationnaire. Elle a été exploitées par les satellites Russes portant le même nom.\\
+			} %
+			{
+				Molnija orbiet is een langgerekte ellipstische orbiet met een steil inclinatie die, in tegenstelling tot de geostationaire orbiet, zeer hoog breedgraden kan bestrijken. Deze orbiet was eerste gebruikte door Russische satellieten met dezelfde naam.\\
+			}
+		\taal{ %
+			Un satellite de télécommunication \textit{Meridian-M} se situe sur une orbite Molnyia avec les paramètres suivants:
+			} %
+			{ %
+				Één \textit{Meridian-M}  telecommunicatiesatelliet volg zo'n Molnija orbiet met de volgende kenmerken:
+			}
+
+	\begin{itemize}[noitemsep,topsep=0pt,parsep=0pt,partopsep=0pt]
+            \item $i=63.4^\circ$
+            \item $e=0.72 $
+            \item $T= \frac{T_{geostationnary}}{2}$
+            \item $\Omega = 169^\circ$
+            \item $\omega_p= -90^\circ$
+            \item $t_p=$ 11:00:00 UTC
+    \end{itemize}
+
+	\begin{enumerate}
+		\item %
+			\taal{ %
+					Démontrez que le satellite ne s'écrase pas sur terre.
+				} %
+				{
+					Lever het berekende bewijs dat de satelliet niet op aarde neerstort
+				}
+		\item %
+			\taal{ %
+					Expliquez l'interêt de l'orbite Molniya pour des télécommunications dans l'hémisphère nord en calculant le pourcentage de temps passé dans l'hémisphère nord. Quel(s) élement(s) de Kepler est(sont) responsable(s) de cette asymmétrie?
+				} %
+				{
+					Verklaar de relevantie van de Molnija voor de telecommunicatie op het noordelijk halfrond door het percentage van de tijd dat op het noordelijk halfrond wordt doorgebracht te berekenen. Welk(e)  Kepler element(en) is/zijn verantwoordelijk voor deze asymmetrie?
+				}
+		\item %
+			\taal{ %
+					Calculez la vitesse radiale au passage dans le noeud ascendant.
+				} %
+				{
+					Bereken de radiale snelheid op de stijgende knoop doorgang.
+				}
+		\item %
+			\taal{ %
+					Est-ce que la vitesse radiale (de la question précédente) pointe vers la terre, ou pointe dans le sens opposé? Expliquez brièvement.
+				} %
+				{
+					Wijst de radiale snelheid (uit de vorige vraag) in de richting van de aarde, of in de tegenovergestelde richting? Leg kort uit.
+				}
+		\item %
+			\taal{ %
+					Etant donné que $\GST=\hmsprint{12}{05}{22}$ au moment $t_p$, au-dessus de quel méridien se situe le satellite au premier passage au noeud ascendant après l'instant $t_p$? Calculez la longitude à la seconde près. Et au deuxième passage au noeud ascendant, quelle sera la longitude? Est-ce logique?
+				}
+				{ %
+					Als $\GST=\hmsprint{12}{05}{22}$ op het tijdstip $t_p$, over welke meridiaan bevindt de satelliet zich op de eerste stijgende knoop doorgang na het tijdstip $t_p$? Bereken de lengtegraad (op de seconde na). En op de volgende stijgende knoop doorgang, wat zal de lengtegraad zijn? Is dit logisch?
+				}
+	\end{enumerate}
+	\vspace*{1cm}
+	\item %
+		\taal{ % FR
+				Les coordonnées candidates suivantes sont données : 12DMD, 12DND, 13DCD, 13DGD, 14DLD et 14 DQD.
+			} %
+			{ % NL
+			 	Men geeft de colgende kandidaat-coördinaten: 12DMD, 12DND, 13DCD, 13DGD, 14DLD en 14 DQD.
+			}
+	\begin{enumerate}[a.]
+		\item %
+			\taal{ % FR
+					Nommez le système de coordonnées correspondant et la projection cartographique utilisée (tous deux en abréviation et en toutes lettres)
+				} %
+				{ % NL
+					Benoem het overeenstemmend coördinatensysteem en de hierbij gebruikte kaartprojectie (zowel de eventuele afkorting(en) als voluit geschreven)
+				}
+			\item %
+				\taal{ % FR
+						Sur les 6 coordonnées candidates, une seule est réelle, laquelle? Démontrez également clairement pourquoi les 5 autres n'existent pas, avec tous les calculs associés.
+					} %
+					{ % NL
+						Van de 6 kandidaat-coördinaten bestaat er slechts 1 reëel, dewelke? Toon ook duidelijk aan waarom de 5 andere niet bestaan met de eventuele bijhorende berekeningen.
+					}
+
+	\end{enumerate}
+
+\end{enumerate}
+
+\profsign
+
+
+\end{document}
