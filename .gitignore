@@ -283,17 +283,17 @@ TSWLatexianTemp*
 ltxout/*
 
 tex2pdf*
-SE115ng.nl.pdf
-SE115ng.fr.pdf
-90-HANDOUTS/SE115-NL-*.pdf
-90-HANDOUTS/SE115-FR-*.pdf
-90-HANDOUTS/SE115-EN-*.pdf
-SE115ng-NL-*.pdf
-SE115ng-FR-*.pdf
-SE115ng-EN-*.pdf
+SE216.nl.pdf
+SE216.fr.pdf
+90-HANDOUTS/SE216-NL-*.pdf
+90-HANDOUTS/SE216-FR-*.pdf
+90-HANDOUTS/SE216-EN-*.pdf
+SE216-NL-*.pdf
+SE216-FR-*.pdf
+SE216-EN-*.pdf
 Output/*
 
 
-ltxout/SE115ng.nl.pdf
-ltxout/SE115ng.fr.pdf
+ltxout/SE216.nl.pdf
+ltxout/SE216.fr.pdf
 *.pdf.zip

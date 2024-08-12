@@ -34,7 +34,7 @@ PDFHANDOUT=./$(HANDOUT)/$(PAPER)-2x1.pdf
 
 THEME=RMA
 AUTHOR="Alain Muls"
-TITLE="SE115 - Military Geodesy"
+TITLE="SE216 - Military Geodesy"
 
 # ROOTDIR := $(dir $(PAPER))
 # PDFBASENAME := $(basename $(PAPER))

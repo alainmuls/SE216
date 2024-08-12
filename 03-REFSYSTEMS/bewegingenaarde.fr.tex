@@ -1,5 +1,5 @@
 
-% -*- root: ../SE115master.fr.tex -*-
+% -*- root: ../SE216master.fr.tex -*-
 \section{Description générale des mouvements de la terre}
 \label{sec:mouv-terre}
 
@@ -447,4 +447,3 @@ Ces valeurs proviennent de différentes institutions internationales\footnote{La
 \label{sec:true-date-syst}
 
 Des systèmes de référence sont souvent qualifiés de systèmes \textbf{True Of Date}. Ceci signifie qu'on fait un choix temporaire d'un système de coordonnées quasi-inertiel qui s'écarte de la définition J2000. Le choix fait que la matrice $P$ et $N$ dans l'équation~\ref{eq-rmtg:5} devient la matrice unitaire. Des effets de précession et nutation ne sont dans ce cas-ci pas calculés par rapport à un instant de référence (par exemple J2000) mais à un instant choisi arbitrairement. Ces systèmes \textbf{True Of Date} sont valables à un instant donné et peuvent être appliqués de façon approximative pour des instants avoisinant l'instant de référence choisi. L'avantage de cette approche est que la matrice $P$ et $N$ ne doivent plus être déterminées, ce qui simplifie amplement les transformations. La matrice $S$ doit par contre encore bien être calculée par ce que les angles GAST, $x_P$ et $y_P$ changent bien en un laps de temps limité. Een programme de calcul de trajectoire pour satellites terrestres qui ne dure que quelques jours ne semble pas subir trop de gêne par cette approximation. La position et vitesse obtenue de cette façon peuvent être transformés a postériori de façon simple vers le système J2000.
-

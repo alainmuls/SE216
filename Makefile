@@ -2,17 +2,17 @@ SHELL := /bin/bash
 
 # main Makefile calling other Makefiles
 AUTHOR="Alain Muls"
-TITLE="SE115 - Military Geodesy"
+TITLE="SE216 - Military Geodesy"
 
 # dependencies for a chapter
-NLMDFILES := $(sort $(wildcard ./*/SE115-NL-*.mdfiles))
+NLMDFILES := $(sort $(wildcard ./*/SE216-NL-*.mdfiles))
 NLMDBASENAMES := $(basename $(NLMDFILES))
 
-FRMDFILES := $(sort $(wildcard ./*/SE115-FR-*.mdfiles))
+FRMDFILES := $(sort $(wildcard ./*/SE216-FR-*.mdfiles))
 FRMDBASENAMES := $(basename $(FRMDFILES))
 
-NLHANDOUTS := $(sort $(wildcard ./90-HANDOUTS/SE115-NL-0*-2x1.pdf))
-FRHANDOUTS := $(sort $(wildcard ./90-HANDOUTS/SE115-FR-0*-2x1.pdf))
+NLHANDOUTS := $(sort $(wildcard ./90-HANDOUTS/SE216-NL-0*-2x1.pdf))
+FRHANDOUTS := $(sort $(wildcard ./90-HANDOUTS/SE216-FR-0*-2x1.pdf))
 
 HANDOUT=90-HANDOUTS
 
@@ -74,7 +74,7 @@ NLhandout:
 		done
 
 NLhandoutbook: $(NLHANDOUTS)
-	$(PDFJAM) $(NLHANDOUTS) -o $(HANDOUT)/SE115-NL-ALL-2x1.pdf
+	$(PDFJAM) $(NLHANDOUTS) -o $(HANDOUT)/SE216-NL-ALL-2x1.pdf
 
 FRslides:
 	@echo "Processing markdown files:"
@@ -113,7 +113,7 @@ FRhandout:
 		done
 
 FRhandoutbook: $(FRHANDOUTS)
-	$(PDFJAM) $(FRHANDOUTS) -o $(HANDOUT)/SE115-FR-ALL-2x1.pdf
+	$(PDFJAM) $(FRHANDOUTS) -o $(HANDOUT)/SE216-FR-ALL-2x1.pdf
 
 files:
 	@echo "NLMDFILES = "$(NLMDFILES)

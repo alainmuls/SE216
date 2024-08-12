@@ -5,7 +5,7 @@ SHELL := /bin/bash
 # Originally from : http://tex.stackexchange.com/a/40759
 #
 # Change only the variable below to the name of the main tex file.
-PROJNAME=SE115ng.fr
+PROJNAME=SE216.fr
 OUTDIR=ltxout
 PDFFILE=$(PROJNAME).pdf
 MASTERTEX=$(PROJNAME).tex

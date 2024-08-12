@@ -1,6 +1,6 @@
-# Overzicht van de cursus SE115 \newline \textbf{\burntorange{Militaire Geodesie}}
+# Overzicht van de cursus SE216 \newline \textbf{\burntorange{Militaire Geodesie}}
 
-## SE115 Cursus Overzicht
+## SE216 Cursus Overzicht
 
 - __Hfdst 1: Inleiding tot de Geodesie__
     + Het onderwerp van de Geodesie
@@ -11,7 +11,7 @@
         * De kansrekening in de Geodesie
         * De wet van de voortplanting van fouten
 
-## SE115 Cursus Overzicht
+## SE216 Cursus Overzicht
 
 - __Hfdst 2: Boldriehoeksmeetkunde__
     + Eenheden van hoek en boog
@@ -29,7 +29,7 @@
         * Het sferisch exces van een boldriehoek
         * De oplossing van een boldriehoek
 
-## SE115 Cursus Overzicht
+## SE216 Cursus Overzicht
 
 - __Hfdst 3: Sferische richtingsindicatoren & Grootcirkel navigatie__
     + De hemelsfeer
@@ -44,20 +44,20 @@
         * Dagelijkse beweging van de zon
         * Jaarlijkse beweging van de zon
 
-## SE115 Cursus Overzicht
+## SE216 Cursus Overzicht
 
 - __Hfdst 3: Sferische richtingsindicatoren & Grootcirkel navigatie__
     + De sferische richtingsindicatoren
         * De componenten van een sferische richtingsindicator
         * De richtingsindicator van de geografische coördinaten
-        * De richtingsindicator van de uranografische coördinaten of de universele equatoriale coördinaten 
+        * De richtingsindicator van de uranografische coördinaten of de universele equatoriale coördinaten
         * De richtingsindicator van de uurcoördinaten of de lokale equatoriale coördinaten
         * De richtingsindicator van de horizontale coördinaten
         * De richtingsindicator van de ecliptische coördinaten
         * De positiedriehoek: verband tussen de richtingsindicatoren
 
 
-## SE115 Cursus Overzicht
+## SE216 Cursus Overzicht
 
 - __Hfdst 3: Sferische richtingsindicatoren & Grootcirkel navigatie__
     + De grootcirkel navigatie
@@ -65,7 +65,7 @@
         * De orthodroom of kortste afstand op aarde tussen twee punten
         * De loxodromie
 
-## SE115 Cursus Overzicht
+## SE216 Cursus Overzicht
 
 - __Hfdst 4: Geodetische modellen en hoogtesystemen van de aarde__
     - Het zwaartekrachtveld van de aarde
@@ -79,7 +79,7 @@
             &rarr; Ellipsoïdale hoogte $h$
 
 
-## SE115 Cursus Overzicht
+## SE216 Cursus Overzicht
 
 - __Hfdst 5: Ruimtegeodetische referentiesystemen__
     - Drie-dimensionale referentiesystemen
@@ -93,7 +93,7 @@
     - Internationale standaarden
         * NATO geodetische standaarden
 
-## SE115 Cursus Overzicht
+## SE216 Cursus Overzicht
 
 - __Hfdstk 6: Kaartprojecties__
     - Inleiding tot kaartprojecties
@@ -107,7 +107,7 @@
         * Lokale eigenschappen van een kaartprojectie
     - Militaire kaarten
 
-## SE115 Cursus Overzicht
+## SE216 Cursus Overzicht
 
 - __Hfdstk 7: Ruimtegeodesie__
     - Mathematisch model van de ruimtegeodesie
@@ -120,7 +120,7 @@
         * De totale specifieke energie van een puntmassa op haar orbiet
         * Bespreking van de vergelijking van de banen
 
-## SE115 Cursus Overzicht
+## SE216 Cursus Overzicht
 
 - __Hfdstk 7: Ruimtegeodesie__
     - Veralgemening van de wetten van Kepler
@@ -134,7 +134,7 @@
         * De excentrische anomalie als functie van de tijd
         * Formules voor het hyperbolisch orbiet
 
-## SE115 Cursus Overzicht
+## SE216 Cursus Overzicht
 
 - __Hfdstk 7: Ruimtegeodesie__
     - De orbitale elementen van Kepler
@@ -148,7 +148,7 @@
 
 
 
-## SE115 Cursus Overzicht
+## SE216 Cursus Overzicht
 
 - __Hfdstk 8: Fysische Geodesie__
     - De mechanica volgens Newton
@@ -161,7 +161,7 @@
         * De graviteitspotentiaal
     - Het theorema van Stokes
 
-## SE115 Cursus Overzicht
+## SE216 Cursus Overzicht
 
 - __Hfdstk 8: Fysische Geodesie__
     - Reeksontwikkeling van het Aardse graviteitsveld
@@ -175,9 +175,9 @@
     - Een geopotentiaalmodel voor de aarde
 
 
-    
-    
-## SE115 Cursus Overzicht
+
+
+## SE216 Cursus Overzicht
 
 - __Bijlage: Praktische Sessie__
     + Sferische richtingsindicatoren
@@ -186,7 +186,7 @@
     + De berekening van satellietbanen
 
 
-## SE115 Cursus Overzicht
+## SE216 Cursus Overzicht
 
 - __Praktische Informatie__
     + Prof Alain MULS
@@ -198,7 +198,7 @@
     + Cursusnota's en slides via BELADL
 
 
-## SE115 Cursus Overzicht
+## SE216 Cursus Overzicht
 
 - __Praktische Informatie__
     + Schriftelijke ondervraging

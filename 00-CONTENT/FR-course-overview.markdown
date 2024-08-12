@@ -1,6 +1,6 @@
-# Aperçu du cours SE115 \newline \alert{Géodesie Militaire}
+# Aperçu du cours SE216 \newline \alert{Géodesie Militaire}
 
-## SE115 Aperçu du cours
+## SE216 Aperçu du cours
 
 - __Ch 1: Introduction à la géodésie__
     + L'objet de la Géodesie
@@ -12,12 +12,12 @@
         * La loi de propagation des erreurs
 
 
-## SE115 Aperçu du cours
+## SE216 Aperçu du cours
 
 - __Ch 2: Trigonométrie sphérique__
     + Les unités d'angles et d'arcs
     + Généralités sur les systèmes de référence géodésiques et la navigation orthodromique:
-        * De quelles références a t'on besoin? 
+        * De quelles références a t'on besoin?
         * Généralités sur les systèmes de coordonnées
         * Généralités sur les systèmes de référence
         * Systèmes cartésiens de coordonnées et transformations de coordonnées
@@ -30,7 +30,7 @@
         * L'excès sphérique d'un triangle sphérique
         * Résoudre un triangle sphérique
 
-## SE115 Aperçu du cours
+## SE216 Aperçu du cours
 
 - __Ch 3: Indicatrices de direction sphériques et
 navigation en grand cercle__
@@ -44,22 +44,22 @@ navigation en grand cercle__
 
     * Les mouvements du soleil \alert{\dotfill{Pas dans la théorie}}
         * Mouvements du soleil durant un jour
-        * Mouvements du soleil durant l'année        
+        * Mouvements du soleil durant l'année
 
-## SE115 Aperçu du cours
+## SE216 Aperçu du cours
 
 - __Ch 3: Indicatrices de direction sphériques et
 navigation en grand cercle__
     + Les indicateurs de direction sphériques
         * Les composants d'un indicateurs de direction sphérique
         * L'indicateur de direction des coordonnées géographiques
-        * L'indicateur de direction des coordonnées uranographiques ou les coordonnées équatoriales universelles 
+        * L'indicateur de direction des coordonnées uranographiques ou les coordonnées équatoriales universelles
         * L'indicateur de direction des coordonnées de temps ou les coordonnées équatoriales locales
         * L'indicateur de direction des coordonnées horizontales
         * L'indicateur de direction des coordonnées écliptiques
         * Le triangle de position: relation entre les indicateurs de direction
 
-## SE115 Aperçu du cours
+## SE216 Aperçu du cours
 
 - __Ch 3: Indicatrices de direction sphériques et
 navigation en grand cercle__
@@ -67,8 +67,8 @@ navigation en grand cercle__
         * La distance euclidienne entre 2 points sur terre
         * L'orthodromie, la plus courte distance entre 2 points sur terre
         * La loxodromie
-    
-## SE115 Aperçu du cours
+
+## SE216 Aperçu du cours
 
 - __Ch 4: Modèles géodésiques et hauteurs de référence de la terre__
     - Le champ de force gravitationnel de la terre
@@ -81,7 +81,7 @@ navigation en grand cercle__
             &rarr; L'ondulation du géoide $N$ \newline
             &rarr; La hauteur ellipsoïdale $h$
 
-## SE115 Aperçu du cours
+## SE216 Aperçu du cours
 
 - __Ch 5: Systèmes de référence de la géodésie spatiale__
     - Systèmes de référence géodésiques spatiaux tridimensionnels
@@ -94,7 +94,7 @@ navigation en grand cercle__
     - Les standards internationnaux
         * Les standards géodésiques OTAN
 
-## SE115 Aperçu du cours
+## SE216 Aperçu du cours
 
 - __Ch 6: Les projections utilisées en cartographie__
     - Introduction aux projections cartographiques
@@ -108,7 +108,7 @@ navigation en grand cercle__
         * Propriétés locales d'une projection cartographique
     - Les cartes militaires
 
-## SE115 Aperçu du cours
+## SE216 Aperçu du cours
 
 - __Ch 7: Géodésie Spatiale__
     - Modèle mathématique de la Géodésie spatiale
@@ -121,7 +121,7 @@ navigation en grand cercle__
         * L'énergie spécifique totale d'une masse ponctuelle sur son orbite
         * Discussion sur la comparaison des orbites
 
-## SE115 Aperçu du cours
+## SE216 Aperçu du cours
 
 - __Ch 7: Géodésie Spatiale__
     - Généralisation des lois de Kepler
@@ -135,7 +135,7 @@ navigation en grand cercle__
         * L'anomalie excentrique en fonction du temps
         * Formules pour l'orbite hyperbolique
 
-## SE115 Aperçu du cours
+## SE216 Aperçu du cours
 
 - __Ch 7: Géodésie Spatiale__
     - Les paramètres orbitaux de Kepler
@@ -143,10 +143,10 @@ navigation en grand cercle__
     - Matrice de transformation vers et à partir du système de coordonnées orbitales
         * Les angles d'Euler
         * Application au mouvement d'un corps céleste
-    
 
 
-## SE115 Aperçu du cours
+
+## SE216 Aperçu du cours
 
 - __Ch 8: Géodesie Physique__
     - La mécanique selon Newton
@@ -159,7 +159,7 @@ navigation en grand cercle__
         * Le potentiel gravifique
     - Le théorème de Stokes
 
-## SE115 Aperçu du cours
+## SE216 Aperçu du cours
 
 - __Ch 8: Géodesie Physique__
     - Développement en série du champ de gravité terrestre
@@ -173,7 +173,7 @@ navigation en grand cercle__
     - Un modèle géopotentiel de la terre
 
 
-## SE115 Aperçu du cours
+## SE216 Aperçu du cours
 
 - __Annexe: Session Pratique__
     + Indicateurs de direction sphériques
@@ -182,7 +182,7 @@ navigation en grand cercle__
     + Calcul des orbites des satellites
 
 
-## SE115 Aperçu du cours
+## SE216 Aperçu du cours
 
 - __Informations pratiques__
     + Prof Alain MULS
@@ -193,7 +193,7 @@ navigation en grand cercle__
         * `+32 244 13944`
     + Notes de cours et slides via BELADL
 
-## SE115 Aperçu du cours
+## SE216 Aperçu du cours
 
 - __Information Pratique__
     + Interrogation écrite
