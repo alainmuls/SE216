@@ -18,7 +18,7 @@ HANDOUT=90-HANDOUTS
 
 PDFJAM=/usr/bin/pdfjam --twoside --frame true --scale 0.8 --delta '1cm 2.5cm' # --trim '1cm 2cm 1cm 2cm'
 
-all: NLcourse FRcourse NLslides FRslides NLhandout FRhandout
+all: xfig2eps NLcourse FRcourse NLslides FRslides NLhandout FRhandout NLhandoutbook FRhandoutbook
 clean: NLclean FRclean NLslidesclean FRslidesclean
 
 NLcourse:
@@ -114,6 +114,9 @@ FRhandout:
 
 FRhandoutbook: $(FRHANDOUTS)
 	$(PDFJAM) $(FRHANDOUTS) -o $(HANDOUT)/SE216-FR-ALL-2x1.pdf
+
+xfig2eps:
+	make -f Makefile.xfig2eps
 
 files:
 	@echo "NLMDFILES = "$(NLMDFILES)
