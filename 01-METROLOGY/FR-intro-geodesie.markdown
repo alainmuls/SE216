@@ -36,7 +36,7 @@
 
         . . .
 
-        ![](./01-METROLOGY/FIGS/syene.gif "Erastohenes"){width=50%}
+        \centering ![](./01-METROLOGY/FIGS/syene.gif "Erastohenes"){width=35%}
 
 
 ## Introduction à la Géodésie \dotfill{Pour info}

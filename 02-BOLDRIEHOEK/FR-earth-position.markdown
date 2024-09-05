@@ -22,7 +22,7 @@
 
         . . .
 
-    + \alert{à éviter $\gmsprint{134}{7}{34.62}$} &rarr; $\gmsprint{134}{07}{34.62}$
+    + \vspace*{-3mm}\alert{à éviter $\gmsprint{134}{7}{34.62}$} &rarr; $\gmsprint{134}{07}{34.62}$
 
 
 ## Généralités sur les systèmes de coordonnées
@@ -33,7 +33,7 @@
 ::: columns
 
 :::: {.column width=50%}
-\centering ![](./02-BOLDRIEHOEK/FIGS/cartrefsyst.eps ""){width=70%}
+\centering ![](./02-BOLDRIEHOEK/FIGS/cartrefsyst.eps ""){width=50%}
 ::::
 
 :::: {.column width=50%}

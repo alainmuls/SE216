@@ -36,7 +36,7 @@
 
         . . .
 
-        \hspace*{10mm} ![](./01-METROLOGY/FIGS/syene.gif "Erastohenes"){width=50%}
+        \centering ![](./01-METROLOGY/FIGS/syene.gif "Erastohenes"){width=35%}
 
 
 ## Inleiding tot de Geodesie \dotfill{Ter Info}

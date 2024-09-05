@@ -38,7 +38,7 @@
      + différence entre la somme des 3 angles $A+B+C$ et la valeur $\pi$
      \alert{$$\epsilon = A+B+C - \pi$$}
 
-         \centering ![](./02-BOLDRIEHOEK/FIGS/sferischexces.eps ""){width=50%}
+         \centering ![](./02-BOLDRIEHOEK/FIGS/sferischexces.eps ""){width=35%}
 
 ## Le triangle sphérique
 

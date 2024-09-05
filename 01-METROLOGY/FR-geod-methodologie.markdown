@@ -32,7 +32,7 @@
             . . .
 
     + Opérations autorisées par échelle de mesure
-        ![](./01-METROLOGY/FIGS/measurement-scales.png "")
+        ![](./01-METROLOGY/FIGS/measurement-scales.png ""){width=60%}
 <!-- 
     + Les \alert{erreurs} en métrologie:
         * les erreurs \alert{grossières} \dotfill{à éliminer}
@@ -81,7 +81,7 @@
 
 - __La Métrologie (géodésique)__
     + Les concepts \alert{précision} et \alert{exactitude}
-        ![](./01-METROLOGY/FIGS/accuracy-precision.png ""){width=80%}
+        ![](./01-METROLOGY/FIGS/accuracy-precision.png ""){width=65%}
 
 ## L'objet de la Géodésie
 
