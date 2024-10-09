@@ -1,0 +1,73 @@
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+
+\usepackage[english]{babel}
+%\usepackage[dutch]{linguabe}
+% \usepackage[dutch]{linguabe}
+%\usepackage[french]{taal}
+% \usepackage[dutch]{taal}
+
+\usepackage{kmssoinc}
+\usepackage{rotating}
+\usepackage{enumerate}
+\usepackage{enumitem}
+\usepackage{paralist}
+\usepackage{array}
+\usepackage[colorlinks=true, urlcolor=blue, linkcolor=red]{hyperref}
+
+\newcommand{\datum}{10 October 2024}
+\newcommand{\prom}{178 POL}
+\newcommand{\cursus}{SE216}
+\newcommand{\typetest}{Exercise on geodesic and rhumb lines}
+\newcommand{\nummer}{1}
+
+\newcounter{saveenumi}
+%\newcounter{saveenumi}
+
+\usepackage{array,booktabs,makecell}
+\renewcommand\theadfont{\bfseries}% bold tabular headers
+\renewcommand\theadalign{cc}% centred tabular headers
+\renewcommand\theadgape{}% booktabs rules already add vertical spacing
+
+\begin{document}
+
+% \header{} \ondervraging{\cursus}{\typetest}
+\DeclareGraphicsExtensions{.pdf,.png,.eps,.jpg,.gif}
+
+{\LARGE
+    \centerline{\cursus{} -- \prom}
+    \centerline{\typetest}
+    \centerline{10 October 2024}
+}
+\normalfont
+
+
+
+
+\section{Exercise assignment}
+
+During the practical session we calculated the geodesic (NL: orthodroom - FR: orthodrome) and the rhumb line (NL: loxodroom - FR: loxodrome) between Brussels and New York.
+
+The task assignment is:
+\begin{enumerate}
+    \item  to perform these calculations using the on-line tools in References both on the sphere and on the WGS84 ellipsoid to confirm the values obtained.
+
+    \item to divide the geodesic in 3 equal parts (on both models)
+    \begin{itemize}
+        \item determine the coordinates of the intermediate points
+        \item calculate the azimuth  of the 3 rhumb lines that connects these points (e.g. this would be followed by a ship or plane to facilitate easier navigation) and the distances of these rhumb lines.
+        \item compare the different distances (geodesic vs rhumb line vs sum of 3 rhumb lines)
+    \end{itemize}
+\end{enumerate}
+
+\section{References}
+
+\normalfont
+\begin{itemize}
+    \item Exercise 3.2: Flight Brussels -- New York
+    \item \href{https://geographiclib.sourceforge.io/cgi-bin/GeodSolve}{GeodSolve}
+    \item \href{https://geographiclib.sourceforge.io/cgi-bin/RhumbSolve}{RhumbSolve}
+\end{itemize}
+
+\end{document}
