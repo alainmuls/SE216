@@ -14,7 +14,7 @@
         
             . . .
 
-        * \alert{Lien avec un ou plusieurs indicateurs de direction 3D?}
+        * \alert{Lien avec un ou plusieurs indicateurs de direction 2D?}
     
 ## Systèmes de référence 3D
 
@@ -30,7 +30,7 @@
         - l'\burntorange{origine} coïncide avec le centre de masse $\oplus$ de la terre
         - l'\burntorange{axe $Z$} coïncide avec l'axe moyen de rotation $PP'$\newline
             &rarr; Le pôle moyen $P$ est, par convention internationale, noté \burntorange{CIO (Conventional International Origin)}
-        - l'\burntorange{axe $X$} fait référence au méridien moyen de Greenwich, également connu sous le nom de \burntorange{meridian of origin} ou \burntorange{primier méridien}
+        - l'\burntorange{axe $X$} fait référence au méridien moyen de Greenwich, également connu sous le nom de \burntorange{meridian of origin} ou \burntorange{premier méridien}
         - l'\burntorange{axe $Y$} se trouve dans le plan équatorial moyen et est orienté vers E90
 
 ## Systèmes de référence 3D

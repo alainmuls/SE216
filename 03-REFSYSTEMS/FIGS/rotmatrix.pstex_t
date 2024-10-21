@@ -2,34 +2,27 @@
 \includegraphics{rotmatrix.pstex}%
 \end{picture}%
 \setlength{\unitlength}{4144sp}%
-%
-\begingroup\makeatletter\ifx\SetFigFont\undefined%
-\gdef\SetFigFont#1#2#3#4#5{%
-  \reset@font\fontsize{#1}{#2pt}%
-  \fontfamily{#3}\fontseries{#4}\fontshape{#5}%
-  \selectfont}%
-\fi\endgroup%
 \begin{picture}(1959,2193)(439,-1522)
-\put(1216,-556){\makebox(0,0)[rb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}$O$}%
-}}}}
-\put(1936,279){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}$M$}%
-}}}}
-\put(1420,-1002){\makebox(0,0)[b]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}$Y_M$}%
-}}}}
-\put(2080,-771){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}$X_M$}%
-}}}}
-\put(599,-1462){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,1}$X$}%
-}}}}
-\put(1171,-1456){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{1,0,0}$X'$}%
-}}}}
-\put(1081,389){\makebox(0,0)[b]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,.56,0}$\alpha$}%
-}}}}
-\put(1453,510){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}$Z \equiv Z'$}%
-}}}}
-\put(1891,-241){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}$Z_M$}%
-}}}}
-\put(2296,-151){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{1,0,0}$Y'$}%
-}}}}
-\put(2296,-466){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,1}$Y$}%
-}}}}
+\put(1216,-556){\makebox(0,0)[rb]{\smash{\fontsize{12}{14.4}\normalfont {\color[rgb]{0,0,0}$O$}%
+}}}
+\put(1936,279){\makebox(0,0)[lb]{\smash{\fontsize{12}{14.4}\normalfont {\color[rgb]{0,0,0}$M$}%
+}}}
+\put(1420,-1002){\makebox(0,0)[b]{\smash{\fontsize{12}{14.4}\normalfont {\color[rgb]{0,0,0}$Y_M$}%
+}}}
+\put(2080,-771){\makebox(0,0)[lb]{\smash{\fontsize{12}{14.4}\normalfont {\color[rgb]{0,0,0}$X_M$}%
+}}}
+\put(599,-1462){\makebox(0,0)[lb]{\smash{\fontsize{12}{14.4}\normalfont {\color[rgb]{0,0,1}$X$}%
+}}}
+\put(1171,-1456){\makebox(0,0)[lb]{\smash{\fontsize{12}{14.4}\normalfont {\color[rgb]{1,0,0}$X'$}%
+}}}
+\put(1081,389){\makebox(0,0)[b]{\smash{\fontsize{12}{14.4}\normalfont {\color[rgb]{0,.56,0}$\alpha$}%
+}}}
+\put(1453,510){\makebox(0,0)[lb]{\smash{\fontsize{12}{14.4}\normalfont {\color[rgb]{0,0,0}$Z \equiv Z'$}%
+}}}
+\put(1891,-241){\makebox(0,0)[lb]{\smash{\fontsize{12}{14.4}\normalfont {\color[rgb]{0,0,0}$Z_M$}%
+}}}
+\put(2296,-151){\makebox(0,0)[lb]{\smash{\fontsize{12}{14.4}\normalfont {\color[rgb]{1,0,0}$Y'$}%
+}}}
+\put(2296,-466){\makebox(0,0)[lb]{\smash{\fontsize{12}{14.4}\normalfont {\color[rgb]{0,0,1}$Y$}%
+}}}
 \end{picture}%
