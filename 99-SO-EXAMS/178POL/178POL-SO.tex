@@ -1,0 +1,166 @@
+\documentclass[12pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+
+\usepackage[french,dutch]{babel}
+%\usepackage[dutch]{linguabe}
+% \usepackage[dutch]{linguabe}
+%\usepackage[french]{taal}
+\usepackage[french]{taal}
+
+\usepackage{kmssoinc}
+\usepackage{rotating}
+\usepackage{enumerate}
+\usepackage{enumitem}
+\usepackage{paralist}
+\usepackage{array}
+
+\newcommand{\datum}{14 \taal{Novembre}{November} 2024}
+\newcommand{\prom}{178 POL}
+\newcommand{\cursus}{SE216}
+\newcommand{\typetest}{\so}
+\newcommand{\nummer}{1}
+
+\newcounter{saveenumi}
+%\newcounter{saveenumi}
+
+\usepackage{array,booktabs,makecell}
+\renewcommand\theadfont{\bfseries}% bold tabular headers
+\renewcommand\theadalign{cc}% centred tabular headers
+\renewcommand\theadgape{}% booktabs rules already add vertical spacing
+
+\begin{document}
+
+% \header{} \ondervraging{\cursus}{\typetest}
+
+\header{} \ondervraging{\cursus}{\typetest}{\nummer}
+
+
+\DeclareGraphicsExtensions{.pdf,.png,.eps,.jpg,.gif}
+
+
+\cbl{ \taal{La cote pour la théorie sera réduite à 12, la cote pour l'exercice à 8 points. \\ Les résultats des calculs seront formatés suivant l'énoncé. \\ ``Enumérez'' implique que des explications supplémentaires ne sont pas requises.}{De kwotering voor de theorie wordt gereduceerd tot 12, de kwotering voor de oefening tot 8 punten. \\ De resultaten van de berekeningen worden geformatteerd volgens de opgave. \\ ``Som op'' betekent dat bijkomende uitleg niet nodig is.}}
+
+
+\section*{ \taal{Théorie}{Theorie}}
+
+
+\begin{enumerate}
+
+
+    \item \taal{
+        Enumérez les indicateurs de direction principaux, donnez le nom correct pour chacun, donnez les symbôles utilisés et leur portée, et clarifiez à quelle fin ces indicateurs de direction sont utilisés.
+    }{
+        Som de belangrijkste richtingsindicatoren op, geef voor ieder de correcte benaming, de gebruikte symbolen en hun bereik en verduidelijk waartoe deze richtingsindicatoren gebruikt worden.
+    }
+
+    \item \taal{
+        Un observateur se trouve à la position  (\hdegprint{N}{50}, \hdegprint{E}{004}). Nommez le ou les demi-cercles qui contiennent la position  (\hdegprint{N}{00}, \hdegprint{W}{176}).
+    }{
+        Een waarnemer bevindt zich op positie (\hdegprint{N}{50}, \hdegprint{E}{004}). Benoem de halfcirkel(s) die de positie  (\hdegprint{N}{00}, \hdegprint{W}{176}) bevat.
+    }
+
+    \item \taal{
+        Enumérez les composantes qui constituent l'indicatrice des coordonnées hotizontales, et faites-en un dessin clair.
+    }{
+        Som de componenten op die de sferische richtingsindicator van de horizontale coördinaten samenstellen, en maak er een duidelijke tekening van.
+    }
+
+    \item \taal{
+        Donnez les deux définitions du méridien.
+    }{
+        Geef beide definities van de meridiaan.
+    }
+
+    \item \taal{
+        Répondez à la question sur la feuille détachée (vous pouvez noter votre solution sur cette feuille (n'oubliez pas de mettre votre nom) et la rendre comme-ça).
+    }{
+        Los de vraag op het losse blad op (je mag je oplossing op dat blad aanbrengen, vergeet niet je naam te noteren, en zo afgeven).
+    }
+
+\end{enumerate}
+\profsign{}
+
+\newpage{}
+
+\section*{\taal{Exercice}{Oefening}}
+
+
+\taal{
+    Dans le contexte de la crise au Moyen-Orient, l'US Navy envoie son ``carrier strike group''  USS Ronald Reagan depuis sa position actuelle dans l'océan Indien vers le golfe d'ADEN, au large du Yémen.
+    \begin{compactenum}
+        \item Avec quelle précision (en mètres) les positions vous sont-elles approximativement données?
+        \item Calculez l'azimut de départ
+        \item Calculez la distance à parcourir (exprimée en milles nautiques et en kilomètres)
+        \item Calculez la longitude lorsque ce ``carrier strike group''  coupe l'équateur.
+    \end{compactenum}
+}{
+    In het kader van de crisis in het Midden-Oosten stuurt de Amerikaanse Navy zijn  ``carrier strike group''  USS Ronald Reagan van zijn huidige positie in de Indische Oceaan naar de Golf van ADEN voor de kust van Yemen.
+    \begin{compactenum}
+        \item Met welke precisie (in meter) zijn de posities u benaderd gegeven?
+        \item Bereken het vertrekazimut
+        \item Bereken  de af te leggen afstand (uitgedrukt in nautische mijl en kilometer)
+        \item Bereken de lengteligging wanneer deze ``carrier strike group'' de evenaar snijdt.
+    \end{compactenum}
+}
+
+\taal{Données}{Gegevens}
+
+    \vspace*{3MM}
+    \begin{tabular}{lr}
+        Gulf of ADEN (before YEMEN) & (\hdmsprint{N}{14}{14}{02.9}, \hdmsprint{E}{048}{04}{06.1}) \\
+        Location of carrier strike group & (\hdmsprint{S}{30}{28}{30.7}, \hdmsprint{E}{104}{37}{43.3})
+    \end{tabular}
+    \vspace*{3MM}
+
+
+\taal{
+    La détermination d'un loxodrome repose sur les deux équations suivantes:
+        \begin{equation*}
+            \begin{array}{rcl}
+                \displaystyle ln \left[ \tan \left( \frac{\varphi}{2} + \frac{\pi}{4} \right) \right] &=& \frac{\lambda}{\tan A} + \mbox{C} \\
+                \displaystyle s_{MN} &=& \frac{R_\oplus}{\cos A} \left| \varphi_N - \varphi_M \right|
+            \end{array}
+        \end{equation*}
+}{
+    De bepaling van een loxodroom steunt op de volgende vergelijkingen:
+        \begin{equation*}
+            \begin{array}{rcl}
+                \displaystyle ln \left[ \tan \left( \frac{\varphi}{2} + \frac{\pi}{4} \right) \right] &=& \frac{\lambda}{\tan A} + \mbox{C} \\
+                \displaystyle s_{MN} &=& \frac{R_\oplus}{\left| \cos A \right| } \left| \varphi_N - \varphi_M \right|
+            \end{array}
+        \end{equation*}
+}
+
+
+\vspace*{-0.3cm}
+\profsign{}
+
+
+\newpage
+
+\textbf{\large{\taal{Nom}{Naam}~: ......................................................}}
+\\
+\\
+
+\cbl{\textbf{\taal{Question}{Vraag} 5} : \taal{cette question peut être résolue sur la feuille d'énoncé, et être rendue tel quel}{deze vraag mag op het opgaveblad worden beantwoord, en zo worden afgegeven}}
+
+\taal{La figure ci-dessous est une coupe équatoriale de la sphère terrestre, avec le Pôle Nord se trouvant de votre côté de la feuille, et le Pôle Sud derrière (celui-ci est éloigné par rapport à vous) la feuille}{Onderstaande figuur is een evenaarsdoorsnede van de Aardbol, met de Noordpool ergens aan uw kant van het blad, en de Zuidpool gelegen achter (d.i. van u weg) het blad}.
+
+a) \taal{Indiquez sur la figure les angles (orientés) corrects qui figurent dans la formule qui exprime le lien entre la longitude d'un observateur et l'ascension droite d'un corps céleste}
+{Duid op de figuur de correcte (geöriënteerde) hoeken die voorkomen in de formule die het verband uitdrukt tussen lengteligging van een waarnemer en de rechte klimming van een hemellichaam}.
+
+\emph{\taal{Servez-vous des lignes en pointillé pour ajouter vos flêches, question de plus facilement rendre un travail net}{Gebruik de streepjes-lijnen om hierover uw pijlen te tekenen, kwestie van gemakkelijker een net eindresultaat af te leveren}}
+
+b) \taal{Donnez la formule dont est fait mention, et confirmez sa validité à l'aide de vos observations sur la figure}{Geef de formule waarvan sprake, en bevestig zijn geldigheid met uw vaststellingen op de figuur}.
+
+\begin{figure}[!ht]
+    \begin{center}
+      \scalebox{1.1}{\input{.//equatorcut.pdf_t}}
+      %\caption{\taal{triangle sphérique qui traduit l'énoncé}{boldriehoek die de opgave vertaalt}}
+      %\label{fig:equatorcut}
+    \end{center}
+  \end{figure}
+
+
+\end{document}
