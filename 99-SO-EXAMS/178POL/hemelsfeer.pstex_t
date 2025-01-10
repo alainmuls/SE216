@@ -1,0 +1,8 @@
+\begin{picture}(0,0)%
+\includegraphics{hemelsfeer.pstex}%
+\end{picture}%
+\setlength{\unitlength}{4144sp}%
+\begin{picture}(4398,5474)(943,-4928)
+\put(4156,-1509){\makebox(0,0)[rb]{\smash{\fontsize{12}{14.4}\normalfont {\color[rgb]{0,0,0}$M$}%
+}}}
+\end{picture}%

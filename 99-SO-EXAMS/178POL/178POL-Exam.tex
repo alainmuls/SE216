@@ -1,0 +1,209 @@
+\documentclass[12pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+
+\usepackage[french,dutch]{babel}
+%\usepackage[dutch]{linguabe}
+% \usepackage[dutch]{linguabe}
+%\usepackage[french]{taal}
+\usepackage[french]{taal}
+
+\usepackage{kmssoinc}
+\usepackage{rotating}
+\usepackage{enumerate}
+\usepackage{enumitem}
+\usepackage{paralist}
+\usepackage{array}
+
+\newcommand{\datum}{20 \taal{Décembre}{December} 2025}
+\newcommand{\prom}{178 POL}
+\newcommand{\cursus}{SE216}
+\newcommand{\typetest}{\se}
+\newcommand{\nummer}{1}
+
+\newcounter{saveenumi}
+%\newcounter{saveenumi}
+
+\usepackage{array,booktabs,makecell}
+\renewcommand\theadfont{\bfseries}% bold tabular headers
+\renewcommand\theadalign{cc}% centred tabular headers
+\renewcommand\theadgape{}% booktabs rules already add vertical spacing
+
+\begin{document}
+
+% \header{} \ondervraging{\cursus}{\typetest}
+
+\header{}
+\ondervraging{\cursus}{\typetest}{\nummer}
+
+
+\DeclareGraphicsExtensions{.pdf,.png,.eps,.jpg,.gif}
+
+
+\cbl{
+    \taal{
+        La cote pour la théorie sera réduite à 12, la cote pour l'exercice à 8 points. \\ Les résultats des calculs seront formatés suivant l'énoncé. \\ ``Enumérez'' implique que des explications supplémentaires ne sont pas requises.}
+        {
+        De kwotering voor de theorie wordt gereduceerd tot 12, de kwotering voor de oefening tot 8 punten. \\ De resultaten van de berekeningen worden geformatteerd volgens de opgave. \\ ``Som op'' betekent dat bijkomende uitleg niet nodig is.}
+    }
+
+
+\section*{\taal{Théorie}{Theorie}}
+
+
+\begin{enumerate}
+
+
+    \item \taal{
+        \begin{enumerate}[label=\alph*.]
+            \item Donnez les composants, les coordonnées utilisées avec leurs symboles et leur portée pour l'indicateur de direction des coordonnées horizontales. Citez tous les éléments nécessaires à la détermination de cet indicateur de direction (voir figure page \pageref{fig:hemelsfeer}).
+
+            \item Quelle est la hauteur utilisée pour étendre cet indicateur directionnel dans un système de référence 3D. Discutez de ce système de référence 3D et complétez la figure.
+        \end{enumerate}
+    }{
+        \begin{enumerate}[label=\alph*.]
+            \item Geef de componenten, de gebruikte coördinaten met hun symbolen en bereik voor de richtingsindicator van de horizontale coördinaten. Benoem alle elementen die nodig zijn voor de bepaling van deze richtingsindicator (zie figuur op pagina~\pageref{fig:hemelsfeer}).
+
+            \item Welke hoogte wordt gebruikt om deze richtingsindicator uit te breiden tot een 3D referentiesysteem. Bespreek dit 3D referentiesysteem en vul de figuur aan.
+        \end{enumerate}
+    }
+
+    \item \taal{
+        \begin{enumerate}[label=\alph*.]
+            \item Nommez les forces qui interviennent dans la détermination de la gravité terrestre.
+
+            \item Nommer les plans de référence géodésiques, leurs directions préférées et en discutez brièvement.
+
+            \item Définissez les différents systèmes de hauteurs. Quelle est la hauteur que nous utilisons quotidiennement et par rapport à quel surface de référence géodésique est-elle définie.
+
+            \item À quoi faut-il faire attention avec la hauteur calculée par un récepteur GPS ?
+        \end{enumerate}
+    }{
+        \begin{enumerate}[label=\alph*.]
+            \item Benoem de krachten die voorkomen om de zwaartekracht van de aarde te bepalen.
+
+            \item Benoem de geodetische referentievlakken,  hun voorkeursrichtingen en bespreek ze bondig.
+
+            \item Definieer de verschillende hoogtesystemen. Welke hoogte gebruiken we dagelijks en ten opzichte van welk geodetische referentievlak wordt deze gedefinieerd.
+
+            \item Waar dien je op te letten met de hoogte berekend door een GPS ontvanger?
+        \end{enumerate}
+    }
+
+    \item \taal{
+        Citez les normes géodésiques internationales utilisées par l'OTAN.
+    }{
+         Benoem de internationale geodetische standaarden gebruikt door de NAVO
+    }
+
+    \item \taal{
+        \begin{enumerate}[label=\alph*.]
+            \item Quelle est la formule de base pour calculer la position d'une masse ponctuelle sous l'influence du potentiel gravitationnel d'une autre masse ponctuelle. Dans quel type de référence cette formule est-elle . Quel est le type d'équation de cette formule et que peut-on en déduire ?
+
+            \item Donnez la formule de la loi d'impulsion. Quelle est sa relation avec la vitesse de surface ? Quelle(s) conclusion(s) peut-on tirer de cette loi d'impulsion ? Prouvez les deux propositions précédentes.
+
+            \item Donnez la loi de l'énergie spécifique totale. Quelles conclusions peut-on en tirer concernant le mouvement de la masse ponctuelle attirée $m$ ?
+
+            \item Donnez la version actuelle des lois de Kepler.
+
+            \item Dressez la liste des éléments de Kepler, des symboles utilisés et de leur interprétation. sur la figure de la page \pageref{fig:kepler}.
+
+            \item Qu'entend-on par temps sidéral et quel est son rapport avec le universel ? Expliquez pourquoi le temps sidéral diffère du temps universel.
+        \end{enumerate}
+    }{
+        \begin{enumerate}[label=\alph*.]
+            \item Wat is de basisformule voor de berekening van de positie van een puntmassa onder invloed van de graviteitspotentiaal van een andere puntmassa. In welk type referentie wordt deze formule uitgedrukt. Welk type vergelijking is deze formule en wat kan je hieruit afleiden.
+
+            \item Geef de formule voor de impulsenwet. Wat is het verband met de oppervlaktesnelheid? Welke conclusie(s) kunnen we uit deze impulsenwet afleiden. Bewijs beide voorgaande stellingen.
+
+            \item Geef de wet van de totale specifieke energie. Welke conclusies kunnen we hieruit trekken betreffende de beweging van de aangetrokken puntmassa $m$?
+
+            \item Geef de actuele versie van de wetten van Kepler.
+
+            \item Geef de elementen van Kepler, de gebruikte symbolen en hun interpretatie. Duid deze aan op de figuur op pagina \pageref{fig:kepler}.
+
+            \item Wat verstaat men onder een siderale tijd en hoe verhoudt deze zich tot de universele tijd? Leg  uit waarom de siderale tijd verschilt van de universele tijd.
+        \end{enumerate}
+    }
+
+
+\end{enumerate}
+
+
+\profsign{}
+
+\newpage{}
+
+\section*{\taal{Exercice}{Oefening}}
+
+
+\taal{
+    .
+    \begin{compactenum}
+        \item 1111.
+    \end{compactenum}
+}{
+    .
+    \begin{compactenum}
+        \item 1111.
+    \end{compactenum}
+}
+
+\taal{Données}{Gegevens}
+
+    \vspace*{3MM}
+        \begin{tabular}{lr}
+            aaa & bbb \\
+        \end{tabular}
+    \vspace*{3MM}
+
+
+\newpage{}
+
+\input{formularium.en}
+\clearpage
+
+\newpage
+
+\textbf{\large{\taal{Nom}{Naam}~: ......................................................}}
+\\
+\\
+
+
+\taal{
+    La figure ci-dessous représente la sphère céleste de rayon $R{oplus}$, où$M$M représente votre position sur Terre. Indiquez clairement sur cette figure tous les composants, angles ou autres éléments nécessaires.
+    }
+    {
+    Onderstaande figuur stelt de hemelsfeer voor met straal $R_\oplus$, waar $M$ uw positie op de aarde voorstelt. Duid duidelijk op deze figuur alle vereiste componenten, hoeken of andere elementen aan.
+}
+
+
+
+\begin{figure}[!ht]
+    \begin{center}
+      \includegraphics[scale=1]{./hemelsfeer.eps}
+      %\caption{\taal{triangle sphérique qui traduit l'énoncé}{boldriehoek die de opgave vertaalt}}
+      \label{fig:hemelsfeer}
+    \end{center}
+  \end{figure}
+
+
+
+
+\newpage
+
+\textbf{\large{\taal{Nom}{Naam}~: ......................................................}}
+\\
+\\
+
+
+\begin{figure}[!ht]
+    \begin{center}
+      \includegraphics[scale=2]{./kepler.eps}
+      %\caption{\taal{triangle sphérique qui traduit l'énoncé}{boldriehoek die de opgave vertaalt}}
+      \label{fig:kepler}
+    \end{center}
+  \end{figure}
+
+
+\end{document}
