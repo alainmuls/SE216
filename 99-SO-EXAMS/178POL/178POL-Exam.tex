@@ -6,7 +6,7 @@
 %\usepackage[dutch]{linguabe}
 % \usepackage[dutch]{linguabe}
 %\usepackage[french]{taal}
-\usepackage[dutch]{taal}
+\usepackage[french]{taal}
 
 \usepackage{kmssoinc}
 \usepackage{rotating}
@@ -58,7 +58,7 @@
         \begin{enumerate}[label=\alph*.]
             \item Donnez les composants, les coordonnées utilisées avec leurs symboles et leur portée pour l'indicateur de direction des coordonnées horizontales. Citez tous les éléments nécessaires à la détermination de cet indicateur de direction (voir figure page \pageref{fig:hemelsfeer}).
 
-            \item Quelle est la hauteur utilisée pour étendre cet indicateur directionnel dans un système de référence 3D. Discutez de ce système de référence 3D et complétez la figure.
+            \item Quelle est l'hauteur utilisée pour étendre cet indicateur directionnel dans un système de référence 3D. Discutez de ce système de référence 3D et complétez la figure.
         \end{enumerate}
     }{
         \begin{enumerate}[label=\alph*.]
@@ -70,13 +70,13 @@
 
     \item \taal{
         \begin{enumerate}[label=\alph*.]
-            \item Nommez les forces qui interviennent dans la détermination de la gravité terrestre.
+            \item Nommez les forces qui interviennent dans la détermination de la pesanteur terrestre.
 
-            \item Nommer les plans de référence géodésiques, leurs directions préférées et en discutez brièvement.
+            \item Nommez les plans de référence géodésiques, leurs directions préférées et en discutez  de manière  brièvement.
 
-            \item Définissez les différents systèmes de hauteurs. Quelle est la hauteur que nous utilisons quotidiennement et par rapport à quel surface de référence géodésique est-elle définie.
+            \item Définissez les différents systèmes de hauteurs. Quelle est l'hauteur que nous utilisons quotidiennement et par rapport à quelle surface de référence géodésique est-elle définie.
 
-            \item À quoi faut-il faire attention avec la hauteur calculée par un récepteur GPS ?
+            \item À quoi faut-il faire attention avec l'hauteur calculée par un récepteur GPS ?
         \end{enumerate}
     }{
         \begin{enumerate}[label=\alph*.]
@@ -98,15 +98,15 @@
 
     \item \taal{
         \begin{enumerate}[label=\alph*.]
-            \item Quelle est la formule de base pour calculer la position d'une masse ponctuelle sous l'influence du potentiel gravitationnel d'une autre masse ponctuelle. Dans quel type de référence cette formule est-elle . Quel est le type d'équation de cette formule et que peut-on en déduire ?
+            \item Quelle est la formule de base pour calculer la position d'une masse ponctuelle sous l'in\-fluen\-ce du potentiel gravitationnel d'une autre masse ponctuelle. Dans quel type de référence cette formule est-elle définie. Quel est le type d'équation de cette formule et que peut-on en déduire ?
 
-            \item Donnez la formule de la loi d'impulsion. Quelle est sa relation avec la vitesse de surface ? Quelle(s) conclusion(s) peut-on tirer de cette loi d'impulsion ? Prouvez les deux propositions précédentes.
+            \item Donnez la formule de la loi d'impulsion. Quelle est sa relation avec la vitesse de surface~? Quelle(s) conclusion(s) peut-on tirer de cette loi d'impulsion ? Prouvez les deux propositions précédentes.
 
             \item Donnez la loi de l'énergie spécifique totale. Quelles conclusions peut-on en tirer concernant le mouvement de la masse ponctuelle attirée $m$ ?
 
             \item Donnez la version actuelle des lois de Kepler.
 
-            \item Dressez la liste des éléments de Kepler, des symboles utilisés et de leur interprétation. sur la figure de la page \pageref{fig:kepler}.
+            \item Dressez la liste des éléments de Kepler, des symboles utilisés et de leur interprétation (cfr figure à la page \pageref{fig:kepler}).
 
             \item Qu'entend-on par temps sidéral et quel est son rapport avec le universel ? Expliquez pourquoi le temps sidéral diffère du temps universel.
         \end{enumerate}
@@ -252,5 +252,100 @@
     \end{center}
   \end{figure}
 
+
+\newpage
+
+\section*{Solution}
+
+
+
+\begin{figure}[!ht]
+    \begin{center}
+      \includegraphics[scale=0.75]{./orbits.eps}
+      %\caption{\taal{triangle sphérique qui traduit l'énoncé}{boldriehoek die de opgave vertaalt}}
+      \label{fig:orbits}
+    \end{center}
+  \end{figure}
+
+
+\begin{compactenum}
+    \item \textbf{First temporary orbit}
+
+        \begin{itemize}
+            \item Data at perigee: $h_{P,1} = \numprint[\kilo\meter]{750} \quad V_{P,1} = \numprint[\kilo\meter\per\second]{8}$
+
+            \item Semi-major axis $a_{s,1}$
+                \begin{align*}
+                    r_{P,1} &= h_{P,1} + R_\oplus = \numprint[\kilo\meter]{7128.137} \\
+                    {V_P}^2 &= GM \left( \frac{2}{r_P} - \frac{1}{a_{s,1}}  \right) \\
+                    \Rightarrow \frac{1}{a_{s,1}} &= -\frac{{V_P}^2}{GM} + \frac{2}{r_{P,1}} \\
+                     a_{s,1} &= \numprint[\kilo\meter]{8332.191}
+                \end{align*}
+
+            \item Eccentricity $e_1$
+                \begin{align*}
+                    r_{P,1} &= a_{s,1} \left( 1 - e_1   \right) \\
+                    \Rightarrow e_1 &= \numprint{0.144506}
+                \end{align*}
+
+            \item Sidereal period $T_1$
+                \begin{align*}
+                    {T_1}^2 &= \frac{{a_{s,1}}^3 \times 4 \pi^2}{GM} \\
+                    T_1 &= \numprint[\second]{7569.196} = \hmsprint{2}{06}{09}
+                \end{align*}
+                Time on temporary orbit 1 is \numprint[\second]{3784.598} or \hmsprint{1}{03}{04}
+
+            \item Velocity at apogeum $V_{A,1}$
+                \begin{align*}
+                    r_{A,1} &= a_{s,1} \left( 1 + e_1 \right) = \numprint[\kilo\meter]{9536.244} \\
+                    {V_{A,1}}^2 &=  GM \left( \frac{2}{r_A} - \frac{1}{a_{s,1}}  \right) \\
+                    V_{A,1} &= \numprint[\kilo\meter\per\second]{5.9798}
+                \end{align*}
+        \end{itemize}
+
+    \item \textbf{Final galileo Orbit}
+
+        \begin{itemize}
+            \item Data of Gelileo orbit: $e_{G} = 0 \quad h_{G} = \numprint[\kilo\meter]{23300}$
+
+            \item Radius and velocity of Galileo orbit
+                \begin{align*}
+                    r_G = a_{s,G} &= \numprint[\kilo\meter]{29678.137} \\
+                    V_G &=  GM \left( \frac{2}{r_G} - \frac{1}{a_{s,G}}  \right)  = \frac{GM}{a_G}\\
+                        &=  \numprint[\kilo\meter\per\second]{3.6648}
+                \end{align*}
+        \end{itemize}
+
+    \item \textbf{Hohmann transfer orbit}
+        \begin{itemize}
+            \item Data of Hohmann orbit: $r_{P,h} = \numprint[\kilo\meter]{9536.244} \quad r_{A,h} = \numprint[\kilo\meter]{29678.137} $
+
+            \item Eccentricity and semi-major axis Hohmann orbit
+                \begin{align*}
+                    e_h &= \frac{r_{A,h} - r_{P,h}}{r_{A,h} + r_{P,h}} = \numprint{0.513635} \\
+                    a_{s,h} &= \frac{r_{P,h}}{1-e_h} = \numprint[\kilo\meter]{19607.191}
+                \end{align*}
+
+            \item Velocity at perigee of Hohmann orbit
+                \begin{align*}
+                    V_h &=  GM \left( \frac{2}{r_h} - \frac{1}{a_{s,h}}  \right) \\
+                        &= \numprint[\kilo\meter\per\second]{7.954}
+                \end{align*}
+
+            \item Sidereal period of Hohmann orbit
+                \begin{align*}
+                    {T_h}^2 &= \frac{{a_{s,h}}^3 \times 4 \pi^2}{GM} \\
+                    T_h &= \numprint[\second]{27323.353} = \hmsprint{7}{35}{23}
+                \end{align*}
+                Time on Hohmann orbit is \numprint[\second]{13661.68} or \hmsprint{3}{47}{42}
+        \end{itemize}
+
+    \item Velocity changes in apogees of temporary and Hohmann orbits
+        \begin{align*}
+            \Delta V_{1 \rightarrow h} &= V_{P,h} - V_{A,1} = \numprint[\kilo\meter\per\second]{1.974} \\
+            \Delta V_{h \rightarrow G} &= V_{P,G} - V_{A,h} = \numprint[\kilo\meter\per\second]{1.1089}
+        \end{align*}
+
+\end{compactenum}
 
 \end{document}

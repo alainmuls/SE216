@@ -1,0 +1,20 @@
+\begin{picture}(0,0)%
+\includegraphics{orbits.pstex}%
+\end{picture}%
+\setlength{\unitlength}{4144sp}%
+\begin{picture}(4378,4594)(954,-4791)
+\put(3390,-4006){\makebox(0,0)[b]{\smash{\fontsize{12}{14.4}\normalfont {\color[rgb]{0,0,1}$\Delta V_1$}%
+}}}
+\put(2833,-350){\makebox(0,0)[b]{\smash{\fontsize{12}{14.4}\normalfont {\color[rgb]{1,0,0}$\Delta V_2$}%
+}}}
+\put(2855,-1927){\makebox(0,0)[b]{\smash{\fontsize{12}{14.4}\normalfont {\color[rgb]{0,0,0}$V_{P,1}$ @ $h_{P,1}$}%
+}}}
+\put(3826,-3496){\makebox(0,0)[lb]{\smash{\fontsize{12}{14.4}\normalfont {\color[rgb]{0,0,1}orbit 1}%
+}}}
+\put(2138,-1546){\makebox(0,0)[lb]{\smash{\fontsize{12}{14.4}\normalfont {\color[rgb]{1,0,0}Hohmann orbit}%
+}}}
+\put(1868,-4283){\makebox(0,0)[lb]{\smash{\fontsize{12}{14.4}\normalfont {\color[rgb]{0,.56,0}Galileo orbit}%
+}}}
+\put(3488,-2228){\makebox(0,0)[lb]{\smash{\fontsize{12}{14.4}\normalfont {\color[rgb]{0,0,0}launcher}%
+}}}
+\end{picture}%

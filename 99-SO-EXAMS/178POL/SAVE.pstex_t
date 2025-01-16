@@ -1,0 +1,8 @@
+\begin{picture}(0,0)%
+\includegraphics{SAVE.pstex}%
+\end{picture}%
+\setlength{\unitlength}{4144sp}%
+\begin{picture}(5038,5036)(632,-4409)
+\put(3623,-2723){\makebox(0,0)[lb]{\smash{\fontsize{12}{14.4}\normalfont {\color[rgb]{0,0,1}orbit 1}%
+}}}
+\end{picture}%
